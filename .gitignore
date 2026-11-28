@@ -12,6 +12,9 @@ zig-local-cache/
 *.obj
 *.tmp
 
+# Per-machine builds (-march=native, research/team_jobs/run.py setup); never commit them
+engine/native/local/
+
 # External engines, NNUE files and the Zig toolchain (downloaded on demand, not ours to redistribute)
 tools/
 

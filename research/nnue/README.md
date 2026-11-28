@@ -10,8 +10,10 @@ Mục tiêu: một bot mạnh hơn E (mạng w32 + search N) khi đấu ở 10 +
 | `encode.py` | Mã hóa 1,05M thế của ô E (distill) thành tensor `data/{train,val,val_children}.pt` |
 | `train.py` | Sweep kiến trúc offline: đặc trưng `ps`/`king`, head `diff`/`stm`, lớp ẩn, bucket, factoriser. Kết quả ở `runs/<tên>/result.json` |
 | `px0.py`, `policy_index.txt` | Đọc dữ liệu Pika Xiangqi Zero (Kaggle `pikacat/px0data`) và replay kiểm tra |
-| `convert_px0.py` | Lọc px0 thành shard huấn luyện |
-| `engine/native/xnet.h` | NNUE SCReLU kiểu bullet cho native (chưa nối vào search) |
+| `download_px0.py` | Tải `data.bin` (11,1 GB) từ Kaggle, tải tiếp được khi bị ngắt |
+| `convert_px0.py` | Lọc px0 thành shard huấn luyện (`data/px0/{train,val}_NNN.pt` + `manifest.json`) |
+| `xnet.py` | Định dạng blob XNET, lượng tử hóa, bản Python bit-exact, build và kiểm tra DLL |
+| `engine/native/xnet.h` | NNUE SCReLU kiểu bullet cho native, đã nối vào `xtree.c` (evaluator 3) |
 
 ## Kết quả offline hiện có
 
@@ -25,4 +27,4 @@ Mục tiêu: một bot mạnh hơn E (mạng w32 + search N) khi đấu ở 10 +
 | `king128_h16` | 102,1 | **69,6** |
 | `king128_h16_b9_fac` | **93,2** | 76,1 |
 
-`data/` (tensor đã mã hóa và `px0/data.bin` nhiều GB) không có trong git. Tạo lại bằng `encode.py` và tải px0 từ Kaggle. Dữ liệu px0 theo giấy phép ODbL: ghi công, không phát hành lại.
+`data/` (tensor đã mã hóa và `px0/data.bin` nhiều GB) không có trong git. Tạo lại bằng `encode.py`, `download_px0.py` và `convert_px0.py` (hoặc `research/team_jobs/run.py`). Dữ liệu px0 theo giấy phép ODbL: ghi công, không phát hành lại.
