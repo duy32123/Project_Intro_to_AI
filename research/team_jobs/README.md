@@ -1,5 +1,7 @@
 # Hai việc chạy trên máy mạnh hơn (SPRT LMR + chuyển đổi px0)
 
+> **Bạn được giao việc 3 (thí nghiệm lớn: train NNUE trên px0)?** Đọc [VIEC3_THI_NGHIEM_LON.md](VIEC3_THI_NGHIEM_LON.md) thay cho file này.
+
 Tài liệu này dành cho bạn trong nhóm chạy hộ hai việc. Không cần hiểu code: làm lần lượt các bước dưới đây, mọi lệnh chạy **từ thư mục gốc của repo**. Cả hai việc đều chạy lại được: nếu bị ngắt (Ctrl+C, mất điện, mất mạng), chạy lại đúng lệnh cũ thì nó làm tiếp, không mất phần đã xong.
 
 | Việc | Làm gì | Thời gian ước tính | Kết quả gửi lại |

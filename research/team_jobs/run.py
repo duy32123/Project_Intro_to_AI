@@ -5,6 +5,7 @@
     python -B research/team_jobs/run.py download              # px0 data.bin from Kaggle (11.1 GB, resumable)
     python -B research/team_jobs/run.py convert [--workers N] # job 2: px0 -> training shards (needs the download)
     python -B research/team_jobs/run.py all --jobs N          # setup, sprt (download runs beside it), then convert
+    python -B research/team_jobs/run.py big --jobs N          # job 3 (second teammate): px0 -> 4 nets -> screen -> SPRT
 Every step can be re-run: the SPRT continues from saved games, the download from the partial file.
 Results to send back go to research/team_jobs/results/ and runs/sprt-E-nopv-vs-nullLMR/ (both small, for git).
 """
@@ -29,6 +30,10 @@ LOCAL = ROOT / 'engine/native/local' / ('xtree-x128b1.dll' if os.name == 'nt' el
 SPRT_OUT = 'runs/sprt-E-nopv-vs-nullLMR'
 PX0 = ROOT / 'research/nnue/data/px0'
 REFERENCE = json.loads((HERE / 'reference.json').read_text(encoding='utf8'))
+
+
+def elo(x):
+    return f'{x:+.0f}' if abs(x) != float('inf') else ('+inf' if x > 0 else '-inf')
 
 
 def say(msg): print(f'[{time.strftime("%H:%M:%S")}] {msg}', flush=True)
@@ -64,6 +69,12 @@ def check(args=None):
     for mod, why in (('numpy', 'everything'), ('torch', 'job 2 (convert) only; the CPU build is enough')):
         try: __import__(mod); say(f'ok   {mod}')
         except ImportError: say(f'!!   {mod} missing ({why}): see README step 1'); ok = ok and mod != 'numpy'
+    try:
+        import torch
+        if torch.cuda.is_available():
+            say(f'ok   GPU {torch.cuda.get_device_name(0)}, {torch.cuda.get_device_properties(0).total_memory / 2**30:.1f} GB (job 3 trains on it)')
+        else: say('--   no CUDA GPU visible to PyTorch: job 3 would train on the CPU (many hours). See README, job 3')
+    except ImportError: pass
     if not NET_E.exists() or sha256(NET_E) != NET_E_SHA: say(f'!! {NET_E.relative_to(ROOT)} missing or changed'); ok = False
     else: say('ok   net E (cellE_v2.bin) matches')
     free = shutil.disk_usage(ROOT).free / 1e9
@@ -111,7 +122,7 @@ def sprt(args):
          '--clock', '10', '0.1', '--openings', 'AB', '--jobs', str(args.jobs), '--sprt', '0', '10', '--out', SPRT_OUT], 'sprt.log', env)
     RESULTS.mkdir(exist_ok=True); shutil.copy(ROOT / SPRT_OUT / 'summary.json', RESULTS / 'sprt_summary.json')
     s = json.loads((RESULTS / 'sprt_summary.json').read_text())
-    say(f"SPRT: {s['W']}/{s['D']}/{s['L']}, {s['delta_elo']:+.0f} Elo {[round(x) for x in s['delta_elo_bootstrap_95']]}, {s['sprt']['verdict']}")
+    say(f"SPRT: {s['W']}/{s['D']}/{s['L']}, {elo(s['delta_elo'])} Elo [{', '.join(map(elo, s['delta_elo_bootstrap_95']))}], {s['sprt']['verdict']}")
 
 
 def download(args=None):
@@ -142,6 +153,70 @@ def all_jobs(args):
     say('ALL DONE. Send back: research/team_jobs/results/, research/team_jobs/logs/, ' + SPRT_OUT + '/ (see README step 6)')
 
 
+# ---------------------------------------------------------------- job 3: big px0 experiment (second teammate)
+# Four nets on all px0 shards, one seed each, last epoch exported. Screening: each vs E + flags 24 at 10+0.1 on the first
+# SCREEN_PAIRS opening pairs; the best screening score goes to a full SPRT [0, 10] against E + flags 24.
+CANDIDATES = [   # name, width, buckets, lambda (weight of the game result in the target)
+    ('x128b1_l50', 128, 1, 0.5),
+    ('x128b8_l50', 128, 8, 0.5),
+    ('x128b8_l25', 128, 8, 0.25),
+    ('x256b8_l50', 256, 8, 0.5),
+]
+EPOCHS = 10
+SCREEN_PAIRS = 30
+
+
+def dll_for(width, buckets):
+    return ROOT / 'engine/native/local' / (f'xtree-x{width}b{buckets}' + ('.dll' if os.name == 'nt' else '.so'))
+
+
+def big(args):
+    import torch
+    if not torch.cuda.is_available() and not args.allow_cpu:
+        sys.exit('No CUDA GPU visible to PyTorch. Install the CUDA build (README, job 3) or pass --allow-cpu (very slow).')
+    dry = args.dry_run is not None   # pipeline test: given shard dir, 50k positions, 1 epoch, 1-2 pairs at 2000 nodes
+    px0 = Path(args.dry_run).resolve() if dry else PX0; tag = 'dry-' if dry else ''; big_dir = RESULTS / ('big-dry' if dry else 'big')
+    limit = (['--nodes', '2000'] if dry else ['--clock', '10', '0.1'])
+    if not dry: setup()
+    if not sorted(px0.glob('train_*.pt')):
+        download(); convert(args)
+    big_dir.mkdir(parents=True, exist_ok=True); summary = dict(candidates={}, epochs=EPOCHS, screen_pairs=SCREEN_PAIRS, dry_run=dry)
+    for name, width, buckets, lam in CANDIDATES:
+        dll = dll_for(width, buckets)
+        if not dll.exists():
+            run([PY, '-B', 'research/nnue/xnet.py', 'build', '--width', str(width), '--buckets', str(buckets), '--out', dll], 'big.log')
+        res = ROOT / 'research/nnue/runs' / (tag + name) / 'result.json'
+        if not res.exists():
+            run([PY, '-B', 'research/nnue/train_px0.py', '--name', tag + name, '--source', 'px0', '--px0', px0, '--lam', str(lam),
+                 '--width', str(width), '--buckets', str(buckets), '--epochs', '1' if dry else str(EPOCHS), '--verify-dll', dll]
+                + (['--positions', '50000'] if dry else []), f'{tag}train_{name}.log')
+        r = json.loads(res.read_text()); shutil.copy(res, big_dir / f'train_{name}.json')
+        shutil.copy(res.parent / 'net.bin', big_dir / f'{name}.bin')
+        summary['candidates'][name] = dict(width=width, buckets=buckets, lam=lam, train=r['final'], quantisation=r['quantisation'])
+    say('all nets trained; screening against E + flags 24')
+    for name, width, buckets, lam in CANDIDATES:
+        out = f'runs/{tag}big-screen-{name}'
+        run([PY, '-B', 'research/search/xmatch.py', '--cand', f'{name}=24:{big_dir / (name + ".bin")}', '--base', f'E24=24:{NET_E}',
+             *limit, '--openings', 'AB', '--pairs', str(1 if dry else SCREEN_PAIRS), '--jobs', str(args.jobs), '--out', out],
+            f'{tag}big.log', dict(os.environ, XTREE_DLL=str(dll_for(width, buckets))))
+        sm = json.loads((ROOT / out / 'summary.json').read_text())
+        summary['candidates'][name]['screen'] = {k: sm[k] for k in ('W', 'D', 'L', 'score', 'delta_elo', 'delta_elo_bootstrap_95', 'search')}
+        say(f"screen {name}: {sm['W']}/{sm['D']}/{sm['L']} score {sm['score']:.3f} ({elo(sm['delta_elo'])} Elo)")
+        (big_dir / 'summary.json').write_text(json.dumps(summary, indent=2))
+    best = max(CANDIDATES, key=lambda c: summary['candidates'][c[0]]['screen']['score'])
+    name, width, buckets, lam = best; summary['selected'] = name
+    say(f'best screening score: {name}; full SPRT against E + flags 24')
+    out = f'runs/{tag}sprt-{name}-vs-E24'
+    run([PY, '-B', 'research/search/xmatch.py', '--cand', f'{name}=24:{big_dir / (name + ".bin")}', '--base', f'E24=24:{NET_E}',
+         *limit, '--openings', 'AB', '--jobs', str(args.jobs), '--sprt', '0', '10', '--out', out] + (['--pairs', '2', '--min-pairs', '1'] if dry else []),
+        f'{tag}big.log', dict(os.environ, XTREE_DLL=str(dll_for(width, buckets))))
+    sm = json.loads((ROOT / out / 'summary.json').read_text()); summary['sprt'] = sm
+    (big_dir / 'summary.json').write_text(json.dumps(summary, indent=2))
+    say(f"SPRT {name} vs E24: {sm['W']}/{sm['D']}/{sm['L']}, {elo(sm['delta_elo'])} Elo "
+        f"[{', '.join(map(elo, sm['delta_elo_bootstrap_95']))}], {sm['sprt']['verdict']}")
+    say(f'JOB 3 DONE. Send back: {big_dir.relative_to(ROOT)}/, research/team_jobs/logs/, runs/{tag}big-screen-*/, {out}/')
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest='stage', required=True)
@@ -150,9 +225,12 @@ def main():
     c = sub.add_parser('convert'); c.add_argument('--workers', type=int); c.add_argument('--force', action='store_true')
     a = sub.add_parser('all'); a.add_argument('--jobs', type=int, required=True); a.add_argument('--workers', type=int)
     a.add_argument('--sequential', action='store_true', help='download only after the SPRT')
+    b = sub.add_parser('big'); b.add_argument('--jobs', type=int, required=True); b.add_argument('--workers', type=int)
+    b.add_argument('--dry-run', metavar='SHARD_DIR', help='pipeline test on a small shard directory (no clock games)')
+    b.add_argument('--allow-cpu', action='store_true', help='train on the CPU when no CUDA GPU is visible (many hours)')
     args = p.parse_args()
     {'check': lambda a: check() or sys.exit(1), 'setup': setup, 'sprt': sprt, 'download': download, 'convert': convert,
-     'all': all_jobs}[args.stage](args)
+     'all': all_jobs, 'big': big}[args.stage](args)
 
 
 if __name__ == '__main__':

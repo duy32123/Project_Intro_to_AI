@@ -10,7 +10,7 @@ Các thí nghiệm theo thứ tự thời gian. Mỗi thư mục có README riê
 | 4 | [distill](distill/) | **(Báo cáo chính)** Cùng search N: hàm đánh giá viết tay so với mạng nơ-ron (residual trên 5/8 N). Độ rộng 32/64 × lượng dữ liệu | **E (w32, 1,05M thế) mạnh nhất: +131 Elo (depth 5), +96 Elo (10+0,1)**. Dữ liệu quan trọng hơn độ rộng |
 | 5 | [search](search/) | Giữ TT giữa các nước, null move, LMR có giúp search N không? | Giữ TT: chưa phân biệt được. **Null + LMR: +77 Elo [46; 109]** so với search cũ (cùng mạng E, 10+0,1, SPRT chấp nhận H1) |
 | 6 | [nnue](nnue/) | Vượt E bằng NNUE riêng + dữ liệu Pika Xiangqi Zero (px0)? | Đang làm: native XNET khớp bit-exact, kế hoạch trong `PLAN.md` |
-| – | [team_jobs](team_jobs/) | Việc giao cho máy mạnh hơn: SPRT cờ 88 với 24, chuyển đổi px0 | Đang chờ chạy. Hướng dẫn từng bước trong README |
+| – | [team_jobs](team_jobs/) | Việc giao cho máy mạnh hơn: (1) SPRT cờ 88 với 24, (2) chuyển đổi px0, (3) thí nghiệm lớn: 4 mạng NNUE trên toàn bộ px0, lọc, SPRT với E + cờ 24 | Đang chạy. Hướng dẫn: `README.md` (việc 1–2), `VIEC3_THI_NGHIEM_LON.md` (việc 3) |
 
 Thư viện Python cho các thí nghiệm 3–6: `pip install -r research/requirements.txt` (NumPy, SciPy, PyTorch CPU, Zig 0.13 để build DLL trên Windows).
 
