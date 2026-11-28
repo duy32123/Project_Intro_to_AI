@@ -1,0 +1,47 @@
+{
+  "baseline": {
+    "NL": {
+      "flags": 24,
+      "student": "/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/distill/results/selected/cellE_v2.bin",
+      "student_sha256": "a07bd8c1ad5f01b259c06dc60406045edce1a0e63ad362b0913e47127d304bc3"
+    }
+  },
+  "binary": "3b458c72a7f3f204290c3154f5e865f1154f1591d494910847f83296cb717fd2",
+  "binary_path": "/Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/local/xtree-x128b1.so",
+  "candidate": {
+    "NOPV": {
+      "flags": 88,
+      "student": "/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/distill/results/selected/cellE_v2.bin",
+      "student_sha256": "a07bd8c1ad5f01b259c06dc60406045edce1a0e63ad362b0913e47127d304bc3"
+    }
+  },
+  "jobs": 6,
+  "limit": 160,
+  "mode": "clock 10.0+0.1",
+  "openings": "AB",
+  "openings_sha256": [
+    "fad2ea7c6631e5a0861e63cf9c6421f7a1bdcaecb01d410ae411066d8feeab89",
+    "2bf94e2578e1549d40cc8752201b1383d75dd2721ae51193241ddacf44da2f95"
+  ],
+  "pairs": 200,
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "seed": 3160,
+  "sources": {
+    "engine/board.py": "ac4036a4409f8d3e47ea7c8d89088e91b145deeefac486652153049be65758fe",
+    "engine/ladder_match.py": "2de7a1b9ee4f4f45f9dae3ab04f2c8a5d6c9573420e28e04f4c1118a4e8c4284",
+    "engine/ladder_uci.py": "05593e0f58ee33fdb171413fe67f5664b1201984ba244ab2cd531315bc798d01",
+    "engine/native/xtree.c": "03f7423eac3cdbcbc21d68b70d12d9e83432992e50e312aebde41add4f5444da",
+    "research/search/xmatch.py": "c6c0c283cc24aed1a466e8c92f4df7e5c3be6c17c8b1357a52abdeaa775c8c63",
+    "research/search/xtree.py": "2e2a4abc0ac12e6330c271e34f255e9d5d378abfae971c864fdf5f9f63d14427",
+    "research/search/xuci.py": "b7269633a13afd0ac77290d92305c8ca0fc286957604b21bc5aaabd00cb11dd3"
+  },
+  "sprt": {
+    "alpha": 0.05,
+    "beta": 0.05,
+    "elo": [
+      0.0,
+      10.0
+    ],
+    "min_pairs": 10
+  }
+}

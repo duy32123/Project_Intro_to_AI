@@ -1,0 +1,29 @@
+{
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "logical_cpus": 12,
+  "python": "3.13.9",
+  "binary": "engine/native/local/xtree-x128b1.so",
+  "binary_sha256": "3b458c72a7f3f204290c3154f5e865f1154f1591d494910847f83296cb717fd2",
+  "bench": {
+    "24": {
+      "flags": "24",
+      "depth": "7",
+      "signature": "ae6c70cb72c5a3fe",
+      "nodes": "1897748",
+      "seconds": "0.71"
+    },
+    "88": {
+      "flags": "88",
+      "depth": "7",
+      "signature": "08aeba7cc4e97101",
+      "nodes": "4988222",
+      "seconds": "1.77"
+    }
+  },
+  "bench_nps": {
+    "24": 2672885,
+    "88": 2818205
+  },
+  "finished": "2026-11-28 23:10:42"
+}

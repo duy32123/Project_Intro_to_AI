@@ -1,0 +1,121 @@
+
+=== 2026-11-28 20:40:58 /opt/anaconda3/bin/python -B research/nnue/xnet.py build --width 128 --out /Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/local/xtree-x128b1.so
+error: undefined symbol: _bzero
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_clear
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a(/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a.o):___udivei4
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a(/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a.o):___umodei4
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a(/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a.o):___strncpy_chk
+    note: referenced 1 more times
+error: undefined symbol: _calloc
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_new
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_new
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xsearch
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xsearch
+    note: referenced 2 more times
+error: undefined symbol: __availability_version_check
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a(/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a.o):___isPlatformVersionAtLeast
+error: undefined symbol: _free
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_new
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_free
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_free
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xsearch
+    note: referenced 4 more times
+Traceback (most recent call last):
+  File "/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/nnue/xnet.py", line 162, in <module>
+    main()
+    ~~~~^^
+  File "/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/nnue/xnet.py", line 156, in main
+    if a.stage == 'build': return build(a.width, a.buckets, a.out, a.march)
+                                  ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/nnue/xnet.py", line 50, in build
+    subprocess.run(cmd, cwd=ROOT, env=env, check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/opt/anaconda3/lib/python3.13/site-packages/ziglang/zig', 'cc', '-O3', '-march=native', '-fPIC', '-shared', '-DXNET_H=128', '-DXNET_B=1', '-I', '/Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native', '/Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/xtree.c', '-o', '/Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/local/xtree-x128b1.so', '-lm']' returned non-zero exit status 1.
+
+=== 2026-11-28 20:42:10 /opt/anaconda3/bin/python -B research/nnue/xnet.py build --width 128 --out /Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/local/xtree-x128b1.so
+error: undefined symbol: _bzero
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_clear
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a(/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a.o):___udivei4
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a(/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a.o):___umodei4
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a(/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a.o):___strncpy_chk
+    note: referenced 1 more times
+error: undefined symbol: _calloc
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_new
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_new
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xsearch
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xsearch
+    note: referenced 2 more times
+error: undefined symbol: __availability_version_check
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a(/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a.o):___isPlatformVersionAtLeast
+error: undefined symbol: _free
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_new
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_free
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_free
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xsearch
+    note: referenced 4 more times
+Traceback (most recent call last):
+  File "/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/nnue/xnet.py", line 162, in <module>
+    main()
+    ~~~~^^
+  File "/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/nnue/xnet.py", line 156, in main
+    if a.stage == 'build': return build(a.width, a.buckets, a.out, a.march)
+                                  ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/nnue/xnet.py", line 50, in build
+    subprocess.run(cmd, cwd=ROOT, env=env, check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/opt/anaconda3/lib/python3.13/site-packages/ziglang/zig', 'cc', '-O3', '-march=native', '-fPIC', '-shared', '-DXNET_H=128', '-DXNET_B=1', '-I', '/Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native', '/Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/xtree.c', '-o', '/Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/local/xtree-x128b1.so', '-lm']' returned non-zero exit status 1.
+
+=== 2026-11-28 23:09:50 /opt/anaconda3/bin/python -m pip install ziglang==0.13.0 --target /Users/nguyenquangtrunghieu/Project_Intro_to_AI/tools/zig-0.13
+Collecting ziglang==0.13.0
+  Using cached ziglang-0.13.0-py3-none-macosx_12_0_arm64.whl.metadata (1.8 kB)
+Using cached ziglang-0.13.0-py3-none-macosx_12_0_arm64.whl (81.2 MB)
+Installing collected packages: ziglang
+Successfully installed ziglang-0.13.0
+
+=== 2026-11-28 23:09:53 /opt/anaconda3/bin/python -B research/nnue/xnet.py build --width 128 --out /Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/local/xtree-x128b1.so
+error: undefined symbol: _bzero
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_clear
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a(/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a.o):___udivei4
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a(/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a.o):___umodei4
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a(/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a.o):___strncpy_chk
+    note: referenced 1 more times
+error: undefined symbol: _calloc
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_new
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_new
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xsearch
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xsearch
+    note: referenced 2 more times
+error: undefined symbol: __availability_version_check
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a(/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-cache/o/d236f91b23df402a213ea50998709d71/libcompiler_rt.a.o):___isPlatformVersionAtLeast
+error: undefined symbol: _free
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_new
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_free
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xkeep_free
+    note: referenced by /Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/search/build/zig-local/o/e0216eec87fc4596a7e23545f7e97e32/xtree.o:_xsearch
+    note: referenced 4 more times
+Traceback (most recent call last):
+  File "/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/nnue/xnet.py", line 162, in <module>
+    main()
+    ~~~~^^
+  File "/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/nnue/xnet.py", line 156, in main
+    if a.stage == 'build': return build(a.width, a.buckets, a.out, a.march)
+                                  ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenquangtrunghieu/Project_Intro_to_AI/research/nnue/xnet.py", line 50, in build
+    subprocess.run(cmd, cwd=ROOT, env=env, check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/Users/nguyenquangtrunghieu/Project_Intro_to_AI/tools/zig-0.13/ziglang/zig', 'cc', '-O3', '-march=native', '-fPIC', '-shared', '-DXNET_H=128', '-DXNET_B=1', '-I', '/Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native', '/Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/xtree.c', '-o', '/Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/local/xtree-x128b1.so', '-lm']' returned non-zero exit status 1.
+
+=== 2026-11-28 23:10:36 /opt/anaconda3/bin/python -B research/nnue/xnet.py build --width 128 --out /Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/local/xtree-x128b1.so
+built /Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/local/xtree-x128b1.so
+
+=== 2026-11-28 23:10:38 /opt/anaconda3/bin/python -B research/nnue/xnet.py verify --width 128 --out /Users/nguyenquangtrunghieu/Project_Intro_to_AI/engine/native/local/xtree-x128b1.so
+xnet verify width 128: 9168 evaluations equal (push + pop), 40 random games

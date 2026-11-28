@@ -1,0 +1,45 @@
+{
+  "candidate": "NOPV",
+  "baseline": "NL",
+  "pairs": 123,
+  "W": 82,
+  "D": 68,
+  "L": 96,
+  "score": 0.4715447154471545,
+  "score_bootstrap_95": [
+    0.4451219512195122,
+    0.49796747967479676
+  ],
+  "delta_elo": -19.794145231967306,
+  "delta_elo_bootstrap_95": [
+    -38.2874128802551,
+    -1.4123475580532803
+  ],
+  "verdict": "candidate worse",
+  "search": {
+    "NOPV": {
+      "mean_depth": 8.77194884023412,
+      "mean_nodes": 657360.5527856059,
+      "nps": 2356899.5338931987
+    },
+    "NL": {
+      "mean_depth": 10.267980935875217,
+      "mean_nodes": 647170.3384965338,
+      "nps": 2341846.8655871795
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160",
+  "sprt": {
+    "elo0": 0.0,
+    "elo1": 10.0,
+    "alpha": 0.05,
+    "beta": 0.05,
+    "pairs": 123,
+    "llr": -2.92765155351066,
+    "bounds": [
+      -2.9444389791664403,
+      2.9444389791664403
+    ],
+    "verdict": "H0 accepted (no gain)"
+  }
+}

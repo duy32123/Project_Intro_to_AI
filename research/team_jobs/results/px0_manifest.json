@@ -1,0 +1,23 @@
+{
+  "games": 400039,
+  "games_without_rows": 12375,
+  "train_positions": 32830804,
+  "train_shards": 17,
+  "val_positions": 671375,
+  "val_shards": 1,
+  "shard_size": 2000000,
+  "data_bytes": 11115786240,
+  "limit_games": 0,
+  "tar_error": null,
+  "workers": 10,
+  "seconds": 343,
+  "filters": "record index >= 16, side to move not in check, best move not a capture; val = game id % 50 == 0",
+  "sources": {
+    "convert_px0.py": "034fde0ad9fffa359f13166066dbb6ba4d4674613c0696980b2a203526391788",
+    "px0.py": "b847c76e62d836a58f9d9b8df08e17cca46cf8c366e2b973fc21dce2a0039d4f",
+    "encode.py": "2eb671a5d5b6f57463a0879c85878b690c1a01764538137a46ce30fadb40c6f9",
+    "policy_index.txt": "63585a9fae4f7d08fe6f6650a59d4aadb443cf1be0fdf439cbf02f6bdc01340b"
+  },
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "finished": "2026-11-29 02:04:33"
+}
