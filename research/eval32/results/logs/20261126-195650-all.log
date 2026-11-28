@@ -1,0 +1,700 @@
+{'workspace': 'C:\\Users\\PC\\Documents\\XiangqiLab\\experiments\\eval32_native\\source', 'platform': 'Windows-10-10.0.26300-SP0', 'packages': {'numpy': True, 'torch': True, 'scipy': True}}
+STAGE audit
+Using saved pilot reproduction and legacy arena audit
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\data.py manifests
+MANIFESTS 1000 arena training candidates, 50 new arena openings, 290 offline holdout
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\report.py --arena-out C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\runs\eval32-native
+C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\results\report.html
+STAGE data
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\data.py label --set old-training --engine C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\tools\pikafish-eval32\Pikafish-Windows-x86-64-universal.exe --net C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\tools\pikafish-eval32\pikafish.nnue --workers 2
+old-training cached 0 remaining 23274
+old-training labels 100 / 23274
+old-training labels 200 / 23274
+old-training labels 300 / 23274
+old-training labels 400 / 23274
+old-training labels 500 / 23274
+old-training labels 600 / 23274
+old-training labels 700 / 23274
+old-training labels 800 / 23274
+old-training labels 900 / 23274
+old-training labels 1000 / 23274
+old-training labels 1100 / 23274
+old-training labels 1200 / 23274
+old-training labels 1300 / 23274
+old-training labels 1400 / 23274
+old-training labels 1500 / 23274
+old-training labels 1600 / 23274
+old-training labels 1700 / 23274
+old-training labels 1800 / 23274
+old-training labels 1900 / 23274
+old-training labels 2000 / 23274
+old-training labels 2100 / 23274
+old-training labels 2200 / 23274
+old-training labels 2300 / 23274
+old-training labels 2400 / 23274
+old-training labels 2500 / 23274
+old-training labels 2600 / 23274
+old-training labels 2700 / 23274
+old-training labels 2800 / 23274
+old-training labels 2900 / 23274
+old-training labels 3000 / 23274
+old-training labels 3100 / 23274
+old-training labels 3200 / 23274
+old-training labels 3300 / 23274
+old-training labels 3400 / 23274
+old-training labels 3500 / 23274
+old-training labels 3600 / 23274
+old-training labels 3700 / 23274
+old-training labels 3800 / 23274
+old-training labels 3900 / 23274
+old-training labels 4000 / 23274
+old-training labels 4100 / 23274
+old-training labels 4200 / 23274
+old-training labels 4300 / 23274
+old-training labels 4400 / 23274
+old-training labels 4500 / 23274
+old-training labels 4600 / 23274
+old-training labels 4700 / 23274
+old-training labels 4800 / 23274
+old-training labels 4900 / 23274
+old-training labels 5000 / 23274
+old-training labels 5100 / 23274
+old-training labels 5200 / 23274
+old-training labels 5300 / 23274
+old-training labels 5400 / 23274
+old-training labels 5500 / 23274
+old-training labels 5600 / 23274
+old-training labels 5700 / 23274
+old-training labels 5800 / 23274
+old-training labels 5900 / 23274
+old-training labels 6000 / 23274
+old-training labels 6100 / 23274
+old-training labels 6200 / 23274
+old-training labels 6300 / 23274
+old-training labels 6400 / 23274
+old-training labels 6500 / 23274
+old-training labels 6600 / 23274
+old-training labels 6700 / 23274
+old-training labels 6800 / 23274
+old-training labels 6900 / 23274
+old-training labels 7000 / 23274
+old-training labels 7100 / 23274
+old-training labels 7200 / 23274
+old-training labels 7300 / 23274
+old-training labels 7400 / 23274
+old-training labels 7500 / 23274
+old-training labels 7600 / 23274
+old-training labels 7700 / 23274
+old-training labels 7800 / 23274
+old-training labels 7900 / 23274
+old-training labels 8000 / 23274
+old-training labels 8100 / 23274
+old-training labels 8200 / 23274
+old-training labels 8300 / 23274
+old-training labels 8400 / 23274
+old-training labels 8500 / 23274
+old-training labels 8600 / 23274
+old-training labels 8700 / 23274
+old-training labels 8800 / 23274
+old-training labels 8900 / 23274
+old-training labels 9000 / 23274
+old-training labels 9100 / 23274
+old-training labels 9200 / 23274
+old-training labels 9300 / 23274
+old-training labels 9400 / 23274
+old-training labels 9500 / 23274
+old-training labels 9600 / 23274
+old-training labels 9700 / 23274
+old-training labels 9800 / 23274
+old-training labels 9900 / 23274
+old-training labels 10000 / 23274
+old-training labels 10100 / 23274
+old-training labels 10200 / 23274
+old-training labels 10300 / 23274
+old-training labels 10400 / 23274
+old-training labels 10500 / 23274
+old-training labels 10600 / 23274
+old-training labels 10700 / 23274
+old-training labels 10800 / 23274
+old-training labels 10900 / 23274
+old-training labels 11000 / 23274
+old-training labels 11100 / 23274
+old-training labels 11200 / 23274
+old-training labels 11300 / 23274
+old-training labels 11400 / 23274
+old-training labels 11500 / 23274
+old-training labels 11600 / 23274
+old-training labels 11700 / 23274
+old-training labels 11800 / 23274
+old-training labels 11900 / 23274
+old-training labels 12000 / 23274
+old-training labels 12100 / 23274
+old-training labels 12200 / 23274
+old-training labels 12300 / 23274
+old-training labels 12400 / 23274
+old-training labels 12500 / 23274
+old-training labels 12600 / 23274
+old-training labels 12700 / 23274
+old-training labels 12800 / 23274
+old-training labels 12900 / 23274
+old-training labels 13000 / 23274
+old-training labels 13100 / 23274
+old-training labels 13200 / 23274
+old-training labels 13300 / 23274
+old-training labels 13400 / 23274
+old-training labels 13500 / 23274
+old-training labels 13600 / 23274
+old-training labels 13700 / 23274
+old-training labels 13800 / 23274
+old-training labels 13900 / 23274
+old-training labels 14000 / 23274
+old-training labels 14100 / 23274
+old-training labels 14200 / 23274
+old-training labels 14300 / 23274
+old-training labels 14400 / 23274
+old-training labels 14500 / 23274
+old-training labels 14600 / 23274
+old-training labels 14700 / 23274
+old-training labels 14800 / 23274
+old-training labels 14900 / 23274
+old-training labels 15000 / 23274
+old-training labels 15100 / 23274
+old-training labels 15200 / 23274
+old-training labels 15300 / 23274
+old-training labels 15400 / 23274
+old-training labels 15500 / 23274
+old-training labels 15600 / 23274
+old-training labels 15700 / 23274
+old-training labels 15800 / 23274
+old-training labels 15900 / 23274
+old-training labels 16000 / 23274
+old-training labels 16100 / 23274
+old-training labels 16200 / 23274
+old-training labels 16300 / 23274
+old-training labels 16400 / 23274
+old-training labels 16500 / 23274
+old-training labels 16600 / 23274
+old-training labels 16700 / 23274
+old-training labels 16800 / 23274
+old-training labels 16900 / 23274
+old-training labels 17000 / 23274
+old-training labels 17100 / 23274
+old-training labels 17200 / 23274
+old-training labels 17300 / 23274
+old-training labels 17400 / 23274
+old-training labels 17500 / 23274
+old-training labels 17600 / 23274
+old-training labels 17700 / 23274
+old-training labels 17800 / 23274
+old-training labels 17900 / 23274
+old-training labels 18000 / 23274
+old-training labels 18100 / 23274
+old-training labels 18200 / 23274
+old-training labels 18300 / 23274
+old-training labels 18400 / 23274
+old-training labels 18500 / 23274
+old-training labels 18600 / 23274
+old-training labels 18700 / 23274
+old-training labels 18800 / 23274
+old-training labels 18900 / 23274
+old-training labels 19000 / 23274
+old-training labels 19100 / 23274
+old-training labels 19200 / 23274
+old-training labels 19300 / 23274
+old-training labels 19400 / 23274
+old-training labels 19500 / 23274
+old-training labels 19600 / 23274
+old-training labels 19700 / 23274
+old-training labels 19800 / 23274
+old-training labels 19900 / 23274
+old-training labels 20000 / 23274
+old-training labels 20100 / 23274
+old-training labels 20200 / 23274
+old-training labels 20300 / 23274
+old-training labels 20400 / 23274
+old-training labels 20500 / 23274
+old-training labels 20600 / 23274
+old-training labels 20700 / 23274
+old-training labels 20800 / 23274
+old-training labels 20900 / 23274
+old-training labels 21000 / 23274
+old-training labels 21100 / 23274
+old-training labels 21200 / 23274
+old-training labels 21300 / 23274
+old-training labels 21400 / 23274
+old-training labels 21500 / 23274
+old-training labels 21600 / 23274
+old-training labels 21700 / 23274
+old-training labels 21800 / 23274
+old-training labels 21900 / 23274
+old-training labels 22000 / 23274
+old-training labels 22100 / 23274
+old-training labels 22200 / 23274
+old-training labels 22300 / 23274
+old-training labels 22400 / 23274
+old-training labels 22500 / 23274
+old-training labels 22600 / 23274
+old-training labels 22700 / 23274
+old-training labels 22800 / 23274
+old-training labels 22900 / 23274
+old-training labels 23000 / 23274
+old-training labels 23100 / 23274
+old-training labels 23200 / 23274
+old-training COMPLETE 23274 labels; no test metrics computed
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\data.py label --set old-test --engine C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\tools\pikafish-eval32\Pikafish-Windows-x86-64-universal.exe --net C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\tools\pikafish-eval32\pikafish.nnue --workers 2
+old-test cached 2726 remaining 0
+old-test COMPLETE 2726 labels; no test metrics computed
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\data.py label --set arena --engine C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\tools\pikafish-eval32\Pikafish-Windows-x86-64-universal.exe --net C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\tools\pikafish-eval32\pikafish.nnue --workers 2
+arena cached 1000 remaining 0
+arena COMPLETE 1000 labels; no test metrics computed
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\data.py label --set holdout --engine C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\tools\pikafish-eval32\Pikafish-Windows-x86-64-universal.exe --net C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\tools\pikafish-eval32\pikafish.nnue --workers 2
+holdout cached 290 remaining 0
+holdout COMPLETE 290 labels; no test metrics computed
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\report.py --arena-out C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\runs\eval32-native
+C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\results\report.html
+STAGE train
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\train_legacy_clean.py
+clean_original seed=3160 epoch=1/32 rho=0.896025 MAE=258.229 calibrated=242.100
+clean_original seed=3160 epoch=2/32 rho=0.897815 MAE=239.406 calibrated=235.791
+clean_original seed=3160 epoch=3/32 rho=0.898476 MAE=235.840 calibrated=234.210
+clean_original seed=3160 epoch=4/32 rho=0.895348 MAE=234.472 calibrated=233.975
+clean_original seed=3160 epoch=5/32 rho=0.899191 MAE=236.650 calibrated=234.517
+clean_original seed=3160 epoch=6/32 rho=0.900938 MAE=231.041 calibrated=230.554
+clean_original seed=3160 epoch=7/32 rho=0.902310 MAE=229.021 calibrated=226.937
+clean_original seed=3160 epoch=8/32 rho=0.902393 MAE=226.747 calibrated=225.346
+clean_original seed=3160 epoch=9/32 rho=0.904295 MAE=222.187 calibrated=222.376
+clean_original seed=3160 epoch=10/32 rho=0.909848 MAE=216.808 calibrated=216.650
+clean_original seed=3160 epoch=11/32 rho=0.910263 MAE=211.241 calibrated=211.396
+clean_original seed=3160 epoch=12/32 rho=0.913316 MAE=207.060 calibrated=207.193
+clean_original seed=3160 epoch=13/32 rho=0.916406 MAE=202.746 calibrated=202.882
+clean_original seed=3160 epoch=14/32 rho=0.915588 MAE=201.432 calibrated=201.555
+clean_original seed=3160 epoch=15/32 rho=0.916021 MAE=197.667 calibrated=197.500
+clean_original seed=3160 epoch=16/32 rho=0.918564 MAE=195.689 calibrated=195.657
+clean_original seed=3160 epoch=17/32 rho=0.918717 MAE=193.109 calibrated=193.205
+clean_original seed=3160 epoch=18/32 rho=0.917947 MAE=192.039 calibrated=192.069
+clean_original seed=3160 epoch=19/32 rho=0.919642 MAE=191.705 calibrated=191.671
+clean_original seed=3160 epoch=20/32 rho=0.918898 MAE=192.288 calibrated=192.323
+clean_original seed=3160 epoch=21/32 rho=0.918043 MAE=191.199 calibrated=191.084
+clean_original seed=3160 epoch=22/32 rho=0.919126 MAE=190.828 calibrated=190.887
+clean_original seed=3160 epoch=23/32 rho=0.918809 MAE=190.212 calibrated=190.228
+clean_original seed=3160 epoch=24/32 rho=0.916245 MAE=190.894 calibrated=190.872
+clean_original seed=3160 epoch=25/32 rho=0.919633 MAE=190.727 calibrated=190.739
+clean_original seed=3160 epoch=26/32 rho=0.919413 MAE=189.283 calibrated=189.222
+clean_original seed=3160 epoch=27/32 rho=0.918980 MAE=188.438 calibrated=188.081
+clean_original seed=3160 epoch=28/32 rho=0.917143 MAE=187.940 calibrated=188.013
+clean_original seed=3160 epoch=29/32 rho=0.919556 MAE=189.231 calibrated=189.262
+clean_original seed=3160 epoch=30/32 rho=0.917891 MAE=189.969 calibrated=190.057
+clean_original seed=3160 epoch=31/32 rho=0.915475 MAE=190.427 calibrated=190.535
+clean_original seed=3160 epoch=32/32 rho=0.917346 MAE=190.691 calibrated=190.570
+clean_original seed=3161 epoch=1/32 rho=0.898775 MAE=254.475 calibrated=237.438
+clean_original seed=3161 epoch=2/32 rho=0.898803 MAE=239.472 calibrated=235.252
+clean_original seed=3161 epoch=3/32 rho=0.897491 MAE=236.636 calibrated=235.092
+clean_original seed=3161 epoch=4/32 rho=0.898783 MAE=233.786 calibrated=233.107
+clean_original seed=3161 epoch=5/32 rho=0.897900 MAE=235.662 calibrated=233.895
+clean_original seed=3161 epoch=6/32 rho=0.898906 MAE=232.472 calibrated=231.605
+clean_original seed=3161 epoch=7/32 rho=0.896977 MAE=234.237 calibrated=233.501
+clean_original seed=3161 epoch=8/32 rho=0.900393 MAE=232.220 calibrated=231.183
+clean_original seed=3161 epoch=9/32 rho=0.900719 MAE=227.878 calibrated=228.145
+clean_original seed=3161 epoch=10/32 rho=0.904773 MAE=222.508 calibrated=222.056
+clean_original seed=3161 epoch=11/32 rho=0.907181 MAE=218.758 calibrated=218.994
+clean_original seed=3161 epoch=12/32 rho=0.908280 MAE=214.653 calibrated=214.831
+clean_original seed=3161 epoch=13/32 rho=0.912221 MAE=208.542 calibrated=208.429
+clean_original seed=3161 epoch=14/32 rho=0.913457 MAE=205.488 calibrated=205.542
+clean_original seed=3161 epoch=15/32 rho=0.914778 MAE=205.222 calibrated=205.240
+clean_original seed=3161 epoch=16/32 rho=0.913807 MAE=202.578 calibrated=202.450
+clean_original seed=3161 epoch=17/32 rho=0.916458 MAE=199.501 calibrated=199.262
+clean_original seed=3161 epoch=18/32 rho=0.914663 MAE=200.258 calibrated=200.258
+clean_original seed=3161 epoch=19/32 rho=0.915048 MAE=199.113 calibrated=199.082
+clean_original seed=3161 epoch=20/32 rho=0.918627 MAE=196.775 calibrated=196.779
+clean_original seed=3161 epoch=21/32 rho=0.916286 MAE=197.595 calibrated=197.493
+clean_original seed=3161 epoch=22/32 rho=0.917441 MAE=195.931 calibrated=195.929
+clean_original seed=3161 epoch=23/32 rho=0.915615 MAE=196.411 calibrated=196.415
+clean_original seed=3161 epoch=24/32 rho=0.918201 MAE=194.411 calibrated=194.382
+clean_original seed=3161 epoch=25/32 rho=0.918627 MAE=192.931 calibrated=192.825
+clean_original seed=3161 epoch=26/32 rho=0.919342 MAE=194.496 calibrated=194.526
+clean_original seed=3161 epoch=27/32 rho=0.917656 MAE=194.576 calibrated=194.391
+clean_original seed=3161 epoch=28/32 rho=0.917044 MAE=194.806 calibrated=194.789
+clean_original seed=3161 epoch=29/32 rho=0.918631 MAE=192.581 calibrated=192.570
+clean_original seed=3161 epoch=30/32 rho=0.920336 MAE=190.407 calibrated=190.438
+clean_original seed=3161 epoch=31/32 rho=0.919777 MAE=190.968 calibrated=190.978
+clean_original seed=3161 epoch=32/32 rho=0.916420 MAE=191.411 calibrated=191.428
+clean_original seed=3162 epoch=1/32 rho=0.897557 MAE=256.478 calibrated=239.561
+clean_original seed=3162 epoch=2/32 rho=0.897544 MAE=239.451 calibrated=235.660
+clean_original seed=3162 epoch=3/32 rho=0.894824 MAE=236.635 calibrated=235.721
+clean_original seed=3162 epoch=4/32 rho=0.897019 MAE=234.500 calibrated=233.785
+clean_original seed=3162 epoch=5/32 rho=0.896831 MAE=235.849 calibrated=235.042
+clean_original seed=3162 epoch=6/32 rho=0.900280 MAE=232.191 calibrated=231.570
+clean_original seed=3162 epoch=7/32 rho=0.898840 MAE=234.364 calibrated=233.071
+clean_original seed=3162 epoch=8/32 rho=0.899962 MAE=230.843 calibrated=229.824
+clean_original seed=3162 epoch=9/32 rho=0.901230 MAE=226.635 calibrated=225.533
+clean_original seed=3162 epoch=10/32 rho=0.903097 MAE=223.764 calibrated=223.463
+clean_original seed=3162 epoch=11/32 rho=0.905914 MAE=219.541 calibrated=219.541
+clean_original seed=3162 epoch=12/32 rho=0.907258 MAE=218.605 calibrated=218.765
+clean_original seed=3162 epoch=13/32 rho=0.907577 MAE=210.291 calibrated=210.411
+clean_original seed=3162 epoch=14/32 rho=0.911594 MAE=208.045 calibrated=207.936
+clean_original seed=3162 epoch=15/32 rho=0.913225 MAE=202.549 calibrated=202.915
+clean_original seed=3162 epoch=16/32 rho=0.915597 MAE=200.617 calibrated=200.938
+clean_original seed=3162 epoch=17/32 rho=0.917027 MAE=196.386 calibrated=196.567
+clean_original seed=3162 epoch=18/32 rho=0.915741 MAE=194.990 calibrated=195.120
+clean_original seed=3162 epoch=19/32 rho=0.916017 MAE=191.958 calibrated=192.147
+clean_original seed=3162 epoch=20/32 rho=0.917882 MAE=191.923 calibrated=191.923
+clean_original seed=3162 epoch=21/32 rho=0.918434 MAE=194.894 calibrated=194.885
+clean_original seed=3162 epoch=22/32 rho=0.917807 MAE=191.954 calibrated=191.903
+clean_original seed=3162 epoch=23/32 rho=0.918350 MAE=189.479 calibrated=189.383
+clean_original seed=3162 epoch=24/32 rho=0.918587 MAE=189.282 calibrated=189.289
+clean_original seed=3162 epoch=25/32 rho=0.918009 MAE=190.224 calibrated=190.400
+clean_original seed=3162 epoch=26/32 rho=0.917700 MAE=189.335 calibrated=189.408
+clean_original seed=3162 epoch=27/32 rho=0.919019 MAE=188.093 calibrated=188.178
+clean_original seed=3162 epoch=28/32 rho=0.919680 MAE=188.981 calibrated=189.044
+clean_original seed=3162 epoch=29/32 rho=0.917712 MAE=187.849 calibrated=187.896
+clean_original seed=3162 epoch=30/32 rho=0.919990 MAE=187.655 calibrated=187.739
+clean_original seed=3162 epoch=31/32 rho=0.918992 MAE=185.879 calibrated=186.124
+clean_original seed=3162 epoch=32/32 rho=0.920217 MAE=184.867 calibrated=184.894
+clean_scaled seed=3160 epoch=1/32 rho=0.900330 MAE=232.110 calibrated=232.728
+clean_scaled seed=3160 epoch=2/32 rho=0.901026 MAE=226.528 calibrated=226.950
+clean_scaled seed=3160 epoch=3/32 rho=0.904281 MAE=220.602 calibrated=220.473
+clean_scaled seed=3160 epoch=4/32 rho=0.905760 MAE=215.451 calibrated=215.598
+clean_scaled seed=3160 epoch=5/32 rho=0.907929 MAE=212.968 calibrated=212.549
+clean_scaled seed=3160 epoch=6/32 rho=0.910370 MAE=207.242 calibrated=207.644
+clean_scaled seed=3160 epoch=7/32 rho=0.912128 MAE=203.483 calibrated=202.903
+clean_scaled seed=3160 epoch=8/32 rho=0.913209 MAE=199.703 calibrated=199.785
+clean_scaled seed=3160 epoch=9/32 rho=0.914173 MAE=197.002 calibrated=197.170
+clean_scaled seed=3160 epoch=10/32 rho=0.915471 MAE=194.767 calibrated=194.801
+clean_scaled seed=3160 epoch=11/32 rho=0.915578 MAE=192.277 calibrated=192.277
+clean_scaled seed=3160 epoch=12/32 rho=0.917605 MAE=190.123 calibrated=190.318
+clean_scaled seed=3160 epoch=13/32 rho=0.918547 MAE=189.577 calibrated=189.799
+clean_scaled seed=3160 epoch=14/32 rho=0.918280 MAE=189.567 calibrated=189.848
+clean_scaled seed=3160 epoch=15/32 rho=0.917932 MAE=189.394 calibrated=188.795
+clean_scaled seed=3160 epoch=16/32 rho=0.919922 MAE=187.315 calibrated=187.840
+clean_scaled seed=3160 epoch=17/32 rho=0.919063 MAE=188.061 calibrated=188.093
+clean_scaled seed=3160 epoch=18/32 rho=0.919235 MAE=187.419 calibrated=187.554
+clean_scaled seed=3160 epoch=19/32 rho=0.921770 MAE=187.003 calibrated=186.903
+clean_scaled seed=3160 epoch=20/32 rho=0.919740 MAE=186.825 calibrated=187.470
+clean_scaled seed=3160 epoch=21/32 rho=0.919261 MAE=187.120 calibrated=187.584
+clean_scaled seed=3160 epoch=22/32 rho=0.920066 MAE=186.260 calibrated=186.442
+clean_scaled seed=3160 epoch=23/32 rho=0.921332 MAE=186.174 calibrated=186.341
+clean_scaled seed=3160 epoch=24/32 rho=0.918129 MAE=187.689 calibrated=187.278
+clean_scaled seed=3160 epoch=25/32 rho=0.921554 MAE=187.934 calibrated=187.816
+clean_scaled seed=3160 epoch=26/32 rho=0.921008 MAE=186.907 calibrated=187.290
+clean_scaled seed=3160 epoch=27/32 rho=0.920808 MAE=186.022 calibrated=186.448
+clean_scaled seed=3160 epoch=28/32 rho=0.919435 MAE=187.251 calibrated=187.381
+clean_scaled seed=3160 epoch=29/32 rho=0.921265 MAE=189.447 calibrated=189.792
+clean_scaled seed=3160 epoch=30/32 rho=0.920908 MAE=187.142 calibrated=187.547
+clean_scaled seed=3160 epoch=31/32 rho=0.919730 MAE=189.090 calibrated=189.276
+clean_scaled seed=3160 epoch=32/32 rho=0.919935 MAE=189.085 calibrated=189.221
+clean_scaled seed=3161 epoch=1/32 rho=0.900619 MAE=231.805 calibrated=232.561
+clean_scaled seed=3161 epoch=2/32 rho=0.901360 MAE=229.090 calibrated=229.321
+clean_scaled seed=3161 epoch=3/32 rho=0.903568 MAE=224.218 calibrated=223.972
+clean_scaled seed=3161 epoch=4/32 rho=0.906558 MAE=217.053 calibrated=216.736
+clean_scaled seed=3161 epoch=5/32 rho=0.907082 MAE=215.083 calibrated=214.616
+clean_scaled seed=3161 epoch=6/32 rho=0.908450 MAE=209.181 calibrated=208.622
+clean_scaled seed=3161 epoch=7/32 rho=0.908837 MAE=206.841 calibrated=206.684
+clean_scaled seed=3161 epoch=8/32 rho=0.912066 MAE=204.502 calibrated=204.615
+clean_scaled seed=3161 epoch=9/32 rho=0.912853 MAE=202.206 calibrated=202.494
+clean_scaled seed=3161 epoch=10/32 rho=0.915970 MAE=197.089 calibrated=197.301
+clean_scaled seed=3161 epoch=11/32 rho=0.916790 MAE=195.623 calibrated=195.717
+clean_scaled seed=3161 epoch=12/32 rho=0.917616 MAE=195.010 calibrated=195.412
+clean_scaled seed=3161 epoch=13/32 rho=0.919557 MAE=189.834 calibrated=189.872
+clean_scaled seed=3161 epoch=14/32 rho=0.921289 MAE=189.981 calibrated=190.256
+clean_scaled seed=3161 epoch=15/32 rho=0.921561 MAE=191.023 calibrated=190.567
+clean_scaled seed=3161 epoch=16/32 rho=0.922503 MAE=188.974 calibrated=189.169
+clean_scaled seed=3161 epoch=17/32 rho=0.923479 MAE=186.920 calibrated=187.232
+clean_scaled seed=3161 epoch=18/32 rho=0.922408 MAE=186.917 calibrated=186.998
+clean_scaled seed=3161 epoch=19/32 rho=0.922684 MAE=188.219 calibrated=188.219
+clean_scaled seed=3161 epoch=20/32 rho=0.925538 MAE=186.108 calibrated=186.019
+clean_scaled seed=3161 epoch=21/32 rho=0.923018 MAE=184.647 calibrated=184.949
+clean_scaled seed=3161 epoch=22/32 rho=0.923172 MAE=188.250 calibrated=187.990
+clean_scaled seed=3161 epoch=23/32 rho=0.925203 MAE=185.692 calibrated=185.823
+clean_scaled seed=3161 epoch=24/32 rho=0.925445 MAE=184.900 calibrated=184.963
+clean_scaled seed=3161 epoch=25/32 rho=0.925018 MAE=184.338 calibrated=184.402
+clean_scaled seed=3161 epoch=26/32 rho=0.924282 MAE=186.175 calibrated=186.230
+clean_scaled seed=3161 epoch=27/32 rho=0.923756 MAE=184.454 calibrated=184.621
+clean_scaled seed=3161 epoch=28/32 rho=0.924240 MAE=183.411 calibrated=183.982
+clean_scaled seed=3161 epoch=29/32 rho=0.924291 MAE=185.849 calibrated=186.067
+clean_scaled seed=3161 epoch=30/32 rho=0.925586 MAE=184.620 calibrated=184.969
+clean_scaled seed=3161 epoch=31/32 rho=0.925529 MAE=184.775 calibrated=185.025
+clean_scaled seed=3161 epoch=32/32 rho=0.924861 MAE=184.764 calibrated=185.234
+clean_scaled seed=3162 epoch=1/32 rho=0.900618 MAE=231.707 calibrated=232.290
+clean_scaled seed=3162 epoch=2/32 rho=0.899805 MAE=228.867 calibrated=229.197
+clean_scaled seed=3162 epoch=3/32 rho=0.902211 MAE=223.041 calibrated=223.041
+clean_scaled seed=3162 epoch=4/32 rho=0.904892 MAE=217.499 calibrated=217.552
+clean_scaled seed=3162 epoch=5/32 rho=0.906767 MAE=214.509 calibrated=214.597
+clean_scaled seed=3162 epoch=6/32 rho=0.908979 MAE=208.719 calibrated=208.572
+clean_scaled seed=3162 epoch=7/32 rho=0.909052 MAE=207.426 calibrated=207.322
+clean_scaled seed=3162 epoch=8/32 rho=0.911351 MAE=201.769 calibrated=201.769
+clean_scaled seed=3162 epoch=9/32 rho=0.912878 MAE=200.274 calibrated=200.629
+clean_scaled seed=3162 epoch=10/32 rho=0.913984 MAE=198.039 calibrated=198.185
+clean_scaled seed=3162 epoch=11/32 rho=0.917087 MAE=195.267 calibrated=195.475
+clean_scaled seed=3162 epoch=12/32 rho=0.917845 MAE=196.175 calibrated=196.453
+clean_scaled seed=3162 epoch=13/32 rho=0.917660 MAE=191.883 calibrated=192.065
+clean_scaled seed=3162 epoch=14/32 rho=0.918504 MAE=192.496 calibrated=192.759
+clean_scaled seed=3162 epoch=15/32 rho=0.920329 MAE=190.759 calibrated=191.003
+clean_scaled seed=3162 epoch=16/32 rho=0.920049 MAE=190.386 calibrated=190.579
+clean_scaled seed=3162 epoch=17/32 rho=0.921303 MAE=188.639 calibrated=188.775
+clean_scaled seed=3162 epoch=18/32 rho=0.922663 MAE=186.501 calibrated=186.843
+clean_scaled seed=3162 epoch=19/32 rho=0.921455 MAE=186.226 calibrated=186.615
+clean_scaled seed=3162 epoch=20/32 rho=0.923276 MAE=186.737 calibrated=186.964
+clean_scaled seed=3162 epoch=21/32 rho=0.923083 MAE=188.879 calibrated=189.560
+clean_scaled seed=3162 epoch=22/32 rho=0.922837 MAE=188.821 calibrated=188.737
+clean_scaled seed=3162 epoch=23/32 rho=0.923115 MAE=186.825 calibrated=187.439
+clean_scaled seed=3162 epoch=24/32 rho=0.922429 MAE=187.961 calibrated=188.140
+clean_scaled seed=3162 epoch=25/32 rho=0.921594 MAE=188.655 calibrated=188.995
+clean_scaled seed=3162 epoch=26/32 rho=0.923204 MAE=187.768 calibrated=188.179
+clean_scaled seed=3162 epoch=27/32 rho=0.922300 MAE=187.294 calibrated=187.933
+clean_scaled seed=3162 epoch=28/32 rho=0.925252 MAE=188.427 calibrated=188.497
+clean_scaled seed=3162 epoch=29/32 rho=0.918771 MAE=188.307 calibrated=188.672
+clean_scaled seed=3162 epoch=30/32 rho=0.923218 MAE=188.311 calibrated=188.311
+clean_scaled seed=3162 epoch=31/32 rho=0.921779 MAE=188.427 calibrated=189.102
+clean_scaled seed=3162 epoch=32/32 rho=0.923494 MAE=187.306 calibrated=187.652
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\train_matched.py
+matched_scaled seed=3160 epoch=1/32 rho=0.916619 MAE=209.814 calibrated=209.842
+matched_scaled seed=3160 epoch=2/32 rho=0.915974 MAE=206.882 calibrated=207.127
+matched_scaled seed=3160 epoch=3/32 rho=0.918293 MAE=203.039 calibrated=203.242
+matched_scaled seed=3160 epoch=4/32 rho=0.918686 MAE=199.495 calibrated=199.702
+matched_scaled seed=3160 epoch=5/32 rho=0.918745 MAE=197.453 calibrated=197.679
+matched_scaled seed=3160 epoch=6/32 rho=0.919458 MAE=194.881 calibrated=195.180
+matched_scaled seed=3160 epoch=7/32 rho=0.920174 MAE=192.984 calibrated=193.294
+matched_scaled seed=3160 epoch=8/32 rho=0.922277 MAE=189.641 calibrated=189.846
+matched_scaled seed=3160 epoch=9/32 rho=0.923125 MAE=188.263 calibrated=188.382
+matched_scaled seed=3160 epoch=10/32 rho=0.924364 MAE=186.243 calibrated=186.526
+matched_scaled seed=3160 epoch=11/32 rho=0.924075 MAE=186.081 calibrated=186.177
+matched_scaled seed=3160 epoch=12/32 rho=0.925658 MAE=182.665 calibrated=182.834
+matched_scaled seed=3160 epoch=13/32 rho=0.926401 MAE=182.477 calibrated=182.714
+matched_scaled seed=3160 epoch=14/32 rho=0.926095 MAE=180.486 calibrated=180.696
+matched_scaled seed=3160 epoch=15/32 rho=0.927837 MAE=180.300 calibrated=180.495
+matched_scaled seed=3160 epoch=16/32 rho=0.929107 MAE=177.463 calibrated=177.522
+matched_scaled seed=3160 epoch=17/32 rho=0.928934 MAE=180.492 calibrated=180.676
+matched_scaled seed=3160 epoch=18/32 rho=0.927145 MAE=179.368 calibrated=179.576
+matched_scaled seed=3160 epoch=19/32 rho=0.927754 MAE=178.900 calibrated=179.207
+matched_scaled seed=3160 epoch=20/32 rho=0.927921 MAE=177.760 calibrated=177.949
+matched_scaled seed=3160 epoch=21/32 rho=0.926516 MAE=179.415 calibrated=179.661
+matched_scaled seed=3160 epoch=22/32 rho=0.927813 MAE=180.102 calibrated=180.051
+matched_scaled seed=3160 epoch=23/32 rho=0.928554 MAE=178.348 calibrated=178.698
+matched_scaled seed=3160 epoch=24/32 rho=0.929876 MAE=178.282 calibrated=178.474
+matched_scaled seed=3160 epoch=25/32 rho=0.927070 MAE=181.337 calibrated=181.512
+matched_scaled seed=3160 epoch=26/32 rho=0.929115 MAE=179.146 calibrated=179.414
+matched_scaled seed=3160 epoch=27/32 rho=0.928866 MAE=179.081 calibrated=179.164
+matched_scaled seed=3160 epoch=28/32 rho=0.929718 MAE=177.976 calibrated=178.218
+matched_scaled seed=3160 epoch=29/32 rho=0.927525 MAE=181.400 calibrated=181.301
+matched_scaled seed=3160 epoch=30/32 rho=0.929996 MAE=177.917 calibrated=177.959
+matched_scaled seed=3160 epoch=31/32 rho=0.927337 MAE=178.357 calibrated=178.301
+matched_scaled seed=3160 epoch=32/32 rho=0.928153 MAE=179.917 calibrated=179.856
+matched_scaled seed=3161 epoch=1/32 rho=0.915891 MAE=210.659 calibrated=210.801
+matched_scaled seed=3161 epoch=2/32 rho=0.916253 MAE=208.016 calibrated=208.271
+matched_scaled seed=3161 epoch=3/32 rho=0.915704 MAE=207.673 calibrated=207.887
+matched_scaled seed=3161 epoch=4/32 rho=0.917153 MAE=203.565 calibrated=203.795
+matched_scaled seed=3161 epoch=5/32 rho=0.919133 MAE=199.355 calibrated=199.559
+matched_scaled seed=3161 epoch=6/32 rho=0.918344 MAE=197.180 calibrated=197.425
+matched_scaled seed=3161 epoch=7/32 rho=0.919618 MAE=193.540 calibrated=193.749
+matched_scaled seed=3161 epoch=8/32 rho=0.920215 MAE=192.844 calibrated=193.145
+matched_scaled seed=3161 epoch=9/32 rho=0.922529 MAE=190.541 calibrated=190.730
+matched_scaled seed=3161 epoch=10/32 rho=0.922612 MAE=189.614 calibrated=189.728
+matched_scaled seed=3161 epoch=11/32 rho=0.924976 MAE=184.979 calibrated=185.125
+matched_scaled seed=3161 epoch=12/32 rho=0.925354 MAE=185.817 calibrated=185.894
+matched_scaled seed=3161 epoch=13/32 rho=0.925514 MAE=184.820 calibrated=185.015
+matched_scaled seed=3161 epoch=14/32 rho=0.924877 MAE=183.754 calibrated=183.857
+matched_scaled seed=3161 epoch=15/32 rho=0.926419 MAE=182.614 calibrated=182.728
+matched_scaled seed=3161 epoch=16/32 rho=0.926315 MAE=183.751 calibrated=183.988
+matched_scaled seed=3161 epoch=17/32 rho=0.928063 MAE=180.368 calibrated=180.464
+matched_scaled seed=3161 epoch=18/32 rho=0.928086 MAE=180.031 calibrated=180.126
+matched_scaled seed=3161 epoch=19/32 rho=0.928838 MAE=179.418 calibrated=179.574
+matched_scaled seed=3161 epoch=20/32 rho=0.929266 MAE=178.784 calibrated=178.888
+matched_scaled seed=3161 epoch=21/32 rho=0.930358 MAE=178.338 calibrated=178.421
+matched_scaled seed=3161 epoch=22/32 rho=0.928686 MAE=179.791 calibrated=179.951
+matched_scaled seed=3161 epoch=23/32 rho=0.930794 MAE=177.612 calibrated=177.671
+matched_scaled seed=3161 epoch=24/32 rho=0.929572 MAE=177.841 calibrated=178.115
+matched_scaled seed=3161 epoch=25/32 rho=0.926789 MAE=181.475 calibrated=181.644
+matched_scaled seed=3161 epoch=26/32 rho=0.926126 MAE=182.240 calibrated=182.448
+matched_scaled seed=3161 epoch=27/32 rho=0.929693 MAE=177.640 calibrated=177.723
+matched_scaled seed=3161 epoch=28/32 rho=0.927856 MAE=179.850 calibrated=180.054
+matched_scaled seed=3161 epoch=29/32 rho=0.930353 MAE=177.199 calibrated=177.327
+matched_scaled seed=3161 epoch=30/32 rho=0.930286 MAE=177.071 calibrated=177.565
+matched_scaled seed=3161 epoch=31/32 rho=0.929133 MAE=176.285 calibrated=176.417
+matched_scaled seed=3161 epoch=32/32 rho=0.928306 MAE=178.553 calibrated=178.683
+matched_scaled seed=3162 epoch=1/32 rho=0.914227 MAE=213.291 calibrated=213.412
+matched_scaled seed=3162 epoch=2/32 rho=0.915239 MAE=208.531 calibrated=208.676
+matched_scaled seed=3162 epoch=3/32 rho=0.916601 MAE=205.692 calibrated=205.957
+matched_scaled seed=3162 epoch=4/32 rho=0.917115 MAE=203.001 calibrated=203.328
+matched_scaled seed=3162 epoch=5/32 rho=0.919072 MAE=198.924 calibrated=199.196
+matched_scaled seed=3162 epoch=6/32 rho=0.919207 MAE=196.462 calibrated=196.710
+matched_scaled seed=3162 epoch=7/32 rho=0.921170 MAE=191.673 calibrated=191.883
+matched_scaled seed=3162 epoch=8/32 rho=0.922589 MAE=189.005 calibrated=189.122
+matched_scaled seed=3162 epoch=9/32 rho=0.923977 MAE=187.773 calibrated=187.921
+matched_scaled seed=3162 epoch=10/32 rho=0.925514 MAE=186.721 calibrated=186.865
+matched_scaled seed=3162 epoch=11/32 rho=0.926095 MAE=182.986 calibrated=183.191
+matched_scaled seed=3162 epoch=12/32 rho=0.924184 MAE=184.445 calibrated=184.667
+matched_scaled seed=3162 epoch=13/32 rho=0.926233 MAE=181.183 calibrated=181.191
+matched_scaled seed=3162 epoch=14/32 rho=0.926201 MAE=182.210 calibrated=182.368
+matched_scaled seed=3162 epoch=15/32 rho=0.927492 MAE=181.346 calibrated=181.370
+matched_scaled seed=3162 epoch=16/32 rho=0.930173 MAE=178.396 calibrated=178.509
+matched_scaled seed=3162 epoch=17/32 rho=0.929048 MAE=177.961 calibrated=178.028
+matched_scaled seed=3162 epoch=18/32 rho=0.929599 MAE=177.277 calibrated=177.264
+matched_scaled seed=3162 epoch=19/32 rho=0.928015 MAE=179.414 calibrated=179.709
+matched_scaled seed=3162 epoch=20/32 rho=0.928795 MAE=179.775 calibrated=179.814
+matched_scaled seed=3162 epoch=21/32 rho=0.927952 MAE=177.779 calibrated=177.892
+matched_scaled seed=3162 epoch=22/32 rho=0.929278 MAE=177.041 calibrated=177.212
+matched_scaled seed=3162 epoch=23/32 rho=0.928872 MAE=175.878 calibrated=175.947
+matched_scaled seed=3162 epoch=24/32 rho=0.928423 MAE=176.293 calibrated=176.503
+matched_scaled seed=3162 epoch=25/32 rho=0.928725 MAE=176.061 calibrated=176.245
+matched_scaled seed=3162 epoch=26/32 rho=0.930079 MAE=176.063 calibrated=176.253
+matched_scaled seed=3162 epoch=27/32 rho=0.928482 MAE=176.047 calibrated=176.109
+matched_scaled seed=3162 epoch=28/32 rho=0.930780 MAE=175.405 calibrated=175.405
+matched_scaled seed=3162 epoch=29/32 rho=0.925898 MAE=175.658 calibrated=175.708
+matched_scaled seed=3162 epoch=30/32 rho=0.929497 MAE=174.683 calibrated=174.930
+matched_scaled seed=3162 epoch=31/32 rho=0.926927 MAE=175.445 calibrated=175.787
+matched_scaled seed=3162 epoch=32/32 rho=0.928685 MAE=175.392 calibrated=175.575
+augmented_matched_scaled seed=3160 epoch=1/32 rho=0.916103 MAE=210.969 calibrated=210.855
+augmented_matched_scaled seed=3160 epoch=2/32 rho=0.916078 MAE=205.555 calibrated=205.728
+augmented_matched_scaled seed=3160 epoch=3/32 rho=0.917405 MAE=201.092 calibrated=201.303
+augmented_matched_scaled seed=3160 epoch=4/32 rho=0.919413 MAE=197.523 calibrated=197.757
+augmented_matched_scaled seed=3160 epoch=5/32 rho=0.921491 MAE=195.699 calibrated=195.929
+augmented_matched_scaled seed=3160 epoch=6/32 rho=0.922122 MAE=191.884 calibrated=192.108
+augmented_matched_scaled seed=3160 epoch=7/32 rho=0.922581 MAE=188.641 calibrated=188.774
+augmented_matched_scaled seed=3160 epoch=8/32 rho=0.925249 MAE=188.098 calibrated=188.180
+augmented_matched_scaled seed=3160 epoch=9/32 rho=0.925978 MAE=186.117 calibrated=186.210
+augmented_matched_scaled seed=3160 epoch=10/32 rho=0.925762 MAE=184.028 calibrated=184.109
+augmented_matched_scaled seed=3160 epoch=11/32 rho=0.926203 MAE=182.377 calibrated=182.545
+augmented_matched_scaled seed=3160 epoch=12/32 rho=0.927361 MAE=181.318 calibrated=181.418
+augmented_matched_scaled seed=3160 epoch=13/32 rho=0.927241 MAE=181.815 calibrated=181.968
+augmented_matched_scaled seed=3160 epoch=14/32 rho=0.929107 MAE=178.497 calibrated=178.561
+augmented_matched_scaled seed=3160 epoch=15/32 rho=0.927982 MAE=178.768 calibrated=178.939
+augmented_matched_scaled seed=3160 epoch=16/32 rho=0.927877 MAE=178.683 calibrated=178.785
+augmented_matched_scaled seed=3160 epoch=17/32 rho=0.928226 MAE=178.864 calibrated=179.201
+augmented_matched_scaled seed=3160 epoch=18/32 rho=0.929689 MAE=178.996 calibrated=179.282
+augmented_matched_scaled seed=3160 epoch=19/32 rho=0.930252 MAE=176.233 calibrated=176.491
+augmented_matched_scaled seed=3160 epoch=20/32 rho=0.931206 MAE=177.084 calibrated=177.378
+augmented_matched_scaled seed=3160 epoch=21/32 rho=0.928756 MAE=176.945 calibrated=177.212
+augmented_matched_scaled seed=3160 epoch=22/32 rho=0.931614 MAE=174.304 calibrated=174.666
+augmented_matched_scaled seed=3160 epoch=23/32 rho=0.929017 MAE=178.024 calibrated=178.125
+augmented_matched_scaled seed=3160 epoch=24/32 rho=0.929730 MAE=175.506 calibrated=175.810
+augmented_matched_scaled seed=3160 epoch=25/32 rho=0.929624 MAE=176.319 calibrated=176.993
+augmented_matched_scaled seed=3160 epoch=26/32 rho=0.931992 MAE=174.790 calibrated=175.183
+augmented_matched_scaled seed=3160 epoch=27/32 rho=0.927921 MAE=176.332 calibrated=176.604
+augmented_matched_scaled seed=3160 epoch=28/32 rho=0.927830 MAE=177.686 calibrated=177.864
+augmented_matched_scaled seed=3160 epoch=29/32 rho=0.930119 MAE=174.377 calibrated=174.987
+augmented_matched_scaled seed=3160 epoch=30/32 rho=0.928842 MAE=176.520 calibrated=176.669
+augmented_matched_scaled seed=3160 epoch=31/32 rho=0.928832 MAE=176.705 calibrated=176.935
+augmented_matched_scaled seed=3160 epoch=32/32 rho=0.928164 MAE=176.850 calibrated=177.246
+augmented_matched_scaled seed=3161 epoch=1/32 rho=0.916090 MAE=211.989 calibrated=211.617
+augmented_matched_scaled seed=3161 epoch=2/32 rho=0.916128 MAE=209.020 calibrated=209.095
+augmented_matched_scaled seed=3161 epoch=3/32 rho=0.917229 MAE=206.168 calibrated=206.381
+augmented_matched_scaled seed=3161 epoch=4/32 rho=0.919327 MAE=200.013 calibrated=200.199
+augmented_matched_scaled seed=3161 epoch=5/32 rho=0.919197 MAE=197.013 calibrated=197.411
+augmented_matched_scaled seed=3161 epoch=6/32 rho=0.920339 MAE=194.645 calibrated=194.916
+augmented_matched_scaled seed=3161 epoch=7/32 rho=0.922969 MAE=190.479 calibrated=190.705
+augmented_matched_scaled seed=3161 epoch=8/32 rho=0.922152 MAE=189.398 calibrated=189.802
+augmented_matched_scaled seed=3161 epoch=9/32 rho=0.924468 MAE=186.455 calibrated=186.801
+augmented_matched_scaled seed=3161 epoch=10/32 rho=0.925916 MAE=184.247 calibrated=184.456
+augmented_matched_scaled seed=3161 epoch=11/32 rho=0.927011 MAE=182.112 calibrated=182.308
+augmented_matched_scaled seed=3161 epoch=12/32 rho=0.926788 MAE=183.458 calibrated=183.760
+augmented_matched_scaled seed=3161 epoch=13/32 rho=0.926823 MAE=180.029 calibrated=180.181
+augmented_matched_scaled seed=3161 epoch=14/32 rho=0.928415 MAE=181.244 calibrated=181.404
+augmented_matched_scaled seed=3161 epoch=15/32 rho=0.928802 MAE=178.395 calibrated=178.532
+augmented_matched_scaled seed=3161 epoch=16/32 rho=0.927468 MAE=179.634 calibrated=179.684
+augmented_matched_scaled seed=3161 epoch=17/32 rho=0.929408 MAE=178.784 calibrated=179.231
+augmented_matched_scaled seed=3161 epoch=18/32 rho=0.929903 MAE=179.325 calibrated=179.589
+augmented_matched_scaled seed=3161 epoch=19/32 rho=0.930084 MAE=178.502 calibrated=178.690
+augmented_matched_scaled seed=3161 epoch=20/32 rho=0.930523 MAE=178.059 calibrated=178.177
+augmented_matched_scaled seed=3161 epoch=21/32 rho=0.932055 MAE=177.508 calibrated=177.749
+augmented_matched_scaled seed=3161 epoch=22/32 rho=0.930101 MAE=179.632 calibrated=179.756
+augmented_matched_scaled seed=3161 epoch=23/32 rho=0.929741 MAE=178.848 calibrated=179.160
+augmented_matched_scaled seed=3161 epoch=24/32 rho=0.931373 MAE=177.151 calibrated=177.290
+augmented_matched_scaled seed=3161 epoch=25/32 rho=0.932098 MAE=177.623 calibrated=177.551
+augmented_matched_scaled seed=3161 epoch=26/32 rho=0.929346 MAE=178.104 calibrated=178.211
+augmented_matched_scaled seed=3161 epoch=27/32 rho=0.928813 MAE=178.707 calibrated=178.864
+augmented_matched_scaled seed=3161 epoch=28/32 rho=0.926137 MAE=179.592 calibrated=179.801
+augmented_matched_scaled seed=3161 epoch=29/32 rho=0.930171 MAE=179.625 calibrated=179.869
+augmented_matched_scaled seed=3161 epoch=30/32 rho=0.929489 MAE=178.896 calibrated=179.135
+augmented_matched_scaled seed=3161 epoch=31/32 rho=0.926059 MAE=181.519 calibrated=181.624
+augmented_matched_scaled seed=3161 epoch=32/32 rho=0.927436 MAE=178.613 calibrated=178.839
+augmented_matched_scaled seed=3162 epoch=1/32 rho=0.915259 MAE=211.829 calibrated=211.777
+augmented_matched_scaled seed=3162 epoch=2/32 rho=0.914806 MAE=208.802 calibrated=208.779
+augmented_matched_scaled seed=3162 epoch=3/32 rho=0.917632 MAE=202.880 calibrated=202.973
+augmented_matched_scaled seed=3162 epoch=4/32 rho=0.918844 MAE=199.138 calibrated=199.335
+augmented_matched_scaled seed=3162 epoch=5/32 rho=0.919910 MAE=195.873 calibrated=196.134
+augmented_matched_scaled seed=3162 epoch=6/32 rho=0.922370 MAE=194.218 calibrated=194.391
+augmented_matched_scaled seed=3162 epoch=7/32 rho=0.922804 MAE=188.943 calibrated=188.963
+augmented_matched_scaled seed=3162 epoch=8/32 rho=0.923247 MAE=186.120 calibrated=186.274
+augmented_matched_scaled seed=3162 epoch=9/32 rho=0.924238 MAE=184.316 calibrated=184.470
+augmented_matched_scaled seed=3162 epoch=10/32 rho=0.927918 MAE=182.029 calibrated=182.172
+augmented_matched_scaled seed=3162 epoch=11/32 rho=0.927150 MAE=181.351 calibrated=181.501
+augmented_matched_scaled seed=3162 epoch=12/32 rho=0.928165 MAE=179.401 calibrated=179.721
+augmented_matched_scaled seed=3162 epoch=13/32 rho=0.927731 MAE=181.616 calibrated=181.663
+augmented_matched_scaled seed=3162 epoch=14/32 rho=0.928190 MAE=180.006 calibrated=180.135
+augmented_matched_scaled seed=3162 epoch=15/32 rho=0.929953 MAE=178.153 calibrated=178.513
+augmented_matched_scaled seed=3162 epoch=16/32 rho=0.930942 MAE=177.960 calibrated=178.055
+augmented_matched_scaled seed=3162 epoch=17/32 rho=0.932098 MAE=174.330 calibrated=174.524
+augmented_matched_scaled seed=3162 epoch=18/32 rho=0.930757 MAE=175.810 calibrated=176.208
+augmented_matched_scaled seed=3162 epoch=19/32 rho=0.931779 MAE=178.950 calibrated=179.059
+augmented_matched_scaled seed=3162 epoch=20/32 rho=0.932414 MAE=175.989 calibrated=176.148
+augmented_matched_scaled seed=3162 epoch=21/32 rho=0.931201 MAE=175.686 calibrated=176.097
+augmented_matched_scaled seed=3162 epoch=22/32 rho=0.931236 MAE=177.731 calibrated=177.959
+augmented_matched_scaled seed=3162 epoch=23/32 rho=0.932089 MAE=175.150 calibrated=175.528
+augmented_matched_scaled seed=3162 epoch=24/32 rho=0.931719 MAE=174.964 calibrated=175.254
+augmented_matched_scaled seed=3162 epoch=25/32 rho=0.933538 MAE=175.114 calibrated=175.114
+augmented_matched_scaled seed=3162 epoch=26/32 rho=0.930459 MAE=177.424 calibrated=177.888
+augmented_matched_scaled seed=3162 epoch=27/32 rho=0.933750 MAE=176.084 calibrated=176.360
+augmented_matched_scaled seed=3162 epoch=28/32 rho=0.930203 MAE=176.387 calibrated=176.459
+augmented_matched_scaled seed=3162 epoch=29/32 rho=0.931905 MAE=175.508 calibrated=175.337
+augmented_matched_scaled seed=3162 epoch=30/32 rho=0.931327 MAE=176.846 calibrated=177.416
+augmented_matched_scaled seed=3162 epoch=31/32 rho=0.931647 MAE=173.745 calibrated=173.860
+augmented_matched_scaled seed=3162 epoch=32/32 rho=0.930728 MAE=175.587 calibrated=175.742
+FINAL SELECTION augmented_matched_scaled 3162 27 {'n': 2167, 'mae': 176.08444854637747, 'spearman': 0.9337504036221747, 'sign_50_400_n': 241, 'sign_50_400': 0.7759336099585062, 'zero_rule': 'teacher zero excluded by band; predicted zero counts as incorrect', 'abs_cp_histogram': {'0-50': 608, '50-401': 241, '401-801': 721, '801-1501': 597}, 'epoch': 27, 'calibration': 1.0067567567567568, 'calibrated_mae': 176.35991656169324, 'elapsed_seconds': 0.2531192999999803}
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\report.py --arena-out C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\runs\eval32-native
+C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\results\report.html
+STAGE native
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\test_contracts.py
+test_bad_blob_rejected (__main__.Contracts.test_bad_blob_rejected) ... ok
+test_colour_and_file_canonicalization (__main__.Contracts.test_colour_and_file_canonicalization) ... ok
+test_elo_limits_and_symmetry (__main__.Contracts.test_elo_limits_and_symmetry) ... ok
+test_native_exact_half_residual_rounding (__main__.Contracts.test_native_exact_half_residual_rounding) ... ok
+test_pair_summary_ignores_partial_pair_and_reports_flag_loss (__main__.Contracts.test_pair_summary_ignores_partial_pair_and_reports_flag_loss) ... ok
+test_rounding_signed_ties (__main__.Contracts.test_rounding_signed_ties) ... ok
+test_saved_manifests_have_disjoint_sources_and_geometry (__main__.Contracts.test_saved_manifests_have_disjoint_sources_and_geometry) ... ok
+test_score_perspective_and_residual_symmetry (__main__.Contracts.test_score_perspective_and_residual_symmetry) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.180s
+
+OK
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\verify32.py
+{"platform": "Windows-10-10.0.26300-SP0", "accumulator_states": 14680, "captures": 1189, "exact_reference_match": true, "baseline_fixed_depth_exact_matches": 40, "N_scale_root_scores_match_monotone_transform": true, "rounding_move_differences": [], "quiescence_searches": 8, "network_sha256": "7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189", "rebuild_assertion_at_every_static_eval_including_quiescence": false}
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\verify32.py
+{"platform": "Windows-10-10.0.26300-SP0", "accumulator_states": 14680, "captures": 1189, "exact_reference_match": true, "baseline_fixed_depth_exact_matches": 40, "N_scale_root_scores_match_monotone_transform": true, "rounding_move_differences": [], "quiescence_searches": 8, "network_sha256": "7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189", "rebuild_assertion_at_every_static_eval_including_quiescence": true}
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\clock_smoke.py
+PASS: UCI depth/movetime/clocks/stop, wall-clock ledger, forced flag-fall both colours
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\verify32.py --bench
+benchmark repeat 1 /3
+benchmark repeat 2 /3
+benchmark repeat 3 /3
+[{"kind": "leaf_eval", "mode": "N", "median_ns": 1.277, "repeats": [1.2879999999999998, 1.269, 1.277]}, {"kind": "leaf_eval", "mode": "N-scale", "median_ns": 1.462, "repeats": [1.3290000000000002, 1.462, 1.468]}, {"kind": "leaf_eval", "mode": "N+32", "median_ns": 14.259, "repeats": [14.259, 14.119499999999999, 14.439499999999999]}, {"kind": "push_pop", "mode": "N", "median_ns": 7.638, "repeats": [7.638, 7.6875, 7.5735]}, {"kind": "push_pop", "mode": "N-scale", "median_ns": 7.6465, "repeats": [7.433, 7.673, 7.6465]}, {"kind": "push_pop", "mode": "N+32", "median_ns": 40.2255, "repeats": [40.200500000000005, 40.2255, 40.6295]}, {"kind": "fixed_depth_search", "mode": "N", "median_seconds": 0.07900000000017826, "median_nodes": 166478, "median_nps": 2107316.4556914475, "median_depth": 4, "repeats": [0.09400000000005093, 0.06099999999969441, 0.07900000000017826]}, {"kind": "fixed_depth_search", "mode": "N-scale", "median_seconds": 0.07799999999997453, "median_nodes": 163677, "median_nps": 2098423.076923762, "median_depth": 4, "repeats": [0.08000000000038199, 0.07799999999997453, 0.07799999999997453]}, {"kind": "fixed_depth_search", "mode": "N+32", "median_seconds": 0.04800000000022919, "median_nodes": 107186, "median_nps": 2233041.6666560043, "median_depth": 4, "repeats": [0.06300000000010186, 0.04599999999982174, 0.04800000000022919]}, {"kind": "timed_search", "mode": "N", "median_seconds": 2.1709999999998217, "median_nodes": 7085399, "median_nps": 3260653.0142656476, "median_depth": 7.95, "repeats": [2.1709999999998217, 2.173000000000229, 2.1709999999998217]}, {"kind": "timed_search", "mode": "N-scale", "median_seconds": 2.1720000000000255, "median_nodes": 7042763, "median_nps": 3242524.4014732586, "median_depth": 7.95, "repeats": [2.1689999999994143, 2.1720000000000255, 2.173000000000229]}, {"kind": "timed_search", "mode": "N+32", "median_seconds": 2.188000000000102, "median_nodes": 6098452, "median_nps": 2787226.6910419175, "median_depth": 7.6, "repeats": [2.1890000000003056, 2.188000000000102, 2.1859999999996944]}]
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\report.py --arena-out C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\runs\eval32-native
+C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\results\report.html
+STAGE offline
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\offline.py
+offline complete N
+offline complete N-scale
+offline complete E
+offline complete pilot_original_16
+offline complete clean_original_16
+offline complete clean_original_32
+offline complete clean_scaled_16
+offline complete clean_scaled_32
+offline complete matched_scaled_16
+offline complete matched_scaled_32
+offline complete augmented_matched_scaled_16
+offline complete augmented_matched_scaled_32
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\report.py --arena-out C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\runs\eval32-native
+C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\results\report.html
+STAGE arena
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\ladder_match.py --bots N N-scale N+32 --skills --matchups N:N-scale N:N+32 --pairs 50 --base 10 --inc 0.1 --jobs 1 --limit 160 --openings C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\results\new_openings.json --out C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\runs\eval32-native
+1/200 N vs N-scale: 1/2-1/2 (repetition, 53 plies)
+2/200 N-scale vs N: 1/2-1/2 (repetition, 53 plies)
+3/200 N vs N-scale: 1-0 (no_legal_moves, 74 plies)
+4/200 N-scale vs N: 1-0 (no_legal_moves, 112 plies)
+5/200 N vs N+32: 1-0 (no_legal_moves, 97 plies)
+6/200 N+32 vs N: 0-1 (no_legal_moves, 74 plies)
+7/200 N vs N+32: 1/2-1/2 (repetition, 57 plies)
+8/200 N+32 vs N: 1/2-1/2 (move_limit, 160 plies)
+9/200 N vs N+32: 0-1 (no_legal_moves, 123 plies)
+Interrupted. Repeat the same command to resume cached labels, epochs and completed games.

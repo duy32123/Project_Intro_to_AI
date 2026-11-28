@@ -1,0 +1,83 @@
+20/200 games, 13 divergences, checks {'cand': 404, 'base': 404, 'cand_mismatch': 0, 'base_mismatch': 0}
+40/200 games, 37 divergences, checks {'cand': 1126, 'base': 1125, 'cand_mismatch': 0, 'base_mismatch': 0}
+60/200 games, 64 divergences, checks {'cand': 1951, 'base': 1950, 'cand_mismatch': 0, 'base_mismatch': 0}
+80/200 games, 104 divergences, checks {'cand': 2801, 'base': 2800, 'cand_mismatch': 0, 'base_mismatch': 0}
+100/200 games, 166 divergences, checks {'cand': 3865, 'base': 3863, 'cand_mismatch': 0, 'base_mismatch': 0}
+120/200 games, 187 divergences, checks {'cand': 4450, 'base': 4449, 'cand_mismatch': 0, 'base_mismatch': 0}
+140/200 games, 276 divergences, checks {'cand': 5371, 'base': 5372, 'cand_mismatch': 0, 'base_mismatch': 0}
+160/200 games, 293 divergences, checks {'cand': 6113, 'base': 6111, 'cand_mismatch': 0, 'base_mismatch': 0}
+180/200 games, 356 divergences, checks {'cand': 7144, 'base': 7141, 'cand_mismatch': 0, 'base_mismatch': 0}
+200/200 games, 451 divergences, checks {'cand': 8212, 'base': 8209, 'cand_mismatch': 0, 'base_mismatch': 0}
+n1a_replay_teacher.sqlite: 749 unique FEN, 749 uncached, 6 workers
+  labelled 200/749 (67.5/s, ETA 0.1 min)
+  labelled 400/749 (69.9/s, ETA 0.1 min)
+  labelled 600/749 (69.7/s, ETA 0.0 min)
+{
+ "run": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\search-n1a-nodes50k-B",
+ "checks": {
+  "cand": 8212,
+  "base": 8209,
+  "cand_mismatch": 0,
+  "base_mismatch": 0
+ },
+ "cand_moves": 8212,
+ "divergences": 451,
+ "divergence_rate": 0.0549196298100341,
+ "mean_delta_clipped": 1.6341463414634145,
+ "mean_delta_clipped_95": [
+  -8.102861353232582,
+  10.825477022149633
+ ],
+ "median_delta": 0.0,
+ "cand_better_100": 25,
+ "base_better_100": 21,
+ "cand_better_300": 6,
+ "base_better_300": 6,
+ "by_depth": {
+  "cand_deeper": {
+   "n": 94,
+   "mean_delta_clipped": 17.0531914893617,
+   "cand_better_100": 14,
+   "base_better_100": 6
+  },
+  "same_depth": {
+   "n": 332,
+   "mean_delta_clipped": 0.27710843373493976,
+   "cand_better_100": 9,
+   "base_better_100": 11
+  },
+  "base_deeper": {
+   "n": 25,
+   "mean_delta_clipped": -38.32,
+   "cand_better_100": 2,
+   "base_better_100": 4
+  }
+ },
+ "by_hint": {
+  "hint_is_cand": {
+   "n": 326,
+   "mean_delta_clipped": 0.12576687116564417,
+   "cand_better_100": 11,
+   "base_better_100": 14
+  },
+  "hint_is_base": {
+   "n": 59,
+   "mean_delta_clipped": -2.5762711864406778,
+   "cand_better_100": 10,
+   "base_better_100": 6
+  },
+  "hint_other_or_none": {
+   "n": 66,
+   "mean_delta_clipped": 12.848484848484848,
+   "cand_better_100": 4,
+   "base_better_100": 1
+  }
+ },
+ "first_divergence": {
+  "n": 112,
+  "mean_delta_clipped": 2.9910714285714284,
+  "cand_better_100": 11,
+  "base_better_100": 8
+ },
+ "note": "delta = Pikafish d8 value of N1a move minus N move, mover POV, cp, clipped to +-1000; FEN-only labels ignore repetition history; bootstrap over games"
+}

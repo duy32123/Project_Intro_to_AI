@@ -1,0 +1,21 @@
+{
+  "games": 500,
+  "recorded_plies": 32883,
+  "valid_pre_move_positions": 32883,
+  "unique_fens": 30499,
+  "unique_canonical": 30499,
+  "opening_fens": 50,
+  "source_groups": 50,
+  "opening_source_splits": {
+    "test": 500
+  },
+  "illegal_sequences": [],
+  "canonical_overlap": {
+    "val": 0,
+    "test": 51,
+    "train": 5
+  },
+  "old_test_not_clean_for_augmented_training": true,
+  "missing_probes": true,
+  "note": "Counts are positions BEFORE recorded moves; final endpoints not labelled as move samples. Group all matchups and colours sharing source game; union groups sharing canonical transpositions."
+}

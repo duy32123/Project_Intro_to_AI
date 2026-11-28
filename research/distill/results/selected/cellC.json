@@ -1,0 +1,71 @@
+{
+  "cell": "C",
+  "width": 32,
+  "seed": 3162,
+  "epochs": 32,
+  "n_value": 103485,
+  "code_sha256": "ff6fa4bb7581b26f90f6b5a949eed4eb959ab5aa45e465a78975e108c66fe0d2",
+  "selection": "min val-parent q_regret; max q_top1; min old-val calibrated MAE; earliest epoch",
+  "key": [
+    35.76705882352941,
+    -0.40588235294117647,
+    136.1240180676602,
+    17
+  ],
+  "metrics": {
+    "n": 2167,
+    "mae": 136.21319796954316,
+    "spearman": 0.9346627149572854,
+    "sign_50_400_n": 241,
+    "sign_50_400": 0.8008298755186722,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 608,
+      "50-401": 241,
+      "401-801": 721,
+      "801-1501": 597
+    },
+    "parents": 425,
+    "static_top1": 0.37411764705882355,
+    "static_tau": 0.15516121145903522,
+    "static_regret": 84.26,
+    "q_top1": 0.40588235294117647,
+    "q_tau": 0.2841006602434807,
+    "q_regret": 35.76705882352941,
+    "epoch": 17,
+    "calibrated_mae": 136.1240180676602,
+    "elapsed_seconds": 21.602819899999304
+  },
+  "epoch": 17,
+  "weight_sha256": "4a8fa93207a200a1bd89fb4b8dfae9161e8774c245109aa39c6d7e2e94859988",
+  "selected_from": [
+    {
+      "seed": 3160,
+      "key": [
+        36.11882352941176,
+        -0.4117647058823529,
+        132.49231467157858,
+        24
+      ]
+    },
+    {
+      "seed": 3161,
+      "key": [
+        36.370588235294115,
+        -0.3847058823529412,
+        134.1288947702378,
+        25
+      ]
+    },
+    {
+      "seed": 3162,
+      "key": [
+        35.76705882352941,
+        -0.40588235294117647,
+        136.1240180676602,
+        17
+      ]
+    }
+  ],
+  "network_sha256": "4a8fa93207a200a1bd89fb4b8dfae9161e8774c245109aa39c6d7e2e94859988"
+}

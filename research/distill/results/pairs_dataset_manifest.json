@@ -1,0 +1,8 @@
+{
+  "parents": 4600,
+  "children": 87728,
+  "mate_children_excluded_from_pairs": 10545,
+  "sha256": "e62a535b410fb6367da36951431ccbeb1f5cb5f47ca609ef6aca68f256c3f514",
+  "teacher_db_sha256": "42bddd00213178bb648d8657eeab4f84ebca76c11e059fa364f307d80c86ffa0",
+  "perspective": "teacher = Pikafish cp from PARENT side to move (negated once); mate -> None"
+}

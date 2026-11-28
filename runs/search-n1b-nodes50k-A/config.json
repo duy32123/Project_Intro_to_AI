@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "N": {
+      "flags": 0
+    }
+  },
+  "binary": "e3b46a04e3686335fb9ceec597cf8b2336660b0de7506356de547c54818e8854",
+  "binary_path": "ladder_native/windows-x64-xtree-dev.dll",
+  "candidate": {
+    "N1b": {
+      "flags": 7
+    }
+  },
+  "jobs": 6,
+  "limit": 160,
+  "mode": "nodes 50000",
+  "openings": "A",
+  "openings_sha256": "2f39fa512de60efde20a168a71ea183e830162d5c7ab3c21e6c7e41578ec0e92",
+  "pairs": 100,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "seed": 3160,
+  "sources": {
+    "board.py": "ac4036a4409f8d3e47ea7c8d89088e91b145deeefac486652153049be65758fe",
+    "ladder_match.py": "5aeada63ead784cdc8b693987bc4b0b8284ed3d13fd16f6ec4388a60903f8a07",
+    "ladder_native/xtree.c": "d66dd311ff53f64ee7d275d0a27b11532cc310e7dcc9c15fa424dac4caaeb7c9",
+    "ladder_uci.py": "7bfd1269549f2a924161181fbffa5fff9314d334090df0c2211500b7d0ff366e",
+    "research/search/xmatch.py": "fa687707ed273168395bcb302215d6399c9e86a74963e29da6fd5f533b842767",
+    "research/search/xtree.py": "68fa25be26419192682fde6eac5f4ceef7422ba94c466cc55d5629b34ff067ef",
+    "research/search/xuci.py": "1cd98771aaea3a5f3c4334c39ca4fa43f1439014912691a49838a33a058e8dcb"
+  }
+}

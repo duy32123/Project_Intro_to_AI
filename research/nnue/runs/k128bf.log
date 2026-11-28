@@ -1,0 +1,25 @@
+{"epoch": 1, "val_mae": 137.7538604736328, "static_regret": 92.94352722167969, "static_top1": 0.36470588235294116, "parents": 425, "seconds": 52.27206979999755}
+{"epoch": 2, "val_mae": 115.89435577392578, "static_regret": 83.27999877929688, "static_top1": 0.36470588235294116, "parents": 425, "seconds": 52.20466920000035}
+{"epoch": 3, "val_mae": 106.64429473876953, "static_regret": 77.27059173583984, "static_top1": 0.35058823529411764, "parents": 425, "seconds": 50.94964919999984}
+{"epoch": 4, "val_mae": 104.60810852050781, "static_regret": 81.34587860107422, "static_top1": 0.36941176470588233, "parents": 425, "seconds": 52.161901900002704}
+{"epoch": 5, "val_mae": 100.77458953857422, "static_regret": 87.47764587402344, "static_top1": 0.36705882352941177, "parents": 425, "seconds": 51.539263099999516}
+{"epoch": 6, "val_mae": 97.37918853759766, "static_regret": 88.0611801147461, "static_top1": 0.3458823529411765, "parents": 425, "seconds": 51.589102199999616}
+{"epoch": 7, "val_mae": 98.28382110595703, "static_regret": 82.38117980957031, "static_top1": 0.36470588235294116, "parents": 425, "seconds": 50.663106699998025}
+{"epoch": 8, "val_mae": 96.3631591796875, "static_regret": 77.7505874633789, "static_top1": 0.37411764705882355, "parents": 425, "seconds": 50.76082799999858}
+{"epoch": 9, "val_mae": 94.79208374023438, "static_regret": 82.30352783203125, "static_top1": 0.35294117647058826, "parents": 425, "seconds": 50.45159280000007}
+{"epoch": 10, "val_mae": 93.19334411621094, "static_regret": 81.08470916748047, "static_top1": 0.3811764705882353, "parents": 425, "seconds": 49.88484050000261}
+{"epoch": 11, "val_mae": 93.15748596191406, "static_regret": 76.0752944946289, "static_top1": 0.3764705882352941, "parents": 425, "seconds": 51.17675749999762}
+{"epoch": 12, "val_mae": 93.83938598632812, "static_regret": 82.99765014648438, "static_top1": 0.3835294117647059, "parents": 425, "seconds": 51.21876440000051}
+{"epoch": 13, "val_mae": 92.30757904052734, "static_regret": 78.53411865234375, "static_top1": 0.35764705882352943, "parents": 425, "seconds": 51.31010160000005}
+{"epoch": 14, "val_mae": 91.3528060913086, "static_regret": 79.68941497802734, "static_top1": 0.3458823529411765, "parents": 425, "seconds": 51.36671209999986}
+{"epoch": 15, "val_mae": 90.8344955444336, "static_regret": 82.13646697998047, "static_top1": 0.36941176470588233, "parents": 425, "seconds": 46.263078699998005}
+{"epoch": 16, "val_mae": 89.82905578613281, "static_regret": 79.1694107055664, "static_top1": 0.35058823529411764, "parents": 425, "seconds": 47.419555799999216}
+{"epoch": 17, "val_mae": 90.56046295166016, "static_regret": 78.81646728515625, "static_top1": 0.37176470588235294, "parents": 425, "seconds": 46.45612830000027}
+{"epoch": 18, "val_mae": 89.55699920654297, "static_regret": 87.89411926269531, "static_top1": 0.36705882352941177, "parents": 425, "seconds": 45.993489799999224}
+{"epoch": 19, "val_mae": 88.62799072265625, "static_regret": 83.64234924316406, "static_top1": 0.38588235294117645, "parents": 425, "seconds": 45.831437599998026}
+{"epoch": 20, "val_mae": 88.75802612304688, "static_regret": 80.28941345214844, "static_top1": 0.3623529411764706, "parents": 425, "seconds": 46.11551740000141}
+{"epoch": 21, "val_mae": 87.71942138671875, "static_regret": 83.29647064208984, "static_top1": 0.3623529411764706, "parents": 425, "seconds": 46.04711619999944}
+{"epoch": 22, "val_mae": 87.70858001708984, "static_regret": 82.96235656738281, "static_top1": 0.3788235294117647, "parents": 425, "seconds": 47.92124139999942}
+{"epoch": 23, "val_mae": 87.42037963867188, "static_regret": 82.1694107055664, "static_top1": 0.37411764705882355, "parents": 425, "seconds": 46.40170230000149}
+{"epoch": 24, "val_mae": 87.50444030761719, "static_regret": 82.4447021484375, "static_top1": 0.37176470588235294, "parents": 425, "seconds": 46.14983299999949}
+BEST king128_h16_b9_fac {"epoch": 11, "val_mae": 93.15748596191406, "static_regret": 76.0752944946289, "static_top1": 0.3764705882352941, "parents": 425, "seconds": 51.17675749999762} params 1650345

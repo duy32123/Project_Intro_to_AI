@@ -1,0 +1,32 @@
+{
+  "results": {
+    "C": {
+      "pairs": 100,
+      "W": 109,
+      "D": 30,
+      "L": 61,
+      "score": 0.62,
+      "score_bootstrap_95": [
+        0.5775,
+        0.665
+      ],
+      "delta_elo": 85.04323715257749,
+      "delta_elo_bootstrap_95": [
+        54.29011011138832,
+        119.11073530650378
+      ],
+      "verdict": "better than N",
+      "search": {
+        "C": {
+          "mean_depth": 4.894311570782159,
+          "nps": 642134.5195284055
+        },
+        "N": {
+          "mean_depth": 4.94061333766023,
+          "nps": 631829.2992397614
+        }
+      }
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160"
+}

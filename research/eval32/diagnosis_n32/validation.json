@@ -1,0 +1,21 @@
+{
+  "all_static_lambda_reference_checks": 27660,
+  "lambda0_static_and_q_monotone_checks": 13830,
+  "requested_children": 7732,
+  "all_child_labels_present": true,
+  "cp_depth8_verified": true,
+  "frozen_parent_manifest_unchanged": true,
+  "demo_dlls_and_network_unchanged": true,
+  "all_100_game_hashes_unchanged": true,
+  "sources": {
+    "research\\eval32\\diagnose_match.py": "92e1d51f98ff031fb41dde10d674bbc6e4420633f498015b2aecf8aa6be45c84",
+    "research\\eval32\\diagnose_report.py": "f2e2c168790fc7df70dfc19c381d34154ad153388f20a02020072eb9d59243ba"
+  },
+  "classification": {
+    "parents_requested": 290,
+    "parents_kept": 254,
+    "excluded": {
+      "at_least_one_mate_child": 36
+    }
+  }
+}

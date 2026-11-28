@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Build caches and debug symbols (Zig / MSVC); the DLLs and SOs in engine/native are kept on purpose
+zig-cache/
+zig-local/
+zig-local-cache/
+*.pdb
+*.lib
+*.obj
+*.tmp
+
+# External engines, NNUE files and the Zig toolchain (downloaded on demand, not ours to redistribute)
+tools/
+
+# Large generated data (see README: "Không có trong git")
+research/nnue/data/
+research/distill/results/expanded2_teacher.sqlite
+research/distill/results/expanded2_rows.json
+research/distill/results/expanded2_candidates_*.jsonl
+research/distill/results/width_E_prepared.pt
+
+# Local outputs of the default commands
+runs/main/
+runs/smoke/
+runs/pilot/
+runs/relabel/
+runs/elo-*/
+ladder_results/
+sibling_results.json

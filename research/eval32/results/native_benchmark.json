@@ -1,0 +1,147 @@
+{
+  "platform": "Windows-10-10.0.26300-SP0",
+  "positions": 20,
+  "repeats": 3,
+  "network_sha256": "7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189",
+  "measurements": [
+    {
+      "kind": "leaf_eval",
+      "mode": "N",
+      "median_ns": 4.448,
+      "repeats": [
+        4.3815,
+        4.448,
+        4.536
+      ]
+    },
+    {
+      "kind": "leaf_eval",
+      "mode": "N-scale",
+      "median_ns": 5.619999999999999,
+      "repeats": [
+        5.311,
+        5.732,
+        5.619999999999999
+      ]
+    },
+    {
+      "kind": "leaf_eval",
+      "mode": "N+32",
+      "median_ns": 56.1195,
+      "repeats": [
+        52.8,
+        57.963,
+        56.1195
+      ]
+    },
+    {
+      "kind": "push_pop",
+      "mode": "N",
+      "median_ns": 28.7785,
+      "repeats": [
+        28.176,
+        28.8235,
+        28.7785
+      ]
+    },
+    {
+      "kind": "push_pop",
+      "mode": "N-scale",
+      "median_ns": 27.883499999999998,
+      "repeats": [
+        27.883499999999998,
+        29.0315,
+        27.1695
+      ]
+    },
+    {
+      "kind": "push_pop",
+      "mode": "N+32",
+      "median_ns": 121.6505,
+      "repeats": [
+        110.6645,
+        130.846,
+        121.6505
+      ]
+    },
+    {
+      "kind": "fixed_depth_search",
+      "mode": "N",
+      "median_seconds": 0.42200000000002547,
+      "median_nodes": 166478,
+      "median_nps": 394497.6303317298,
+      "median_depth": 4,
+      "repeats": [
+        0.3460000000004584,
+        0.42200000000002547,
+        0.43699999999989814
+      ]
+    },
+    {
+      "kind": "fixed_depth_search",
+      "mode": "N-scale",
+      "median_seconds": 0.3739999999997963,
+      "median_nodes": 163677,
+      "median_nps": 437639.0374333935,
+      "median_depth": 4,
+      "repeats": [
+        0.36000000000012733,
+        0.7339999999999236,
+        0.3739999999997963
+      ]
+    },
+    {
+      "kind": "fixed_depth_search",
+      "mode": "N+32",
+      "median_seconds": 0.2670000000002801,
+      "median_nodes": 107186,
+      "median_nps": 401445.69288347394,
+      "median_depth": 4,
+      "repeats": [
+        0.25,
+        0.3559999999993124,
+        0.2670000000002801
+      ]
+    },
+    {
+      "kind": "timed_search",
+      "mode": "N",
+      "median_seconds": 2.188000000000102,
+      "median_nodes": 1794068,
+      "median_nps": 818835.235052221,
+      "median_depth": 6.75,
+      "repeats": [
+        2.188000000000102,
+        2.188000000000102,
+        2.191000000000713
+      ]
+    },
+    {
+      "kind": "timed_search",
+      "mode": "N-scale",
+      "median_seconds": 2.1859999999996944,
+      "median_nodes": 1778196,
+      "median_nps": 813447.3924978265,
+      "median_depth": 6.8,
+      "repeats": [
+        2.1849999999994907,
+        2.1859999999996944,
+        2.1859999999996944
+      ]
+    },
+    {
+      "kind": "timed_search",
+      "mode": "N+32",
+      "median_seconds": 2.1900000000005093,
+      "median_nodes": 1557524,
+      "median_nps": 713152.0146522475,
+      "median_depth": 6.8,
+      "repeats": [
+        2.1900000000005093,
+        2.195000000001528,
+        2.183999999999287
+      ]
+    }
+  ],
+  "note": "sequential same CPU; whole-search nodes may differ with evaluator; no fixed-tree claim"
+}

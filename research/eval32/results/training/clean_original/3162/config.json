@@ -1,0 +1,14 @@
+{
+  "tag": "clean_original",
+  "seed": 3162,
+  "epochs": 32,
+  "baseline": 1.0,
+  "n_train": 16206,
+  "n_validation": 2099,
+  "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4",
+  "validation_data_sha256": "954e3c1ae1c5b8b2d8556f1bff86e95a38161a26b05d5726f934be84b5236c06",
+  "selection": "max quantized validation Spearman; tie min train-calibrated validation MAE; then earliest epoch",
+  "validation_source": "unchanged old validation; no test labels accessed",
+  "code_sha256": "e5fe29011ab298f8afc6c9a90abe80a33059da38b1bbf7571763fbe573d944e6",
+  "torch_version": "2.11.0+cu128"
+}

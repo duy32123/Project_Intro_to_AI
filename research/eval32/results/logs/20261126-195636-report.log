@@ -1,0 +1,5 @@
+{'workspace': 'C:\\Users\\PC\\Documents\\XiangqiLab\\experiments\\eval32_native\\source', 'platform': 'Windows-10-10.0.26300-SP0', 'packages': {'numpy': True, 'torch': True, 'scipy': True}}
+STAGE report
+RUN C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B -u C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\report.py --arena-out C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\runs\eval32-native
+C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\results\report.html
+DONE. Report: C:\Users\PC\Documents\XiangqiLab\experiments\eval32_native\source\research\eval32\results\report.html

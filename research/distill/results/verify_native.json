@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "parents": 12,
+  "checks": 1110,
+  "rules": [
+    "native_eval static/q == stored diagnosis predictions for N, N+32, lambda0.25",
+    "python quant_predict == native static for N+32 and lambda0.25 blobs",
+    "lambda0.25 blob = V1 with float32 scale * 0.25 (exact)"
+  ]
+}

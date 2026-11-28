@@ -1,0 +1,128 @@
+expand2 gen selfplay_policy: 252560 blocked geometries
+  selfplay_policy: 2000 games, 76902 positions, 24s
+expand2 selfplay_policy: 430000 positions from 12000 games (83s)
+expand2 gen selfplay_random: 682560 blocked geometries
+  selfplay_random: 2000 games, 80059 positions, 19s
+expand2 selfplay_random: 430000 positions from 12000 games (74s)
+expand2 gen bot_games: 1112560 blocked geometries
+  bot_games: 80 games, 2931 positions, 13s
+  bot_games: 800 games, 30683 positions, 348s
+  bot_games: 1440 games, 55448 positions, 655s
+  bot_games: 2400 games, 91513 positions, 967s
+  bot_games: 3520 games, 132349 positions, 1286s
+  bot_games: 4640 games, 173674 positions, 1601s
+  bot_games: 5200 games, 193738 positions, 1911s
+  bot_games: 5680 games, 211389 positions, 2253s
+  bot_games: 6160 games, 229410 positions, 2570s
+  bot_games: 6640 games, 246999 positions, 2911s
+  bot_games: 7120 games, 263466 positions, 3232s
+  bot_games: 7600 games, 281428 positions, 3539s
+  bot_games: 8080 games, 299345 positions, 3862s
+  bot_games: 8560 games, 316477 positions, 4175s
+  bot_games: 9040 games, 333824 positions, 4479s
+  bot_games: 9600 games, 354401 positions, 4806s
+  bot_games: 10080 games, 372454 positions, 5137s
+  bot_games: 10560 games, 389973 positions, 5471s
+  bot_games: 11040 games, 407452 positions, 5799s
+  bot_games: 11600 games, 428919 positions, 6140s
+expand2 bot_games: 430000 positions from 11680 games (6191s)
+expand2 gen legacy_arena: 1542560 blocked geometries
+expand2 legacy_arena: 0 positions from 0 games (1s)
+expanded2_teacher.sqlite: 1290000 unique FEN, 1290000 uncached, 12 workers
+  labelled 20000/1290000 (60.0/s, ETA 352.7 min)
+  labelled 40000/1290000 (66.7/s, ETA 312.2 min)
+  labelled 60000/1290000 (69.7/s, ETA 294.3 min)
+  labelled 80000/1290000 (71.7/s, ETA 281.4 min)
+=== RESUME Fri Nov 27 18:06:29 SEAST 2026 ===
+expanded2_teacher.sqlite: 1290000 unique FEN, 1195156 uncached, 12 workers
+  labelled 20000/1195156 (107.1/s, ETA 182.9 min)
+  labelled 40000/1195156 (84.3/s, ETA 228.4 min)
+  labelled 60000/1195156 (78.6/s, ETA 240.8 min)
+  labelled 80000/1195156 (75.4/s, ETA 246.6 min)
+  labelled 100000/1195156 (74.1/s, ETA 246.2 min)
+  labelled 120000/1195156 (73.2/s, ETA 244.8 min)
+  labelled 140000/1195156 (72.9/s, ETA 241.2 min)
+  labelled 160000/1195156 (72.8/s, ETA 236.9 min)
+  labelled 180000/1195156 (72.7/s, ETA 232.6 min)
+  labelled 200000/1195156 (72.6/s, ETA 228.4 min)
+  labelled 220000/1195156 (72.6/s, ETA 223.8 min)
+  labelled 240000/1195156 (72.6/s, ETA 219.3 min)
+  labelled 260000/1195156 (72.6/s, ETA 214.6 min)
+  labelled 280000/1195156 (72.5/s, ETA 210.3 min)
+=== RESUME workers=20 Fri Nov 27 19:12:38 SEAST 2026 ===
+expanded2_teacher.sqlite: 1290000 unique FEN, 908635 uncached, 20 workers
+  labelled 20000/908635 (71.0/s, ETA 208.7 min)
+=== RESUME workers=12 Fri Nov 27 19:19:04 SEAST 2026 ===
+expanded2_teacher.sqlite: 1290000 unique FEN, 880706 uncached, 12 workers
+Traceback (most recent call last):
+  File "C:\Users\LOQ\Downloads\XiangqiLab_Elo\XiangqiLab_Elo\research\distill\data_expand2.py", line 158, in <module>
+    elif a.stage == 'label': label(a.sources, a.workers)
+                             ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LOQ\Downloads\XiangqiLab_Elo\XiangqiLab_Elo\research\distill\data_expand2.py", line 131, in label
+    labels, timing = label_fens([r['fen'] for r in rows], OUT / 'expanded2_teacher.sqlite', workers, 20000)
+                     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LOQ\Downloads\XiangqiLab_Elo\XiangqiLab_Elo\research\distill\dcommon.py", line 41, in label_fens
+    identity = teacher_identity()
+  File "C:\Users\LOQ\Downloads\XiangqiLab_Elo\XiangqiLab_Elo\research\distill\dcommon.py", line 32, in teacher_identity
+    assert digest(engine) == meta['engine_sha256'] and digest(net) == meta['nnue_sha256']
+           ~~~~~~^^^^^^^^
+  File "C:\Users\LOQ\Downloads\XiangqiLab_Elo\XiangqiLab_Elo\research\eval32\common.py", line 22, in digest
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+                          ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\pathlib\_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\pathlib\_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\Pikafish-Windows-x86-64-universal.exe'
+expanded2_teacher.sqlite: 1290000 unique FEN, 873102 uncached, 12 workers
+  labelled 20000/873102 (94.7/s, ETA 150.1 min)
+  labelled 40000/873102 (97.3/s, ETA 142.7 min)
+  labelled 60000/873102 (98.2/s, ETA 138.0 min)
+  labelled 80000/873102 (101.9/s, ETA 129.8 min)
+  labelled 100000/873102 (101.0/s, ETA 127.6 min)
+  labelled 120000/873102 (102.5/s, ETA 122.5 min)
+  labelled 140000/873102 (102.4/s, ETA 119.3 min)
+  labelled 160000/873102 (103.7/s, ETA 114.6 min)
+  labelled 180000/873102 (104.3/s, ETA 110.8 min)
+  labelled 200000/873102 (104.8/s, ETA 107.0 min)
+  labelled 220000/873102 (105.5/s, ETA 103.2 min)
+  labelled 240000/873102 (105.9/s, ETA 99.7 min)
+  labelled 260000/873102 (106.5/s, ETA 96.0 min)
+  labelled 280000/873102 (109.6/s, ETA 90.2 min)
+  labelled 300000/873102 (112.2/s, ETA 85.1 min)
+  labelled 320000/873102 (114.7/s, ETA 80.4 min)
+  labelled 340000/873102 (116.9/s, ETA 76.0 min)
+  labelled 360000/873102 (119.1/s, ETA 71.8 min)
+  labelled 380000/873102 (120.9/s, ETA 68.0 min)
+  labelled 400000/873102 (122.7/s, ETA 64.2 min)
+  labelled 420000/873102 (123.9/s, ETA 60.9 min)
+  labelled 440000/873102 (125.5/s, ETA 57.5 min)
+  labelled 460000/873102 (126.4/s, ETA 54.5 min)
+  labelled 480000/873102 (127.9/s, ETA 51.2 min)
+  labelled 500000/873102 (128.9/s, ETA 48.3 min)
+  labelled 520000/873102 (130.3/s, ETA 45.2 min)
+  labelled 540000/873102 (131.5/s, ETA 42.2 min)
+  labelled 560000/873102 (132.7/s, ETA 39.3 min)
+  labelled 580000/873102 (133.5/s, ETA 36.6 min)
+  labelled 600000/873102 (134.3/s, ETA 33.9 min)
+  labelled 620000/873102 (135.2/s, ETA 31.2 min)
+  labelled 640000/873102 (135.7/s, ETA 28.6 min)
+  labelled 660000/873102 (136.6/s, ETA 26.0 min)
+  labelled 680000/873102 (137.0/s, ETA 23.5 min)
+  labelled 700000/873102 (137.7/s, ETA 21.0 min)
+  labelled 720000/873102 (138.0/s, ETA 18.5 min)
+  labelled 740000/873102 (138.7/s, ETA 16.0 min)
+  labelled 760000/873102 (139.4/s, ETA 13.5 min)
+  labelled 780000/873102 (140.3/s, ETA 11.1 min)
+  labelled 800000/873102 (140.8/s, ETA 8.7 min)
+  labelled 820000/873102 (141.6/s, ETA 6.3 min)
+  labelled 840000/873102 (142.3/s, ETA 3.9 min)
+  labelled 860000/873102 (142.8/s, ETA 1.5 min)
+expanded2_teacher.sqlite: 1290000 unique FEN, 0 uncached, 12 workers
+expand2 rows: 1115056 kept of 1290000 {'selfplay_policy': 353117, 'selfplay_random': 350911, 'bot_games': 411028}
+Traceback (most recent call last):
+  File "C:\Users\LOQ\Downloads\XiangqiLab_Elo\XiangqiLab_Elo\research\distill\train_width.py", line 12, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'

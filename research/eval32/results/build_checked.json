@@ -1,0 +1,21 @@
+{
+  "command": [
+    "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\zig-0.13\\ziglang\\zig.exe",
+    "cc",
+    "-DEVAL32_VERIFY_ACC",
+    "-O3",
+    "-target",
+    "x86_64-windows-gnu",
+    "-shared",
+    "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\ladder_native\\tree_eval32.c",
+    "-o",
+    "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\ladder_native\\windows-x64-tree32-check.dll"
+  ],
+  "binary_sha256": "55fca5404ade699e0be98a952dbe4dbd7c851710cd21ceaf802e619094881621",
+  "sources": {
+    "ladder_native/tree.c": "2621d25610228ba4cfce226c6eb9162933fe640225a69bb98dda2607a1e5eea9",
+    "ladder_native/tree_eval32.c": "978c609a9e6a63454111eeaf71452140cc2824f7b9d2a3a24cd68af0c8538269",
+    "ladder_native/eval32.h": "d85cd482ec13d717e48ded119f6967517fee4edfc1071bdfb86db549935ff3b9",
+    "ladder_native/movegen.c": "d5138f3316f5ae5788bea0afc1f1c8e978e70608f778be0d609e47e2e46be27b"
+  }
+}

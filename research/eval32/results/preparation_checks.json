@@ -1,0 +1,22 @@
+{
+  "windows_x64_release_and_checked_build": "passed",
+  "native_reference_states": 14680,
+  "captures_in_trace": 1189,
+  "baseline_exact_fixed_depth_positions": 40,
+  "checked_quiescence_searches": 8,
+  "contract_unit_tests": 8,
+  "exact_positive_and_negative_half_rounding": "passed",
+  "tiny_training_2_epochs_and_checkpoint_resume": "passed",
+  "batched_quantized_prediction_equals_deployed_reference": "passed",
+  "uci_depth_movetime_stop_and_clock_ledger": "passed",
+  "forced_time_losses_both_colours": "passed",
+  "custom_opening_loader_and_2_matchups_4_short_games": "passed",
+  "arena_resume_without_replaying_saved_games": "passed",
+  "root_bat_report_command": "passed",
+  "main_200_game_arena_started": false,
+  "clean_final_training_started": false,
+  "full_native_benchmark_run": false,
+  "test_metrics_opened": false,
+  "historical_pre_clean_training": "old_original/old_scaled files are exploratory only; final pipeline uses clean_* and matched_* families",
+  "baseline_original_unchanged_files": 63
+}

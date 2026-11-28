@@ -1,0 +1,2486 @@
+{
+  "selected_sha256": "7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189",
+  "models": [
+    {
+      "model": "N",
+      "domain": "legacy_validation",
+      "config": {
+        "name": "N",
+        "mode": "N"
+      },
+      "n": 2099,
+      "mae": 403.7760838494521,
+      "spearman": 0.875443181845681,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.6640926640926641,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 615,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          358.0732238535015,
+          450.40639368471767
+        ],
+        "spearman": [
+          0.8322277198020057,
+          0.9023782206348381
+        ],
+        "sign_50_400": [
+          0.5729085454406482,
+          0.75
+        ]
+      }
+    },
+    {
+      "model": "N",
+      "domain": "old_test",
+      "config": {
+        "name": "N",
+        "mode": "N"
+      },
+      "n": 2170,
+      "mae": 392.4516129032258,
+      "spearman": 0.8823215179782196,
+      "sign_50_400_n": 268,
+      "sign_50_400": 0.7089552238805971,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 647,
+        "50-401": 268,
+        "401-801": 644,
+        "801-1501": 611
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          349.0299662852272,
+          437.92847831556855
+        ],
+        "spearman": [
+          0.8293837618937763,
+          0.9184633217589482
+        ],
+        "sign_50_400": [
+          0.648400572030709,
+          0.7675181663227775
+        ]
+      }
+    },
+    {
+      "model": "N",
+      "domain": "fresh_holdout",
+      "config": {
+        "name": "N",
+        "mode": "N"
+      },
+      "n": 284,
+      "mae": 425.47535211267603,
+      "spearman": 0.8742622436395847,
+      "sign_50_400_n": 67,
+      "sign_50_400": 0.6567164179104478,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 17,
+        "50-401": 67,
+        "401-801": 162,
+        "801-1501": 38
+      },
+      "groups": 99,
+      "bootstrap_95": {
+        "mae": [
+          374.9900186636805,
+          481.8103059225687
+        ],
+        "spearman": [
+          0.8338678866502932,
+          0.9049048529845524
+        ],
+        "sign_50_400": [
+          0.5521652301870927,
+          0.765625
+        ]
+      }
+    },
+    {
+      "model": "N",
+      "domain": "matched_validation",
+      "config": {
+        "name": "N",
+        "mode": "N"
+      },
+      "n": 2167,
+      "mae": 415.39317028149514,
+      "spearman": 0.8915824230168495,
+      "sign_50_400_n": 241,
+      "sign_50_400": 0.6639004149377593,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 608,
+        "50-401": 241,
+        "401-801": 721,
+        "801-1501": 597
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          362.2631263103441,
+          474.0978739090992
+        ],
+        "spearman": [
+          0.8483452938896211,
+          0.9175385335895538
+        ],
+        "sign_50_400": [
+          0.567422480620155,
+          0.7559889027381287
+        ]
+      }
+    },
+    {
+      "model": "N-scale",
+      "domain": "legacy_validation",
+      "config": {
+        "name": "N-scale",
+        "mode": "N-scale"
+      },
+      "n": 2099,
+      "mae": 270.74225821819914,
+      "spearman": 0.8754249185076627,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.6640926640926641,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 615,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          242.38491404207682,
+          300.3517680041888
+        ],
+        "spearman": [
+          0.8322911104852749,
+          0.9023797877062767
+        ],
+        "sign_50_400": [
+          0.5729085454406482,
+          0.75
+        ]
+      }
+    },
+    {
+      "model": "N-scale",
+      "domain": "old_test",
+      "config": {
+        "name": "N-scale",
+        "mode": "N-scale"
+      },
+      "n": 2170,
+      "mae": 234.0152073732719,
+      "spearman": 0.8823207748071178,
+      "sign_50_400_n": 268,
+      "sign_50_400": 0.7089552238805971,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 647,
+        "50-401": 268,
+        "401-801": 644,
+        "801-1501": 611
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          213.62409510494865,
+          253.4743288815838
+        ],
+        "spearman": [
+          0.829390651146671,
+          0.9184543352200796
+        ],
+        "sign_50_400": [
+          0.648400572030709,
+          0.7675181663227775
+        ]
+      }
+    },
+    {
+      "model": "N-scale",
+      "domain": "fresh_holdout",
+      "config": {
+        "name": "N-scale",
+        "mode": "N-scale"
+      },
+      "n": 284,
+      "mae": 264.7957746478873,
+      "spearman": 0.8742641744884785,
+      "sign_50_400_n": 67,
+      "sign_50_400": 0.6567164179104478,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 17,
+        "50-401": 67,
+        "401-801": 162,
+        "801-1501": 38
+      },
+      "groups": 99,
+      "bootstrap_95": {
+        "mae": [
+          242.15918231975698,
+          288.2020739069649
+        ],
+        "spearman": [
+          0.8338874383827525,
+          0.9049586849003998
+        ],
+        "sign_50_400": [
+          0.5521652301870927,
+          0.765625
+        ]
+      }
+    },
+    {
+      "model": "N-scale",
+      "domain": "matched_validation",
+      "config": {
+        "name": "N-scale",
+        "mode": "N-scale"
+      },
+      "n": 2167,
+      "mae": 245.9344716197508,
+      "spearman": 0.8915737035381103,
+      "sign_50_400_n": 241,
+      "sign_50_400": 0.6639004149377593,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 608,
+        "50-401": 241,
+        "401-801": 721,
+        "801-1501": 597
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          222.93687940513794,
+          269.6424419137978
+        ],
+        "spearman": [
+          0.8483463941199848,
+          0.9175436201614663
+        ],
+        "sign_50_400": [
+          0.567422480620155,
+          0.7559889027381287
+        ]
+      }
+    },
+    {
+      "model": "E",
+      "domain": "legacy_validation",
+      "config": {
+        "name": "E",
+        "mode": "E"
+      },
+      "n": 2099,
+      "mae": 234.6626965221534,
+      "spearman": 0.897789546728855,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.7374517374517374,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 615,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          214.03096185026226,
+          257.16258095309144
+        ],
+        "spearman": [
+          0.8563169580399088,
+          0.9246666854849668
+        ],
+        "sign_50_400": [
+          0.674227367820464,
+          0.7978089421252372
+        ]
+      }
+    },
+    {
+      "model": "E",
+      "domain": "fresh_holdout",
+      "config": {
+        "name": "E",
+        "mode": "E"
+      },
+      "n": 284,
+      "mae": 235.1056338028169,
+      "spearman": 0.891128838443057,
+      "sign_50_400_n": 67,
+      "sign_50_400": 0.6716417910447762,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 17,
+        "50-401": 67,
+        "401-801": 162,
+        "801-1501": 38
+      },
+      "groups": 99,
+      "bootstrap_95": {
+        "mae": [
+          211.09533575317604,
+          258.71350023126735
+        ],
+        "spearman": [
+          0.8487619833055328,
+          0.9224479533311153
+        ],
+        "sign_50_400": [
+          0.5675293217746048,
+          0.7631698564593302
+        ]
+      }
+    },
+    {
+      "model": "E",
+      "domain": "matched_validation",
+      "config": {
+        "name": "E",
+        "mode": "E"
+      },
+      "n": 2167,
+      "mae": 221.95523765574526,
+      "spearman": 0.9079622001830435,
+      "sign_50_400_n": 241,
+      "sign_50_400": 0.7178423236514523,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 608,
+        "50-401": 241,
+        "401-801": 721,
+        "801-1501": 597
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          202.9560459285057,
+          243.49411476971935
+        ],
+        "spearman": [
+          0.8677002850202963,
+          0.9328024940542015
+        ],
+        "sign_50_400": [
+          0.6505388164841682,
+          0.7822238622386224
+        ]
+      }
+    },
+    {
+      "model": "pilot_original_16",
+      "domain": "legacy_validation",
+      "config": {
+        "name": "pilot_original_16",
+        "mode": "network",
+        "baseline": 1,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\XiangqiLab_EvalResearch\\student32.bin",
+        "family": "pilot"
+      },
+      "n": 2099,
+      "mae": 202.16436398284898,
+      "spearman": 0.9141134020412854,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.7915057915057915,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 615,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          184.69508718021538,
+          221.77499032088338
+        ],
+        "spearman": [
+          0.876197912641539,
+          0.938447914203783
+        ],
+        "sign_50_400": [
+          0.7293212724953178,
+          0.852026164874552
+        ]
+      }
+    },
+    {
+      "model": "pilot_original_16",
+      "domain": "fresh_holdout",
+      "config": {
+        "name": "pilot_original_16",
+        "mode": "network",
+        "baseline": 1,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\XiangqiLab_EvalResearch\\student32.bin",
+        "family": "pilot"
+      },
+      "n": 284,
+      "mae": 222.44718309859155,
+      "spearman": 0.905655123711104,
+      "sign_50_400_n": 67,
+      "sign_50_400": 0.7014925373134329,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 17,
+        "50-401": 67,
+        "401-801": 162,
+        "801-1501": 38
+      },
+      "groups": 99,
+      "bootstrap_95": {
+        "mae": [
+          201.2829642489081,
+          243.95814785671462
+        ],
+        "spearman": [
+          0.8671180694336178,
+          0.9320832460437838
+        ],
+        "sign_50_400": [
+          0.5937367584745763,
+          0.8
+        ]
+      }
+    },
+    {
+      "model": "pilot_original_16",
+      "domain": "matched_validation",
+      "config": {
+        "name": "pilot_original_16",
+        "mode": "network",
+        "baseline": 1,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\XiangqiLab_EvalResearch\\student32.bin",
+        "family": "pilot"
+      },
+      "n": 2167,
+      "mae": 205.82925703737885,
+      "spearman": 0.920186880299122,
+      "sign_50_400_n": 241,
+      "sign_50_400": 0.7759336099585062,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 608,
+        "50-401": 241,
+        "401-801": 721,
+        "801-1501": 597
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          187.49214262795306,
+          225.61287033152212
+        ],
+        "spearman": [
+          0.8829249706167611,
+          0.9422292367697406
+        ],
+        "sign_50_400": [
+          0.7071109276935147,
+          0.8407129927594529
+        ]
+      }
+    },
+    {
+      "model": "clean_original_16",
+      "domain": "legacy_validation",
+      "config": {
+        "name": "clean_original_16",
+        "mode": "network",
+        "baseline": 1.0,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_original\\3160\\best16.bin",
+        "family": "clean_original",
+        "seed": 3160,
+        "epoch": 16,
+        "calibration": 1.0170454545454546,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 2099,
+      "mae": 195.68937589328252,
+      "spearman": 0.9185637113506753,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.806949806949807,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 615,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          178.66332156861435,
+          214.7677953890854
+        ],
+        "spearman": [
+          0.8837504054835574,
+          0.9419240036309352
+        ],
+        "sign_50_400": [
+          0.7518039006376042,
+          0.8582744382561937
+        ]
+      },
+      "train_calibrated_mae": 195.65682792671834
+    },
+    {
+      "model": "clean_original_16",
+      "domain": "old_test",
+      "config": {
+        "name": "clean_original_16",
+        "mode": "network",
+        "baseline": 1.0,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_original\\3160\\best16.bin",
+        "family": "clean_original",
+        "seed": 3160,
+        "epoch": 16,
+        "calibration": 1.0170454545454546,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 2170,
+      "mae": 186.39769585253455,
+      "spearman": 0.9246970438574851,
+      "sign_50_400_n": 268,
+      "sign_50_400": 0.7798507462686567,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 647,
+        "50-401": 268,
+        "401-801": 644,
+        "801-1501": 611
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          170.68073006678236,
+          205.0745486292998
+        ],
+        "spearman": [
+          0.8894173635268289,
+          0.9472122470246932
+        ],
+        "sign_50_400": [
+          0.7266623931623932,
+          0.8317820896612149
+        ]
+      },
+      "train_calibrated_mae": 188.4199387306242
+    },
+    {
+      "model": "clean_original_16",
+      "domain": "fresh_holdout",
+      "config": {
+        "name": "clean_original_16",
+        "mode": "network",
+        "baseline": 1.0,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_original\\3160\\best16.bin",
+        "family": "clean_original",
+        "seed": 3160,
+        "epoch": 16,
+        "calibration": 1.0170454545454546,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 284,
+      "mae": 216.0387323943662,
+      "spearman": 0.9078019804056926,
+      "sign_50_400_n": 67,
+      "sign_50_400": 0.7313432835820896,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 17,
+        "50-401": 67,
+        "401-801": 162,
+        "801-1501": 38
+      },
+      "groups": 99,
+      "bootstrap_95": {
+        "mae": [
+          196.2693524970964,
+          237.53040610599078
+        ],
+        "spearman": [
+          0.8699816514276408,
+          0.9336235955857778
+        ],
+        "sign_50_400": [
+          0.6301243023845763,
+          0.8228034251675354
+        ]
+      },
+      "train_calibrated_mae": 216.62123879641487
+    },
+    {
+      "model": "clean_original_16",
+      "domain": "matched_validation",
+      "config": {
+        "name": "clean_original_16",
+        "mode": "network",
+        "baseline": 1.0,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_original\\3160\\best16.bin",
+        "family": "clean_original",
+        "seed": 3160,
+        "epoch": 16,
+        "calibration": 1.0170454545454546,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 2167,
+      "mae": 199.291185971389,
+      "spearman": 0.9241152322557703,
+      "sign_50_400_n": 241,
+      "sign_50_400": 0.8008298755186722,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 608,
+        "50-401": 241,
+        "401-801": 721,
+        "801-1501": 597
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          181.90030309445453,
+          218.17702287521956
+        ],
+        "spearman": [
+          0.889614635477604,
+          0.9453968298563465
+        ],
+        "sign_50_400": [
+          0.7461491935483872,
+          0.8539457720103392
+        ]
+      },
+      "train_calibrated_mae": 201.96386919494904
+    },
+    {
+      "model": "clean_original_32",
+      "domain": "legacy_validation",
+      "config": {
+        "name": "clean_original_32",
+        "mode": "network",
+        "baseline": 1.0,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_original\\3161\\best.bin",
+        "family": "clean_original",
+        "seed": 3161,
+        "epoch": 30,
+        "calibration": 1.0072046109510087,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 2099,
+      "mae": 190.4073368270605,
+      "spearman": 0.9203360872160598,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.7953667953667953,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 615,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          175.1001552263152,
+          207.6958908620351
+        ],
+        "spearman": [
+          0.8876715260516256,
+          0.9430719211806583
+        ],
+        "sign_50_400": [
+          0.7375490196078431,
+          0.8509398655818889
+        ]
+      },
+      "train_calibrated_mae": 190.4384625312177
+    },
+    {
+      "model": "clean_original_32",
+      "domain": "old_test",
+      "config": {
+        "name": "clean_original_32",
+        "mode": "network",
+        "baseline": 1.0,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_original\\3161\\best.bin",
+        "family": "clean_original",
+        "seed": 3161,
+        "epoch": 30,
+        "calibration": 1.0072046109510087,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 2170,
+      "mae": 192.26221198156682,
+      "spearman": 0.9221994806754169,
+      "sign_50_400_n": 268,
+      "sign_50_400": 0.7686567164179104,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 647,
+        "50-401": 268,
+        "401-801": 644,
+        "801-1501": 611
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          175.4500810055724,
+          213.62321987196296
+        ],
+        "spearman": [
+          0.8870351877106069,
+          0.9449233881222918
+        ],
+        "sign_50_400": [
+          0.7107875426306005,
+          0.8223081980145948
+        ]
+      },
+      "train_calibrated_mae": 193.26917289738242
+    },
+    {
+      "model": "clean_original_32",
+      "domain": "fresh_holdout",
+      "config": {
+        "name": "clean_original_32",
+        "mode": "network",
+        "baseline": 1.0,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_original\\3161\\best.bin",
+        "family": "clean_original",
+        "seed": 3161,
+        "epoch": 30,
+        "calibration": 1.0072046109510087,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 284,
+      "mae": 215.16197183098592,
+      "spearman": 0.9117555571889581,
+      "sign_50_400_n": 67,
+      "sign_50_400": 0.7164179104477612,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 17,
+        "50-401": 67,
+        "401-801": 162,
+        "801-1501": 38
+      },
+      "groups": 99,
+      "bootstrap_95": {
+        "mae": [
+          196.38455335672575,
+          234.8613382655928
+        ],
+        "spearman": [
+          0.8773285165499598,
+          0.9346251239904971
+        ],
+        "sign_50_400": [
+          0.6133225806451612,
+          0.8108530405405405
+        ]
+      },
+      "train_calibrated_mae": 215.85740451353655
+    },
+    {
+      "model": "clean_original_32",
+      "domain": "matched_validation",
+      "config": {
+        "name": "clean_original_32",
+        "mode": "network",
+        "baseline": 1.0,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_original\\3161\\best.bin",
+        "family": "clean_original",
+        "seed": 3161,
+        "epoch": 30,
+        "calibration": 1.0072046109510087,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 2167,
+      "mae": 201.931241347485,
+      "spearman": 0.9241813841062493,
+      "sign_50_400_n": 241,
+      "sign_50_400": 0.7800829875518672,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 608,
+        "50-401": 241,
+        "401-801": 721,
+        "801-1501": 597
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          183.81579528053467,
+          222.6148083864791
+        ],
+        "spearman": [
+          0.8915563316878585,
+          0.9450420326302543
+        ],
+        "sign_50_400": [
+          0.7241278679726285,
+          0.8333333333333334
+        ]
+      },
+      "train_calibrated_mae": 203.13723204632228
+    },
+    {
+      "model": "clean_scaled_16",
+      "domain": "legacy_validation",
+      "config": {
+        "name": "clean_scaled_16",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_scaled\\3161\\best16.bin",
+        "family": "clean_scaled",
+        "seed": 3161,
+        "epoch": 16,
+        "calibration": 1.0061855670103093,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 2099,
+      "mae": 188.97427346355408,
+      "spearman": 0.9225032024448823,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.7915057915057915,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 615,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          172.35171651092864,
+          206.8019828607354
+        ],
+        "spearman": [
+          0.8892560665769891,
+          0.9449410156783532
+        ],
+        "sign_50_400": [
+          0.7352672464334572,
+          0.84619140625
+        ]
+      },
+      "train_calibrated_mae": 189.1691694130244
+    },
+    {
+      "model": "clean_scaled_16",
+      "domain": "old_test",
+      "config": {
+        "name": "clean_scaled_16",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_scaled\\3161\\best16.bin",
+        "family": "clean_scaled",
+        "seed": 3161,
+        "epoch": 16,
+        "calibration": 1.0061855670103093,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 2170,
+      "mae": 189.49723502304147,
+      "spearman": 0.9246913151883364,
+      "sign_50_400_n": 268,
+      "sign_50_400": 0.7798507462686567,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 647,
+        "50-401": 268,
+        "401-801": 644,
+        "801-1501": 611
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          172.87895031137361,
+          210.3271261767144
+        ],
+        "spearman": [
+          0.8914158135331193,
+          0.9468590481316972
+        ],
+        "sign_50_400": [
+          0.7310313479623824,
+          0.8287716294160058
+        ]
+      },
+      "train_calibrated_mae": 190.35487291557791
+    },
+    {
+      "model": "clean_scaled_16",
+      "domain": "fresh_holdout",
+      "config": {
+        "name": "clean_scaled_16",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_scaled\\3161\\best16.bin",
+        "family": "clean_scaled",
+        "seed": 3161,
+        "epoch": 16,
+        "calibration": 1.0061855670103093,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 284,
+      "mae": 210.79929577464787,
+      "spearman": 0.9133223658577188,
+      "sign_50_400_n": 67,
+      "sign_50_400": 0.7164179104477612,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 17,
+        "50-401": 67,
+        "401-801": 162,
+        "801-1501": 38
+      },
+      "groups": 99,
+      "bootstrap_95": {
+        "mae": [
+          188.58766924564796,
+          232.82087214905235
+        ],
+        "spearman": [
+          0.8765684048807297,
+          0.9402528826593826
+        ],
+        "sign_50_400": [
+          0.6229175897208684,
+          0.8059821858449687
+        ]
+      },
+      "train_calibrated_mae": 211.17292725424716
+    },
+    {
+      "model": "clean_scaled_16",
+      "domain": "matched_validation",
+      "config": {
+        "name": "clean_scaled_16",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_scaled\\3161\\best16.bin",
+        "family": "clean_scaled",
+        "seed": 3161,
+        "epoch": 16,
+        "calibration": 1.0061855670103093,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 2167,
+      "mae": 203.22796492847255,
+      "spearman": 0.9259010912148762,
+      "sign_50_400_n": 241,
+      "sign_50_400": 0.7842323651452282,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 608,
+        "50-401": 241,
+        "401-801": 721,
+        "801-1501": 597
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          183.75981886919448,
+          224.62334817615783
+        ],
+        "spearman": [
+          0.8921043610039582,
+          0.9474720920727414
+        ],
+        "sign_50_400": [
+          0.7229113669835319,
+          0.8398552608127376
+        ]
+      },
+      "train_calibrated_mae": 204.26771392822994
+    },
+    {
+      "model": "clean_scaled_32",
+      "domain": "legacy_validation",
+      "config": {
+        "name": "clean_scaled_32",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_scaled\\3161\\best.bin",
+        "family": "clean_scaled",
+        "seed": 3161,
+        "epoch": 30,
+        "calibration": 1.0078048780487805,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 2099,
+      "mae": 184.6198189614102,
+      "spearman": 0.9255857358183918,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.7799227799227799,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 615,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          170.50917846884138,
+          199.41874677172842
+        ],
+        "spearman": [
+          0.8963870961500221,
+          0.9467139639453405
+        ],
+        "sign_50_400": [
+          0.7231331445197635,
+          0.8373998103938637
+        ]
+      },
+      "train_calibrated_mae": 184.96866521804807
+    },
+    {
+      "model": "clean_scaled_32",
+      "domain": "old_test",
+      "config": {
+        "name": "clean_scaled_32",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_scaled\\3161\\best.bin",
+        "family": "clean_scaled",
+        "seed": 3161,
+        "epoch": 30,
+        "calibration": 1.0078048780487805,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 2170,
+      "mae": 196.09953917050692,
+      "spearman": 0.9220109397867509,
+      "sign_50_400_n": 268,
+      "sign_50_400": 0.7873134328358209,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 647,
+        "50-401": 268,
+        "401-801": 644,
+        "801-1501": 611
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          177.19243860127867,
+          218.37330322933772
+        ],
+        "spearman": [
+          0.8868965657226001,
+          0.9450236282151985
+        ],
+        "sign_50_400": [
+          0.7436673278063954,
+          0.8316559996516892
+        ]
+      },
+      "train_calibrated_mae": 197.40963470832867
+    },
+    {
+      "model": "clean_scaled_32",
+      "domain": "fresh_holdout",
+      "config": {
+        "name": "clean_scaled_32",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_scaled\\3161\\best.bin",
+        "family": "clean_scaled",
+        "seed": 3161,
+        "epoch": 30,
+        "calibration": 1.0078048780487805,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 284,
+      "mae": 211.63732394366198,
+      "spearman": 0.9149644748873147,
+      "sign_50_400_n": 67,
+      "sign_50_400": 0.7761194029850746,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 17,
+        "50-401": 67,
+        "401-801": 162,
+        "801-1501": 38
+      },
+      "groups": 99,
+      "bootstrap_95": {
+        "mae": [
+          190.968086626708,
+          231.57346802273483
+        ],
+        "spearman": [
+          0.8802025277678355,
+          0.9391358677501565
+        ],
+        "sign_50_400": [
+          0.67795243302351,
+          0.8727344877344877
+        ]
+      },
+      "train_calibrated_mae": 212.1514565441429
+    },
+    {
+      "model": "clean_scaled_32",
+      "domain": "matched_validation",
+      "config": {
+        "name": "clean_scaled_32",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\clean_scaled\\3161\\best.bin",
+        "family": "clean_scaled",
+        "seed": 3161,
+        "epoch": 30,
+        "calibration": 1.0078048780487805,
+        "n_train": 16206,
+        "training_data_sha256": "1afe420588384a08ccf22578b2a31fba3f9ef88d6ce5f9a6a838814245a65fb4"
+      },
+      "n": 2167,
+      "mae": 201.20673742501154,
+      "spearman": 0.9284363204088443,
+      "sign_50_400_n": 241,
+      "sign_50_400": 0.7717842323651453,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 608,
+        "50-401": 241,
+        "401-801": 721,
+        "801-1501": 597
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          182.37072217123446,
+          222.41625160664077
+        ],
+        "spearman": [
+          0.8992438702643033,
+          0.9480900844567068
+        ],
+        "sign_50_400": [
+          0.711336873444721,
+          0.8326859229747676
+        ]
+      },
+      "train_calibrated_mae": 202.58830799014035
+    },
+    {
+      "model": "matched_scaled_16",
+      "domain": "legacy_validation",
+      "config": {
+        "name": "matched_scaled_16",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\matched_scaled\\3162\\best16.bin",
+        "family": "matched_scaled",
+        "seed": 3162,
+        "epoch": 16,
+        "calibration": 1.0090634441087614,
+        "n_train": 16911,
+        "training_data_sha256": "8efee9092b917e1e857c2e5918536f2f50d3c6f03234fafd79916e63dd98fd90"
+      },
+      "n": 2099,
+      "mae": 204.27870414483087,
+      "spearman": 0.9212933875562812,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.8108108108108109,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 615,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          183.15599412952199,
+          226.65062009985988
+        ],
+        "spearman": [
+          0.8918121581766603,
+          0.940905881235391
+        ],
+        "sign_50_400": [
+          0.7570186362074889,
+          0.8616036272521178
+        ]
+      },
+      "train_calibrated_mae": 203.44866855026635
+    },
+    {
+      "model": "matched_scaled_16",
+      "domain": "old_test",
+      "config": {
+        "name": "matched_scaled_16",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\matched_scaled\\3162\\best16.bin",
+        "family": "matched_scaled",
+        "seed": 3162,
+        "epoch": 16,
+        "calibration": 1.0090634441087614,
+        "n_train": 16911,
+        "training_data_sha256": "8efee9092b917e1e857c2e5918536f2f50d3c6f03234fafd79916e63dd98fd90"
+      },
+      "n": 2170,
+      "mae": 166.1188940092166,
+      "spearman": 0.9300378204730892,
+      "sign_50_400_n": 268,
+      "sign_50_400": 0.8022388059701493,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 647,
+        "50-401": 268,
+        "401-801": 644,
+        "801-1501": 611
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          153.21548544998146,
+          180.65874175098767
+        ],
+        "spearman": [
+          0.8972646363395507,
+          0.9504464497007371
+        ],
+        "sign_50_400": [
+          0.7551003287220928,
+          0.8430799601857996
+        ]
+      },
+      "train_calibrated_mae": 165.848750469879
+    },
+    {
+      "model": "matched_scaled_16",
+      "domain": "fresh_holdout",
+      "config": {
+        "name": "matched_scaled_16",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\matched_scaled\\3162\\best16.bin",
+        "family": "matched_scaled",
+        "seed": 3162,
+        "epoch": 16,
+        "calibration": 1.0090634441087614,
+        "n_train": 16911,
+        "training_data_sha256": "8efee9092b917e1e857c2e5918536f2f50d3c6f03234fafd79916e63dd98fd90"
+      },
+      "n": 284,
+      "mae": 208.30985915492957,
+      "spearman": 0.9007283536394809,
+      "sign_50_400_n": 67,
+      "sign_50_400": 0.6865671641791045,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 17,
+        "50-401": 67,
+        "401-801": 162,
+        "801-1501": 38
+      },
+      "groups": 99,
+      "bootstrap_95": {
+        "mae": [
+          187.6446079566224,
+          230.17480615399714
+        ],
+        "spearman": [
+          0.8590105641425041,
+          0.9301616066237466
+        ],
+        "sign_50_400": [
+          0.5920913639733135,
+          0.7796610169491526
+        ]
+      },
+      "train_calibrated_mae": 208.423630909323
+    },
+    {
+      "model": "matched_scaled_16",
+      "domain": "matched_validation",
+      "config": {
+        "name": "matched_scaled_16",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\matched_scaled\\3162\\best16.bin",
+        "family": "matched_scaled",
+        "seed": 3162,
+        "epoch": 16,
+        "calibration": 1.0090634441087614,
+        "n_train": 16911,
+        "training_data_sha256": "8efee9092b917e1e857c2e5918536f2f50d3c6f03234fafd79916e63dd98fd90"
+      },
+      "n": 2167,
+      "mae": 178.39640055376097,
+      "spearman": 0.9301725498278604,
+      "sign_50_400_n": 241,
+      "sign_50_400": 0.7842323651452282,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 608,
+        "50-401": 241,
+        "401-801": 721,
+        "801-1501": 597
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          165.03205675259244,
+          192.85584612797413
+        ],
+        "spearman": [
+          0.899271523965981,
+          0.9494966557601597
+        ],
+        "sign_50_400": [
+          0.7272332702020202,
+          0.8380768271389374
+        ]
+      },
+      "train_calibrated_mae": 178.50889963012892
+    },
+    {
+      "model": "matched_scaled_32",
+      "domain": "legacy_validation",
+      "config": {
+        "name": "matched_scaled_32",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\matched_scaled\\3161\\best.bin",
+        "family": "matched_scaled",
+        "seed": 3161,
+        "epoch": 23,
+        "calibration": 1.0173010380622838,
+        "n_train": 16911,
+        "training_data_sha256": "8efee9092b917e1e857c2e5918536f2f50d3c6f03234fafd79916e63dd98fd90"
+      },
+      "n": 2099,
+      "mae": 203.11052882324915,
+      "spearman": 0.9224447168652901,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.7915057915057915,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 615,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          183.64123274954795,
+          224.59129277863312
+        ],
+        "spearman": [
+          0.8964938756861419,
+          0.9407324942226256
+        ],
+        "sign_50_400": [
+          0.7342995735285223,
+          0.8502175297113752
+        ]
+      },
+      "train_calibrated_mae": 201.54673753031184
+    },
+    {
+      "model": "matched_scaled_32",
+      "domain": "old_test",
+      "config": {
+        "name": "matched_scaled_32",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\matched_scaled\\3161\\best.bin",
+        "family": "matched_scaled",
+        "seed": 3161,
+        "epoch": 23,
+        "calibration": 1.0173010380622838,
+        "n_train": 16911,
+        "training_data_sha256": "8efee9092b917e1e857c2e5918536f2f50d3c6f03234fafd79916e63dd98fd90"
+      },
+      "n": 2170,
+      "mae": 167.70460829493086,
+      "spearman": 0.928676942531105,
+      "sign_50_400_n": 268,
+      "sign_50_400": 0.7686567164179104,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 647,
+        "50-401": 268,
+        "401-801": 644,
+        "801-1501": 611
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          153.37588232001514,
+          182.66297077622656
+        ],
+        "spearman": [
+          0.8966964231297914,
+          0.9500203710332692
+        ],
+        "sign_50_400": [
+          0.7122164312345743,
+          0.8232871858562244
+        ]
+      },
+      "train_calibrated_mae": 167.7722130977628
+    },
+    {
+      "model": "matched_scaled_32",
+      "domain": "fresh_holdout",
+      "config": {
+        "name": "matched_scaled_32",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\matched_scaled\\3161\\best.bin",
+        "family": "matched_scaled",
+        "seed": 3161,
+        "epoch": 23,
+        "calibration": 1.0173010380622838,
+        "n_train": 16911,
+        "training_data_sha256": "8efee9092b917e1e857c2e5918536f2f50d3c6f03234fafd79916e63dd98fd90"
+      },
+      "n": 284,
+      "mae": 207.3838028169014,
+      "spearman": 0.9113737160454318,
+      "sign_50_400_n": 67,
+      "sign_50_400": 0.6865671641791045,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 17,
+        "50-401": 67,
+        "401-801": 162,
+        "801-1501": 38
+      },
+      "groups": 99,
+      "bootstrap_95": {
+        "mae": [
+          186.93080821617406,
+          228.59433951268588
+        ],
+        "spearman": [
+          0.8714623447860752,
+          0.9376178051061563
+        ],
+        "sign_50_400": [
+          0.585354348826507,
+          0.7777777777777778
+        ]
+      },
+      "train_calibrated_mae": 208.01458404405673
+    },
+    {
+      "model": "matched_scaled_32",
+      "domain": "matched_validation",
+      "config": {
+        "name": "matched_scaled_32",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\matched_scaled\\3161\\best.bin",
+        "family": "matched_scaled",
+        "seed": 3161,
+        "epoch": 23,
+        "calibration": 1.0173010380622838,
+        "n_train": 16911,
+        "training_data_sha256": "8efee9092b917e1e857c2e5918536f2f50d3c6f03234fafd79916e63dd98fd90"
+      },
+      "n": 2167,
+      "mae": 177.61236732810337,
+      "spearman": 0.9307944010637205,
+      "sign_50_400_n": 241,
+      "sign_50_400": 0.7800829875518672,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 608,
+        "50-401": 241,
+        "401-801": 721,
+        "801-1501": 597
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          164.185529170501,
+          192.13793722287684
+        ],
+        "spearman": [
+          0.9027948013287196,
+          0.9501605695337417
+        ],
+        "sign_50_400": [
+          0.7234641335227273,
+          0.8408186456400741
+        ]
+      },
+      "train_calibrated_mae": 177.6714894541111
+    },
+    {
+      "model": "augmented_matched_scaled_16",
+      "domain": "legacy_validation",
+      "config": {
+        "name": "augmented_matched_scaled_16",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\augmented_matched_scaled\\3162\\best16.bin",
+        "family": "augmented_matched_scaled",
+        "seed": 3162,
+        "epoch": 16,
+        "calibration": 1.0027972027972027,
+        "n_train": 17652,
+        "training_data_sha256": "2b3c443785e1dc5a9fb3e8e77b35ff5a565b0c4fd1666a2c4f00fd9c3620f995"
+      },
+      "n": 2099,
+      "mae": 199.77989518818484,
+      "spearman": 0.9217364378973056,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.7722007722007722,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 615,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          179.47689958695076,
+          221.7732671957672
+        ],
+        "spearman": [
+          0.8940538581716404,
+          0.9416165235979737
+        ],
+        "sign_50_400": [
+          0.7126491863785764,
+          0.8315481427174976
+        ]
+      },
+      "train_calibrated_mae": 199.569209447056
+    },
+    {
+      "model": "augmented_matched_scaled_16",
+      "domain": "fresh_holdout",
+      "config": {
+        "name": "augmented_matched_scaled_16",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\augmented_matched_scaled\\3162\\best16.bin",
+        "family": "augmented_matched_scaled",
+        "seed": 3162,
+        "epoch": 16,
+        "calibration": 1.0027972027972027,
+        "n_train": 17652,
+        "training_data_sha256": "2b3c443785e1dc5a9fb3e8e77b35ff5a565b0c4fd1666a2c4f00fd9c3620f995"
+      },
+      "n": 284,
+      "mae": 205.39084507042253,
+      "spearman": 0.9019172018788179,
+      "sign_50_400_n": 67,
+      "sign_50_400": 0.746268656716418,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 17,
+        "50-401": 67,
+        "401-801": 162,
+        "801-1501": 38
+      },
+      "groups": 99,
+      "bootstrap_95": {
+        "mae": [
+          184.45461744730972,
+          228.25625195251482
+        ],
+        "spearman": [
+          0.8580387854759534,
+          0.9316182803292997
+        ],
+        "sign_50_400": [
+          0.6557133099141296,
+          0.8360655737704918
+        ]
+      },
+      "train_calibrated_mae": 205.40832758790503
+    },
+    {
+      "model": "augmented_matched_scaled_16",
+      "domain": "matched_validation",
+      "config": {
+        "name": "augmented_matched_scaled_16",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\augmented_matched_scaled\\3162\\best16.bin",
+        "family": "augmented_matched_scaled",
+        "seed": 3162,
+        "epoch": 16,
+        "calibration": 1.0027972027972027,
+        "n_train": 17652,
+        "training_data_sha256": "2b3c443785e1dc5a9fb3e8e77b35ff5a565b0c4fd1666a2c4f00fd9c3620f995"
+      },
+      "n": 2167,
+      "mae": 177.96031379787726,
+      "spearman": 0.9309417087242472,
+      "sign_50_400_n": 241,
+      "sign_50_400": 0.7593360995850622,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 608,
+        "50-401": 241,
+        "401-801": 721,
+        "801-1501": 597
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          164.76942852558224,
+          191.41787777001758
+        ],
+        "spearman": [
+          0.9023451093392143,
+          0.9502954599868223
+        ],
+        "sign_50_400": [
+          0.7003887407277867,
+          0.8214810924369748
+        ]
+      },
+      "train_calibrated_mae": 178.05535286125962
+    },
+    {
+      "model": "augmented_matched_scaled_32",
+      "domain": "legacy_validation",
+      "config": {
+        "name": "augmented_matched_scaled_32",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\augmented_matched_scaled\\3162\\best.bin",
+        "family": "augmented_matched_scaled",
+        "seed": 3162,
+        "epoch": 27,
+        "calibration": 1.0067567567567568,
+        "n_train": 17652,
+        "training_data_sha256": "2b3c443785e1dc5a9fb3e8e77b35ff5a565b0c4fd1666a2c4f00fd9c3620f995"
+      },
+      "n": 2099,
+      "mae": 198.65650309671273,
+      "spearman": 0.9247252109146415,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.7799227799227799,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 615,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          180.95858774093463,
+          218.74918044728156
+        ],
+        "spearman": [
+          0.8999432529295655,
+          0.9431297922413889
+        ],
+        "sign_50_400": [
+          0.7226228802975215,
+          0.840848420975681
+        ]
+      },
+      "train_calibrated_mae": 198.21613895935002
+    },
+    {
+      "model": "augmented_matched_scaled_32",
+      "domain": "fresh_holdout",
+      "config": {
+        "name": "augmented_matched_scaled_32",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\augmented_matched_scaled\\3162\\best.bin",
+        "family": "augmented_matched_scaled",
+        "seed": 3162,
+        "epoch": 27,
+        "calibration": 1.0067567567567568,
+        "n_train": 17652,
+        "training_data_sha256": "2b3c443785e1dc5a9fb3e8e77b35ff5a565b0c4fd1666a2c4f00fd9c3620f995"
+      },
+      "n": 284,
+      "mae": 203.70422535211267,
+      "spearman": 0.905706508677664,
+      "sign_50_400_n": 67,
+      "sign_50_400": 0.7014925373134329,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 17,
+        "50-401": 67,
+        "401-801": 162,
+        "801-1501": 38
+      },
+      "groups": 99,
+      "bootstrap_95": {
+        "mae": [
+          182.07649647887322,
+          224.1614845261122
+        ],
+        "spearman": [
+          0.8661002094086179,
+          0.9340639112136012
+        ],
+        "sign_50_400": [
+          0.5973929056018608,
+          0.8000704225352112
+        ]
+      },
+      "train_calibrated_mae": 203.83943186143892
+    },
+    {
+      "model": "augmented_matched_scaled_32",
+      "domain": "matched_validation",
+      "config": {
+        "name": "augmented_matched_scaled_32",
+        "mode": "network",
+        "baseline": 0.625,
+        "network": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\training\\augmented_matched_scaled\\3162\\best.bin",
+        "family": "augmented_matched_scaled",
+        "seed": 3162,
+        "epoch": 27,
+        "calibration": 1.0067567567567568,
+        "n_train": 17652,
+        "training_data_sha256": "2b3c443785e1dc5a9fb3e8e77b35ff5a565b0c4fd1666a2c4f00fd9c3620f995"
+      },
+      "n": 2167,
+      "mae": 176.08444854637747,
+      "spearman": 0.9337504036221747,
+      "sign_50_400_n": 241,
+      "sign_50_400": 0.7759336099585062,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 608,
+        "50-401": 241,
+        "401-801": 721,
+        "801-1501": 597
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          164.38884327927389,
+          187.90804367864408
+        ],
+        "spearman": [
+          0.9065719870058103,
+          0.9523325859619137
+        ],
+        "sign_50_400": [
+          0.7215042684721813,
+          0.8368490829346092
+        ]
+      },
+      "train_calibrated_mae": 176.35991656169324
+    }
+  ],
+  "seeds": [
+    {
+      "family": "clean_original",
+      "budget": 16,
+      "seed": 3160,
+      "epoch": 16,
+      "metrics": {
+        "n": 2099,
+        "mae": 195.68937589328252,
+        "spearman": 0.9185637113506753,
+        "sign_50_400_n": 259,
+        "sign_50_400": 0.806949806949807,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 615,
+          "50-401": 259,
+          "401-801": 554,
+          "801-1501": 671
+        },
+        "epoch": 16,
+        "calibration": 1.0170454545454546,
+        "calibrated_mae": 195.65682792671834,
+        "elapsed_seconds": 0.20896529999981794
+      },
+      "network_sha256": "27d8109dbcf333fe85bd37e00938df28e4c9be3ccccc83f255e8f0b81dd906a6"
+    },
+    {
+      "family": "clean_original",
+      "budget": 16,
+      "seed": 3161,
+      "epoch": 15,
+      "metrics": {
+        "n": 2099,
+        "mae": 205.2224868985231,
+        "spearman": 0.9147777421956947,
+        "sign_50_400_n": 259,
+        "sign_50_400": 0.803088803088803,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 615,
+          "50-401": 259,
+          "401-801": 554,
+          "801-1501": 671
+        },
+        "epoch": 15,
+        "calibration": 1.002171552660152,
+        "calibrated_mae": 205.24018831158418,
+        "elapsed_seconds": 0.196539600000051
+      },
+      "network_sha256": "fd4e1e1de360b936000bd8d6a74eba0793d3e555ada3d20f01fd45657b9cdfa1"
+    },
+    {
+      "family": "clean_original",
+      "budget": 16,
+      "seed": 3162,
+      "epoch": 16,
+      "metrics": {
+        "n": 2099,
+        "mae": 200.61696045736065,
+        "spearman": 0.9155965514133623,
+        "sign_50_400_n": 259,
+        "sign_50_400": 0.7953667953667953,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 615,
+          "50-401": 259,
+          "401-801": 554,
+          "801-1501": 671
+        },
+        "epoch": 16,
+        "calibration": 1.0110726643598615,
+        "calibrated_mae": 200.93762856262086,
+        "elapsed_seconds": 0.2174116999999569
+      },
+      "network_sha256": "4e93cfa53cb3fd123eb337da3519ae8b97f4f2cfe0cb3cc0e9f8e25b3d75ec33"
+    },
+    {
+      "family": "clean_original",
+      "budget": 32,
+      "seed": 3160,
+      "epoch": 19,
+      "metrics": {
+        "n": 2099,
+        "mae": 191.70462124821344,
+        "spearman": 0.9196418303891617,
+        "sign_50_400_n": 259,
+        "sign_50_400": 0.7915057915057915,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 615,
+          "50-401": 259,
+          "401-801": 554,
+          "801-1501": 671
+        },
+        "epoch": 19,
+        "calibration": 0.9978260869565218,
+        "calibrated_mae": 191.67071276177063,
+        "elapsed_seconds": 0.23179320000008374
+      },
+      "network_sha256": "3eae2efddefc974b2746b4fb1404f6c64cfbc703927e2f7cd0e53e5065e6cfed"
+    },
+    {
+      "family": "clean_original",
+      "budget": 32,
+      "seed": 3161,
+      "epoch": 30,
+      "metrics": {
+        "n": 2099,
+        "mae": 190.4073368270605,
+        "spearman": 0.9203360872160598,
+        "sign_50_400_n": 259,
+        "sign_50_400": 0.7953667953667953,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 615,
+          "50-401": 259,
+          "401-801": 554,
+          "801-1501": 671
+        },
+        "epoch": 30,
+        "calibration": 1.0072046109510087,
+        "calibrated_mae": 190.4384625312177,
+        "elapsed_seconds": 0.22606899999982488
+      },
+      "network_sha256": "12542010ca5b64128f67efd10d319d2b84542ed0f632d4adfcb102ee5b2e26a4"
+    },
+    {
+      "family": "clean_original",
+      "budget": 32,
+      "seed": 3162,
+      "epoch": 32,
+      "metrics": {
+        "n": 2099,
+        "mae": 184.86707956169604,
+        "spearman": 0.9202172423009783,
+        "sign_50_400_n": 259,
+        "sign_50_400": 0.7760617760617761,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 615,
+          "50-401": 259,
+          "401-801": 554,
+          "801-1501": 671
+        },
+        "epoch": 32,
+        "calibration": 1.0116504854368933,
+        "calibrated_mae": 184.89383108923803,
+        "elapsed_seconds": 0.22170520000008764
+      },
+      "network_sha256": "217f9d3ec53d5c252e438701341b279fb9d69a8dbcf0373d4d9725a72fd44552"
+    },
+    {
+      "family": "clean_scaled",
+      "budget": 16,
+      "seed": 3160,
+      "epoch": 16,
+      "metrics": {
+        "n": 2099,
+        "mae": 187.3149118627918,
+        "spearman": 0.919921738900132,
+        "sign_50_400_n": 259,
+        "sign_50_400": 0.7992277992277992,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 615,
+          "50-401": 259,
+          "401-801": 554,
+          "801-1501": 671
+        },
+        "epoch": 16,
+        "calibration": 1.0159857904085257,
+        "calibrated_mae": 187.83950574450998,
+        "elapsed_seconds": 0.20779619999984789
+      },
+      "network_sha256": "d22a19e92ea5fd37e2c734268c5d02ca761484573e2144ec3074f5013e442636"
+    },
+    {
+      "family": "clean_scaled",
+      "budget": 16,
+      "seed": 3161,
+      "epoch": 16,
+      "metrics": {
+        "n": 2099,
+        "mae": 188.97427346355408,
+        "spearman": 0.9225032024448823,
+        "sign_50_400_n": 259,
+        "sign_50_400": 0.7915057915057915,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 615,
+          "50-401": 259,
+          "401-801": 554,
+          "801-1501": 671
+        },
+        "epoch": 16,
+        "calibration": 1.0061855670103093,
+        "calibrated_mae": 189.1691694130244,
+        "elapsed_seconds": 0.22369790000038847
+      },
+      "network_sha256": "9acfb03be34c7a7bf8a17c4459683ae0a9ea0fceebabc509c95de1f2095db400"
+    },
+    {
+      "family": "clean_scaled",
+      "budget": 16,
+      "seed": 3162,
+      "epoch": 15,
+      "metrics": {
+        "n": 2099,
+        "mae": 190.75893282515483,
+        "spearman": 0.9203285462985648,
+        "sign_50_400_n": 259,
+        "sign_50_400": 0.8223938223938224,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 615,
+          "50-401": 259,
+          "401-801": 554,
+          "801-1501": 671
+        },
+        "epoch": 15,
+        "calibration": 1.0146252285191957,
+        "calibrated_mae": 191.00338456634262,
+        "elapsed_seconds": 0.21235500000011598
+      },
+      "network_sha256": "52ea66d5fbc94288376ff77c01b1ecf6755d267a2dfdf89f01b999bb7d5071cd"
+    },
+    {
+      "family": "clean_scaled",
+      "budget": 32,
+      "seed": 3160,
+      "epoch": 19,
+      "metrics": {
+        "n": 2099,
+        "mae": 187.00285850404956,
+        "spearman": 0.9217699088822617,
+        "sign_50_400_n": 259,
+        "sign_50_400": 0.7992277992277992,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 615,
+          "50-401": 259,
+          "401-801": 554,
+          "801-1501": 671
+        },
+        "epoch": 19,
+        "calibration": 0.9977611940298508,
+        "calibrated_mae": 186.90264696052847,
+        "elapsed_seconds": 0.2358422000002065
+      },
+      "network_sha256": "e9345800687f2372de1a351be23ed3e2ea7477b077fb26b45e3086d250f895fe"
+    },
+    {
+      "family": "clean_scaled",
+      "budget": 32,
+      "seed": 3161,
+      "epoch": 30,
+      "metrics": {
+        "n": 2099,
+        "mae": 184.6198189614102,
+        "spearman": 0.9255857358183918,
+        "sign_50_400_n": 259,
+        "sign_50_400": 0.7799227799227799,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 615,
+          "50-401": 259,
+          "401-801": 554,
+          "801-1501": 671
+        },
+        "epoch": 30,
+        "calibration": 1.0078048780487805,
+        "calibrated_mae": 184.96866521804807,
+        "elapsed_seconds": 0.2318622000002506
+      },
+      "network_sha256": "d9975a228cbd6e7cff570f7350b34c009beefb40c7154f4f55e1262b833654e8"
+    },
+    {
+      "family": "clean_scaled",
+      "budget": 32,
+      "seed": 3162,
+      "epoch": 28,
+      "metrics": {
+        "n": 2099,
+        "mae": 188.42686993806575,
+        "spearman": 0.9252518501053845,
+        "sign_50_400_n": 259,
+        "sign_50_400": 0.7837837837837838,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 615,
+          "50-401": 259,
+          "401-801": 554,
+          "801-1501": 671
+        },
+        "epoch": 28,
+        "calibration": 1.0013089005235603,
+        "calibrated_mae": 188.4970803848255,
+        "elapsed_seconds": 0.23230029999967883
+      },
+      "network_sha256": "c50fd60f21701d2d0a1146643527c2b7011c3efa519f7737facfd53866662623"
+    },
+    {
+      "family": "matched_scaled",
+      "budget": 16,
+      "seed": 3160,
+      "epoch": 16,
+      "metrics": {
+        "n": 2167,
+        "mae": 177.46331333640978,
+        "spearman": 0.9291072550885324,
+        "sign_50_400_n": 241,
+        "sign_50_400": 0.7883817427385892,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 608,
+          "50-401": 241,
+          "401-801": 721,
+          "801-1501": 597
+        },
+        "epoch": 16,
+        "calibration": 1.001926782273603,
+        "calibrated_mae": 177.52209575583302,
+        "elapsed_seconds": 0.24090950000027078
+      },
+      "network_sha256": "0476e8f5e6bb9f3d0d2b0e056886fde27cb286f7757c5803e91dfd3efdee499a"
+    },
+    {
+      "family": "matched_scaled",
+      "budget": 16,
+      "seed": 3161,
+      "epoch": 15,
+      "metrics": {
+        "n": 2167,
+        "mae": 182.61421319796955,
+        "spearman": 0.9264192376772782,
+        "sign_50_400_n": 241,
+        "sign_50_400": 0.7883817427385892,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 608,
+          "50-401": 241,
+          "401-801": 721,
+          "801-1501": 597
+        },
+        "epoch": 15,
+        "calibration": 1.00575263662512,
+        "calibrated_mae": 182.72782356811248,
+        "elapsed_seconds": 0.21281610000005458
+      },
+      "network_sha256": "c0894825e7255e4614110687a07ce075904cdd57593911c850c6369938cc15bd"
+    },
+    {
+      "family": "matched_scaled",
+      "budget": 16,
+      "seed": 3162,
+      "epoch": 16,
+      "metrics": {
+        "n": 2167,
+        "mae": 178.39640055376097,
+        "spearman": 0.9301725498278604,
+        "sign_50_400_n": 241,
+        "sign_50_400": 0.7842323651452282,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 608,
+          "50-401": 241,
+          "401-801": 721,
+          "801-1501": 597
+        },
+        "epoch": 16,
+        "calibration": 1.0090634441087614,
+        "calibrated_mae": 178.50889963012892,
+        "elapsed_seconds": 0.23206980000031763
+      },
+      "network_sha256": "2f8514e5230a4a50efa66d6f89d484ac7d5a15b81f994444a6c588251f456586"
+    },
+    {
+      "family": "matched_scaled",
+      "budget": 32,
+      "seed": 3160,
+      "epoch": 30,
+      "metrics": {
+        "n": 2167,
+        "mae": 177.91693585602215,
+        "spearman": 0.9299962597957928,
+        "sign_50_400_n": 241,
+        "sign_50_400": 0.7842323651452282,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 608,
+          "50-401": 241,
+          "401-801": 721,
+          "801-1501": 597
+        },
+        "epoch": 30,
+        "calibration": 1.0016129032258065,
+        "calibrated_mae": 177.95882072733227,
+        "elapsed_seconds": 0.2385823999998138
+      },
+      "network_sha256": "bdeb69f6dabc17a701387e44f2a40fbfffe11b5237af4467fc40b70221b4fc37"
+    },
+    {
+      "family": "matched_scaled",
+      "budget": 32,
+      "seed": 3161,
+      "epoch": 23,
+      "metrics": {
+        "n": 2167,
+        "mae": 177.61236732810337,
+        "spearman": 0.9307944010637205,
+        "sign_50_400_n": 241,
+        "sign_50_400": 0.7800829875518672,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 608,
+          "50-401": 241,
+          "401-801": 721,
+          "801-1501": 597
+        },
+        "epoch": 23,
+        "calibration": 1.0173010380622838,
+        "calibrated_mae": 177.6714894541111,
+        "elapsed_seconds": 0.2675738999996611
+      },
+      "network_sha256": "5d578c14d98d9a1256422c0aa0326eeb6af1a2815f26b2e5446ec6406aafcb86"
+    },
+    {
+      "family": "matched_scaled",
+      "budget": 32,
+      "seed": 3162,
+      "epoch": 28,
+      "metrics": {
+        "n": 2167,
+        "mae": 175.40470696815873,
+        "spearman": 0.9307801141588283,
+        "sign_50_400_n": 241,
+        "sign_50_400": 0.7759336099585062,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 608,
+          "50-401": 241,
+          "401-801": 721,
+          "801-1501": 597
+        },
+        "epoch": 28,
+        "calibration": 1.0,
+        "calibrated_mae": 175.40470696815873,
+        "elapsed_seconds": 0.23821389999966414
+      },
+      "network_sha256": "f064851273bff674c1ae98083ebc96d425be16d96c798b4d4409aff4167e1ba2"
+    },
+    {
+      "family": "augmented_matched_scaled",
+      "budget": 16,
+      "seed": 3160,
+      "epoch": 14,
+      "metrics": {
+        "n": 2167,
+        "mae": 178.497461928934,
+        "spearman": 0.9291074432859948,
+        "sign_50_400_n": 241,
+        "sign_50_400": 0.7759336099585062,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 608,
+          "50-401": 241,
+          "401-801": 721,
+          "801-1501": 597
+        },
+        "epoch": 14,
+        "calibration": 1.016304347826087,
+        "calibrated_mae": 178.56092875343595,
+        "elapsed_seconds": 0.21831380000003264
+      },
+      "network_sha256": "2ce345df4bb19934a2eb0e2ef7058cb0eb33aa11dddd1dc53379cfca2145d2e0"
+    },
+    {
+      "family": "augmented_matched_scaled",
+      "budget": 16,
+      "seed": 3161,
+      "epoch": 15,
+      "metrics": {
+        "n": 2167,
+        "mae": 178.39547761882787,
+        "spearman": 0.9288024389169389,
+        "sign_50_400_n": 241,
+        "sign_50_400": 0.7759336099585062,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 608,
+          "50-401": 241,
+          "401-801": 721,
+          "801-1501": 597
+        },
+        "epoch": 15,
+        "calibration": 1.0180722891566265,
+        "calibrated_mae": 178.53248063782587,
+        "elapsed_seconds": 0.23363300000028175
+      },
+      "network_sha256": "3f9db111ff4c82a52fef0fc2567080e24838989dc60f5e3669c69275a4b0963e"
+    },
+    {
+      "family": "augmented_matched_scaled",
+      "budget": 16,
+      "seed": 3162,
+      "epoch": 16,
+      "metrics": {
+        "n": 2167,
+        "mae": 177.96031379787726,
+        "spearman": 0.9309417087242472,
+        "sign_50_400_n": 241,
+        "sign_50_400": 0.7593360995850622,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 608,
+          "50-401": 241,
+          "401-801": 721,
+          "801-1501": 597
+        },
+        "epoch": 16,
+        "calibration": 1.0027972027972027,
+        "calibrated_mae": 178.05535286125962,
+        "elapsed_seconds": 0.2586388999998235
+      },
+      "network_sha256": "9459ff5767280c1975e69b28d72e5d73fbb66a4ba20d88928cb8915a27b0dfa7"
+    },
+    {
+      "family": "augmented_matched_scaled",
+      "budget": 32,
+      "seed": 3160,
+      "epoch": 26,
+      "metrics": {
+        "n": 2167,
+        "mae": 174.79003230272266,
+        "spearman": 0.9319919407498441,
+        "sign_50_400_n": 241,
+        "sign_50_400": 0.7966804979253111,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 608,
+          "50-401": 241,
+          "401-801": 721,
+          "801-1501": 597
+        },
+        "epoch": 26,
+        "calibration": 1.0174129353233832,
+        "calibrated_mae": 175.18271356645477,
+        "elapsed_seconds": 0.24679250000008324
+      },
+      "network_sha256": "ef6aab79c1f01b0315d4c6dccef193ada9607ce7786400edb631f236a71c1847"
+    },
+    {
+      "family": "augmented_matched_scaled",
+      "budget": 32,
+      "seed": 3161,
+      "epoch": 25,
+      "metrics": {
+        "n": 2167,
+        "mae": 177.62298107983386,
+        "spearman": 0.9320984936259475,
+        "sign_50_400_n": 241,
+        "sign_50_400": 0.7717842323651453,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 608,
+          "50-401": 241,
+          "401-801": 721,
+          "801-1501": 597
+        },
+        "epoch": 25,
+        "calibration": 0.9966555183946488,
+        "calibrated_mae": 177.5507529327878,
+        "elapsed_seconds": 0.24885050000011688
+      },
+      "network_sha256": "acec7dccd977350fe0191ac5a564938becf8a6b968261707e1dfddd59def8eb2"
+    },
+    {
+      "family": "augmented_matched_scaled",
+      "budget": 32,
+      "seed": 3162,
+      "epoch": 27,
+      "metrics": {
+        "n": 2167,
+        "mae": 176.08444854637747,
+        "spearman": 0.9337504036221747,
+        "sign_50_400_n": 241,
+        "sign_50_400": 0.7759336099585062,
+        "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+        "abs_cp_histogram": {
+          "0-50": 608,
+          "50-401": 241,
+          "401-801": 721,
+          "801-1501": 597
+        },
+        "epoch": 27,
+        "calibration": 1.0067567567567568,
+        "calibrated_mae": 176.35991656169324,
+        "elapsed_seconds": 0.2531192999999803
+      },
+      "network_sha256": "7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189"
+    }
+  ],
+  "paired_differences": [
+    {
+      "left": "clean_scaled_16",
+      "right": "clean_original_16",
+      "domain": "legacy_validation",
+      "n": 2099,
+      "groups": 63,
+      "mae_delta": -6.715102429728442,
+      "spearman_delta": 0.003939491094206993,
+      "paired_group_bootstrap_95": {
+        "mae": [
+          -12.395352113477013,
+          -1.2808597997234796
+        ],
+        "spearman": [
+          -0.001097289182460459,
+          0.009376543773247266
+        ]
+      }
+    },
+    {
+      "left": "clean_scaled_32",
+      "right": "clean_original_32",
+      "domain": "legacy_validation",
+      "n": 2099,
+      "groups": 63,
+      "mae_delta": -5.78751786565031,
+      "spearman_delta": 0.005249648602332013,
+      "paired_group_bootstrap_95": {
+        "mae": [
+          -12.913156908669093,
+          1.1886106829565397
+        ],
+        "spearman": [
+          -0.002185304496853083,
+          0.01525840434949672
+        ]
+      }
+    },
+    {
+      "left": "augmented_matched_scaled_32",
+      "right": "matched_scaled_32",
+      "domain": "fresh_holdout",
+      "n": 284,
+      "groups": 99,
+      "mae_delta": -3.6795774647887325,
+      "spearman_delta": -0.005667207367767824,
+      "paired_group_bootstrap_95": {
+        "mae": [
+          -15.543610721179155,
+          7.064220422164263
+        ],
+        "spearman": [
+          -0.017862972489264384,
+          0.0076762606732261925
+        ]
+      }
+    }
+  ],
+  "note": "Quantized integer inference. Validation-only choices. Group bootstrap conditional on fixed checkpoints, not model-selection uncertainty."
+}

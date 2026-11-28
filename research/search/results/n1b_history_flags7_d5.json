@@ -1,0 +1,9 @@
+{
+ "flags": 7,
+ "depth": 5,
+ "pairs": 203,
+ "warm_equals_cold": 203,
+ "h1_changes_score": 39,
+ "h1_changes_and_warm_equals_cold": 39,
+ "mismatches": []
+}

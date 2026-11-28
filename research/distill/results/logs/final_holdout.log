@@ -1,0 +1,7 @@
+final holdout N: q_regret 67.5 [56.02642585457419, 80.17251951195415] q_top1 0.270 static_regret 177.3
+final holdout A: q_regret 61.8 [48.993015214384506, 77.8356327800829] q_top1 0.273 static_regret 159.1
+final holdout B: q_regret 56.9 [45.404408713692945, 71.18890041493775] q_top1 0.307 static_regret 137.1
+final holdout C: q_regret 67.0 [54.7301867219917, 81.56021784232364] q_top1 0.261 static_regret 149.6
+final holdout D: q_regret 60.8 [48.2655601659751, 76.06234439834023] q_top1 0.276 static_regret 143.6
+final holdout E: q_regret 56.7 [45.24612724757953, 71.42067773167358] q_top1 0.296 static_regret 155.2
+final holdout E-D q_regret -4.06 [-13.218084370677731, 4.547562240663854]

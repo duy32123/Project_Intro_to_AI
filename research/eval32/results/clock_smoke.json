@@ -1,0 +1,269 @@
+{
+  "passed": true,
+  "uci": [
+    {
+      "mode": "N",
+      "command": "go depth 2",
+      "elapsed": 0.04244810000000143,
+      "info": [
+        "info depth 2 score cp 38 nodes 1076 time 0",
+        "bestmove b3c3"
+      ]
+    },
+    {
+      "mode": "N",
+      "command": "go movetime 80",
+      "elapsed": 0.06999380000024757,
+      "info": [
+        "info depth 4 score cp 101 nodes 90881 time 77",
+        "bestmove b3c3"
+      ]
+    },
+    {
+      "mode": "N",
+      "command": "go wtime 500 btime 500 winc 100 binc 100",
+      "elapsed": 0.10946809999995821,
+      "info": [
+        "info depth 4 score cp 101 nodes 157953 time 110",
+        "bestmove b3c3"
+      ]
+    },
+    {
+      "mode": "N",
+      "command": "go infinite",
+      "elapsed": 0.030937200000153098,
+      "info": [
+        "info depth 4 score cp 101 nodes 38145 time 30",
+        "bestmove b3c3"
+      ]
+    },
+    {
+      "mode": "N-scale",
+      "command": "go depth 2",
+      "elapsed": 0.06913359999998647,
+      "info": [
+        "info depth 2 score cp 23 nodes 1076 time 0",
+        "bestmove b3c3"
+      ]
+    },
+    {
+      "mode": "N-scale",
+      "command": "go movetime 80",
+      "elapsed": 0.06880769999997938,
+      "info": [
+        "info depth 4 score cp 63 nodes 92161 time 79",
+        "bestmove b3c3"
+      ]
+    },
+    {
+      "mode": "N-scale",
+      "command": "go wtime 500 btime 500 winc 100 binc 100",
+      "elapsed": 0.10961120000001756,
+      "info": [
+        "info depth 4 score cp 63 nodes 157441 time 108",
+        "bestmove b3c3"
+      ]
+    },
+    {
+      "mode": "N-scale",
+      "command": "go infinite",
+      "elapsed": 0.030965700000251672,
+      "info": [
+        "info depth 4 score cp 63 nodes 38913 time 30",
+        "bestmove b3c3"
+      ]
+    },
+    {
+      "mode": "N+32",
+      "command": "go depth 2",
+      "elapsed": 0.03001989999984289,
+      "info": [
+        "info depth 2 score cp 0 nodes 663 time 0",
+        "bestmove b3e3"
+      ]
+    },
+    {
+      "mode": "N+32",
+      "command": "go movetime 80",
+      "elapsed": 0.06617989999995189,
+      "info": [
+        "info depth 4 score cp 0 nodes 91137 time 77",
+        "bestmove b3e3"
+      ]
+    },
+    {
+      "mode": "N+32",
+      "command": "go wtime 500 btime 500 winc 100 binc 100",
+      "elapsed": 0.10952649999990172,
+      "info": [
+        "info depth 4 score cp 0 nodes 170241 time 108",
+        "bestmove b3e3"
+      ]
+    },
+    {
+      "mode": "N+32",
+      "command": "go infinite",
+      "elapsed": 0.031002900000203226,
+      "info": [
+        "info depth 4 score cp 0 nodes 35073 time 30",
+        "bestmove b3e3"
+      ]
+    }
+  ],
+  "clock_game": {
+    "red": "N",
+    "black": "N-scale",
+    "result": "1/2-1/2",
+    "reason": "move_limit",
+    "fen": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1",
+    "moves": [
+      "b2c2",
+      "b7g7",
+      "c2c6",
+      "g7g3",
+      "c6g6",
+      "g3c3",
+      "b0a2",
+      "c3c8"
+    ],
+    "clocks": {
+      "1": 0.8529165000003558,
+      "-1": 0.8553684999991673
+    },
+    "traces": [
+      {
+        "side": 1,
+        "elapsed": 0.1740946999998414,
+        "clock_before": 1,
+        "clock_after": 0.8259053000001586,
+        "depth": 4,
+        "nodes": 165633,
+        "time": 125
+      },
+      {
+        "side": -1,
+        "elapsed": 0.17103140000017447,
+        "clock_before": 1,
+        "clock_after": 0.8289685999998255,
+        "depth": 4,
+        "nodes": 163585,
+        "time": 125
+      },
+      {
+        "side": 1,
+        "elapsed": 0.12462469999991299,
+        "clock_before": 0.9259053000001586,
+        "clock_after": 0.8012806000002456,
+        "depth": 5,
+        "nodes": 185345,
+        "time": 125
+      },
+      {
+        "side": -1,
+        "elapsed": 0.12416840000014417,
+        "clock_before": 0.9289685999998255,
+        "clock_after": 0.8048001999996813,
+        "depth": 5,
+        "nodes": 189953,
+        "time": 125
+      },
+      {
+        "side": 1,
+        "elapsed": 0.12412940000012895,
+        "clock_before": 0.9012806000002456,
+        "clock_after": 0.7771512000001166,
+        "depth": 5,
+        "nodes": 172289,
+        "time": 125
+      },
+      {
+        "side": -1,
+        "elapsed": 0.12527810000028694,
+        "clock_before": 0.9048001999996813,
+        "clock_after": 0.7795220999993944,
+        "depth": 5,
+        "nodes": 170497,
+        "time": 125
+      },
+      {
+        "side": 1,
+        "elapsed": 0.12423469999976078,
+        "clock_before": 0.8771512000001166,
+        "clock_after": 0.7529165000003558,
+        "depth": 5,
+        "nodes": 172289,
+        "time": 125
+      },
+      {
+        "side": -1,
+        "elapsed": 0.12415360000022702,
+        "clock_before": 0.8795220999993943,
+        "clock_after": 0.7553684999991673,
+        "depth": 5,
+        "nodes": 158977,
+        "time": 125
+      }
+    ]
+  },
+  "forced_time_losses": [
+    {
+      "red": "slow",
+      "black": "N",
+      "result": "0-1",
+      "reason": "time",
+      "fen": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1",
+      "moves": [],
+      "clocks": {
+        "1": 0,
+        "-1": 0.2
+      },
+      "traces": [
+        {
+          "side": 1,
+          "elapsed": 0.20274939999990238,
+          "timeout": true,
+          "clock_before": 0.2
+        }
+      ]
+    },
+    {
+      "red": "N",
+      "black": "slow",
+      "result": "1-0",
+      "reason": "time",
+      "fen": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1",
+      "moves": [
+        "b2c2"
+      ],
+      "clocks": {
+        "1": 0.13608480000011697,
+        "-1": 0
+      },
+      "traces": [
+        {
+          "side": 1,
+          "elapsed": 0.06391519999988304,
+          "clock_before": 0.2,
+          "clock_after": 0.13608480000011697,
+          "depth": 2,
+          "nodes": 2817,
+          "time": 14
+        },
+        {
+          "side": -1,
+          "elapsed": 0.21434829999998328,
+          "timeout": true,
+          "clock_before": 0.2
+        }
+      ]
+    }
+  ],
+  "platform": "Windows-10-10.0.26300-SP0",
+  "increment_rule": "only after timely legal move",
+  "network_sha256": "7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189",
+  "sources": {
+    "ladder_uci.py": "7bfd1269549f2a924161181fbffa5fff9314d334090df0c2211500b7d0ff366e",
+    "ladder_match.py": "c987fa472934ce6eb5cf9a55372cf8cd0033d02fbecf224f14de8bfe162e96d4",
+    "ladder_tree32.py": "612d8475d4e0be50166e4838642c54b39a6d0c682201399e415628a4b6d44b80"
+  }
+}

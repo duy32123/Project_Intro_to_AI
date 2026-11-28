@@ -1,0 +1,39 @@
+{
+  "tag": "augmented_matched_scaled",
+  "seed": 3161,
+  "epochs": 32,
+  "baseline": 0.625,
+  "n_train": 17652,
+  "n_validation": 2167,
+  "training_data_sha256": "2b3c443785e1dc5a9fb3e8e77b35ff5a565b0c4fd1666a2c4f00fd9c3620f995",
+  "validation_data_sha256": "19f9429bad55b396f35909f4c5b94bc36f362296a662d19e42edf4ea8a059793",
+  "selection": "max quantized validation Spearman; tie min train-calibrated validation MAE; then earliest epoch",
+  "validation_source": "unchanged old validation; no test labels accessed",
+  "code_sha256": "e5fe29011ab298f8afc6c9a90abe80a33059da38b1bbf7571763fbe573d944e6",
+  "torch_version": "2.11.0+cu128",
+  "key": [
+    -0.9320984936259475,
+    177.5507529327878,
+    25
+  ],
+  "metrics": {
+    "n": 2167,
+    "mae": 177.62298107983386,
+    "spearman": 0.9320984936259475,
+    "sign_50_400_n": 241,
+    "sign_50_400": 0.7717842323651453,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 608,
+      "50-401": 241,
+      "401-801": 721,
+      "801-1501": 597
+    },
+    "epoch": 25,
+    "calibration": 0.9966555183946488,
+    "calibrated_mae": 177.5507529327878,
+    "elapsed_seconds": 0.24885050000011688
+  },
+  "epoch": 25,
+  "weight_sha256": "acec7dccd977350fe0191ac5a564938becf8a6b968261707e1dfddd59def8eb2"
+}

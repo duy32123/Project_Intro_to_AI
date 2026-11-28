@@ -1,0 +1,8 @@
+{
+  "parents": 10,
+  "requested_children": 318,
+  "unique_labels": 322,
+  "complete": true,
+  "sign_controls_passed": true,
+  "teacher_sha256": "45d6c860aef5e4e5c492894366f67d553afb1bbcc314363c94a2ac135aeb4f77"
+}

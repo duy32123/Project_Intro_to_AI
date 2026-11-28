@@ -1,0 +1,41 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cờ tướng · Phòng thí nghiệm alpha–beta</title>
+<style>
+*{box-sizing:border-box}body{font:16px system-ui,sans-serif;background:#faf8f3;color:#242e2c;max-width:1120px;margin:auto;padding:24px}h1{font:normal 36px Georgia,serif;margin:4px 0 20px}main{display:grid;grid-template-columns:minmax(280px,470px) 1fr;gap:25px}section{min-width:0}.board{display:grid;grid-template-columns:repeat(9,1fr);background:#dbb080;padding:6px;border:2px solid #684d33}.sq{border:1px solid #9d794f;background:#edd1a3;aspect-ratio:1;position:relative;color:#1d2826;padding:0;display:grid;place-items:center}.sq:nth-child(n+37):nth-child(-n+45){border-bottom:4px solid #587f83}.stone{display:grid;place-items:center;border:2px solid currentColor;border-radius:50%;width:84%;height:84%;background:#fff2cf;font:bold clamp(17px,3vw,30px) serif}.red{color:#a32a22}.sel{background:#f0a54c}.target:after{content:"";width:9px;height:9px;border-radius:50%;background:#066d65;position:absolute;bottom:2px;right:2px}.trace{outline:3px solid #447bb2;outline-offset:-3px}button,select,input{font:inherit}button,select{cursor:pointer}button:disabled{cursor:wait}aside button,select,input{padding:7px;margin:3px 2px}input{width:95%}table{border-collapse:collapse;font-size:14px;width:100%}td,th{padding:7px 4px;text-align:left;border-bottom:1px solid #ddd}.note{min-height:1.5em}small{color:#586866}@media(max-width:760px){main{grid-template-columns:1fr}body{padding:12px}}
+</style>
+<h1>Cờ tướng · Alpha–beta</h1><main><section><div id="board" class="board"></div><p class="note" id="state"></p></section><aside>
+<label>Bot <select id="variant"></select></label><button id="play">Bot đi · 2 giây</button><button id="undo">Lùi một lượt</button><button id="reset">Ván mới</button>
+<p><label>Thế xuất phát (FEN)<input id="fen" placeholder="Để trống để dùng thế khai cuộc"></label><button id="load">Nạp thế</button></p>
+<h2>So sánh tìm kiếm</h2><label>Độ sâu <select id="depth"><option>2</option><option selected>3</option><option>4</option></select></label><button id="compare">Chạy so sánh</button>
+<div id="results"></div><p id="info" role="status"></p></aside></main>
+<script>
+const $=s=>document.getElementById(s), board=$('board'), signs=['','卒','馬','象','車','砲','士','將'], red=['','兵','傌','相','俥','炮','仕','帥'];
+let data,historyList=[],start='',sel='',busy=false,marked=[];
+const coord=i=>String.fromCharCode(97+i%9)+(9-Math.floor(i/9));
+async function api(action='state'){
+  const res=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fen:start,history:historyList,variant:$('variant').value||'B',action,depth:$('depth').value})});
+  const result=await res.json(); if(!res.ok)throw Error(result.error); return result;
+}
+function draw(){
+  board.replaceChildren(); data.board.forEach((p,i)=>{
+    const sq=document.createElement('button'),name=coord(i);
+    sq.className='sq'+(name===sel?' sel':'')+(sel&&data.legal.includes(sel+name)?' target':'')+(marked.includes(name)?' trace':'');
+    sq.title=name;sq.setAttribute('aria-label',name+' '+(p>0?red[p]:signs[-p]));
+    if(p){const piece=document.createElement('span');piece.className='stone'+(p>0?' red':'');piece.textContent=p>0?red[p]:signs[-p];sq.append(piece);}
+    sq.onclick=()=>act(async()=>{if(sel&&data.legal.includes(sel+name)){historyList.push(sel+name);await refresh();}else{sel=data.legal.some(m=>m.startsWith(name))?name:'';draw();}});board.append(sq);
+  });
+  $('state').textContent=data.status||('Đến lượt '+(data.side===1?'Đỏ':'Đen')+' · '+historyList.length+' lượt đã đi');
+}
+async function refresh(){data=await api();sel='';marked=[];$('results').replaceChildren();draw();
+ if(!$('variant').options.length){data.variants.forEach(v=>$('variant').add(new Option(v,v)));$('variant').value='B';}}
+async function act(fn){if(busy)return;busy=true;$('info').textContent='Đang xử lý…';try{await fn();$('info').textContent='';}catch(e){$('info').textContent=e.message;}finally{busy=false;}}
+$('play').onclick=()=>act(async()=>{const r=await api('bot');if(r.bot?.move)historyList.push(r.bot.move);await refresh();});
+$('undo').onclick=()=>act(async()=>{historyList.pop();await refresh()});
+$('reset').onclick=()=>act(async()=>{start='';historyList=[];$('fen').value='';await refresh()});
+$('load').onclick=()=>act(async()=>{const prev=[start,historyList];start=$('fen').value.trim();historyList=[];try{await refresh()}catch(e){[start,historyList]=prev;throw e;}});
+$('compare').onclick=()=>act(async()=>{const r=await api('compare');if(!r.results)return;
+ const dest=$('results');dest.innerHTML='<table><thead><tr><th>Bản</th><th>Điểm</th><th>Nút</th><th>Giây</th><th>Nước</th></tr></thead><tbody></tbody></table>';
+ for(const [v,a] of Object.entries(r.results)){const row=dest.querySelector('tbody').insertRow();[v,a.score,a.nodes,a.seconds.toFixed(3),a.move].forEach(x=>row.insertCell().textContent=x);
+ const line=document.createElement('p');line.textContent=v+' · ';a.root_order.slice(0,5).forEach(m=>{const b=document.createElement('button');b.textContent=m;b.onclick=()=>{marked=[m.slice(0,2),m.slice(2)];draw()};line.append(b)});dest.append(line);}
+});
+act(refresh);
+</script></html>

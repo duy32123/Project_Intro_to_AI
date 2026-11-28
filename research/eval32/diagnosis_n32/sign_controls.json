@@ -1,0 +1,34 @@
+[
+  {
+    "name": "red_rook_capture",
+    "move": "a0a3",
+    "child_fen": "1nbakabnr/9/1c5c1/p1p1p1p1p/9/9/R1P1P1P1P/1C5C1/9/1NBAKABNR b - - 0 1",
+    "parent_side": 1,
+    "material_gain": 910,
+    "teacher": {
+      "fen": "1nbakabnr/9/1c5c1/p1p1p1p1p/9/9/R1P1P1P1P/1C5C1/9/1NBAKABNR b - - 0 1",
+      "depth": 8,
+      "kind": "cp",
+      "score_child_stm": -530,
+      "cp_parent_stm": 530,
+      "bestmove": "b7b0",
+      "requested_depth": 8
+    }
+  },
+  {
+    "name": "black_rook_capture",
+    "move": "a9a6",
+    "child_fen": "1nbakabnr/9/1c5c1/r1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/1NBAKABNR w - - 0 1",
+    "parent_side": -1,
+    "material_gain": 910,
+    "teacher": {
+      "fen": "1nbakabnr/9/1c5c1/r1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/1NBAKABNR w - - 0 1",
+      "depth": 8,
+      "kind": "cp",
+      "score_child_stm": -549,
+      "cp_parent_stm": 549,
+      "bestmove": "b2b9",
+      "requested_depth": 8
+    }
+  }
+]

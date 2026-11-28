@@ -1,0 +1,12 @@
+{
+  "platform": "Windows-10-10.0.26300-SP0",
+  "accumulator_states": 14680,
+  "captures": 1189,
+  "exact_reference_match": true,
+  "baseline_fixed_depth_exact_matches": 40,
+  "N_scale_root_scores_match_monotone_transform": true,
+  "rounding_move_differences": [],
+  "quiescence_searches": 8,
+  "network_sha256": "7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189",
+  "rebuild_assertion_at_every_static_eval_including_quiescence": true
+}

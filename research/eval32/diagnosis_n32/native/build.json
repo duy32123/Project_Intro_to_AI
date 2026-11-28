@@ -1,0 +1,24 @@
+{
+  "command": [
+    "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\zig-0.13\\ziglang\\zig.exe",
+    "cc",
+    "-O3",
+    "-target",
+    "x86_64-windows-gnu",
+    "-shared",
+    "-I",
+    "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\ladder_native",
+    "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\diagnosis_n32\\native\\diagnose.c",
+    "-o",
+    "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\diagnosis_n32\\native\\diagnose.dll"
+  ],
+  "sources": {
+    "tree_eval32.c": "978c609a9e6a63454111eeaf71452140cc2824f7b9d2a3a24cd68af0c8538269",
+    "tree.c": "2621d25610228ba4cfce226c6eb9162933fe640225a69bb98dda2607a1e5eea9",
+    "movegen.c": "d5138f3316f5ae5788bea0afc1f1c8e978e70608f778be0d609e47e2e46be27b",
+    "eval32.h": "d85cd482ec13d717e48ded119f6967517fee4edfc1071bdfb86db549935ff3b9"
+  },
+  "diagnose_source_sha256": "387d69143821f4985a1489e74f30ccc7a25b51bf11e1564ae1f7d9a767dda522",
+  "binary_sha256": "09a2b5be86c27797adb84a43eae461f7bc5ac44542803611e7f4ac2a4640e906",
+  "changes": "Separate diagnostic DLL; residual multiplier and standalone full-window child static/q exports only; demo sources and DLL untouched"
+}

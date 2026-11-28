@@ -1,0 +1,6 @@
+{
+  "selected_sha256": "7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189",
+  "metadata_sha256": "ea77d63a7ac2c2615d00832a1a0139faa0ae5db1a42341d1c9fd242d862d40a5",
+  "selection": "validation only; all model weights locked before test metrics",
+  "metric_code_sha256": "0865acab69b5d89ec8b77ea471cb76781608548f333aef9ba59401b6886f3bb5"
+}

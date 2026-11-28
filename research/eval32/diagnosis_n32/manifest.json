@@ -1,0 +1,11 @@
+{
+  "seed": 20261126,
+  "parents": 290,
+  "source_games": 99,
+  "source": "research\\eval32\\results\\holdout_manifest.json",
+  "source_sha256": "060134a5fd4582120c01e7c9d7566c9a9823e6c4b5318eb5b725d1327c07ddcc",
+  "parents_sha256": "1209326df70dbae047f2c49bf830327c28cad00f0bf637ff4bab18d3350802f8",
+  "legal_children": 7732,
+  "checkpoint_sha256": "7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189",
+  "selection": "Use all 290 available fresh holdout parents, shuffled before any child labels. No resampling after exclusion."
+}

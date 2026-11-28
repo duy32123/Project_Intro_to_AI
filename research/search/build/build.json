@@ -1,0 +1,21 @@
+{
+  "command": [
+    "C:\\Users\\PC\\Downloads\\XiangqiLab_Elo\\tools\\zig-0.13\\ziglang\\zig.exe",
+    "cc",
+    "-O3",
+    "-target",
+    "x86_64-windows-gnu",
+    "-shared",
+    "-I",
+    "C:\\Users\\PC\\Downloads\\XiangqiLab_Elo\\ladder_native",
+    "C:\\Users\\PC\\Downloads\\XiangqiLab_Elo\\ladder_native\\xtree.c",
+    "-o",
+    "C:\\Users\\PC\\Downloads\\XiangqiLab_Elo\\ladder_native\\windows-x64-xtree-nl.dll"
+  ],
+  "source_sha256": "ce87e7b1a129990860cbcd1e57c5f451e9697ba2226eb3d86244510d896f662b",
+  "binary_sha256": "76de11ddda3923d721eb11b69c4fe880f41ed1eb77e2fa19f84967082ee93e99",
+  "includes": {
+    "movegen.c": "d5138f3316f5ae5788bea0afc1f1c8e978e70608f778be0d609e47e2e46be27b",
+    "eval32.h": "d85cd482ec13d717e48ded119f6967517fee4edfc1071bdfb86db549935ff3b9"
+  }
+}

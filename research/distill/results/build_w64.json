@@ -1,0 +1,22 @@
+{
+  "command": [
+    "C:\\Users\\PC\\Downloads\\XiangqiLab_Elo\\tools\\zig-0.13\\ziglang\\zig.exe",
+    "cc",
+    "-O3",
+    "-target",
+    "x86_64-windows-gnu",
+    "-shared",
+    "C:\\Users\\PC\\Downloads\\XiangqiLab_Elo\\ladder_native\\tree_eval64.c",
+    "-o",
+    "C:\\Users\\PC\\Downloads\\XiangqiLab_Elo\\ladder_native\\windows-x64-tree64.dll"
+  ],
+  "binary_sha256": "b57f834b1e3d5cba46dce7d7181c9a22074fce79be89c767d33e53fc2b331afd",
+  "sources": {
+    "eval32.h": "d85cd482ec13d717e48ded119f6967517fee4edfc1071bdfb86db549935ff3b9",
+    "tree_eval32.c": "978c609a9e6a63454111eeaf71452140cc2824f7b9d2a3a24cd68af0c8538269",
+    "eval64.h": "7f3aea78ccc671eea22ea93bdbde2d29cd6187b7e924d48a9034815001a0b794",
+    "tree_eval64.c": "72467e0e7754cbffa65b85e297f9c7f9943b7cce2e59b352eb5f0869cd3fa8b2",
+    "tree.c": "2621d25610228ba4cfce226c6eb9162933fe640225a69bb98dda2607a1e5eea9",
+    "movegen.c": "d5138f3316f5ae5788bea0afc1f1c8e978e70608f778be0d609e47e2e46be27b"
+  }
+}

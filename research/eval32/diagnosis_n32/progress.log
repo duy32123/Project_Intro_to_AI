@@ -1,0 +1,89 @@
+Confirmed eval32-native-j4: 50 complete pairs, N 51/24/25, bootstrap score [0.56, 0.7]; frozen 290 parents
+Built isolated diagnostic DLL
+Native full-window tests passed on 10 parents / 318 children
+Teacher 10 parents: 320 unique children+controls, 320 uncached
+Cached 100/320 child labels
+Cached 200/320 child labels
+Cached 300/320 child labels
+Teacher 10 parents: 320 unique children+controls, 2 uncached
+Collection complete for 10 parents; positive rook-capture controls for both colours passed
+pilot10_scores.json: 9 usable parents; exclusions {'at_least_one_mate_child': 1}
+Teacher 290 parents: 7734 unique children+controls, 7414 uncached
+Cached 100/7414 child labels
+Cached 200/7414 child labels
+Cached 300/7414 child labels
+Cached 400/7414 child labels
+Cached 500/7414 child labels
+Cached 600/7414 child labels
+Cached 700/7414 child labels
+Cached 800/7414 child labels
+Cached 900/7414 child labels
+Cached 1000/7414 child labels
+Cached 1100/7414 child labels
+Cached 1200/7414 child labels
+Cached 1300/7414 child labels
+Cached 1400/7414 child labels
+Cached 1500/7414 child labels
+Cached 1600/7414 child labels
+Cached 1700/7414 child labels
+Cached 1800/7414 child labels
+Cached 1900/7414 child labels
+Cached 2000/7414 child labels
+Cached 2100/7414 child labels
+Cached 2200/7414 child labels
+Cached 2300/7414 child labels
+Cached 2400/7414 child labels
+Cached 2500/7414 child labels
+Cached 2600/7414 child labels
+Cached 2700/7414 child labels
+Cached 2800/7414 child labels
+Cached 2900/7414 child labels
+Cached 3000/7414 child labels
+Cached 3100/7414 child labels
+Cached 3200/7414 child labels
+Cached 3300/7414 child labels
+Cached 3400/7414 child labels
+Cached 3500/7414 child labels
+Cached 3600/7414 child labels
+Cached 3700/7414 child labels
+Cached 3800/7414 child labels
+Cached 3900/7414 child labels
+Cached 4000/7414 child labels
+Cached 4100/7414 child labels
+Cached 4200/7414 child labels
+Cached 4300/7414 child labels
+Cached 4400/7414 child labels
+Cached 4500/7414 child labels
+Cached 4600/7414 child labels
+Cached 4700/7414 child labels
+Cached 4800/7414 child labels
+Cached 4900/7414 child labels
+Cached 5000/7414 child labels
+Cached 5100/7414 child labels
+Cached 5200/7414 child labels
+Cached 5300/7414 child labels
+Cached 5400/7414 child labels
+Cached 5500/7414 child labels
+Cached 5600/7414 child labels
+Cached 5700/7414 child labels
+Cached 5800/7414 child labels
+Cached 5900/7414 child labels
+Cached 6000/7414 child labels
+Cached 6100/7414 child labels
+Cached 6200/7414 child labels
+Cached 6300/7414 child labels
+Cached 6400/7414 child labels
+Cached 6500/7414 child labels
+Cached 6600/7414 child labels
+Cached 6700/7414 child labels
+Cached 6800/7414 child labels
+Cached 6900/7414 child labels
+Cached 7000/7414 child labels
+Cached 7100/7414 child labels
+Cached 7200/7414 child labels
+Cached 7300/7414 child labels
+Cached 7400/7414 child labels
+Collection complete for 290 parents; positive rook-capture controls for both colours passed
+scores.json: 254 usable parents; exclusions {'at_least_one_mate_child': 36}
+Aggregated parent means and source-game paired bootstrap intervals
+Aggregated parent means and source-game paired bootstrap intervals

@@ -1,0 +1,361 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XiangqiLab · Thí nghiệm evaluator 32 chiều</title><style>
+body{font:16px system-ui,sans-serif;background:#faf8f3;color:#243831;max-width:1400px;margin:auto;padding:25px}
+table{border-collapse:collapse;width:100%;background:white}td,th{border-bottom:1px solid #d8dfd8;padding:8px;text-align:left}
+.scroll{overflow:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf0e9;padding:16px}small{color:#526359}
+</style><h1>Thí nghiệm evaluator cờ tướng 32 chiều</h1>
+<p><strong>Giữ N làm mặc định demo: đối đầu chưa chứng minh N+32 mạnh hơn. Nếu offline tốt nhưng search chậm, tối ưu native trước. Chỉ chọn thêm dữ liệu hay học so sánh nước sau khi đọc cùng kết quả holdout và arena. Thí nghiệm tiếp theo: thêm dữ liệu độc lập và tăng số cặp đấu để giảm bất định; chưa có bằng chứng đủ rõ để ưu tiên đổi sang loss so sánh hai nước.</strong></p>
+<p>Các ô “chưa chạy” không phải số đo. Báo cáo chỉ đọc artifact có thật. Mạng 32 chiều là evaluator phần dư;
+move ordering, PVS, TT, quiescence và cách phân bổ thời gian được giữ nguyên.</p>
+<h2>1. Chất lượng offline và dữ liệu</h2><div class="scroll"><table><tr><th>Mô hình</th><th>Tập đo</th><th>Mẫu</th><th>Group</th><th>MAE cp</th><th>Spearman</th><th>Đúng dấu 50–400 (n)</th><th>Bootstrap MAE 95%</th></tr><tr><td>N</td><td>legacy_validation</td><td>2099</td><td>63</td><td>403.776</td><td>0.875443</td><td>66.4% (259)</td><td>358.07 … 450.41</td></tr><tr><td>N</td><td>old_test</td><td>2170</td><td>63</td><td>392.452</td><td>0.882322</td><td>70.9% (268)</td><td>349.03 … 437.93</td></tr><tr><td>N</td><td>fresh_holdout</td><td>284</td><td>99</td><td>425.475</td><td>0.874262</td><td>65.7% (67)</td><td>374.99 … 481.81</td></tr><tr><td>N</td><td>matched_validation</td><td>2167</td><td>63</td><td>415.393</td><td>0.891582</td><td>66.4% (241)</td><td>362.26 … 474.10</td></tr><tr><td>N-scale</td><td>legacy_validation</td><td>2099</td><td>63</td><td>270.742</td><td>0.875425</td><td>66.4% (259)</td><td>242.38 … 300.35</td></tr><tr><td>N-scale</td><td>old_test</td><td>2170</td><td>63</td><td>234.015</td><td>0.882321</td><td>70.9% (268)</td><td>213.62 … 253.47</td></tr><tr><td>N-scale</td><td>fresh_holdout</td><td>284</td><td>99</td><td>264.796</td><td>0.874264</td><td>65.7% (67)</td><td>242.16 … 288.20</td></tr><tr><td>N-scale</td><td>matched_validation</td><td>2167</td><td>63</td><td>245.934</td><td>0.891574</td><td>66.4% (241)</td><td>222.94 … 269.64</td></tr><tr><td>E</td><td>legacy_validation</td><td>2099</td><td>63</td><td>234.663</td><td>0.897790</td><td>73.7% (259)</td><td>214.03 … 257.16</td></tr><tr><td>E</td><td>fresh_holdout</td><td>284</td><td>99</td><td>235.106</td><td>0.891129</td><td>67.2% (67)</td><td>211.10 … 258.71</td></tr><tr><td>E</td><td>matched_validation</td><td>2167</td><td>63</td><td>221.955</td><td>0.907962</td><td>71.8% (241)</td><td>202.96 … 243.49</td></tr><tr><td>pilot_original_16</td><td>legacy_validation</td><td>2099</td><td>63</td><td>202.164</td><td>0.914113</td><td>79.2% (259)</td><td>184.70 … 221.77</td></tr><tr><td>pilot_original_16</td><td>fresh_holdout</td><td>284</td><td>99</td><td>222.447</td><td>0.905655</td><td>70.1% (67)</td><td>201.28 … 243.96</td></tr><tr><td>pilot_original_16</td><td>matched_validation</td><td>2167</td><td>63</td><td>205.829</td><td>0.920187</td><td>77.6% (241)</td><td>187.49 … 225.61</td></tr><tr><td>clean_original_16</td><td>legacy_validation</td><td>2099</td><td>63</td><td>195.689</td><td>0.918564</td><td>80.7% (259)</td><td>178.66 … 214.77</td></tr><tr><td>clean_original_16</td><td>old_test</td><td>2170</td><td>63</td><td>186.398</td><td>0.924697</td><td>78.0% (268)</td><td>170.68 … 205.07</td></tr><tr><td>clean_original_16</td><td>fresh_holdout</td><td>284</td><td>99</td><td>216.039</td><td>0.907802</td><td>73.1% (67)</td><td>196.27 … 237.53</td></tr><tr><td>clean_original_16</td><td>matched_validation</td><td>2167</td><td>63</td><td>199.291</td><td>0.924115</td><td>80.1% (241)</td><td>181.90 … 218.18</td></tr><tr><td>clean_original_32</td><td>legacy_validation</td><td>2099</td><td>63</td><td>190.407</td><td>0.920336</td><td>79.5% (259)</td><td>175.10 … 207.70</td></tr><tr><td>clean_original_32</td><td>old_test</td><td>2170</td><td>63</td><td>192.262</td><td>0.922199</td><td>76.9% (268)</td><td>175.45 … 213.62</td></tr><tr><td>clean_original_32</td><td>fresh_holdout</td><td>284</td><td>99</td><td>215.162</td><td>0.911756</td><td>71.6% (67)</td><td>196.38 … 234.86</td></tr><tr><td>clean_original_32</td><td>matched_validation</td><td>2167</td><td>63</td><td>201.931</td><td>0.924181</td><td>78.0% (241)</td><td>183.82 … 222.61</td></tr><tr><td>clean_scaled_16</td><td>legacy_validation</td><td>2099</td><td>63</td><td>188.974</td><td>0.922503</td><td>79.2% (259)</td><td>172.35 … 206.80</td></tr><tr><td>clean_scaled_16</td><td>old_test</td><td>2170</td><td>63</td><td>189.497</td><td>0.924691</td><td>78.0% (268)</td><td>172.88 … 210.33</td></tr><tr><td>clean_scaled_16</td><td>fresh_holdout</td><td>284</td><td>99</td><td>210.799</td><td>0.913322</td><td>71.6% (67)</td><td>188.59 … 232.82</td></tr><tr><td>clean_scaled_16</td><td>matched_validation</td><td>2167</td><td>63</td><td>203.228</td><td>0.925901</td><td>78.4% (241)</td><td>183.76 … 224.62</td></tr><tr><td>clean_scaled_32</td><td>legacy_validation</td><td>2099</td><td>63</td><td>184.620</td><td>0.925586</td><td>78.0% (259)</td><td>170.51 … 199.42</td></tr><tr><td>clean_scaled_32</td><td>old_test</td><td>2170</td><td>63</td><td>196.100</td><td>0.922011</td><td>78.7% (268)</td><td>177.19 … 218.37</td></tr><tr><td>clean_scaled_32</td><td>fresh_holdout</td><td>284</td><td>99</td><td>211.637</td><td>0.914964</td><td>77.6% (67)</td><td>190.97 … 231.57</td></tr><tr><td>clean_scaled_32</td><td>matched_validation</td><td>2167</td><td>63</td><td>201.207</td><td>0.928436</td><td>77.2% (241)</td><td>182.37 … 222.42</td></tr><tr><td>matched_scaled_16</td><td>legacy_validation</td><td>2099</td><td>63</td><td>204.279</td><td>0.921293</td><td>81.1% (259)</td><td>183.16 … 226.65</td></tr><tr><td>matched_scaled_16</td><td>old_test</td><td>2170</td><td>63</td><td>166.119</td><td>0.930038</td><td>80.2% (268)</td><td>153.22 … 180.66</td></tr><tr><td>matched_scaled_16</td><td>fresh_holdout</td><td>284</td><td>99</td><td>208.310</td><td>0.900728</td><td>68.7% (67)</td><td>187.64 … 230.17</td></tr><tr><td>matched_scaled_16</td><td>matched_validation</td><td>2167</td><td>63</td><td>178.396</td><td>0.930173</td><td>78.4% (241)</td><td>165.03 … 192.86</td></tr><tr><td>matched_scaled_32</td><td>legacy_validation</td><td>2099</td><td>63</td><td>203.111</td><td>0.922445</td><td>79.2% (259)</td><td>183.64 … 224.59</td></tr><tr><td>matched_scaled_32</td><td>old_test</td><td>2170</td><td>63</td><td>167.705</td><td>0.928677</td><td>76.9% (268)</td><td>153.38 … 182.66</td></tr><tr><td>matched_scaled_32</td><td>fresh_holdout</td><td>284</td><td>99</td><td>207.384</td><td>0.911374</td><td>68.7% (67)</td><td>186.93 … 228.59</td></tr><tr><td>matched_scaled_32</td><td>matched_validation</td><td>2167</td><td>63</td><td>177.612</td><td>0.930794</td><td>78.0% (241)</td><td>164.19 … 192.14</td></tr><tr><td>augmented_matched_scaled_16</td><td>legacy_validation</td><td>2099</td><td>63</td><td>199.780</td><td>0.921736</td><td>77.2% (259)</td><td>179.48 … 221.77</td></tr><tr><td>augmented_matched_scaled_16</td><td>fresh_holdout</td><td>284</td><td>99</td><td>205.391</td><td>0.901917</td><td>74.6% (67)</td><td>184.45 … 228.26</td></tr><tr><td>augmented_matched_scaled_16</td><td>matched_validation</td><td>2167</td><td>63</td><td>177.960</td><td>0.930942</td><td>75.9% (241)</td><td>164.77 … 191.42</td></tr><tr><td>augmented_matched_scaled_32</td><td>legacy_validation</td><td>2099</td><td>63</td><td>198.657</td><td>0.924725</td><td>78.0% (259)</td><td>180.96 … 218.75</td></tr><tr><td>augmented_matched_scaled_32</td><td>fresh_holdout</td><td>284</td><td>99</td><td>203.704</td><td>0.905707</td><td>70.1% (67)</td><td>182.08 … 224.16</td></tr><tr><td>augmented_matched_scaled_32</td><td>matched_validation</td><td>2167</td><td>63</td><td>176.084</td><td>0.933750</td><td>77.6% (241)</td><td>164.39 … 187.91</td></tr></table></div>
+<p>MAE và Spearman dùng điểm từ phía Đỏ. Điểm nhãn teacher theo bên đến lượt được nhân với side đúng một lần.
+Vùng dấu chỉ gồm 50 ≤ |cp| ≤ 400; teacher 0 bị loại bởi vùng, dự đoán 0 tính sai. Mate và |cp| &gt; 1500
+được giữ trong cache nhưng loại khỏi hồi quy. Bootstrap theo group, có điều kiện trên checkpoint đã khóa;
+không bao quát bất định chọn mô hình/seed. File offline_metrics.json lưu riêng đủ ba seed và hai ngân sách 16/32 epoch.</p>
+<p>0,625 là đối chứng cố định. Calibration L1 fit riêng trên train rồi khóa, không fit trên test.
+Tỷ lệ 78,66% nói về phần mức giảm MAE N→E được đổi thang tái tạo trên validation; không suy ra từng đó tín hiệu E vô ích cho Elo.</p>
+<p>Pilot tái lập bằng blob cung cấp. Các đối chứng train mới dùng PyTorch, vì vậy không tuyên bố tái tạo từng bit của optimizer NumPy gốc.
+Đối chứng baseline 1 và 0,625 dùng cùng seed, dữ liệu, optimizer và ngân sách. Đối chứng thêm arena sử dụng cùng teacher mới với corpus được gán lại nhãn;
+tránh gán lợi ích đổi teacher thành lợi ích thêm dữ liệu. Không dùng mô hình có dữ liệu arena cũ để báo test cũ.</p>
+<p>Audit canonical phát hiện 18 thế chung train/validation, 26 train/test và 2 validation/test trong corpus ban đầu.
+Pilot là kết quả lịch sử/thăm dò. Các model mới dùng ưu tiên test &gt; validation &gt; train để bỏ thế trùng đối xứng,
+và loại trùng trong split trước khi học. Chi tiết số bị loại và số mẫu/ván còn lại nằm trong split audit bên dưới.</p>
+<h2>2. Chi phí native trên Windows x64</h2><div class="scroll"><table><tr><th>Evaluator</th><th>Phép đo</th><th>Median 3 lần</th><th>Nút</th><th>NPS</th><th>Độ sâu TB</th></tr><tr><td>N</td><td>leaf_eval</td><td>4.4 ns</td><td>—</td><td>—</td><td>—</td></tr><tr><td>N-scale</td><td>leaf_eval</td><td>5.6 ns</td><td>—</td><td>—</td><td>—</td></tr><tr><td>N+32</td><td>leaf_eval</td><td>56.1 ns</td><td>—</td><td>—</td><td>—</td></tr><tr><td>N</td><td>push_pop</td><td>28.8 ns</td><td>—</td><td>—</td><td>—</td></tr><tr><td>N-scale</td><td>push_pop</td><td>27.9 ns</td><td>—</td><td>—</td><td>—</td></tr><tr><td>N+32</td><td>push_pop</td><td>121.7 ns</td><td>—</td><td>—</td><td>—</td></tr><tr><td>N</td><td>fixed_depth_search</td><td>0.4220 s</td><td>166478</td><td>394498</td><td>4.00</td></tr><tr><td>N-scale</td><td>fixed_depth_search</td><td>0.3740 s</td><td>163677</td><td>437639</td><td>4.00</td></tr><tr><td>N+32</td><td>fixed_depth_search</td><td>0.2670 s</td><td>107186</td><td>401446</td><td>4.00</td></tr><tr><td>N</td><td>timed_search</td><td>2.1880 s</td><td>1794068</td><td>818835</td><td>6.75</td></tr><tr><td>N-scale</td><td>timed_search</td><td>2.1860 s</td><td>1778196</td><td>813447</td><td>6.80</td></tr><tr><td>N+32</td><td>timed_search</td><td>2.1900 s</td><td>1557524</td><td>713152</td><td>6.80</td></tr></table></div>
+<p>Median của ít nhất ba lượt tuần tự, cùng tập thế validation và CPU. Microbenchmark tách đánh giá lá và push/pop;
+benchmark search ghi cả nút vì evaluator khác có thể đổi cây. C cộng toàn bộ điểm viết tay rồi chia 5/8 về 0;
+phần dư cộng đúng một lần, round gần nhất với nửa đơn vị ra xa 0. Hai accumulator int32 giữ giá trị chưa clamp.
+Bản checked rebuild oracle tại mọi static_eval, kể cả quiescence. Binary Linux có sẵn là baseline; phần N+32 chỉ được tuyên bố chạy trên nền tảng có log thực tế.</p>
+<h2>3. Sức chơi</h2><div class="scroll"><table><tr><th>Đối đầu (bản trái)</th><th>Cặp đủ 2 màu</th><th>W/D/L</th><th>Score</th><th>ΔElo</th><th>Khoảng Elo 95%</th><th>Thua hết giờ</th><th>Kết luận</th></tr><tr><td>N / N-scale</td><td>50</td><td>33/33/34</td><td>49.5%</td><td>-3.5</td><td>-144.8 … +136.6</td><td>{&#x27;N&#x27;: 0, &#x27;N-scale&#x27;: 0}</td><td>chưa phân biệt được</td></tr><tr><td>N / N+32</td><td>50</td><td>51/24/25</td><td>63.0%</td><td>+92.5</td><td>-43.4 … +265.9</td><td>{&#x27;N&#x27;: 0, &#x27;N+32&#x27;: 0}</td><td>chưa phân biệt được</td></tr></table></div>
+<p>Mỗi matchup 50 khai cuộc mới × đổi màu = 100 ván, hai matchup dùng chung manifest. Đồng hồ 10 giây/mỗi bên cho cả ván +0,1 giây/nước,
+4 job đấu, giới hạn 160 lượt đi đơn. Khai cuộc mới không trùng canonical với corpus hoặc 500 ván cũ và nguồn ván tách khỏi holdout offline.
+W/D/L chỉ cộng cặp đủ hai màu; thua hết giờ ghi riêng. ΔElo = 400 log10(score/(1-score)), tương đối với đối thủ trên dòng.
+Khoảng chính dùng Hoeffding theo cặp; paired bootstrap ghi bổ sung trong summary.json. Khoảng chứa 50% ⇒ “chưa phân biệt được”,
+không đồng nghĩa hai evaluator tương đương. Không suy ra Elo người chơi.</p>
+<h2>Lệnh Windows</h2><pre>cd /d "C:\Users\PC\Documents\XiangqiLab_Elo"
+python -B -u research/eval32/experiment.py all
+python -B -u research/eval32/experiment.py arena
+python -B -u research/eval32/experiment.py report
+python ladder_live.py --bot N --ms 500
+python ladder_live.py --bot N+32 --ms 500</pre>
+<p>PowerShell dùng <code>Set-Location</code> thay cho <code>cd /d</code>. Đóng terminal/VS Code rồi chạy lại cùng lệnh để tiếp tục.
+Log tại research/eval32/results/logs; checkpoint optimizer/RNG theo từng epoch; game JSON lưu sau mỗi ván.</p>
+<details><summary>Phân bố dữ liệu, provenance, checkpoint và kiểm thử</summary><pre>{
+  &quot;data&quot;: {
+    &quot;old_test_positions&quot;: 2726,
+    &quot;arena_unique_fens&quot;: 30499,
+    &quot;arena_removed_old_canonical_overlap&quot;: 54,
+    &quot;arena_selected&quot;: 1000,
+    &quot;arena_groups&quot;: 50,
+    &quot;arena_train_groups&quot;: 40,
+    &quot;arena_val_groups&quot;: 10,
+    &quot;group_rule&quot;: &quot;source game union all colours/matchups/openings and canonical transpositions&quot;,
+    &quot;old_test_policy&quot;: &quot;Only corpus-only models evaluated on old test. Augmented models use independent new-source holdout.&quot;,
+    &quot;fresh_arena_openings&quot;: 50,
+    &quot;holdout_positions&quot;: 290,
+    &quot;holdout_groups&quot;: 99,
+    &quot;new_manifest_canonical_overlap_old_and_legacy&quot;: 0,
+    &quot;new_manifest_source_overlap_holdout&quot;: 0,
+    &quot;legacy_canonical_split_overlap&quot;: {
+      &quot;train/val&quot;: 18,
+      &quot;train/test&quot;: 26,
+      &quot;val/test&quot;: 2
+    },
+    &quot;legacy_cleaning&quot;: &quot;final training removes train-vs-validation/test symmetry collisions and deduplicates within split; historical pilot is exploratory only&quot;,
+    &quot;origin_policy&quot;: &quot;Never use new holdout/openings or old test labels for selection; primary validation fixed old val for all models&quot;
+  },
+  &quot;legacy_arena_audit&quot;: {
+    &quot;games&quot;: 500,
+    &quot;recorded_plies&quot;: 32883,
+    &quot;valid_pre_move_positions&quot;: 32883,
+    &quot;unique_fens&quot;: 30499,
+    &quot;unique_canonical&quot;: 30499,
+    &quot;opening_fens&quot;: 50,
+    &quot;source_groups&quot;: 50,
+    &quot;opening_source_splits&quot;: {
+      &quot;test&quot;: 500
+    },
+    &quot;illegal_sequences&quot;: [],
+    &quot;canonical_overlap&quot;: {
+      &quot;val&quot;: 0,
+      &quot;test&quot;: 51,
+      &quot;train&quot;: 5
+    },
+    &quot;old_test_not_clean_for_augmented_training&quot;: true,
+    &quot;missing_probes&quot;: true,
+    &quot;note&quot;: &quot;Counts are positions BEFORE recorded moves; final endpoints not labelled as move samples. Group all matchups and colours sharing source game; union groups sharing canonical transpositions.&quot;
+  },
+  &quot;split_audits&quot;: {
+    &quot;split_audit_legacy&quot;: {
+      &quot;rule&quot;: &quot;Priority test &gt; val &gt; train; remove lower-priority geometry collisions and deduplicate canonical per split before training&quot;,
+      &quot;canonical&quot;: &quot;normalize side to move by colour/rank flip, then minimum horizontal mirror&quot;,
+      &quot;input_n&quot;: 18435,
+      &quot;kept_n&quot;: 18305,
+      &quot;excluded&quot;: {
+        &quot;overlap_validation_geometry&quot;: 18,
+        &quot;overlap_sealed_test_geometry&quot;: 38,
+        &quot;within_split_canonical_duplicate&quot;: 74
+      },
+      &quot;counts&quot;: {
+        &quot;train&quot;: 16206,
+        &quot;val&quot;: 2099
+      },
+      &quot;groups&quot;: {
+        &quot;train&quot;: 501,
+        &quot;val&quot;: 63
+      },
+      &quot;test_scores_read&quot;: false,
+      &quot;train_val_canonical_overlap&quot;: 0,
+      &quot;train_test_canonical_overlap&quot;: 0,
+      &quot;validation_test_canonical_overlap&quot;: 0
+    },
+    &quot;split_audit_matched&quot;: {
+      &quot;rule&quot;: &quot;Priority test &gt; val &gt; train; remove lower-priority geometry collisions and deduplicate canonical per split before training&quot;,
+      &quot;canonical&quot;: &quot;normalize side to move by colour/rank flip, then minimum horizontal mirror&quot;,
+      &quot;input_n&quot;: 19208,
+      &quot;kept_n&quot;: 19078,
+      &quot;excluded&quot;: {
+        &quot;overlap_sealed_test_geometry&quot;: 38,
+        &quot;overlap_validation_geometry&quot;: 18,
+        &quot;within_split_canonical_duplicate&quot;: 74
+      },
+      &quot;counts&quot;: {
+        &quot;train&quot;: 16911,
+        &quot;val&quot;: 2167
+      },
+      &quot;groups&quot;: {
+        &quot;train&quot;: 501,
+        &quot;val&quot;: 63
+      },
+      &quot;test_scores_read&quot;: false,
+      &quot;train_val_canonical_overlap&quot;: 0,
+      &quot;train_test_canonical_overlap&quot;: 0,
+      &quot;validation_test_canonical_overlap&quot;: 0
+    },
+    &quot;split_audit_matched_validation_offline&quot;: {
+      &quot;rule&quot;: &quot;Priority test &gt; val &gt; train; remove lower-priority geometry collisions and deduplicate canonical per split before training&quot;,
+      &quot;canonical&quot;: &quot;normalize side to move by colour/rank flip, then minimum horizontal mirror&quot;,
+      &quot;input_n&quot;: 2169,
+      &quot;kept_n&quot;: 2167,
+      &quot;excluded&quot;: {
+        &quot;overlap_sealed_test_geometry&quot;: 2
+      },
+      &quot;counts&quot;: {
+        &quot;train&quot;: 0,
+        &quot;val&quot;: 2167
+      },
+      &quot;groups&quot;: {
+        &quot;train&quot;: 0,
+        &quot;val&quot;: 63
+      },
+      &quot;test_scores_read&quot;: false,
+      &quot;train_val_canonical_overlap&quot;: 0,
+      &quot;train_test_canonical_overlap&quot;: 0,
+      &quot;validation_test_canonical_overlap&quot;: 0
+    }
+  },
+  &quot;paired_offline_differences&quot;: [
+    {
+      &quot;left&quot;: &quot;clean_scaled_16&quot;,
+      &quot;right&quot;: &quot;clean_original_16&quot;,
+      &quot;domain&quot;: &quot;legacy_validation&quot;,
+      &quot;n&quot;: 2099,
+      &quot;groups&quot;: 63,
+      &quot;mae_delta&quot;: -6.715102429728442,
+      &quot;spearman_delta&quot;: 0.003939491094206993,
+      &quot;paired_group_bootstrap_95&quot;: {
+        &quot;mae&quot;: [
+          -12.395352113477013,
+          -1.2808597997234796
+        ],
+        &quot;spearman&quot;: [
+          -0.001097289182460459,
+          0.009376543773247266
+        ]
+      }
+    },
+    {
+      &quot;left&quot;: &quot;clean_scaled_32&quot;,
+      &quot;right&quot;: &quot;clean_original_32&quot;,
+      &quot;domain&quot;: &quot;legacy_validation&quot;,
+      &quot;n&quot;: 2099,
+      &quot;groups&quot;: 63,
+      &quot;mae_delta&quot;: -5.78751786565031,
+      &quot;spearman_delta&quot;: 0.005249648602332013,
+      &quot;paired_group_bootstrap_95&quot;: {
+        &quot;mae&quot;: [
+          -12.913156908669093,
+          1.1886106829565397
+        ],
+        &quot;spearman&quot;: [
+          -0.002185304496853083,
+          0.01525840434949672
+        ]
+      }
+    },
+    {
+      &quot;left&quot;: &quot;augmented_matched_scaled_32&quot;,
+      &quot;right&quot;: &quot;matched_scaled_32&quot;,
+      &quot;domain&quot;: &quot;fresh_holdout&quot;,
+      &quot;n&quot;: 284,
+      &quot;groups&quot;: 99,
+      &quot;mae_delta&quot;: -3.6795774647887325,
+      &quot;spearman_delta&quot;: -0.005667207367767824,
+      &quot;paired_group_bootstrap_95&quot;: {
+        &quot;mae&quot;: [
+          -15.543610721179155,
+          7.064220422164263
+        ],
+        &quot;spearman&quot;: [
+          -0.017862972489264384,
+          0.0076762606732261925
+        ]
+      }
+    }
+  ],
+  &quot;selected&quot;: {
+    &quot;tag&quot;: &quot;augmented_matched_scaled&quot;,
+    &quot;seed&quot;: 3162,
+    &quot;epochs&quot;: 32,
+    &quot;baseline&quot;: 0.625,
+    &quot;n_train&quot;: 17652,
+    &quot;n_validation&quot;: 2167,
+    &quot;training_data_sha256&quot;: &quot;2b3c443785e1dc5a9fb3e8e77b35ff5a565b0c4fd1666a2c4f00fd9c3620f995&quot;,
+    &quot;validation_data_sha256&quot;: &quot;19f9429bad55b396f35909f4c5b94bc36f362296a662d19e42edf4ea8a059793&quot;,
+    &quot;selection&quot;: &quot;max quantized validation Spearman; tie min train-calibrated validation MAE; then earliest epoch&quot;,
+    &quot;validation_source&quot;: &quot;unchanged old validation; no test labels accessed&quot;,
+    &quot;code_sha256&quot;: &quot;e5fe29011ab298f8afc6c9a90abe80a33059da38b1bbf7571763fbe573d944e6&quot;,
+    &quot;torch_version&quot;: &quot;2.11.0+cu128&quot;,
+    &quot;key&quot;: [
+      -0.9337504036221747,
+      176.35991656169324,
+      27
+    ],
+    &quot;metrics&quot;: {
+      &quot;n&quot;: 2167,
+      &quot;mae&quot;: 176.08444854637747,
+      &quot;spearman&quot;: 0.9337504036221747,
+      &quot;sign_50_400_n&quot;: 241,
+      &quot;sign_50_400&quot;: 0.7759336099585062,
+      &quot;zero_rule&quot;: &quot;teacher zero excluded by band; predicted zero counts as incorrect&quot;,
+      &quot;abs_cp_histogram&quot;: {
+        &quot;0-50&quot;: 608,
+        &quot;50-401&quot;: 241,
+        &quot;401-801&quot;: 721,
+        &quot;801-1501&quot;: 597
+      },
+      &quot;epoch&quot;: 27,
+      &quot;calibration&quot;: 1.0067567567567568,
+      &quot;calibrated_mae&quot;: 176.35991656169324,
+      &quot;elapsed_seconds&quot;: 0.2531192999999803
+    },
+    &quot;epoch&quot;: 27,
+    &quot;weight_sha256&quot;: &quot;7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189&quot;,
+    &quot;network_sha256&quot;: &quot;7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189&quot;,
+    &quot;bytes&quot;: 40428,
+    &quot;format&quot;: &quot;XQLAB032&quot;,
+    &quot;baseline_num&quot;: 5,
+    &quot;baseline_den&quot;: 8,
+    &quot;baseline_rounding&quot;: &quot;truncate toward zero AFTER whole handwritten score&quot;,
+    &quot;residual_rounding&quot;: &quot;llround, nearest integer half away from zero&quot;,
+    &quot;float_scale&quot;: &quot;little-endian float32 promoted to float64 for dot*scale*(400/128)&quot;,
+    &quot;perspective&quot;: &quot;red; negate exactly once for side-to-move&quot;,
+    &quot;selected_before_test&quot;: true,
+    &quot;selection_validation&quot;: &quot;old validation split re-labelled with same teacher as arena; no test/holdout labels used&quot;,
+    &quot;teacher&quot;: {
+      &quot;engine_sha256&quot;: &quot;0d57d64c212e78f96cba9e5e4f140d8872f8faa42ea631a27ab6c5db08509da3&quot;,
+      &quot;nnue_sha256&quot;: &quot;7d13d73569a9b571ba0eb20cf1596247bc2a42738967e61afef6482b231e900e&quot;,
+      &quot;requested_depth&quot;: 8,
+      &quot;engine_path&quot;: &quot;C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\Pikafish-Windows-x86-64-universal.exe&quot;,
+      &quot;nnue_path&quot;: &quot;C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\pikafish.nnue&quot;,
+      &quot;threads&quot;: 1,
+      &quot;perspective&quot;: &quot;side_to_move&quot;,
+      &quot;score_transform&quot;: &quot;cp_red = side * cp_stm; mate stored separately and excluded from CP regression&quot;,
+      &quot;source_manifest_sha256&quot;: &quot;0592bac943d12b05922893d71ce7f23f78f84db466a992e1195081e51de01b28&quot;,
+      &quot;engine_uci_ids&quot;: [
+        &quot;id name Pikafish 2026-09-06&quot;,
+        &quot;id author the Pikafish developers (see AUTHORS file)&quot;
+      ]
+    },
+    &quot;candidates&quot;: [
+      {
+        &quot;tag&quot;: &quot;matched_scaled&quot;,
+        &quot;seed&quot;: 3160,
+        &quot;key&quot;: [
+          -0.9299962597957928,
+          177.95882072733227,
+          30
+        ]
+      },
+      {
+        &quot;tag&quot;: &quot;matched_scaled&quot;,
+        &quot;seed&quot;: 3161,
+        &quot;key&quot;: [
+          -0.9307944010637205,
+          177.6714894541111,
+          23
+        ]
+      },
+      {
+        &quot;tag&quot;: &quot;matched_scaled&quot;,
+        &quot;seed&quot;: 3162,
+        &quot;key&quot;: [
+          -0.9307801141588283,
+          175.40470696815873,
+          28
+        ]
+      },
+      {
+        &quot;tag&quot;: &quot;augmented_matched_scaled&quot;,
+        &quot;seed&quot;: 3160,
+        &quot;key&quot;: [
+          -0.9319919407498441,
+          175.18271356645477,
+          26
+        ]
+      },
+      {
+        &quot;tag&quot;: &quot;augmented_matched_scaled&quot;,
+        &quot;seed&quot;: 3161,
+        &quot;key&quot;: [
+          -0.9320984936259475,
+          177.5507529327878,
+          25
+        ]
+      },
+      {
+        &quot;tag&quot;: &quot;augmented_matched_scaled&quot;,
+        &quot;seed&quot;: 3162,
+        &quot;key&quot;: [
+          -0.9337504036221747,
+          176.35991656169324,
+          27
+        ]
+      }
+    ]
+  },
+  &quot;native_verification&quot;: {
+    &quot;platform&quot;: &quot;Windows-10-10.0.26300-SP0&quot;,
+    &quot;accumulator_states&quot;: 14680,
+    &quot;captures&quot;: 1189,
+    &quot;exact_reference_match&quot;: true,
+    &quot;baseline_fixed_depth_exact_matches&quot;: 40,
+    &quot;N_scale_root_scores_match_monotone_transform&quot;: true,
+    &quot;rounding_move_differences&quot;: [],
+    &quot;quiescence_searches&quot;: 8,
+    &quot;network_sha256&quot;: &quot;7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189&quot;,
+    &quot;rebuild_assertion_at_every_static_eval_including_quiescence&quot;: false
+  },
+  &quot;native_verification_checked&quot;: {
+    &quot;platform&quot;: &quot;Windows-10-10.0.26300-SP0&quot;,
+    &quot;accumulator_states&quot;: 14680,
+    &quot;captures&quot;: 1189,
+    &quot;exact_reference_match&quot;: true,
+    &quot;baseline_fixed_depth_exact_matches&quot;: 40,
+    &quot;N_scale_root_scores_match_monotone_transform&quot;: true,
+    &quot;rounding_move_differences&quot;: [],
+    &quot;quiescence_searches&quot;: 8,
+    &quot;network_sha256&quot;: &quot;7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189&quot;,
+    &quot;rebuild_assertion_at_every_static_eval_including_quiescence&quot;: true
+  }
+}</pre></details>
+<p><a href="https://github.com/official-pikafish/Pikafish/releases/tag/Pikafish-2026-09-06">Nguồn teacher mới: bản phát hành Pikafish chính thức</a>.</p></html>

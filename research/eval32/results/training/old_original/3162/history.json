@@ -1,0 +1,578 @@
+[
+  {
+    "n": 2101,
+    "mae": 258.6292241789624,
+    "spearman": 0.9001770669707049,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7567567567567568,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 1,
+    "calibration": 0.8540051679586563,
+    "calibrated_mae": 239.7260822027655,
+    "elapsed_seconds": 0.19546470000000227
+  },
+  {
+    "n": 2101,
+    "mae": 237.26844359828652,
+    "spearman": 0.9000761094401298,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7374517374517374,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 2,
+    "calibration": 0.9435215946843853,
+    "calibrated_mae": 232.83739273024554,
+    "elapsed_seconds": 0.19132569999999305
+  },
+  {
+    "n": 2101,
+    "mae": 234.43407900999523,
+    "spearman": 0.8964748874470688,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7451737451737451,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 3,
+    "calibration": 0.9741379310344828,
+    "calibrated_mae": 232.76551395887014,
+    "elapsed_seconds": 0.1937979000000496
+  },
+  {
+    "n": 2101,
+    "mae": 233.10613993336506,
+    "spearman": 0.8980154112643172,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7567567567567568,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 4,
+    "calibration": 0.9979529170931423,
+    "calibrated_mae": 232.99433179209393,
+    "elapsed_seconds": 0.19094399999994494
+  },
+  {
+    "n": 2101,
+    "mae": 235.565445026178,
+    "spearman": 0.8968529345402684,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7606177606177607,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 5,
+    "calibration": 0.9903560830860534,
+    "calibrated_mae": 235.00560952323113,
+    "elapsed_seconds": 0.24117439999997714
+  },
+  {
+    "n": 2101,
+    "mae": 231.80771061399335,
+    "spearman": 0.9003909131747696,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7683397683397684,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 6,
+    "calibration": 0.986400725294651,
+    "calibrated_mae": 230.90237649644882,
+    "elapsed_seconds": 0.2342661999999791
+  },
+  {
+    "n": 2101,
+    "mae": 232.98000951927654,
+    "spearman": 0.8983260423357327,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7644787644787645,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 7,
+    "calibration": 0.976158940397351,
+    "calibrated_mae": 231.47168204355543,
+    "elapsed_seconds": 0.23932249999995747
+  },
+  {
+    "n": 2101,
+    "mae": 229.25702046644454,
+    "spearman": 0.8996289155187626,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7722007722007722,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 8,
+    "calibration": 1.001431639226915,
+    "calibrated_mae": 229.32568872510856,
+    "elapsed_seconds": 0.23664439999993192
+  },
+  {
+    "n": 2101,
+    "mae": 224.80104712041884,
+    "spearman": 0.9036833753166865,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7799227799227799,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 9,
+    "calibration": 0.995,
+    "calibrated_mae": 224.58979771537366,
+    "elapsed_seconds": 0.1989386000000195
+  },
+  {
+    "n": 2101,
+    "mae": 223.26796763445978,
+    "spearman": 0.9035418823286009,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7837837837837838,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 10,
+    "calibration": 0.9924528301886792,
+    "calibrated_mae": 222.8685711206703,
+    "elapsed_seconds": 0.19449919999999565
+  },
+  {
+    "n": 2101,
+    "mae": 218.10994764397907,
+    "spearman": 0.9063266473044068,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7837837837837838,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 11,
+    "calibration": 1.0,
+    "calibrated_mae": 218.10994764397907,
+    "elapsed_seconds": 0.18944989999999962
+  },
+  {
+    "n": 2101,
+    "mae": 215.44930985245122,
+    "spearman": 0.9054218558229258,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7683397683397684,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 12,
+    "calibration": 1.0057708161582852,
+    "calibrated_mae": 215.63894161026448,
+    "elapsed_seconds": 0.18971239999996214
+  },
+  {
+    "n": 2101,
+    "mae": 208.52546406473107,
+    "spearman": 0.9111392178215916,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7915057915057915,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 13,
+    "calibration": 1.00557880055788,
+    "calibrated_mae": 208.71685330157587,
+    "elapsed_seconds": 0.22215210000001662
+  },
+  {
+    "n": 2101,
+    "mae": 205.7144217039505,
+    "spearman": 0.9102709406111943,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.803088803088803,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 14,
+    "calibration": 0.9943089430894309,
+    "calibrated_mae": 205.542342593345,
+    "elapsed_seconds": 0.18922410000004675
+  },
+  {
+    "n": 2101,
+    "mae": 200.9100428367444,
+    "spearman": 0.9127182740493502,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7992277992277992,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 15,
+    "calibration": 1.0017857142857143,
+    "calibrated_mae": 200.94559563473175,
+    "elapsed_seconds": 0.2009218000000601
+  },
+  {
+    "n": 2101,
+    "mae": 198.62208472156115,
+    "spearman": 0.9159907341690398,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7953667953667953,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 16,
+    "calibration": 1.0069252077562327,
+    "calibrated_mae": 198.79036430350405,
+    "elapsed_seconds": 0.21447870000008606
+  },
+  {
+    "n": 2101,
+    "mae": 196.1394574012375,
+    "spearman": 0.9164921676934795,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7837837837837838,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 17,
+    "calibration": 1.0095588235294117,
+    "calibrated_mae": 196.29976726768766,
+    "elapsed_seconds": 0.24251249999997526
+  },
+  {
+    "n": 2101,
+    "mae": 194.63636363636363,
+    "spearman": 0.9155181648969263,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7876447876447876,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 18,
+    "calibration": 1.0186440677966102,
+    "calibrated_mae": 194.70127138812026,
+    "elapsed_seconds": 0.24506189999999606
+  },
+  {
+    "n": 2101,
+    "mae": 195.23084245597335,
+    "spearman": 0.9154133306852096,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7722007722007722,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 19,
+    "calibration": 1.0083857442348008,
+    "calibrated_mae": 195.2289605528764,
+    "elapsed_seconds": 0.2546634999999924
+  },
+  {
+    "n": 2101,
+    "mae": 193.0290337934317,
+    "spearman": 0.9153733700566875,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7644787644787645,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 20,
+    "calibration": 1.001423487544484,
+    "calibrated_mae": 193.0276401171447,
+    "elapsed_seconds": 0.23343450000004395
+  },
+  {
+    "n": 2101,
+    "mae": 193.66206568300808,
+    "spearman": 0.914870529327924,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7876447876447876,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 21,
+    "calibration": 1.0198776758409787,
+    "calibrated_mae": 193.51359553554664,
+    "elapsed_seconds": 0.22123770000007426
+  },
+  {
+    "n": 2101,
+    "mae": 192.26987148976679,
+    "spearman": 0.9168271272421146,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7876447876447876,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 22,
+    "calibration": 1.0049180327868852,
+    "calibrated_mae": 192.21053128486827,
+    "elapsed_seconds": 0.21884690000001683
+  },
+  {
+    "n": 2101,
+    "mae": 191.23988576868157,
+    "spearman": 0.9160742002947829,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7644787644787645,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 23,
+    "calibration": 1.0128205128205128,
+    "calibrated_mae": 191.26170077740755,
+    "elapsed_seconds": 0.226428100000021
+  },
+  {
+    "n": 2101,
+    "mae": 190.74773917182293,
+    "spearman": 0.9165252960038917,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7760617760617761,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 24,
+    "calibration": 0.998025666337611,
+    "calibrated_mae": 190.70261329043237,
+    "elapsed_seconds": 0.2150178000000551
+  },
+  {
+    "n": 2101,
+    "mae": 189.9795335554498,
+    "spearman": 0.9164666431640698,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7876447876447876,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 25,
+    "calibration": 1.011605415860735,
+    "calibrated_mae": 189.87097697789667,
+    "elapsed_seconds": 0.22342920000005506
+  },
+  {
+    "n": 2101,
+    "mae": 189.07853403141362,
+    "spearman": 0.9180456266091177,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7722007722007722,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 26,
+    "calibration": 1.008,
+    "calibrated_mae": 189.09094716801525,
+    "elapsed_seconds": 0.23362870000005387
+  },
+  {
+    "n": 2101,
+    "mae": 190.02760590195146,
+    "spearman": 0.9188594138420128,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7915057915057915,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 27,
+    "calibration": 1.0129198966408268,
+    "calibrated_mae": 189.91818341702674,
+    "elapsed_seconds": 0.2769819999999754
+  },
+  {
+    "n": 2101,
+    "mae": 189.565445026178,
+    "spearman": 0.9201748090803449,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7992277992277992,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 28,
+    "calibration": 0.9879518072289156,
+    "calibrated_mae": 189.3271477150869,
+    "elapsed_seconds": 0.2798133000000007
+  },
+  {
+    "n": 2101,
+    "mae": 188.58829128986196,
+    "spearman": 0.9189376748608241,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7760617760617761,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 29,
+    "calibration": 1.010351966873706,
+    "calibrated_mae": 188.63144534348723,
+    "elapsed_seconds": 0.3296672999999828
+  },
+  {
+    "n": 2101,
+    "mae": 186.58876725368873,
+    "spearman": 0.9195094074819385,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7760617760617761,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 30,
+    "calibration": 1.004930966469428,
+    "calibrated_mae": 186.59218959319645,
+    "elapsed_seconds": 0.3855273000000352
+  },
+  {
+    "n": 2101,
+    "mae": 188.57639219419323,
+    "spearman": 0.9195663028655188,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.806949806949807,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 31,
+    "calibration": 1.0017137960582692,
+    "calibrated_mae": 188.57780988936187,
+    "elapsed_seconds": 0.4035117999999329
+  },
+  {
+    "n": 2101,
+    "mae": 189.52308424559735,
+    "spearman": 0.917062925571342,
+    "sign_50_400_n": 259,
+    "sign_50_400": 0.7799227799227799,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 617,
+      "50-401": 259,
+      "401-801": 554,
+      "801-1501": 671
+    },
+    "epoch": 32,
+    "calibration": 1.0010905125408942,
+    "calibrated_mae": 189.54544572169766,
+    "elapsed_seconds": 0.3802253000000064
+  }
+]

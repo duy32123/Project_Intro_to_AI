@@ -1,0 +1,32 @@
+{
+  "candidate": "N1a",
+  "baseline": "N",
+  "pairs": 100,
+  "W": 61,
+  "D": 65,
+  "L": 74,
+  "score": 0.4675,
+  "score_bootstrap_95": [
+    0.4375,
+    0.4975
+  ],
+  "delta_elo": -22.615198760895478,
+  "delta_elo_bootstrap_95": [
+    -43.65778777002721,
+    -1.7371924043128806
+  ],
+  "verdict": "candidate worse",
+  "search": {
+    "N1a": {
+      "mean_depth": 4.862560416408477,
+      "mean_nodes": 49133.4618911885,
+      "nps": 598789.0373925163
+    },
+    "N": {
+      "mean_depth": 4.829020675993562,
+      "mean_nodes": 48954.86418224588,
+      "nps": 581472.9822128251
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160"
+}

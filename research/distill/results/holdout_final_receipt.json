@@ -1,0 +1,16 @@
+{
+  "parents": 300,
+  "sha256": "a2bd51bf48a79de39ababc7f500187e769bfe862f8be3eaa69ff6dd56a40da7f",
+  "teacher_db_sha256": "3be0a554fb063e06d15069e49e907b18c33f02f929c142d8e5037b07a6a663b0",
+  "sealed": true,
+  "rule": "No metric on this set until the final candidate list is frozen; never used for selection or direction",
+  "sources": {
+    "fresh_randomized_selfplay": 150,
+    "distill_arena_games": 150
+  },
+  "timing": {
+    "new": 7990,
+    "seconds": 116.82481600000028,
+    "per_second": 68.39300307564774
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "rule": "Priority test > val > train; remove lower-priority geometry collisions and deduplicate canonical per split before training",
+  "canonical": "normalize side to move by colour/rank flip, then minimum horizontal mirror",
+  "input_n": 18435,
+  "kept_n": 18305,
+  "excluded": {
+    "overlap_validation_geometry": 18,
+    "overlap_sealed_test_geometry": 38,
+    "within_split_canonical_duplicate": 74
+  },
+  "counts": {
+    "train": 16206,
+    "val": 2099
+  },
+  "groups": {
+    "train": 501,
+    "val": 63
+  },
+  "test_scores_read": false,
+  "train_val_canonical_overlap": 0,
+  "train_test_canonical_overlap": 0,
+  "validation_test_canonical_overlap": 0
+}

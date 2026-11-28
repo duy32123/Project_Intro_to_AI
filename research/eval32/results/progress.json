@@ -1,0 +1,496 @@
+{
+  "completed_commands": [
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\data.py",
+        "manifests"
+      ],
+      "time": "2026-11-26T19:50:40.797277"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T19:50:41.069320"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T19:53:27.007991"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T19:56:37.004025"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\data.py",
+        "manifests"
+      ],
+      "time": "2026-11-26T19:56:54.245273"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T19:56:54.593202"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\data.py",
+        "label",
+        "--set",
+        "old-training",
+        "--engine",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\Pikafish-Windows-x86-64-universal.exe",
+        "--net",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\pikafish.nnue",
+        "--workers",
+        "2"
+      ],
+      "time": "2026-11-26T20:01:27.872391"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\data.py",
+        "label",
+        "--set",
+        "old-test",
+        "--engine",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\Pikafish-Windows-x86-64-universal.exe",
+        "--net",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\pikafish.nnue",
+        "--workers",
+        "2"
+      ],
+      "time": "2026-11-26T20:01:28.648164"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\data.py",
+        "label",
+        "--set",
+        "arena",
+        "--engine",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\Pikafish-Windows-x86-64-universal.exe",
+        "--net",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\pikafish.nnue",
+        "--workers",
+        "2"
+      ],
+      "time": "2026-11-26T20:01:29.338111"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\data.py",
+        "label",
+        "--set",
+        "holdout",
+        "--engine",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\Pikafish-Windows-x86-64-universal.exe",
+        "--net",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\pikafish.nnue",
+        "--workers",
+        "2"
+      ],
+      "time": "2026-11-26T20:01:30.023580"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T20:01:30.218218"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\train_legacy_clean.py"
+      ],
+      "time": "2026-11-26T20:02:26.677740"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\train_matched.py"
+      ],
+      "time": "2026-11-26T20:03:26.799199"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T20:03:27.041406"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\test_contracts.py"
+      ],
+      "time": "2026-11-26T20:03:27.461397"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\verify32.py"
+      ],
+      "time": "2026-11-26T20:03:29.194837"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\verify32.py"
+      ],
+      "time": "2026-11-26T20:03:30.942427"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\clock_smoke.py"
+      ],
+      "time": "2026-11-26T20:03:36.990462"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\verify32.py",
+        "--bench"
+      ],
+      "time": "2026-11-26T20:03:57.887434"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T20:03:58.148166"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\offline.py"
+      ],
+      "time": "2026-11-26T20:04:28.442158"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T20:04:28.700595"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\data.py",
+        "manifests"
+      ],
+      "time": "2026-11-26T20:09:24.196302"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T20:09:24.520858"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\data.py",
+        "label",
+        "--set",
+        "old-training",
+        "--engine",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\Pikafish-Windows-x86-64-universal.exe",
+        "--net",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\pikafish.nnue",
+        "--workers",
+        "2"
+      ],
+      "time": "2026-11-26T20:09:25.660645"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\data.py",
+        "label",
+        "--set",
+        "old-test",
+        "--engine",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\Pikafish-Windows-x86-64-universal.exe",
+        "--net",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\pikafish.nnue",
+        "--workers",
+        "2"
+      ],
+      "time": "2026-11-26T20:09:26.383514"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\data.py",
+        "label",
+        "--set",
+        "arena",
+        "--engine",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\Pikafish-Windows-x86-64-universal.exe",
+        "--net",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\pikafish.nnue",
+        "--workers",
+        "2"
+      ],
+      "time": "2026-11-26T20:09:27.052020"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\data.py",
+        "label",
+        "--set",
+        "holdout",
+        "--engine",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\Pikafish-Windows-x86-64-universal.exe",
+        "--net",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\pikafish.nnue",
+        "--workers",
+        "2"
+      ],
+      "time": "2026-11-26T20:09:27.698909"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T20:09:27.941038"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\train_legacy_clean.py"
+      ],
+      "time": "2026-11-26T20:09:35.569329"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\train_matched.py"
+      ],
+      "time": "2026-11-26T20:09:50.534911"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T20:09:50.809749"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\test_contracts.py"
+      ],
+      "time": "2026-11-26T20:09:51.300628"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\verify32.py"
+      ],
+      "time": "2026-11-26T20:09:53.073301"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\verify32.py"
+      ],
+      "time": "2026-11-26T20:09:54.894127"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\clock_smoke.py"
+      ],
+      "time": "2026-11-26T20:10:01.299648"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\verify32.py",
+        "--bench"
+      ],
+      "time": "2026-11-26T20:10:27.239810"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T20:10:27.526336"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\offline.py"
+      ],
+      "time": "2026-11-26T20:12:01.444172"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\runs\\eval32-native"
+      ],
+      "time": "2026-11-26T20:12:01.734749"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "runs\\eval32-native-j4"
+      ],
+      "time": "2026-11-26T20:31:13.377802"
+    },
+    {
+      "command": [
+        "C:\\Users\\PC\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\report.py",
+        "--arena-out",
+        "runs\\eval32-native-j4"
+      ],
+      "time": "2026-11-26T20:39:52.662632"
+    }
+  ],
+  "stage": "report",
+  "pid": 10896,
+  "status": "complete",
+  "log": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\eval32\\results\\logs\\20261126-203952-report.log",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "current_command": null
+}

@@ -1,0 +1,14 @@
+{
+  "selfplay": 122000,
+  "arena": 5346,
+  "arena_available": 23582,
+  "kept": 105951,
+  "sha256": "2d7ecdb461ff3d88a1345f1c6d68042722a6bb4d8332555296dcef2b2b077715",
+  "selfplay_games": 2987,
+  "timing": {
+    "new": 127346,
+    "seconds": 1715.720194900001,
+    "per_second": 74.22305826937139
+  },
+  "rule": "dataset.py policy seed 5160; geometry disjoint from every existing set, pair parents/children and final holdout"
+}

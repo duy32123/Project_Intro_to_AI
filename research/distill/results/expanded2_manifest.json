@@ -1,0 +1,22 @@
+{
+  "candidates": {
+    "selfplay_policy": 430000,
+    "selfplay_random": 430000,
+    "bot_games": 430000,
+    "legacy_arena": 0
+  },
+  "kept": 1115056,
+  "kept_by_source": {
+    "selfplay_policy": 353117,
+    "selfplay_random": 350911,
+    "bot_games": 411028
+  },
+  "sha256": "edcfd14f89274fbda8aea7ed7f2c2599b0c9db5425b450794389f5639fbe4445",
+  "candidate_sha256": {
+    "selfplay_policy": "26d711bdc8a57051e2698a8f9a9e2dc0f966fadd8a41b79cd65fd8c6cf41b3a7",
+    "selfplay_random": "26991e8dc297377ebf0b282fdfa92be3caf450cf3b49879c88f866c42b5e89df",
+    "bot_games": "666fb444f6b1e3a659455c114bfca33fd2930b2a5277dcf43f581081ec93b4f8",
+    "legacy_arena": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "rule": "see data_expand2.py docstring; geometry disjoint from all existing sets, sealed holdout and cell-C rows"
+}

@@ -1,0 +1,5 @@
+numpy>=1.24,<3
+scipy>=1.10
+torch>=2.0
+# Windows native build only; an existing Zig can also be passed via --zig PATH.
+ziglang==0.13.0

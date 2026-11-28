@@ -1,0 +1,113 @@
+{
+  "results": {
+    "V2": {
+      "pairs": 100,
+      "W": 71,
+      "D": 64,
+      "L": 65,
+      "score": 0.515,
+      "score_bootstrap_95": [
+        0.48,
+        0.5525
+      ],
+      "delta_elo": 10.426196175570942,
+      "delta_elo_bootstrap_95": [
+        -13.904842503684788,
+        36.61569708208699
+      ],
+      "verdict": "not distinguishable from 50%",
+      "search": {
+        "V2": {
+          "mean_depth": 4.946061751732829,
+          "nps": 626682.1817969905
+        },
+        "N": {
+          "mean_depth": 4.950592387194353,
+          "nps": 654970.9606933459
+        }
+      }
+    },
+    "V3": {
+      "pairs": 100,
+      "W": 88,
+      "D": 44,
+      "L": 68,
+      "score": 0.55,
+      "score_bootstrap_95": [
+        0.4975,
+        0.6025
+      ],
+      "delta_elo": 34.86007028756011,
+      "delta_elo_bootstrap_95": [
+        -1.7371924043128806,
+        72.2479673017668
+      ],
+      "verdict": "not distinguishable from 50%",
+      "search": {
+        "V3": {
+          "mean_depth": 4.925686136523575,
+          "nps": 637322.3372180859
+        },
+        "N": {
+          "mean_depth": 4.942543303760034,
+          "nps": 639146.764784969
+        }
+      }
+    },
+    "V4": {
+      "pairs": 100,
+      "W": 87,
+      "D": 33,
+      "L": 80,
+      "score": 0.5175,
+      "score_bootstrap_95": [
+        0.4725,
+        0.5625
+      ],
+      "delta_elo": 12.165214579657567,
+      "delta_elo_bootstrap_95": [
+        -19.128260449779447,
+        43.65778777002723
+      ],
+      "verdict": "not distinguishable from 50%",
+      "search": {
+        "V4": {
+          "mean_depth": 4.923348017621145,
+          "nps": 637378.4629464218
+        },
+        "N": {
+          "mean_depth": 4.929525767141389,
+          "nps": 643963.9690655561
+        }
+      }
+    },
+    "V0": {
+      "pairs": 100,
+      "W": 69,
+      "D": 50,
+      "L": 81,
+      "score": 0.47,
+      "score_bootstrap_95": [
+        0.42,
+        0.52
+      ],
+      "delta_elo": -20.87120466602865,
+      "delta_elo_bootstrap_95": [
+        -56.07148126601476,
+        13.904842503684801
+      ],
+      "verdict": "not distinguishable from 50%",
+      "search": {
+        "V0": {
+          "mean_depth": 4.945790982538441,
+          "nps": 644804.1327608294
+        },
+        "N": {
+          "mean_depth": 4.93672698867335,
+          "nps": 649402.6849941204
+        }
+      }
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160"
+}

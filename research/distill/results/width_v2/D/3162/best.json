@@ -1,0 +1,41 @@
+{
+  "cell": "D",
+  "width": 64,
+  "seed": 3162,
+  "epochs": 32,
+  "n_value": 103485,
+  "code_sha256": "45ac3c7d4f087197dc8ea2834ac6d2c3a83387c1978e0ab44aa929db1b7d8244",
+  "selection": "min val-parent q_regret; max q_top1; min old-val calibrated MAE; earliest epoch",
+  "key": [
+    36.89764705882353,
+    -0.4011764705882353,
+    159.56159743351085,
+    6
+  ],
+  "metrics": {
+    "n": 2167,
+    "mae": 159.3904014766959,
+    "spearman": 0.9327796121314134,
+    "sign_50_400_n": 241,
+    "sign_50_400": 0.7883817427385892,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 608,
+      "50-401": 241,
+      "401-801": 721,
+      "801-1501": 597
+    },
+    "parents": 425,
+    "static_top1": 0.35294117647058826,
+    "static_tau": 0.154641158760657,
+    "static_regret": 99.58823529411765,
+    "q_top1": 0.4011764705882353,
+    "q_tau": 0.30999541259889407,
+    "q_regret": 36.89764705882353,
+    "epoch": 6,
+    "calibrated_mae": 159.56159743351085,
+    "elapsed_seconds": 23.402547799996682
+  },
+  "epoch": 6,
+  "weight_sha256": "411da3da315d633567ef64fb7191f85ffba3edb32780a43c836e6cef1b05f86e"
+}

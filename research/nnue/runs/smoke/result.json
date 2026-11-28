@@ -1,0 +1,44 @@
+{
+ "config": {
+  "name": "smoke",
+  "features": "ps",
+  "width": 32,
+  "head": "diff",
+  "hidden": 0,
+  "buckets": 1,
+  "residual": 1,
+  "epochs": 2,
+  "batch": 1024,
+  "lr": 0.001,
+  "l2": 5e-05,
+  "seed": 3160
+ },
+ "params": 40416,
+ "train_rows": 1052946,
+ "best": {
+  "epoch": 1,
+  "val_mae": 167.4087677001953,
+  "static_regret": 101.94823455810547,
+  "static_top1": 0.34352941176470586,
+  "parents": 425,
+  "seconds": 6.000052200000937
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "val_mae": 167.4087677001953,
+   "static_regret": 101.94823455810547,
+   "static_top1": 0.34352941176470586,
+   "parents": 425,
+   "seconds": 6.000052200000937
+  },
+  {
+   "epoch": 2,
+   "val_mae": 153.7306671142578,
+   "static_regret": 105.68470764160156,
+   "static_top1": 0.3247058823529412,
+   "parents": 425,
+   "seconds": 5.335090799999307
+  }
+ ]
+}

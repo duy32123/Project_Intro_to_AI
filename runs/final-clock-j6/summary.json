@@ -1,0 +1,140 @@
+{
+  "results": {
+    "A": {
+      "pairs": 100,
+      "W": 68,
+      "D": 62,
+      "L": 70,
+      "score": 0.495,
+      "score_bootstrap_95": [
+        0.445,
+        0.545
+      ],
+      "delta_elo": -3.474471674037067,
+      "delta_elo_bootstrap_95": [
+        -38.37318885669783,
+        31.354042247812043
+      ],
+      "verdict": "not distinguishable from 50%",
+      "search": {
+        "A": {
+          "mean_depth": 4.846624967422465,
+          "nps": 358806.11011186696
+        },
+        "N": {
+          "mean_depth": 4.966636257005082,
+          "nps": 379396.129951742
+        }
+      }
+    },
+    "B": {
+      "pairs": 100,
+      "W": 78,
+      "D": 51,
+      "L": 71,
+      "score": 0.5175,
+      "score_bootstrap_95": [
+        0.4775,
+        0.5575
+      ],
+      "delta_elo": 12.165214579657567,
+      "delta_elo_bootstrap_95": [
+        -15.645167545330589,
+        40.132638674541624
+      ],
+      "verdict": "not distinguishable from 50%",
+      "search": {
+        "B": {
+          "mean_depth": 4.784639746634996,
+          "nps": 347844.6686146967
+        },
+        "N": {
+          "mean_depth": 4.957623762376238,
+          "nps": 382988.9217571146
+        }
+      }
+    },
+    "C": {
+      "pairs": 100,
+      "W": 108,
+      "D": 30,
+      "L": 62,
+      "score": 0.615,
+      "score_bootstrap_95": [
+        0.57,
+        0.6625
+      ],
+      "delta_elo": 81.36575450676642,
+      "delta_elo_bootstrap_95": [
+        48.96256003716191,
+        117.16484217672067
+      ],
+      "verdict": "better than N",
+      "search": {
+        "C": {
+          "mean_depth": 4.660507405777973,
+          "nps": 362287.78242767043
+        },
+        "N": {
+          "mean_depth": 4.812775978804828,
+          "nps": 383513.67459491553
+        }
+      }
+    },
+    "D": {
+      "pairs": 100,
+      "W": 95,
+      "D": 47,
+      "L": 58,
+      "score": 0.5925,
+      "score_bootstrap_95": [
+        0.5525,
+        0.635
+      ],
+      "delta_elo": 65.02429664245845,
+      "delta_elo_bootstrap_95": [
+        36.61569708208699,
+        96.1923443342004
+      ],
+      "verdict": "better than N",
+      "search": {
+        "D": {
+          "mean_depth": 4.7305345729227195,
+          "nps": 344298.2506059269
+        },
+        "N": {
+          "mean_depth": 4.989663706507497,
+          "nps": 382685.03749891726
+        }
+      }
+    },
+    "E": {
+      "pairs": 100,
+      "W": 103,
+      "D": 48,
+      "L": 49,
+      "score": 0.635,
+      "score_bootstrap_95": [
+        0.5975,
+        0.675
+      ],
+      "delta_elo": 96.1923443342004,
+      "delta_elo_bootstrap_95": [
+        68.62880996651522,
+        126.96816474086027
+      ],
+      "verdict": "better than N",
+      "search": {
+        "E": {
+          "mean_depth": 4.810228233305156,
+          "nps": 365521.0536854291
+        },
+        "N": {
+          "mean_depth": 5.040464063384267,
+          "nps": 386375.4667127074
+        }
+      }
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160"
+}

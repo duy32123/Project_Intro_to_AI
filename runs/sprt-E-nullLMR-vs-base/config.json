@@ -1,0 +1,47 @@
+{
+  "baseline": {
+    "N0": {
+      "flags": 0,
+      "student": "C:\\Users\\PC\\Downloads\\XiangqiLab_Elo\\research\\distill\\results\\selected\\cellE_v2.bin",
+      "student_sha256": "a07bd8c1ad5f01b259c06dc60406045edce1a0e63ad362b0913e47127d304bc3"
+    }
+  },
+  "binary": "001d58308e51df826dd359a03eb17008eab530f462c2f009b4e7f452c37c54c9",
+  "binary_path": "c:/Users/PC/Downloads/XiangqiLab_Elo/engine/native/windows-x64-xtree-x128b1.dll",
+  "candidate": {
+    "NL": {
+      "flags": 24,
+      "student": "C:\\Users\\PC\\Downloads\\XiangqiLab_Elo\\research\\distill\\results\\selected\\cellE_v2.bin",
+      "student_sha256": "a07bd8c1ad5f01b259c06dc60406045edce1a0e63ad362b0913e47127d304bc3"
+    }
+  },
+  "jobs": 6,
+  "limit": 160,
+  "mode": "clock 10.0+0.1",
+  "openings": "AB",
+  "openings_sha256": [
+    "2f39fa512de60efde20a168a71ea183e830162d5c7ab3c21e6c7e41578ec0e92",
+    "ad5bedd2f06b77933bbf692895df37530c3614803e8ff99e2fd55e5c5c05b71a"
+  ],
+  "pairs": 200,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "seed": 3160,
+  "sources": {
+    "engine/board.py": "ac4036a4409f8d3e47ea7c8d89088e91b145deeefac486652153049be65758fe",
+    "engine/ladder_match.py": "8de53cecc6b812c7919703cfa9cdd054dcc8326ad88b4e28436a3f5fba71fd02",
+    "engine/ladder_uci.py": "304ea1e7f3e133cb7dcdd83066057bcc6758bc8e04cf336904be33b4cccd4a9c",
+    "engine/native/xtree.c": "c7ec44cbaf258ea7de447254fe51894477bc2addb83782bf80f3a04fca5511f3",
+    "research/search/xmatch.py": "0853764ec5f6d098503126beb43afa099eeacb16b7cc2225b3400337aae50394",
+    "research/search/xtree.py": "2e7c9c1dfd45c059406fe2c98cf60919949a5252744208e72eb421568dab508d",
+    "research/search/xuci.py": "81142839c8e0ef268ca7397f6547ab9e18157bdb75169d03d2704ddfd555b153"
+  },
+  "sprt": {
+    "alpha": 0.05,
+    "beta": 0.05,
+    "elo": [
+      0.0,
+      10.0
+    ],
+    "min_pairs": 10
+  }
+}

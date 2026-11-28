@@ -1,0 +1,10 @@
+* text=auto
+*.bat text eol=crlf
+*.sh text eol=lf
+*.dll binary
+*.so binary
+*.bin binary
+*.npy binary
+*.pt binary
+*.gz binary
+*.sqlite binary

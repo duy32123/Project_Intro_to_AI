@@ -1,0 +1,16 @@
+{
+  "tag": "rank_a0.5",
+  "seed": 3162,
+  "alpha": 0.5,
+  "epochs": 32,
+  "n_value": 17652,
+  "n_pairs": 630406,
+  "pair_rule": {
+    "min_cp": 30,
+    "cap_cp": 300,
+    "T_cp": 100.0
+  },
+  "value_sha256": "0c13345f9b922582bac155a80188bfa5ee9996fce2ce97430ea1bec5d2e4e6dc",
+  "selection": "min val-parent q_regret; max q_top1; min old-val calibrated MAE; earliest epoch",
+  "code_sha256": "8bfa8543824687370e5fd04d542cb7f8bfeb05fe608ea89326191c9d99f5388c"
+}

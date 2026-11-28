@@ -1,0 +1,32 @@
+{
+  "candidate": "N1b",
+  "baseline": "N1a",
+  "pairs": 100,
+  "W": 76,
+  "D": 60,
+  "L": 64,
+  "score": 0.53,
+  "score_bootstrap_95": [
+    0.5,
+    0.5625
+  ],
+  "delta_elo": 20.87120466602866,
+  "delta_elo_bootstrap_95": [
+    0.0,
+    43.65778777002723
+  ],
+  "verdict": "not distinguishable from 50%",
+  "search": {
+    "N1b": {
+      "mean_depth": 4.847369720918746,
+      "mean_nodes": 48886.694615954555,
+      "nps": 134849.96021455148
+    },
+    "N1a": {
+      "mean_depth": 4.8766683143845775,
+      "mean_nodes": 49097.28126544735,
+      "nps": 133999.95790656845
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160"
+}

@@ -1,0 +1,59 @@
+{
+  "results": {
+    "E": {
+      "pairs": 100,
+      "W": 114,
+      "D": 44,
+      "L": 42,
+      "score": 0.68,
+      "score_bootstrap_95": [
+        0.6375,
+        0.7225
+      ],
+      "delta_elo": 130.9435737545322,
+      "delta_elo_bootstrap_95": [
+        98.06887127959209,
+        166.2299455879562
+      ],
+      "verdict": "better than N",
+      "search": {
+        "E": {
+          "mean_depth": 4.886960832920178,
+          "nps": 409832.06755448785
+        },
+        "N": {
+          "mean_depth": 4.9581395348837205,
+          "nps": 427967.0178767476
+        }
+      }
+    },
+    "D": {
+      "pairs": 100,
+      "W": 103,
+      "D": 36,
+      "L": 61,
+      "score": 0.605,
+      "score_bootstrap_95": [
+        0.5575,
+        0.6525
+      ],
+      "delta_elo": 74.06331161040346,
+      "delta_elo_bootstrap_95": [
+        40.132638674541624,
+        109.45028283367432
+      ],
+      "verdict": "better than N",
+      "search": {
+        "D": {
+          "mean_depth": 4.906857573474001,
+          "nps": 389641.1317290558
+        },
+        "N": {
+          "mean_depth": 4.944595821980018,
+          "nps": 406655.3455865654
+        }
+      }
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160"
+}

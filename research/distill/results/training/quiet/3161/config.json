@@ -1,0 +1,16 @@
+{
+  "tag": "quiet",
+  "seed": 3161,
+  "alpha": 0.0,
+  "epochs": 32,
+  "n_value": 14662,
+  "n_pairs": 0,
+  "pair_rule": {
+    "min_cp": 30,
+    "cap_cp": 300,
+    "T_cp": 100.0
+  },
+  "value_sha256": "c3e817ef2159d05b3558b51741a5d9c7527d59195f7d87ffc68e7bac4988d0c7",
+  "selection": "min val-parent q_regret; max q_top1; min old-val calibrated MAE; earliest epoch",
+  "code_sha256": "8bfa8543824687370e5fd04d542cb7f8bfeb05fe608ea89326191c9d99f5388c"
+}

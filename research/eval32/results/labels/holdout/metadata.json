@@ -1,0 +1,15 @@
+{
+  "engine_sha256": "0d57d64c212e78f96cba9e5e4f140d8872f8faa42ea631a27ab6c5db08509da3",
+  "nnue_sha256": "7d13d73569a9b571ba0eb20cf1596247bc2a42738967e61afef6482b231e900e",
+  "requested_depth": 8,
+  "engine_path": "C:\\Users\\LOQ\\Downloads\\XiangqiLab_Elo\\XiangqiLab_Elo\\tools\\pikafish-eval32\\Pikafish-Windows-x86-64-universal.exe",
+  "nnue_path": "C:\\Users\\LOQ\\Downloads\\XiangqiLab_Elo\\XiangqiLab_Elo\\tools\\pikafish-eval32\\pikafish.nnue",
+  "threads": 1,
+  "perspective": "side_to_move",
+  "score_transform": "cp_red = side * cp_stm; mate stored separately and excluded from CP regression",
+  "source_manifest_sha256": "bb7ded9bfb3f23cb5cc8ea8b03a2ae686c77face6276000f9c76b69013d42dbb",
+  "engine_uci_ids": [
+    "id name Pikafish 2026-09-06",
+    "id author the Pikafish developers (see AUTHORS file)"
+  ]
+}

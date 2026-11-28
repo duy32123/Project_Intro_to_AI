@@ -1,0 +1,30 @@
+{
+  "binaries": {
+    "windows-x64-tree.dll": "b8daa5f1426ac49168ef813a550e31314bccaa74ebae8b962b8dd78352b7ae03",
+    "windows-x64-tree32.dll": "e271e1b4725dd178a872d7c87a38c65373c66385a3c28aededc2cd6f6e142ead"
+  },
+  "blobs": {
+    "C": {
+      "path": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\research\\distill\\results\\selected\\cellC.bin",
+      "sha256": "4a8fa93207a200a1bd89fb4b8dfae9161e8774c245109aa39c6d7e2e94859988"
+    }
+  },
+  "jobs": 4,
+  "limit": 160,
+  "mode": "clock 10.0+0.1",
+  "openings": "B",
+  "openings_sha256": "ad5bedd2f06b77933bbf692895df37530c3614803e8ff99e2fd55e5c5c05b71a",
+  "pairs": 100,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "seed": 3160,
+  "sources": {
+    "board.py": "ac4036a4409f8d3e47ea7c8d89088e91b145deeefac486652153049be65758fe",
+    "ladder_match.py": "5aeada63ead784cdc8b693987bc4b0b8284ed3d13fd16f6ec4388a60903f8a07",
+    "ladder_native/eval32.h": "d85cd482ec13d717e48ded119f6967517fee4edfc1071bdfb86db549935ff3b9",
+    "ladder_native/tree.c": "2621d25610228ba4cfce226c6eb9162933fe640225a69bb98dda2607a1e5eea9",
+    "ladder_native/tree_eval32.c": "978c609a9e6a63454111eeaf71452140cc2824f7b9d2a3a24cd68af0c8538269",
+    "ladder_tree.py": "a23dc70652e8d1f916517da3ab5c300ecdbe7c8d846a613cf94c4b240e6885fc",
+    "ladder_tree32.py": "612d8475d4e0be50166e4838642c54b39a6d0c682201399e415628a4b6d44b80",
+    "ladder_uci.py": "7bfd1269549f2a924161181fbffa5fff9314d334090df0c2211500b7d0ff366e"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "tag": "augmented_matched_scaled",
+  "seed": 3162,
+  "epochs": 32,
+  "baseline": 0.625,
+  "n_train": 17652,
+  "n_validation": 2167,
+  "training_data_sha256": "2b3c443785e1dc5a9fb3e8e77b35ff5a565b0c4fd1666a2c4f00fd9c3620f995",
+  "validation_data_sha256": "19f9429bad55b396f35909f4c5b94bc36f362296a662d19e42edf4ea8a059793",
+  "selection": "max quantized validation Spearman; tie min train-calibrated validation MAE; then earliest epoch",
+  "validation_source": "unchanged old validation; no test labels accessed",
+  "code_sha256": "e5fe29011ab298f8afc6c9a90abe80a33059da38b1bbf7571763fbe573d944e6",
+  "torch_version": "2.11.0+cu128",
+  "key": [
+    -0.9337504036221747,
+    176.35991656169324,
+    27
+  ],
+  "metrics": {
+    "n": 2167,
+    "mae": 176.08444854637747,
+    "spearman": 0.9337504036221747,
+    "sign_50_400_n": 241,
+    "sign_50_400": 0.7759336099585062,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 608,
+      "50-401": 241,
+      "401-801": 721,
+      "801-1501": 597
+    },
+    "epoch": 27,
+    "calibration": 1.0067567567567568,
+    "calibrated_mae": 176.35991656169324,
+    "elapsed_seconds": 0.2531192999999803
+  },
+  "epoch": 27,
+  "weight_sha256": "7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189",
+  "network_sha256": "7c67f09a557d5536d622cd147677ec3fe5d4dbd8df0bee843ff72b964e4be189",
+  "bytes": 40428,
+  "format": "XQLAB032",
+  "baseline_num": 5,
+  "baseline_den": 8,
+  "baseline_rounding": "truncate toward zero AFTER whole handwritten score",
+  "residual_rounding": "llround, nearest integer half away from zero",
+  "float_scale": "little-endian float32 promoted to float64 for dot*scale*(400/128)",
+  "perspective": "red; negate exactly once for side-to-move",
+  "selected_before_test": true,
+  "selection_validation": "old validation split re-labelled with same teacher as arena; no test/holdout labels used",
+  "teacher": {
+    "engine_sha256": "0d57d64c212e78f96cba9e5e4f140d8872f8faa42ea631a27ab6c5db08509da3",
+    "nnue_sha256": "7d13d73569a9b571ba0eb20cf1596247bc2a42738967e61afef6482b231e900e",
+    "requested_depth": 8,
+    "engine_path": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\Pikafish-Windows-x86-64-universal.exe",
+    "nnue_path": "C:\\Users\\PC\\Documents\\XiangqiLab_Elo\\tools\\pikafish-eval32\\pikafish.nnue",
+    "threads": 1,
+    "perspective": "side_to_move",
+    "score_transform": "cp_red = side * cp_stm; mate stored separately and excluded from CP regression",
+    "source_manifest_sha256": "0592bac943d12b05922893d71ce7f23f78f84db466a992e1195081e51de01b28",
+    "engine_uci_ids": [
+      "id name Pikafish 2026-09-06",
+      "id author the Pikafish developers (see AUTHORS file)"
+    ]
+  },
+  "candidates": [
+    {
+      "tag": "matched_scaled",
+      "seed": 3160,
+      "key": [
+        -0.9299962597957928,
+        177.95882072733227,
+        30
+      ]
+    },
+    {
+      "tag": "matched_scaled",
+      "seed": 3161,
+      "key": [
+        -0.9307944010637205,
+        177.6714894541111,
+        23
+      ]
+    },
+    {
+      "tag": "matched_scaled",
+      "seed": 3162,
+      "key": [
+        -0.9307801141588283,
+        175.40470696815873,
+        28
+      ]
+    },
+    {
+      "tag": "augmented_matched_scaled",
+      "seed": 3160,
+      "key": [
+        -0.9319919407498441,
+        175.18271356645477,
+        26
+      ]
+    },
+    {
+      "tag": "augmented_matched_scaled",
+      "seed": 3161,
+      "key": [
+        -0.9320984936259475,
+        177.5507529327878,
+        25
+      ]
+    },
+    {
+      "tag": "augmented_matched_scaled",
+      "seed": 3162,
+      "key": [
+        -0.9337504036221747,
+        176.35991656169324,
+        27
+      ]
+    }
+  ]
+}

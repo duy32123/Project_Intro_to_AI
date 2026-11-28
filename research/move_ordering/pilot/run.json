@@ -1,0 +1,38 @@
+{
+  "source": {
+    "teacher": "Pikafish",
+    "source_revision": "0e96399168614a9b871ef236f9fe113fb33f0f6f",
+    "data_sha256": "74e27ad8773884b2e0401f92ed65f05c83db9eca5330b326d9dd4685d037d3b3",
+    "executable_sha256": "414cead7b701fa296ac229a9b5d331ede45e88ce18dab38eb28706dd98c27c15",
+    "nnue_sha256": "071aefc0730e124876a97609a4a75624d62fa5d3155858c9646a1a8272e9e458",
+    "depth": 12,
+    "threads": 1
+  },
+  "parameters": {
+    "command": "train",
+    "relabel": false,
+    "engine": null,
+    "net": null,
+    "out": "examples/pilot",
+    "data": "/workspace/scratch/31654d6c34e1/XiangqiLab/data/positions.jsonl.gz",
+    "train_size": 500,
+    "val_size": 100,
+    "teacher_depth": 12,
+    "workers": 4,
+    "depth": 3,
+    "test_size": 50,
+    "epochs": 2,
+    "rounds": 1,
+    "bandit_size": 8,
+    "repeats": 1,
+    "auto_depth": false,
+    "seconds": 2,
+    "pairs": 2,
+    "port": 8765
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "train_count": 500,
+  "val_count": 100,
+  "test_count": 50
+}

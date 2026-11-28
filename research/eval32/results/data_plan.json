@@ -1,0 +1,23 @@
+{
+  "old_test_positions": 2726,
+  "arena_unique_fens": 30499,
+  "arena_removed_old_canonical_overlap": 54,
+  "arena_selected": 1000,
+  "arena_groups": 50,
+  "arena_train_groups": 40,
+  "arena_val_groups": 10,
+  "group_rule": "source game union all colours/matchups/openings and canonical transpositions",
+  "old_test_policy": "Only corpus-only models evaluated on old test. Augmented models use independent new-source holdout.",
+  "fresh_arena_openings": 50,
+  "holdout_positions": 290,
+  "holdout_groups": 99,
+  "new_manifest_canonical_overlap_old_and_legacy": 0,
+  "new_manifest_source_overlap_holdout": 0,
+  "legacy_canonical_split_overlap": {
+    "train/val": 18,
+    "train/test": 26,
+    "val/test": 2
+  },
+  "legacy_cleaning": "final training removes train-vs-validation/test symmetry collisions and deduplicates within split; historical pilot is exploratory only",
+  "origin_policy": "Never use new holdout/openings or old test labels for selection; primary validation fixed old val for all models"
+}

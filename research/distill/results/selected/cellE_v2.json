@@ -1,0 +1,56 @@
+{
+  "cell": "E",
+  "width": 32,
+  "seed": 3160,
+  "epochs": 32,
+  "n_value": 1052946,
+  "code_sha256": "45ac3c7d4f087197dc8ea2834ac6d2c3a83387c1978e0ab44aa929db1b7d8244",
+  "selection": "exclude epochs <= 8; per epoch take mean q_regret and mean q_top1 over epochs e-2..e+2; min mean q_regret; max mean q_top1; min calibrated MAE of epoch e; earliest epoch; lowest seed",
+  "epoch": 26,
+  "window_epochs": 5,
+  "window_q_regret": 35.28839215686274,
+  "window_q_top1": 0.4141176470588236,
+  "metrics": {
+    "n": 2167,
+    "mae": 124.59760036917397,
+    "spearman": 0.937942631569974,
+    "sign_50_400_n": 241,
+    "sign_50_400": 0.8008298755186722,
+    "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+    "abs_cp_histogram": {
+      "0-50": 608,
+      "50-401": 241,
+      "401-801": 721,
+      "801-1501": 597
+    },
+    "parents": 425,
+    "static_top1": 0.3623529411764706,
+    "static_tau": 0.15122428781287817,
+    "static_regret": 86.93294117647059,
+    "q_top1": 0.4164705882352941,
+    "q_tau": 0.3069927322712438,
+    "q_regret": 36.49764705882353,
+    "epoch": 26,
+    "calibrated_mae": 124.61548361238938,
+    "elapsed_seconds": 42.72191709999606
+  },
+  "source": "width_v2\\E\\3160\\epochs\\ep26.bin",
+  "best_per_seed": {
+    "3160": {
+      "epoch": 26,
+      "window_q_regret": 35.28839215686274,
+      "window_q_top1": 0.4141176470588236
+    },
+    "3161": {
+      "epoch": 32,
+      "window_q_regret": 35.5913725490196,
+      "window_q_top1": 0.4006535947712418
+    },
+    "3162": {
+      "epoch": 15,
+      "window_q_regret": 36.02305882352941,
+      "window_q_top1": 0.3976470588235294
+    }
+  },
+  "network_sha256": "a07bd8c1ad5f01b259c06dc60406045edce1a0e63ad362b0913e47127d304bc3"
+}

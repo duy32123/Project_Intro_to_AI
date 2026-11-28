@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": {
+    "tree64_cellD": 13988,
+    "tree64_cellB": 14152,
+    "tree32_cellE": 13988
+  },
+  "rule": "native static_eval == side * netw.Net.red at every push and pop; incremental acc == rebuild"
+}

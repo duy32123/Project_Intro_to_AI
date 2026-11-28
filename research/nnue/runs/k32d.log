@@ -1,0 +1,25 @@
+{"epoch": 1, "val_mae": 188.8870086669922, "static_regret": 88.54117584228516, "static_top1": 0.35058823529411764, "parents": 425, "seconds": 5.622325300002558}
+{"epoch": 2, "val_mae": 172.8646240234375, "static_regret": 89.19529724121094, "static_top1": 0.35764705882352943, "parents": 425, "seconds": 5.358626000001095}
+{"epoch": 3, "val_mae": 164.17588806152344, "static_regret": 95.34587860107422, "static_top1": 0.35058823529411764, "parents": 425, "seconds": 5.429015199999412}
+{"epoch": 4, "val_mae": 156.77317810058594, "static_regret": 84.39058685302734, "static_top1": 0.35294117647058826, "parents": 425, "seconds": 5.421899000000849}
+{"epoch": 5, "val_mae": 153.5490264892578, "static_regret": 78.46588134765625, "static_top1": 0.35058823529411764, "parents": 425, "seconds": 5.36070959999779}
+{"epoch": 6, "val_mae": 149.9208221435547, "static_regret": 85.94352722167969, "static_top1": 0.35764705882352943, "parents": 425, "seconds": 5.368005600001197}
+{"epoch": 7, "val_mae": 148.10421752929688, "static_regret": 82.87529754638672, "static_top1": 0.3623529411764706, "parents": 425, "seconds": 5.360272900001291}
+{"epoch": 8, "val_mae": 146.89178466796875, "static_regret": 80.28235626220703, "static_top1": 0.3764705882352941, "parents": 425, "seconds": 5.366049200001726}
+{"epoch": 9, "val_mae": 148.253173828125, "static_regret": 88.20706176757812, "static_top1": 0.3458823529411765, "parents": 425, "seconds": 5.350375300000451}
+{"epoch": 10, "val_mae": 145.63002014160156, "static_regret": 79.84706115722656, "static_top1": 0.36, "parents": 425, "seconds": 5.3449775999979465}
+{"epoch": 11, "val_mae": 144.3235321044922, "static_regret": 78.20470428466797, "static_top1": 0.3976470588235294, "parents": 425, "seconds": 5.349379900002532}
+{"epoch": 12, "val_mae": 141.02842712402344, "static_regret": 80.76705932617188, "static_top1": 0.3623529411764706, "parents": 425, "seconds": 5.356830999997328}
+{"epoch": 13, "val_mae": 138.73179626464844, "static_regret": 81.9058837890625, "static_top1": 0.3623529411764706, "parents": 425, "seconds": 5.341635799999494}
+{"epoch": 14, "val_mae": 136.5166778564453, "static_regret": 80.04705810546875, "static_top1": 0.3458823529411765, "parents": 425, "seconds": 5.357631399998354}
+{"epoch": 15, "val_mae": 137.67782592773438, "static_regret": 75.5317611694336, "static_top1": 0.36941176470588233, "parents": 425, "seconds": 5.356180099999619}
+{"epoch": 16, "val_mae": 134.9787139892578, "static_regret": 78.38117980957031, "static_top1": 0.3623529411764706, "parents": 425, "seconds": 5.348845900000015}
+{"epoch": 17, "val_mae": 135.12010192871094, "static_regret": 82.5058822631836, "static_top1": 0.34823529411764703, "parents": 425, "seconds": 5.3567174000017985}
+{"epoch": 18, "val_mae": 134.1973114013672, "static_regret": 82.26823425292969, "static_top1": 0.37176470588235294, "parents": 425, "seconds": 5.359607499998674}
+{"epoch": 19, "val_mae": 132.8999786376953, "static_regret": 81.9317626953125, "static_top1": 0.3623529411764706, "parents": 425, "seconds": 5.3685545999978785}
+{"epoch": 20, "val_mae": 132.10569763183594, "static_regret": 81.08000183105469, "static_top1": 0.36941176470588233, "parents": 425, "seconds": 5.361468499999319}
+{"epoch": 21, "val_mae": 132.24136352539062, "static_regret": 80.10353088378906, "static_top1": 0.35764705882352943, "parents": 425, "seconds": 5.357436999998754}
+{"epoch": 22, "val_mae": 132.4560089111328, "static_regret": 82.6823501586914, "static_top1": 0.35294117647058826, "parents": 425, "seconds": 5.364681099999871}
+{"epoch": 23, "val_mae": 132.04928588867188, "static_regret": 80.70587921142578, "static_top1": 0.35058823529411764, "parents": 425, "seconds": 5.361134999999194}
+{"epoch": 24, "val_mae": 131.89138793945312, "static_regret": 84.52470397949219, "static_top1": 0.35294117647058826, "parents": 425, "seconds": 5.35269469999912}
+BEST king32_diff {"epoch": 15, "val_mae": 137.67782592773438, "static_regret": 75.5317611694336, "static_top1": 0.36941176470588233, "parents": 425, "seconds": 5.356180099999619} params 362976

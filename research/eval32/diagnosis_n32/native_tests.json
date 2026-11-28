@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "parents": 10,
+  "child_checks": 318,
+  "checks": [
+    "N static equals handwritten evaluator",
+    "lambda0 exactly N-scale; lambda1 exactly deployed integer N+32",
+    "N full-window q equals Python N q at ply1 left3",
+    "max child q equals actual demo DLL depth1 play-mode root for all three evaluators",
+    "make/undo parent invariant",
+    "tie metrics equal existing diagnose32 metrics"
+  ]
+}

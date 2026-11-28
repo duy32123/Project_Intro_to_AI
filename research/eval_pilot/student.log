@@ -1,0 +1,4 @@
+best float MAE (np.float32(201.92097), 16)
+sim quantized MAE 201.97478 range -0.359375 0.28125
+integer MAE 201.97475 binary bytes 40428
+delta vs PST, by-game bootstrap 95% [-42.61505098 -22.61276014]

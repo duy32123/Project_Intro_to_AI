@@ -1,0 +1,240 @@
+{
+  "exploratory": true,
+  "differences": [
+    {
+      "level": "static",
+      "model": "lambda0",
+      "reference": "N+32",
+      "metric": "top1",
+      "delta": 0.04921259842519685,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.0020927506150061415,
+        0.10095104346712754
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0",
+      "reference": "N+32",
+      "metric": "tau",
+      "delta": -0.004696730497188772,
+      "n": 252,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.0327022467108522,
+        0.020385807617684156
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0",
+      "reference": "N+32",
+      "metric": "regret",
+      "delta": 6.9445538057742775,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -17.886857351048526,
+        32.75870264772575
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0.25",
+      "reference": "N+32",
+      "metric": "top1",
+      "delta": 0.07611548556430447,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        0.03703703703703704,
+        0.11616455250176175
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0.25",
+      "reference": "N+32",
+      "metric": "tau",
+      "delta": 0.017181988941180386,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        0.009845121955243088,
+        0.0244650134196589
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0.25",
+      "reference": "N+32",
+      "metric": "regret",
+      "delta": -1.1410761154855649,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -15.708027368895918,
+        13.685724974200202
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0.5",
+      "reference": "N+32",
+      "metric": "top1",
+      "delta": 0.03740157480314961,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        0.0058823529411764705,
+        0.07003891050583658
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0.5",
+      "reference": "N+32",
+      "metric": "tau",
+      "delta": 0.00866732727091577,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        0.004418719899734987,
+        0.01306088304888088
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0.5",
+      "reference": "N+32",
+      "metric": "regret",
+      "delta": -9.496062992125983,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -20.502624561543367,
+        0.4840047430830039
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0",
+      "reference": "N+32",
+      "metric": "top1",
+      "delta": 0.0879265091863517,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        0.03447996332573013,
+        0.14285714285714285
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0",
+      "reference": "N+32",
+      "metric": "tau",
+      "delta": 0.035018937225431354,
+      "n": 253,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        0.014129763238954455,
+        0.055378354547508786
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0",
+      "reference": "N+32",
+      "metric": "regret",
+      "delta": -10.405511811023622,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -22.980311677090192,
+        0.6083936551195392
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.25",
+      "reference": "N+32",
+      "metric": "top1",
+      "delta": 0.09448818897637795,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        0.052,
+        0.1376554082055532
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.25",
+      "reference": "N+32",
+      "metric": "tau",
+      "delta": 0.029254990279060453,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        0.019059849782470464,
+        0.03916593652234637
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.25",
+      "reference": "N+32",
+      "metric": "regret",
+      "delta": -11.275590551181102,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -18.685502007414357,
+        -4.537582800629981
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.5",
+      "reference": "N+32",
+      "metric": "top1",
+      "delta": 0.047244094488188976,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        0.013671875,
+        0.08171298693613054
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.5",
+      "reference": "N+32",
+      "metric": "tau",
+      "delta": 0.01985751362828673,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        0.0132441137527326,
+        0.02641018470088381
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.5",
+      "reference": "N+32",
+      "metric": "regret",
+      "delta": -7.078740157480315,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -12.553458498023716,
+        -2.0075620864644774
+      ]
+    }
+  ],
+  "caution": "Multiple post-hoc lambda comparisons, no multiplicity adjustment. New openings required for confirmation."
+}

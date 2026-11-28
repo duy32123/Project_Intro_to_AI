@@ -1,0 +1,27 @@
+{
+  "seed": 20261127,
+  "take": {
+    "old_train": 3400,
+    "arena_train": 600,
+    "old_val": 500,
+    "arena_val": 100
+  },
+  "parents": 4600,
+  "sha256": "4882f828b984db2ecaabc61e07ed6d7a47c6f77d6aaebfa2399c72faa7f610c3",
+  "children": 87728,
+  "excluded": {
+    "fewer_than_2_legal": 194,
+    "parent_forbidden_geometry": 5,
+    "child_forbidden_geometry": 22,
+    "duplicate_parent": 2
+  },
+  "splits": {
+    "train": 4000,
+    "val": 600
+  },
+  "groups": {
+    "train": 534,
+    "val": 73
+  },
+  "rule": "val selected first; parents and all children avoid test/holdout/diagnosis/opening geometry; train-parent children also avoid old-val geometry; source games disjoint between splits"
+}

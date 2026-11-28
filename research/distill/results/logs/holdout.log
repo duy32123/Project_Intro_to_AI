@@ -1,0 +1,9 @@
+holdout_teacher.sqlite: 7990 unique FEN, 7990 uncached, 6 workers
+  labelled 1000/7990 (58.1/s, ETA 2.0 min)
+  labelled 2000/7990 (60.5/s, ETA 1.6 min)
+  labelled 3000/7990 (64.4/s, ETA 1.3 min)
+  labelled 4000/7990 (67.4/s, ETA 1.0 min)
+  labelled 5000/7990 (67.9/s, ETA 0.7 min)
+  labelled 6000/7990 (67.6/s, ETA 0.5 min)
+  labelled 7000/7990 (68.3/s, ETA 0.2 min)
+Sealed final holdout: 300 parents, children labelled; no metrics computed

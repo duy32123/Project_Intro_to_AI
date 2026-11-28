@@ -1,0 +1,32 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>XiangqiLab · Đấu trực tiếp</title>
+<style>
+*{box-sizing:border-box}body{font:17px system-ui,sans-serif;color:#193a34;background:#faf7ed;max-width:1030px;margin:30px auto;padding:16px}h1{font:38px Georgia;margin:.3em 0 .6em}main{display:grid;grid-template-columns:minmax(300px,490px) 1fr;gap:30px}.board{border:3px solid #684e32;display:grid;grid-template-columns:repeat(9,1fr);background:#f0cf98}.sq{border:1px solid #986e45;background:transparent;padding:2px;aspect-ratio:1;cursor:pointer;display:grid;place-items:center}.sq:nth-child(n+37):nth-child(-n+45){border-bottom:5px solid #649b9c}.man{border:2px solid currentColor;border-radius:50%;width:92%;height:92%;display:grid;place-items:center;background:#ffedbf;font:bold clamp(19px,3vw,32px) serif;color:#182c29}.red{color:#a02b24}.last{background:#dfb477}.selected{background:#d6a74c}.target{box-shadow:inset 0 0 0 4px #518c74}button,select{font:inherit;padding:8px;margin-bottom:6px}button.sq{margin:0}#status{font-weight:bold}#moves{font:14px monospace;line-height:1.6;overflow-wrap:anywhere}aside{min-width:0}button{cursor:pointer}@media(max-width:700px){main{grid-template-columns:1fr}body{margin:0}}
+</style><h1>Cờ tướng · Đấu trực tiếp</h1><main><div class="board" id="board"></div><aside><p id="players"></p><p id="status" aria-live="polite"></p>
+<button id="advance">Đi một lượt</button> <button id="auto">Tự động</button><hr>
+<select id="mode"><option value="watch">XiangqiLab gặp Fairy</option><option value="play">Người chơi gặp XiangqiLab</option></select> <button id="new">Ván mới</button>
+<p id="moves"></p><p id="err"></p></aside></main>
+<script>
+const $=id=>document.getElementById(id),red=' 兵傌相俥炮仕帥',black=' 卒馬象車砲士將';
+let state,sel='',busy=false,timer=null;
+const loc=s=>String.fromCharCode(97+s%9)+(9-Math.floor(s/9));
+function pause(){clearInterval(timer);timer=null;$('auto').textContent='Tự động'}
+function draw(){
+ const b=$('board');b.replaceChildren();
+ state.cells.forEach((p,i)=>{const s=loc(i),sq=document.createElement('button');sq.title=s;sq.className='sq';sq.setAttribute('aria-label',s);
+ if(state.history.at(-1)?.includes(s))sq.classList.add('last');
+ if(sel===s)sq.classList.add('selected');if(sel&&state.legal.includes(sel+s))sq.classList.add('target');
+ if(p){const man=document.createElement('span');man.className='man'+(p>0?' red':'');man.textContent=(p>0?red:black)[Math.abs(p)];sq.append(man)}
+ sq.onclick=async()=>{if(busy||state.mode!=='play'||state.side!==1||state.end)return;if(sel&&state.legal.includes(sel+s)){await call('human',{move:sel+s});if(!state.end&&state.side===-1)await call('step')}else{sel=state.legal.some(m=>m.startsWith(s))?s:'';draw()}};b.append(sq)});
+ $('players').textContent=state.mode==='watch'?'Đỏ · XiangqiLab '+state.bot+'   /   Đen · Fairy Skill '+state.skill:'Đỏ · Người chơi   /   Đen · XiangqiLab '+state.bot;
+ $('status').textContent=state.end||('Đến lượt '+(state.side===1?'Đỏ':'Đen')+' · '+state.history.length+' lượt đã đi');
+ $('advance').disabled=!!state.end||(state.mode==='play'&&state.side===1);
+ $('auto').disabled=!!state.end||state.mode==='play';$('moves').textContent=state.history.join('  ');
+ if(state.end)pause();
+}
+async function call(action,extra={}){if(busy)return;busy=true;$('err').textContent='';try{
+ const r=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,ply:state?.history.length||0,...extra})});
+ const j=await r.json();if(!r.ok)throw Error(j.error);state=j;sel='';draw();
+ }catch(e){pause();$('err').textContent=e.message}finally{busy=false}}
+$('advance').onclick=()=>call('step');$('auto').onclick=()=>{if(timer){pause();return}timer=setInterval(()=>call('step'),350);$('auto').textContent='Tạm dừng'};
+$('new').onclick=()=>{pause();call('reset',{mode:$('mode').value})};call('state');
+</script></html>

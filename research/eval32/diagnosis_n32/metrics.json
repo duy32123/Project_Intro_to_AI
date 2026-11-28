@@ -1,0 +1,566 @@
+{
+  "results": [
+    {
+      "level": "static",
+      "model": "N",
+      "metric": "top1",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.2803149606299213
+    },
+    {
+      "level": "static",
+      "model": "N",
+      "metric": "tau",
+      "n": 252,
+      "groups": 99,
+      "mean": 0.15920748227276255
+    },
+    {
+      "level": "static",
+      "model": "N",
+      "metric": "regret",
+      "n": 254,
+      "groups": 99,
+      "mean": 117.43149606299212
+    },
+    {
+      "level": "static",
+      "model": "lambda0",
+      "metric": "top1",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.27755905511811024
+    },
+    {
+      "level": "static",
+      "model": "lambda0",
+      "metric": "tau",
+      "n": 252,
+      "groups": 99,
+      "mean": 0.16143496761374837
+    },
+    {
+      "level": "static",
+      "model": "lambda0",
+      "metric": "regret",
+      "n": 254,
+      "groups": 99,
+      "mean": 117.26148293963254
+    },
+    {
+      "level": "static",
+      "model": "lambda0.25",
+      "metric": "top1",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.3044619422572179
+    },
+    {
+      "level": "static",
+      "model": "lambda0.25",
+      "metric": "tau",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.18987957919297627
+    },
+    {
+      "level": "static",
+      "model": "lambda0.25",
+      "metric": "regret",
+      "n": 254,
+      "groups": 99,
+      "mean": 109.17585301837269
+    },
+    {
+      "level": "static",
+      "model": "lambda0.5",
+      "metric": "top1",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.265748031496063
+    },
+    {
+      "level": "static",
+      "model": "lambda0.5",
+      "metric": "tau",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.18136491752271167
+    },
+    {
+      "level": "static",
+      "model": "lambda0.5",
+      "metric": "regret",
+      "n": 254,
+      "groups": 99,
+      "mean": 100.82086614173228
+    },
+    {
+      "level": "static",
+      "model": "N+32",
+      "metric": "top1",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.2283464566929134
+    },
+    {
+      "level": "static",
+      "model": "N+32",
+      "metric": "tau",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.1726975902517959
+    },
+    {
+      "level": "static",
+      "model": "N+32",
+      "metric": "regret",
+      "n": 254,
+      "groups": 99,
+      "mean": 110.31692913385827
+    },
+    {
+      "level": "quiescence",
+      "model": "N",
+      "metric": "top1",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.36679790026246717
+    },
+    {
+      "level": "quiescence",
+      "model": "N",
+      "metric": "tau",
+      "n": 253,
+      "groups": 99,
+      "mean": 0.3329330668383058
+    },
+    {
+      "level": "quiescence",
+      "model": "N",
+      "metric": "regret",
+      "n": 254,
+      "groups": 99,
+      "mean": 51.878608923884514
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0",
+      "metric": "top1",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.36351706036745407
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0",
+      "metric": "tau",
+      "n": 253,
+      "groups": 99,
+      "mean": 0.3338697297539142
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0",
+      "metric": "regret",
+      "n": 254,
+      "groups": 99,
+      "mean": 50.931102362204726
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.25",
+      "metric": "top1",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.3700787401574803
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.25",
+      "metric": "tau",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.3308662127582186
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.25",
+      "metric": "regret",
+      "n": 254,
+      "groups": 99,
+      "mean": 50.061023622047244
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.5",
+      "metric": "top1",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.3228346456692913
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.5",
+      "metric": "tau",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.32146873610744486
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.5",
+      "metric": "regret",
+      "n": 254,
+      "groups": 99,
+      "mean": 54.25787401574803
+    },
+    {
+      "level": "quiescence",
+      "model": "N+32",
+      "metric": "top1",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.2755905511811024
+    },
+    {
+      "level": "quiescence",
+      "model": "N+32",
+      "metric": "tau",
+      "n": 254,
+      "groups": 99,
+      "mean": 0.3016112224791581
+    },
+    {
+      "level": "quiescence",
+      "model": "N+32",
+      "metric": "regret",
+      "n": 254,
+      "groups": 99,
+      "mean": 61.33661417322835
+    }
+  ],
+  "differences": [
+    {
+      "level": "static",
+      "model": "lambda0",
+      "reference": "N",
+      "metric": "top1",
+      "delta": -0.002755905511811024,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.008232118758434548,
+        0.0
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0",
+      "reference": "N",
+      "metric": "tau",
+      "delta": 0.0022274853409857912,
+      "n": 252,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        0.0009004266205120958,
+        0.0036269317476520808
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0",
+      "reference": "N",
+      "metric": "regret",
+      "delta": -0.17001312335957985,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.8565382314343054,
+        0.4952932396543313
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0.25",
+      "reference": "N",
+      "metric": "top1",
+      "delta": 0.024146981627296588,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.01228793183940243,
+        0.06171960595119521
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0.25",
+      "reference": "N",
+      "metric": "tau",
+      "delta": 0.02424256977095162,
+      "n": 252,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        0.0019816156788708193,
+        0.049175023583638226
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0.25",
+      "reference": "N",
+      "metric": "regret",
+      "delta": -8.255643044619422,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -29.924677259092615,
+        11.724625983246497
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0.5",
+      "reference": "N",
+      "metric": "top1",
+      "delta": -0.01456692913385827,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.06070038910505836,
+        0.0305898129366689
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0.5",
+      "reference": "N",
+      "metric": "tau",
+      "delta": 0.01566033142076426,
+      "n": 252,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.0085668007310583,
+        0.042450747301017035
+      ]
+    },
+    {
+      "level": "static",
+      "model": "lambda0.5",
+      "reference": "N",
+      "metric": "regret",
+      "delta": -16.61062992125984,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -41.04686934462501,
+        6.792948735695826
+      ]
+    },
+    {
+      "level": "static",
+      "model": "N+32",
+      "reference": "N",
+      "metric": "top1",
+      "delta": -0.05196850393700787,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.10358565737051793,
+        -0.0003890299415591242
+      ]
+    },
+    {
+      "level": "static",
+      "model": "N+32",
+      "reference": "N",
+      "metric": "tau",
+      "delta": 0.006924215838174563,
+      "n": 252,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.018122127663611955,
+        0.034805835585266134
+      ]
+    },
+    {
+      "level": "static",
+      "model": "N+32",
+      "reference": "N",
+      "metric": "regret",
+      "delta": -7.114566929133856,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -32.91015509657972,
+        17.719931501752367
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0",
+      "reference": "N",
+      "metric": "top1",
+      "delta": -0.0032808398950131237,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.01098298042409435,
+        0.0026350461133069825
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0",
+      "reference": "N",
+      "metric": "tau",
+      "delta": 0.0009366629156084639,
+      "n": 253,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -7.50988483017508e-05,
+        0.001976399721384309
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0",
+      "reference": "N",
+      "metric": "regret",
+      "delta": -0.9475065616797903,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -3.582727800239593,
+        0.6977432375760109
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.25",
+      "reference": "N",
+      "metric": "top1",
+      "delta": 0.0032808398950131255,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.03717961487383798,
+        0.04382641190961343
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.25",
+      "reference": "N",
+      "metric": "tau",
+      "delta": -0.004711651658117949,
+      "n": 253,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.02121584344192927,
+        0.012092901614632614
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.25",
+      "reference": "N",
+      "metric": "regret",
+      "delta": -1.8175853018372703,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -10.110323879045138,
+        6.710457645250565
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.5",
+      "reference": "N",
+      "metric": "top1",
+      "delta": -0.04396325459317585,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.08888998682476944,
+        0.0012919896640826878
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.5",
+      "reference": "N",
+      "metric": "tau",
+      "delta": -0.014146272485376922,
+      "n": 253,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.03218944227593757,
+        0.004027464679559566
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "lambda0.5",
+      "reference": "N",
+      "metric": "regret",
+      "delta": 2.379265091863518,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -7.7666037603970075,
+        14.136947263031207
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "N+32",
+      "reference": "N",
+      "metric": "top1",
+      "delta": -0.09120734908136482,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.14583542503346722,
+        -0.03796358965681679
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "N+32",
+      "reference": "N",
+      "metric": "tau",
+      "delta": -0.0340822743098229,
+      "n": 253,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -0.05411539181093826,
+        -0.01355172279802848
+      ]
+    },
+    {
+      "level": "quiescence",
+      "model": "N+32",
+      "reference": "N",
+      "metric": "regret",
+      "delta": 9.458005249343833,
+      "n": 254,
+      "groups": 99,
+      "paired_group_bootstrap_95": [
+        -2.1996408684441517,
+        22.309668086602233
+      ]
+    }
+  ],
+  "exclusions": {
+    "at_least_one_mate_child": 36
+  },
+  "requested": 290,
+  "kept": 254,
+  "child_moves": 6915,
+  "bootstrap_seed": 20261126,
+  "lambda_policy": "Exploratory on already-used fresh holdout. No claim of independent lambda selection; no new arena run."
+}

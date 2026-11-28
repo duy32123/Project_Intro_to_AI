@@ -1,0 +1,219 @@
+{
+  "network_bytes": 40428,
+  "network_sha256": "7a8669df1da38f719f4755ce5d5d6ee0961286841a79cb7ea924db4c452b87b8",
+  "scales": {
+    "handwritten": 1.0,
+    "fixed_0.625": 0.625,
+    "calibrated_train_only": 0.6227501799856011
+  },
+  "train_n": 16334,
+  "validation_n": 2101,
+  "validation": {
+    "handwritten": {
+      "n": 2101,
+      "mae": 403.39171822941455,
+      "spearman": 0.875371533918095,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.6640926640926641,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 617,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          358.0646585773084,
+          449.59004205017277
+        ],
+        "spearman": [
+          0.8322046427985406,
+          0.9023152521613242
+        ],
+        "sign_50_400": [
+          0.5729085454406482,
+          0.75
+        ]
+      }
+    },
+    "fixed_0.625": {
+      "n": 2101,
+      "mae": 270.4969062351261,
+      "spearman": 0.875371533918095,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.6640926640926641,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 617,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          242.2176453112788,
+          300.03149701101285
+        ],
+        "spearman": [
+          0.8322046427985406,
+          0.9023152521613242
+        ],
+        "sign_50_400": [
+          0.5729085454406482,
+          0.75
+        ]
+      }
+    },
+    "calibrated_train_only": {
+      "n": 2101,
+      "mae": 270.4108695197768,
+      "spearman": 0.875371533918095,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.6640926640926641,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 617,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          242.22467598358588,
+          300.0071628105571
+        ],
+        "spearman": [
+          0.8322046427985406,
+          0.9023152521613242
+        ],
+        "sign_50_400": [
+          0.5729085454406482,
+          0.75
+        ]
+      }
+    },
+    "N-scale_integer": {
+      "n": 2101,
+      "mae": 270.48453117563065,
+      "spearman": 0.8753532903692881,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.6640926640926641,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 617,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          242.18664937249116,
+          300.0433118723519
+        ],
+        "spearman": [
+          0.8322679703444359,
+          0.9023168361382238
+        ],
+        "sign_50_400": [
+          0.5729085454406482,
+          0.75
+        ]
+      }
+    },
+    "E": {
+      "n": 2101,
+      "mae": 234.44597810566398,
+      "spearman": 0.8976900467342559,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.7374517374517374,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 617,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          213.83874065118187,
+          256.94048321668
+        ],
+        "spearman": [
+          0.8562049416371461,
+          0.9245869491267217
+        ],
+        "sign_50_400": [
+          0.674227367820464,
+          0.7978089421252372
+        ]
+      }
+    },
+    "pilot_float_residual": {
+      "n": 2101,
+      "mae": 201.9747507118427,
+      "spearman": 0.914016615250429,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.7915057915057915,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 617,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          184.64386103009065,
+          221.57127906656498
+        ],
+        "spearman": [
+          0.8762265481599256,
+          0.9382832199412142
+        ],
+        "sign_50_400": [
+          0.7293212724953178,
+          0.852026164874552
+        ]
+      }
+    },
+    "pilot_deployed_rounding": {
+      "n": 2101,
+      "mae": 201.97334602570206,
+      "spearman": 0.9140224456129346,
+      "sign_50_400_n": 259,
+      "sign_50_400": 0.7915057915057915,
+      "zero_rule": "teacher zero excluded by band; predicted zero counts as incorrect",
+      "abs_cp_histogram": {
+        "0-50": 617,
+        "50-401": 259,
+        "401-801": 554,
+        "801-1501": 671
+      },
+      "groups": 63,
+      "bootstrap_95": {
+        "mae": [
+          184.6340297641713,
+          221.56409841979115
+        ],
+        "spearman": [
+          0.876197912641539,
+          0.9382831156005201
+        ],
+        "sign_50_400": [
+          0.7293212724953178,
+          0.852026164874552
+        ]
+      }
+    }
+  },
+  "scaling_fraction_of_E_mae_gain": 0.7866123874857377,
+  "interpretation": "Fraction of validation MAE reduction reproduced by rescaling; not fraction of useless Elo signal",
+  "convention": "Source teacher CP is side-to-move; target cp_red=board.side*teacher_cp. Native returns side*red_eval."
+}

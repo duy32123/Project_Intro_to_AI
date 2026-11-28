@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "depth": 5,
+  "xtree_sha256": "31f1c7e1df7c777db7901a8ff074b2d286b1656b385d96d17e8d24ea2b8846c3",
+  "N": {
+    "signature": "8c094e099655cefa33c87ac0049483f98b9118b267d3c7989313f9841cb70d89",
+    "total_nodes": 2733447,
+    "seconds": 4.296999999998661
+  },
+  "N_plus_V3": {
+    "signature": "66da281932014aae9e8d70979da1b86346a02b1303736875556650dde8b5b2f7",
+    "total_nodes": 2514840,
+    "seconds": 6.0459999999984575
+  },
+  "node_limit": {
+    "limit": 27334,
+    "signature": "c76ef59442aaecaa2eb3b6a74ceb0f0995bc5fa1f6501f8e032499d599932174"
+  }
+}

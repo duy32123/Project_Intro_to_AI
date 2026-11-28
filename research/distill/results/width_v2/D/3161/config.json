@@ -1,0 +1,9 @@
+{
+  "cell": "D",
+  "width": 64,
+  "seed": 3161,
+  "epochs": 32,
+  "n_value": 103485,
+  "code_sha256": "45ac3c7d4f087197dc8ea2834ac6d2c3a83387c1978e0ab44aa929db1b7d8244",
+  "selection": "min val-parent q_regret; max q_top1; min old-val calibrated MAE; earliest epoch"
+}

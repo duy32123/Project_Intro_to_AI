@@ -1,0 +1,2695 @@
+[
+  {
+    "title": "N+32 tệ hơn sau q",
+    "parent": {
+      "id": 154,
+      "fen": "2R6/8r/4k4/p1C3p2/2P6/P7p/r8/3AB4/9/4KA3 w - - 0 1",
+      "group": "fresh-109",
+      "children": [
+        {
+          "move": "c9c8",
+          "fen": "9/2R5r/4k4/p1C3p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -1038,
+          "predictions": {
+            "N": [
+              53,
+              -865
+            ],
+            "lambda0": [
+              33,
+              -540
+            ],
+            "lambda0.25": [
+              90,
+              -555
+            ],
+            "lambda0.5": [
+              147,
+              -569
+            ],
+            "N+32": [
+              261,
+              -599
+            ]
+          }
+        },
+        {
+          "move": "c9c7",
+          "fen": "9/8r/2R1k4/p1C3p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 564,
+          "predictions": {
+            "N": [
+              53,
+              53
+            ],
+            "lambda0": [
+              33,
+              33
+            ],
+            "lambda0.25": [
+              92,
+              65
+            ],
+            "lambda0.5": [
+              151,
+              97
+            ],
+            "N+32": [
+              270,
+              161
+            ]
+          }
+        },
+        {
+          "move": "c9d9",
+          "fen": "3R5/8r/4k4/p1C3p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -377,
+          "predictions": {
+            "N": [
+              55,
+              -65
+            ],
+            "lambda0": [
+              34,
+              -40
+            ],
+            "lambda0.25": [
+              59,
+              1
+            ],
+            "lambda0.5": [
+              85,
+              42
+            ],
+            "N+32": [
+              135,
+              124
+            ]
+          }
+        },
+        {
+          "move": "c9e9",
+          "fen": "4R4/8r/4k4/p1C3p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -203,
+          "predictions": {
+            "N": [
+              57,
+              49
+            ],
+            "lambda0": [
+              35,
+              30
+            ],
+            "lambda0.25": [
+              26,
+              15
+            ],
+            "lambda0.5": [
+              17,
+              -5
+            ],
+            "N+32": [
+              -1,
+              -45
+            ]
+          }
+        },
+        {
+          "move": "c9f9",
+          "fen": "5R3/8r/4k4/p1C3p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -349,
+          "predictions": {
+            "N": [
+              55,
+              -65
+            ],
+            "lambda0": [
+              34,
+              -40
+            ],
+            "lambda0.25": [
+              57,
+              -5
+            ],
+            "lambda0.5": [
+              81,
+              30
+            ],
+            "N+32": [
+              127,
+              101
+            ]
+          }
+        },
+        {
+          "move": "c9g9",
+          "fen": "6R2/8r/4k4/p1C3p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -440,
+          "predictions": {
+            "N": [
+              53,
+              48
+            ],
+            "lambda0": [
+              33,
+              30
+            ],
+            "lambda0.25": [
+              76,
+              65
+            ],
+            "lambda0.5": [
+              119,
+              99
+            ],
+            "N+32": [
+              205,
+              168
+            ]
+          }
+        },
+        {
+          "move": "c9h9",
+          "fen": "7R1/8r/4k4/p1C3p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -393,
+          "predictions": {
+            "N": [
+              51,
+              -69
+            ],
+            "lambda0": [
+              31,
+              -43
+            ],
+            "lambda0.25": [
+              66,
+              -6
+            ],
+            "lambda0.5": [
+              101,
+              30
+            ],
+            "N+32": [
+              172,
+              104
+            ]
+          }
+        },
+        {
+          "move": "c9i9",
+          "fen": "8R/8r/4k4/p1C3p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -972,
+          "predictions": {
+            "N": [
+              49,
+              -861
+            ],
+            "lambda0": [
+              30,
+              -538
+            ],
+            "lambda0.25": [
+              55,
+              -530
+            ],
+            "lambda0.5": [
+              79,
+              -521
+            ],
+            "N+32": [
+              128,
+              -504
+            ]
+          }
+        },
+        {
+          "move": "c9b9",
+          "fen": "1R7/8r/4k4/p1C3p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -338,
+          "predictions": {
+            "N": [
+              51,
+              -69
+            ],
+            "lambda0": [
+              31,
+              -43
+            ],
+            "lambda0.25": [
+              58,
+              -26
+            ],
+            "lambda0.5": [
+              85,
+              -9
+            ],
+            "N+32": [
+              140,
+              25
+            ]
+          }
+        },
+        {
+          "move": "c9a9",
+          "fen": "R8/8r/4k4/p1C3p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -290,
+          "predictions": {
+            "N": [
+              49,
+              -71
+            ],
+            "lambda0": [
+              30,
+              -44
+            ],
+            "lambda0.25": [
+              74,
+              -1
+            ],
+            "lambda0.5": [
+              119,
+              41
+            ],
+            "N+32": [
+              207,
+              127
+            ]
+          }
+        },
+        {
+          "move": "c6c7",
+          "fen": "2R6/8r/2C1k4/p5p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -280,
+          "predictions": {
+            "N": [
+              53,
+              -67
+            ],
+            "lambda0": [
+              33,
+              -41
+            ],
+            "lambda0.25": [
+              57,
+              -21
+            ],
+            "lambda0.5": [
+              81,
+              0
+            ],
+            "N+32": [
+              128,
+              40
+            ]
+          }
+        },
+        {
+          "move": "c6c8",
+          "fen": "2R6/2C5r/4k4/p5p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -220,
+          "predictions": {
+            "N": [
+              53,
+              -67
+            ],
+            "lambda0": [
+              33,
+              -41
+            ],
+            "lambda0.25": [
+              81,
+              -5
+            ],
+            "lambda0.5": [
+              130,
+              31
+            ],
+            "N+32": [
+              226,
+              103
+            ]
+          }
+        },
+        {
+          "move": "c6d6",
+          "fen": "2R6/8r/4k4/p2C2p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -251,
+          "predictions": {
+            "N": [
+              56,
+              -64
+            ],
+            "lambda0": [
+              35,
+              -40
+            ],
+            "lambda0.25": [
+              79,
+              -9
+            ],
+            "lambda0.5": [
+              124,
+              23
+            ],
+            "N+32": [
+              213,
+              86
+            ]
+          }
+        },
+        {
+          "move": "c6e6",
+          "fen": "2R6/8r/4k4/p3C1p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -325,
+          "predictions": {
+            "N": [
+              59,
+              -61
+            ],
+            "lambda0": [
+              36,
+              -38
+            ],
+            "lambda0.25": [
+              63,
+              -21
+            ],
+            "lambda0.5": [
+              89,
+              -4
+            ],
+            "N+32": [
+              143,
+              31
+            ]
+          }
+        },
+        {
+          "move": "c6f6",
+          "fen": "2R6/8r/4k4/p4Cp2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -195,
+          "predictions": {
+            "N": [
+              56,
+              -64
+            ],
+            "lambda0": [
+              35,
+              -40
+            ],
+            "lambda0.25": [
+              61,
+              -21
+            ],
+            "lambda0.5": [
+              87,
+              -2
+            ],
+            "N+32": [
+              138,
+              35
+            ]
+          }
+        },
+        {
+          "move": "c6b6",
+          "fen": "2R6/8r/4k4/pC4p2/2P6/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -179,
+          "predictions": {
+            "N": [
+              50,
+              -70
+            ],
+            "lambda0": [
+              31,
+              -43
+            ],
+            "lambda0.25": [
+              56,
+              -9
+            ],
+            "lambda0.5": [
+              81,
+              25
+            ],
+            "N+32": [
+              131,
+              92
+            ]
+          }
+        },
+        {
+          "move": "c5d5",
+          "fen": "2R6/8r/4k4/p1C3p2/3P5/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -60,
+          "predictions": {
+            "N": [
+              57,
+              -63
+            ],
+            "lambda0": [
+              35,
+              -39
+            ],
+            "lambda0.25": [
+              91,
+              9
+            ],
+            "lambda0.5": [
+              147,
+              58
+            ],
+            "N+32": [
+              258,
+              155
+            ]
+          }
+        },
+        {
+          "move": "c5b5",
+          "fen": "2R6/8r/4k4/p1C3p2/1P7/P7p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -95,
+          "predictions": {
+            "N": [
+              49,
+              -71
+            ],
+            "lambda0": [
+              30,
+              -44
+            ],
+            "lambda0.25": [
+              79,
+              -4
+            ],
+            "lambda0.5": [
+              128,
+              37
+            ],
+            "N+32": [
+              226,
+              118
+            ]
+          }
+        },
+        {
+          "move": "a4a5",
+          "fen": "2R6/8r/4k4/p1C3p2/P1P6/8p/r8/3AB4/9/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -189,
+          "predictions": {
+            "N": [
+              88,
+              -72
+            ],
+            "lambda0": [
+              55,
+              -45
+            ],
+            "lambda0.25": [
+              80,
+              -26
+            ],
+            "lambda0.5": [
+              106,
+              -10
+            ],
+            "N+32": [
+              156,
+              20
+            ]
+          }
+        },
+        {
+          "move": "d2e1",
+          "fen": "2R6/8r/4k4/p1C3p2/2P6/P7p/r8/4B4/4A4/4KA3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -254,
+          "predictions": {
+            "N": [
+              53,
+              -67
+            ],
+            "lambda0": [
+              33,
+              -41
+            ],
+            "lambda0.25": [
+              90,
+              -2
+            ],
+            "lambda0.5": [
+              147,
+              38
+            ],
+            "N+32": [
+              260,
+              117
+            ]
+          }
+        },
+        {
+          "move": "e0d0",
+          "fen": "2R6/8r/4k4/p1C3p2/2P6/P7p/r8/3AB4/9/3K1A3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -357,
+          "predictions": {
+            "N": [
+              53,
+              -67
+            ],
+            "lambda0": [
+              33,
+              -41
+            ],
+            "lambda0.25": [
+              70,
+              -21
+            ],
+            "lambda0.5": [
+              107,
+              -2
+            ],
+            "N+32": [
+              181,
+              37
+            ]
+          }
+        },
+        {
+          "move": "e0e1",
+          "fen": "2R6/8r/4k4/p1C3p2/2P6/P7p/r8/3AB4/4K4/5A3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -280,
+          "predictions": {
+            "N": [
+              53,
+              -67
+            ],
+            "lambda0": [
+              33,
+              -41
+            ],
+            "lambda0.25": [
+              82,
+              -19
+            ],
+            "lambda0.5": [
+              130,
+              3
+            ],
+            "N+32": [
+              227,
+              47
+            ]
+          }
+        },
+        {
+          "move": "f0e1",
+          "fen": "2R6/8r/4k4/p1C3p2/2P6/P7p/r8/3AB4/4A4/4K4 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -231,
+          "predictions": {
+            "N": [
+              53,
+              -67
+            ],
+            "lambda0": [
+              33,
+              -41
+            ],
+            "lambda0.25": [
+              67,
+              -9
+            ],
+            "lambda0.5": [
+              102,
+              23
+            ],
+            "N+32": [
+              170,
+              88
+            ]
+          }
+        }
+      ],
+      "metrics": {
+        "static": {
+          "N": {
+            "top1": 0.0,
+            "tau": 0.19126819468434372,
+            "regret": 753.0,
+            "tie_count": 1
+          },
+          "lambda0": {
+            "top1": 0.0,
+            "tau": 0.19406057880915314,
+            "regret": 753.0,
+            "tie_count": 1
+          },
+          "lambda0.25": {
+            "top1": 1.0,
+            "tau": 0.19522067285795094,
+            "regret": 0.0,
+            "tie_count": 1
+          },
+          "lambda0.5": {
+            "top1": 1.0,
+            "tau": 0.189540784744199,
+            "regret": 0.0,
+            "tie_count": 1
+          },
+          "N+32": {
+            "top1": 1.0,
+            "tau": 0.15109373795771544,
+            "regret": 0.0,
+            "tie_count": 1
+          }
+        },
+        "quiescence": {
+          "N": {
+            "top1": 1.0,
+            "tau": 0.18943038092450362,
+            "regret": 0.0,
+            "tie_count": 1
+          },
+          "lambda0": {
+            "top1": 1.0,
+            "tau": 0.17978574604652278,
+            "regret": 0.0,
+            "tie_count": 1
+          },
+          "lambda0.25": {
+            "top1": 0.5,
+            "tau": 0.2515839304940914,
+            "regret": 502.0,
+            "tie_count": 2
+          },
+          "lambda0.5": {
+            "top1": 0.0,
+            "tau": 0.187252482129055,
+            "regret": 1004.0,
+            "tie_count": 1
+          },
+          "N+32": {
+            "top1": 0.0,
+            "tau": 0.190099382608703,
+            "regret": 1004.0,
+            "tie_count": 1
+          }
+        }
+      }
+    }
+  },
+  {
+    "title": "N+32 tốt hơn sau q",
+    "parent": {
+      "id": 11,
+      "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/4B4/4K1R2/RNB2A1N1 w - - 0 1",
+      "group": "fresh-147",
+      "children": [
+        {
+          "move": "g4g5",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p5P2/9/P1P1P3P/4B4/4K1R2/RNB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -135,
+          "predictions": {
+            "N": [
+              374,
+              91
+            ],
+            "lambda0": [
+              233,
+              56
+            ],
+            "lambda0.25": [
+              140,
+              21
+            ],
+            "lambda0.5": [
+              46,
+              -14
+            ],
+            "N+32": [
+              -141,
+              -149
+            ]
+          }
+        },
+        {
+          "move": "a3a4",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/P5P2/2P1P3P/4B4/4K1R2/RNB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -175,
+          "predictions": {
+            "N": [
+              336,
+              66
+            ],
+            "lambda0": [
+              210,
+              41
+            ],
+            "lambda0.25": [
+              133,
+              14
+            ],
+            "lambda0.5": [
+              57,
+              -13
+            ],
+            "N+32": [
+              -97,
+              -121
+            ]
+          }
+        },
+        {
+          "move": "c3c4",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/2P3P2/P3P3P/4B4/4K1R2/RNB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -184,
+          "predictions": {
+            "N": [
+              336,
+              221
+            ],
+            "lambda0": [
+              210,
+              138
+            ],
+            "lambda0.25": [
+              132,
+              90
+            ],
+            "lambda0.5": [
+              54,
+              41
+            ],
+            "N+32": [
+              -103,
+              -103
+            ]
+          }
+        },
+        {
+          "move": "e3e4",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/4P1P2/P1P5P/4B4/4K1R2/RNB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -307,
+          "predictions": {
+            "N": [
+              336,
+              216
+            ],
+            "lambda0": [
+              210,
+              135
+            ],
+            "lambda0.25": [
+              114,
+              80
+            ],
+            "lambda0.5": [
+              18,
+              18
+            ],
+            "N+32": [
+              -174,
+              -174
+            ]
+          }
+        },
+        {
+          "move": "i3i4",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P1P/P1P1P4/4B4/4K1R2/RNB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -134,
+          "predictions": {
+            "N": [
+              336,
+              118
+            ],
+            "lambda0": [
+              210,
+              73
+            ],
+            "lambda0.25": [
+              139,
+              32
+            ],
+            "lambda0.5": [
+              68,
+              -8
+            ],
+            "N+32": [
+              -74,
+              -89
+            ]
+          }
+        },
+        {
+          "move": "e2c4",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/2B3P2/P1P1P3P/9/4K1R2/RNB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 22,
+          "predictions": {
+            "N": [
+              331,
+              216
+            ],
+            "lambda0": [
+              206,
+              135
+            ],
+            "lambda0.25": [
+              119,
+              83
+            ],
+            "lambda0.5": [
+              33,
+              31
+            ],
+            "N+32": [
+              -141,
+              -141
+            ]
+          }
+        },
+        {
+          "move": "e2g0",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/9/4K1R2/RNB2ABN1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 14,
+          "predictions": {
+            "N": [
+              331,
+              216
+            ],
+            "lambda0": [
+              206,
+              135
+            ],
+            "lambda0.25": [
+              129,
+              89
+            ],
+            "lambda0.5": [
+              51,
+              42
+            ],
+            "N+32": [
+              -103,
+              -103
+            ]
+          }
+        },
+        {
+          "move": "e1d1",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/4B4/3K2R2/RNB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -463,
+          "predictions": {
+            "N": [
+              331,
+              216
+            ],
+            "lambda0": [
+              206,
+              135
+            ],
+            "lambda0.25": [
+              98,
+              51
+            ],
+            "lambda0.5": [
+              -10,
+              -32
+            ],
+            "N+32": [
+              -226,
+              -226
+            ]
+          }
+        },
+        {
+          "move": "e1e0",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/4B4/6R2/RNB1KA1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 154,
+          "predictions": {
+            "N": [
+              331,
+              113
+            ],
+            "lambda0": [
+              206,
+              70
+            ],
+            "lambda0.25": [
+              147,
+              74
+            ],
+            "lambda0.5": [
+              88,
+              77
+            ],
+            "N+32": [
+              -31,
+              -31
+            ]
+          }
+        },
+        {
+          "move": "g1g0",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/4B4/4K4/RNB2ARN1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -436,
+          "predictions": {
+            "N": [
+              331,
+              113
+            ],
+            "lambda0": [
+              206,
+              70
+            ],
+            "lambda0.25": [
+              137,
+              42
+            ],
+            "lambda0.5": [
+              69,
+              15
+            ],
+            "N+32": [
+              -68,
+              -68
+            ]
+          }
+        },
+        {
+          "move": "g1g2",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/4B1R2/4K4/RNB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -152,
+          "predictions": {
+            "N": [
+              331,
+              113
+            ],
+            "lambda0": [
+              206,
+              70
+            ],
+            "lambda0.25": [
+              129,
+              65
+            ],
+            "lambda0.5": [
+              53,
+              53
+            ],
+            "N+32": [
+              -100,
+              -100
+            ]
+          }
+        },
+        {
+          "move": "g1g3",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P1R1P/4B4/4K4/RNB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 160,
+          "predictions": {
+            "N": [
+              331,
+              331
+            ],
+            "lambda0": [
+              206,
+              206
+            ],
+            "lambda0.25": [
+              137,
+              137
+            ],
+            "lambda0.5": [
+              67,
+              67
+            ],
+            "N+32": [
+              -72,
+              -72
+            ]
+          }
+        },
+        {
+          "move": "g1h1",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/4B4/4K2R1/RNB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 104,
+          "predictions": {
+            "N": [
+              329,
+              111
+            ],
+            "lambda0": [
+              205,
+              69
+            ],
+            "lambda0.25": [
+              114,
+              29
+            ],
+            "lambda0.5": [
+              22,
+              -11
+            ],
+            "N+32": [
+              -160,
+              -160
+            ]
+          }
+        },
+        {
+          "move": "g1i1",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/4B4/4K3R/RNB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -210,
+          "predictions": {
+            "N": [
+              327,
+              109
+            ],
+            "lambda0": [
+              204,
+              68
+            ],
+            "lambda0.25": [
+              129,
+              51
+            ],
+            "lambda0.5": [
+              53,
+              34
+            ],
+            "N+32": [
+              -97,
+              -97
+            ]
+          }
+        },
+        {
+          "move": "g1f1",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/4B4/4KR3/RNB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 230,
+          "predictions": {
+            "N": [
+              333,
+              327
+            ],
+            "lambda0": [
+              208,
+              204
+            ],
+            "lambda0.25": [
+              132,
+              108
+            ],
+            "lambda0.5": [
+              56,
+              12
+            ],
+            "N+32": [
+              -96,
+              -181
+            ]
+          }
+        },
+        {
+          "move": "a0a1",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/4B4/R3K1R2/1NB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -75,
+          "predictions": {
+            "N": [
+              331,
+              113
+            ],
+            "lambda0": [
+              206,
+              70
+            ],
+            "lambda0.25": [
+              138,
+              80
+            ],
+            "lambda0.5": [
+              69,
+              69
+            ],
+            "N+32": [
+              -68,
+              -68
+            ]
+          }
+        },
+        {
+          "move": "a0a2",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/R3B4/4K1R2/1NB2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 93,
+          "predictions": {
+            "N": [
+              331,
+              113
+            ],
+            "lambda0": [
+              206,
+              70
+            ],
+            "lambda0.25": [
+              134,
+              36
+            ],
+            "lambda0.5": [
+              62,
+              3
+            ],
+            "N+32": [
+              -82,
+              -82
+            ]
+          }
+        },
+        {
+          "move": "b0a2",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/N3B4/4K1R2/R1B2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -190,
+          "predictions": {
+            "N": [
+              334,
+              116
+            ],
+            "lambda0": [
+              208,
+              72
+            ],
+            "lambda0.25": [
+              136,
+              55
+            ],
+            "lambda0.5": [
+              65,
+              37
+            ],
+            "N+32": [
+              -78,
+              -78
+            ]
+          }
+        },
+        {
+          "move": "b0c2",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/2N1B4/4K1R2/R1B2A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 285,
+          "predictions": {
+            "N": [
+              344,
+              344
+            ],
+            "lambda0": [
+              215,
+              215
+            ],
+            "lambda0.25": [
+              154,
+              154
+            ],
+            "lambda0.5": [
+              94,
+              94
+            ],
+            "N+32": [
+              -27,
+              -27
+            ]
+          }
+        },
+        {
+          "move": "c0a2",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/B3B4/4K1R2/RN3A1N1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -235,
+          "predictions": {
+            "N": [
+              331,
+              113
+            ],
+            "lambda0": [
+              206,
+              70
+            ],
+            "lambda0.25": [
+              121,
+              36
+            ],
+            "lambda0.5": [
+              36,
+              2
+            ],
+            "N+32": [
+              -135,
+              -135
+            ]
+          }
+        },
+        {
+          "move": "h0f1",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/4B4/4KNR2/RNB2A3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -127,
+          "predictions": {
+            "N": [
+              345,
+              345
+            ],
+            "lambda0": [
+              215,
+              215
+            ],
+            "lambda0.25": [
+              148,
+              148
+            ],
+            "lambda0.5": [
+              80,
+              80
+            ],
+            "N+32": [
+              -54,
+              -54
+            ]
+          }
+        },
+        {
+          "move": "h0g2",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/4B1N2/4K1R2/RNB2A3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 305,
+          "predictions": {
+            "N": [
+              344,
+              344
+            ],
+            "lambda0": [
+              215,
+              215
+            ],
+            "lambda0.25": [
+              146,
+              146
+            ],
+            "lambda0.5": [
+              76,
+              76
+            ],
+            "N+32": [
+              -62,
+              -62
+            ]
+          }
+        },
+        {
+          "move": "h0i2",
+          "fen": "2b1r4/r3ck3/1c7/2p1p1p1p/p8/6P2/P1P1P3P/4B3N/4K1R2/RNB2A3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -218,
+          "predictions": {
+            "N": [
+              334,
+              116
+            ],
+            "lambda0": [
+              208,
+              72
+            ],
+            "lambda0.25": [
+              150,
+              69
+            ],
+            "lambda0.5": [
+              92,
+              54
+            ],
+            "N+32": [
+              -24,
+              -29
+            ]
+          }
+        }
+      ],
+      "metrics": {
+        "static": {
+          "N": {
+            "top1": 0.0,
+            "tau": 0.08001976040538966,
+            "regret": 440.0,
+            "tie_count": 1
+          },
+          "lambda0": {
+            "top1": 0.0,
+            "tau": 0.09879486782973208,
+            "regret": 440.0,
+            "tie_count": 1
+          },
+          "lambda0.25": {
+            "top1": 0.0,
+            "tau": 0.25201814595978717,
+            "regret": 20.0,
+            "tie_count": 1
+          },
+          "lambda0.5": {
+            "top1": 0.0,
+            "tau": 0.250001968403192,
+            "regret": 20.0,
+            "tie_count": 1
+          },
+          "N+32": {
+            "top1": 0.0,
+            "tau": 0.2510039843167115,
+            "regret": 523.0,
+            "tie_count": 1
+          }
+        },
+        "quiescence": {
+          "N": {
+            "top1": 0.0,
+            "tau": 0.24872937110754584,
+            "regret": 432.0,
+            "tie_count": 1
+          },
+          "lambda0": {
+            "top1": 0.3333333333333333,
+            "tau": 0.2581451710552769,
+            "regret": 150.66666666666666,
+            "tie_count": 3
+          },
+          "lambda0.25": {
+            "top1": 0.0,
+            "tau": 0.33400196444476854,
+            "regret": 20.0,
+            "tie_count": 1
+          },
+          "lambda0.5": {
+            "top1": 0.0,
+            "tau": 0.30434782608695654,
+            "regret": 20.0,
+            "tie_count": 1
+          },
+          "N+32": {
+            "top1": 0.0,
+            "tau": 0.18650940499920673,
+            "regret": 20.0,
+            "tie_count": 1
+          }
+        }
+      }
+    }
+  },
+  {
+    "title": "Sai khác static lớn",
+    "parent": {
+      "id": 204,
+      "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAK3R w - - 0 1",
+      "group": "fresh-87",
+      "children": [
+        {
+          "move": "d8d7",
+          "fen": "r1baka3/9/2nC4b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 480,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              313,
+              313
+            ],
+            "lambda0.5": [
+              280,
+              280
+            ],
+            "N+32": [
+              213,
+              213
+            ]
+          }
+        },
+        {
+          "move": "d8d6",
+          "fen": "r1baka3/9/2n5b/p1pCp1prp/9/6P2/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 490,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              331,
+              331
+            ],
+            "lambda0.5": [
+              315,
+              315
+            ],
+            "N+32": [
+              283,
+              283
+            ]
+          }
+        },
+        {
+          "move": "d8d5",
+          "fen": "r1baka3/9/2n5b/p1p1p1prp/3C5/6P2/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 491,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              308,
+              308
+            ],
+            "lambda0.5": [
+              270,
+              270
+            ],
+            "N+32": [
+              193,
+              193
+            ]
+          }
+        },
+        {
+          "move": "d8d4",
+          "fen": "r1baka3/9/2n5b/p1p1p1prp/9/3C2P2/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 484,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              320,
+              320
+            ],
+            "lambda0.5": [
+              294,
+              294
+            ],
+            "N+32": [
+              240,
+              240
+            ]
+          }
+        },
+        {
+          "move": "d8d3",
+          "fen": "r1baka3/9/2n5b/p1p1p1prp/9/6P2/P1PCN3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 474,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              318,
+              318
+            ],
+            "lambda0.5": [
+              289,
+              289
+            ],
+            "N+32": [
+              232,
+              232
+            ]
+          }
+        },
+        {
+          "move": "d8d2",
+          "fen": "r1baka3/9/2n5b/p1p1p1prp/9/6P2/P1P1N3P/3CB4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 447,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              339,
+              339
+            ],
+            "lambda0.5": [
+              331,
+              331
+            ],
+            "N+32": [
+              316,
+              316
+            ]
+          }
+        },
+        {
+          "move": "d8d1",
+          "fen": "r1baka3/9/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/3C5/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 578,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              341,
+              341
+            ],
+            "lambda0.5": [
+              334,
+              334
+            ],
+            "N+32": [
+              321,
+              321
+            ]
+          }
+        },
+        {
+          "move": "d8e8",
+          "fen": "r1baka3/4C4/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 127,
+          "predictions": {
+            "N": [
+              559,
+              101
+            ],
+            "lambda0": [
+              349,
+              63
+            ],
+            "lambda0.25": [
+              263,
+              54
+            ],
+            "lambda0.5": [
+              178,
+              46
+            ],
+            "N+32": [
+              6,
+              6
+            ]
+          }
+        },
+        {
+          "move": "d8f8",
+          "fen": "r1baka3/5C3/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 497,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              307,
+              307
+            ],
+            "lambda0.5": [
+              267,
+              267
+            ],
+            "N+32": [
+              187,
+              187
+            ]
+          }
+        },
+        {
+          "move": "d8g8",
+          "fen": "r1baka3/6C2/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 345,
+          "predictions": {
+            "N": [
+              553,
+              553
+            ],
+            "lambda0": [
+              345,
+              345
+            ],
+            "lambda0.25": [
+              307,
+              307
+            ],
+            "lambda0.5": [
+              269,
+              269
+            ],
+            "N+32": [
+              193,
+              193
+            ]
+          }
+        },
+        {
+          "move": "d8h8",
+          "fen": "r1baka3/7C1/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 199,
+          "predictions": {
+            "N": [
+              550,
+              107
+            ],
+            "lambda0": [
+              343,
+              66
+            ],
+            "lambda0.25": [
+              330,
+              66
+            ],
+            "lambda0.5": [
+              317,
+              67
+            ],
+            "N+32": [
+              290,
+              67
+            ]
+          }
+        },
+        {
+          "move": "d8i8",
+          "fen": "r1baka3/8C/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 471,
+          "predictions": {
+            "N": [
+              547,
+              547
+            ],
+            "lambda0": [
+              341,
+              341
+            ],
+            "lambda0.25": [
+              290,
+              290
+            ],
+            "lambda0.5": [
+              240,
+              240
+            ],
+            "N+32": [
+              138,
+              138
+            ]
+          }
+        },
+        {
+          "move": "d8c8",
+          "fen": "r1baka3/2C6/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 416,
+          "predictions": {
+            "N": [
+              553,
+              553
+            ],
+            "lambda0": [
+              345,
+              345
+            ],
+            "lambda0.25": [
+              310,
+              310
+            ],
+            "lambda0.5": [
+              275,
+              275
+            ],
+            "N+32": [
+              206,
+              206
+            ]
+          }
+        },
+        {
+          "move": "d8b8",
+          "fen": "r1baka3/1C7/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 391,
+          "predictions": {
+            "N": [
+              550,
+              550
+            ],
+            "lambda0": [
+              343,
+              343
+            ],
+            "lambda0.25": [
+              317,
+              317
+            ],
+            "lambda0.5": [
+              291,
+              291
+            ],
+            "N+32": [
+              239,
+              239
+            ]
+          }
+        },
+        {
+          "move": "d8a8",
+          "fen": "r1baka3/C8/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 173,
+          "predictions": {
+            "N": [
+              547,
+              107
+            ],
+            "lambda0": [
+              341,
+              66
+            ],
+            "lambda0.25": [
+              287,
+              63
+            ],
+            "lambda0.5": [
+              234,
+              59
+            ],
+            "N+32": [
+              126,
+              53
+            ]
+          }
+        },
+        {
+          "move": "g4g5",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/6P2/9/P1P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 461,
+          "predictions": {
+            "N": [
+              599,
+              431
+            ],
+            "lambda0": [
+              374,
+              269
+            ],
+            "lambda0.25": [
+              334,
+              247
+            ],
+            "lambda0.5": [
+              295,
+              225
+            ],
+            "N+32": [
+              216,
+              180
+            ]
+          }
+        },
+        {
+          "move": "a3a4",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/P5P2/2P1N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 459,
+          "predictions": {
+            "N": [
+              561,
+              561
+            ],
+            "lambda0": [
+              350,
+              350
+            ],
+            "lambda0.25": [
+              315,
+              315
+            ],
+            "lambda0.5": [
+              280,
+              280
+            ],
+            "N+32": [
+              210,
+              210
+            ]
+          }
+        },
+        {
+          "move": "c3c4",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/2P3P2/P3N3P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 481,
+          "predictions": {
+            "N": [
+              561,
+              561
+            ],
+            "lambda0": [
+              350,
+              350
+            ],
+            "lambda0.25": [
+              317,
+              317
+            ],
+            "lambda0.5": [
+              285,
+              285
+            ],
+            "N+32": [
+              219,
+              219
+            ]
+          }
+        },
+        {
+          "move": "e3c4",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/2N3P2/P1P5P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 400,
+          "predictions": {
+            "N": [
+              550,
+              550
+            ],
+            "lambda0": [
+              343,
+              343
+            ],
+            "lambda0.25": [
+              306,
+              306
+            ],
+            "lambda0.5": [
+              269,
+              269
+            ],
+            "N+32": [
+              194,
+              194
+            ]
+          }
+        },
+        {
+          "move": "e3c2",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P5P/2N1B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 494,
+          "predictions": {
+            "N": [
+              542,
+              542
+            ],
+            "lambda0": [
+              338,
+              338
+            ],
+            "lambda0.25": [
+              282,
+              282
+            ],
+            "lambda0.5": [
+              226,
+              226
+            ],
+            "N+32": [
+              114,
+              114
+            ]
+          }
+        },
+        {
+          "move": "e3d5",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/3N5/6P2/P1P5P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 418,
+          "predictions": {
+            "N": [
+              555,
+              555
+            ],
+            "lambda0": [
+              346,
+              346
+            ],
+            "lambda0.25": [
+              297,
+              297
+            ],
+            "lambda0.5": [
+              248,
+              248
+            ],
+            "N+32": [
+              149,
+              149
+            ]
+          }
+        },
+        {
+          "move": "e3f5",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/5N3/6P2/P1P5P/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 466,
+          "predictions": {
+            "N": [
+              555,
+              555
+            ],
+            "lambda0": [
+              346,
+              346
+            ],
+            "lambda0.25": [
+              307,
+              307
+            ],
+            "lambda0.5": [
+              268,
+              268
+            ],
+            "N+32": [
+              190,
+              190
+            ]
+          }
+        },
+        {
+          "move": "e3g2",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P5P/4B1N2/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 476,
+          "predictions": {
+            "N": [
+              542,
+              542
+            ],
+            "lambda0": [
+              338,
+              338
+            ],
+            "lambda0.25": [
+              285,
+              285
+            ],
+            "lambda0.5": [
+              232,
+              232
+            ],
+            "N+32": [
+              126,
+              126
+            ]
+          }
+        },
+        {
+          "move": "i3i4",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P1P/P1P1N4/4B4/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 472,
+          "predictions": {
+            "N": [
+              561,
+              561
+            ],
+            "lambda0": [
+              350,
+              350
+            ],
+            "lambda0.25": [
+              313,
+              313
+            ],
+            "lambda0.5": [
+              276,
+              276
+            ],
+            "N+32": [
+              201,
+              201
+            ]
+          }
+        },
+        {
+          "move": "e2c4",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/2B3P2/P1P1N3P/9/9/RNBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 438,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              320,
+              320
+            ],
+            "lambda0.5": [
+              293,
+              293
+            ],
+            "N+32": [
+              239,
+              239
+            ]
+          }
+        },
+        {
+          "move": "e2g0",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/9/9/RNBAK1B1R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 516,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              320,
+              320
+            ],
+            "lambda0.5": [
+              294,
+              294
+            ],
+            "N+32": [
+              241,
+              241
+            ]
+          }
+        },
+        {
+          "move": "a0a1",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/R8/1NBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 488,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              329,
+              329
+            ],
+            "lambda0.5": [
+              310,
+              310
+            ],
+            "N+32": [
+              273,
+              273
+            ]
+          }
+        },
+        {
+          "move": "a0a2",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/R3B4/9/1NBAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 415,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              318,
+              318
+            ],
+            "lambda0.5": [
+              289,
+              289
+            ],
+            "N+32": [
+              230,
+              230
+            ]
+          }
+        },
+        {
+          "move": "b0a2",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/N3B4/9/R1BAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 487,
+          "predictions": {
+            "N": [
+              559,
+              559
+            ],
+            "lambda0": [
+              349,
+              349
+            ],
+            "lambda0.25": [
+              318,
+              318
+            ],
+            "lambda0.5": [
+              287,
+              287
+            ],
+            "N+32": [
+              226,
+              226
+            ]
+          }
+        },
+        {
+          "move": "b0c2",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/2N1B4/9/R1BAK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 548,
+          "predictions": {
+            "N": [
+              569,
+              569
+            ],
+            "lambda0": [
+              355,
+              355
+            ],
+            "lambda0.25": [
+              334,
+              334
+            ],
+            "lambda0.5": [
+              313,
+              313
+            ],
+            "N+32": [
+              271,
+              271
+            ]
+          }
+        },
+        {
+          "move": "c0a2",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/B3B4/9/RN1AK3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 450,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              297,
+              297
+            ],
+            "lambda0.5": [
+              247,
+              247
+            ],
+            "N+32": [
+              148,
+              148
+            ]
+          }
+        },
+        {
+          "move": "d0e1",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/4A4/RNB1K3R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 532,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              313,
+              313
+            ],
+            "lambda0.5": [
+              279,
+              279
+            ],
+            "N+32": [
+              210,
+              210
+            ]
+          }
+        },
+        {
+          "move": "e0f0",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBA1K2R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 352,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              275,
+              275
+            ],
+            "lambda0.5": [
+              203,
+              203
+            ],
+            "N+32": [
+              59,
+              59
+            ]
+          }
+        },
+        {
+          "move": "e0e1",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/4K4/RNBA4R b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 327,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              267,
+              267
+            ],
+            "lambda0.5": [
+              188,
+              188
+            ],
+            "N+32": [
+              29,
+              29
+            ]
+          }
+        },
+        {
+          "move": "i0i1",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/8R/RNBAK4 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 255,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              316,
+              316
+            ],
+            "lambda0.5": [
+              286,
+              286
+            ],
+            "N+32": [
+              224,
+              224
+            ]
+          }
+        },
+        {
+          "move": "i0i2",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B3R/9/RNBAK4 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 157,
+          "predictions": {
+            "N": [
+              556,
+              556
+            ],
+            "lambda0": [
+              347,
+              347
+            ],
+            "lambda0.25": [
+              315,
+              315
+            ],
+            "lambda0.5": [
+              282,
+              282
+            ],
+            "N+32": [
+              218,
+              218
+            ]
+          }
+        },
+        {
+          "move": "i0h0",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAK2R1 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": -545,
+          "predictions": {
+            "N": [
+              558,
+              -561
+            ],
+            "lambda0": [
+              348,
+              -350
+            ],
+            "lambda0.25": [
+              353,
+              -359
+            ],
+            "lambda0.5": [
+              357,
+              -368
+            ],
+            "N+32": [
+              366,
+              -384
+            ]
+          }
+        },
+        {
+          "move": "i0g0",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAK1R2 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 466,
+          "predictions": {
+            "N": [
+              560,
+              560
+            ],
+            "lambda0": [
+              350,
+              350
+            ],
+            "lambda0.25": [
+              339,
+              339
+            ],
+            "lambda0.5": [
+              327,
+              327
+            ],
+            "N+32": [
+              304,
+              304
+            ]
+          }
+        },
+        {
+          "move": "i0f0",
+          "fen": "r1baka3/3C5/2n5b/p1p1p1prp/9/6P2/P1P1N3P/4B4/9/RNBAKR3 b - - 0 1",
+          "capture": false,
+          "captured_piece": 0,
+          "teacher": 507,
+          "predictions": {
+            "N": [
+              562,
+              562
+            ],
+            "lambda0": [
+              351,
+              351
+            ],
+            "lambda0.25": [
+              323,
+              323
+            ],
+            "lambda0.5": [
+              295,
+              295
+            ],
+            "N+32": [
+              239,
+              239
+            ]
+          }
+        }
+      ],
+      "metrics": {
+        "static": {
+          "N": {
+            "top1": 0.0,
+            "tau": 0.17140135710950427,
+            "regret": 117.0,
+            "tie_count": 1
+          },
+          "lambda0": {
+            "top1": 0.0,
+            "tau": 0.1703143230650757,
+            "regret": 117.0,
+            "tie_count": 1
+          },
+          "lambda0.25": {
+            "top1": 0.0,
+            "tau": 0.2062964736262128,
+            "regret": 1123.0,
+            "tie_count": 1
+          },
+          "lambda0.5": {
+            "top1": 0.0,
+            "tau": 0.1802174639500108,
+            "regret": 1123.0,
+            "tie_count": 1
+          },
+          "N+32": {
+            "top1": 0.0,
+            "tau": 0.1762721992111784,
+            "regret": 1123.0,
+            "tie_count": 1
+          }
+        },
+        "quiescence": {
+          "N": {
+            "top1": 0.0,
+            "tau": 0.38618078812695966,
+            "regret": 30.0,
+            "tie_count": 1
+          },
+          "lambda0": {
+            "top1": 0.0,
+            "tau": 0.3856530534963846,
+            "regret": 30.0,
+            "tie_count": 1
+          },
+          "lambda0.25": {
+            "top1": 1.0,
+            "tau": 0.40684726508962055,
+            "regret": 0.0,
+            "tie_count": 1
+          },
+          "lambda0.5": {
+            "top1": 1.0,
+            "tau": 0.38456409726399354,
+            "regret": 0.0,
+            "tie_count": 1
+          },
+          "N+32": {
+            "top1": 1.0,
+            "tau": 0.36721002052972124,
+            "regret": 0.0,
+            "tie_count": 1
+          }
+        }
+      }
+    }
+  }
+]
