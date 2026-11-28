@@ -102,6 +102,12 @@ def ctrunc_div(a, b):
     return q if (a >= 0) == (b > 0) else -q
 
 
+def bucket_of(cells):
+    """Twin of xnet_bucket: total rooks >= 3 -> 4, plus min(knights + cannons, 7) // 2 (both sides)."""
+    rooks = sum(1 for p in cells if abs(p) == 4); nc = sum(1 for p in cells if abs(p) in (2, 5))
+    return (4 if rooks >= 3 else 0) + min(nc, 7) // 2
+
+
 def reference_eval(model, cells, side, bucket=0):
     """Bit-exact Python twin of xnet_eval (side to move perspective)."""
     h, b, ft_w, ft_b, out_w, out_b = model
@@ -130,13 +136,14 @@ def verify(width, blob, buckets=1, games=40, plies=120, seed=3160, dll=None):
     lib.xnet_static.argtypes = [ct.POINTER(ct.c_int8), I, ct.c_void_p, I]; lib.xnet_static.restype = I
     net = struct_type(width, buckets).from_buffer_copy(blob[8:]); ptr = ct.addressof(net)
     rng = random.Random(seed); checks = 0
+    ev = lambda b: reference_eval(model, b.a, b.side, bucket_of(b.a) if buckets > 1 else 0)
     for g in range(games):
-        b = Board(); start = (ct.c_int8 * 90)(*b.a); side = b.side; moves = []; want = [reference_eval(model, b.a, b.side)]
+        b = Board(); start = (ct.c_int8 * 90)(*b.a); side = b.side; moves = []; want = [ev(b)]
         for _ in range(plies):
             legal = list(b.legal())
             if not legal or b.draw(): break
-            m = rng.choice(legal); b.push(m); moves.append(m[0] * 90 + m[1]); want.append(reference_eval(model, b.a, b.side))
-            assert lib.xnet_static((ct.c_int8 * 90)(*b.a), b.side, ptr, 0) == want[-1]
+            m = rng.choice(legal); b.push(m); moves.append(m[0] * 90 + m[1]); want.append(ev(b))
+            assert lib.xnet_static((ct.c_int8 * 90)(*b.a), b.side, ptr, -1) == want[-1]
         n = len(moves); out = (I * (2 * n + 1))()
         errors = lib.xnet_trace(start, side, ptr, (I * max(n, 1))(*moves), n, out)
         assert errors == 0, ('incremental accumulator differs from rebuild', g, errors)

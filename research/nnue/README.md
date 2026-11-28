@@ -12,6 +12,7 @@ Mục tiêu: một bot mạnh hơn E (mạng w32 + search N) khi đấu ở 10 +
 | `px0.py`, `policy_index.txt` | Đọc dữ liệu Pika Xiangqi Zero (Kaggle `pikacat/px0data`) và replay kiểm tra |
 | `download_px0.py` | Tải `data.bin` (11,1 GB) từ Kaggle, tải tiếp được khi bị ngắt |
 | `convert_px0.py` | Lọc px0 thành shard huấn luyện (`data/px0/{train,val}_NNN.pt` + `manifest.json`) |
+| `train_px0.py` | Train mạng XNET (1.260 → H)×2 → 1 hoặc 8 bucket, SCReLU, loss sigmoid, trên shard px0 hoặc nhãn của ta. Xuất `runs/<tên>/net.bin`, kiểm tra lượng tử hóa và native |
 | `xnet.py` | Định dạng blob XNET, lượng tử hóa, bản Python bit-exact, build và kiểm tra DLL |
 | `engine/native/xnet.h` | NNUE SCReLU kiểu bullet cho native, đã nối vào `xtree.c` (evaluator 3) |
 
