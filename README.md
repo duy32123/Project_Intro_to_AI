@@ -70,7 +70,8 @@ Lần đầu đấu Fairy-Stockfish, chương trình tải bản 14 từ GitHub 
 |---|---|---|
 | `tools/` | Pikafish, Fairy-Stockfish (GPL-3.0), file NNUE ~50 MB, Zig | `research/eval32/download_teacher.py`; Fairy tự tải; `pip install ziglang==0.13.0` |
 | `research/distill/results/expanded2_*`, `width_E_prepared.pt` | ~900 MB dữ liệu ô E | `research/distill/run_cell_e.sh` |
-| `research/nnue/data/` | Tensor đã mã hóa, dữ liệu px0 nhiều GB | `research/nnue/encode.py`; Kaggle `pikacat/px0data` |
+| `research/nnue/data/` | Tensor đã mã hóa, dữ liệu px0 nhiều GB | `research/nnue/encode.py`; `research/nnue/download_px0.py` (Kaggle `pikacat/px0data`) |
+| `engine/native/local/` | Bản build riêng cho CPU từng máy (`-march=native`) | `research/team_jobs/run.py setup` |
 
 ## Nguồn tham khảo
 

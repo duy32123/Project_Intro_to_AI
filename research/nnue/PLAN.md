@@ -41,10 +41,18 @@ Mục tiêu: bot mạnh hơn E (mạng w32 + search cũ) khi đấu thật ở 1
 | --- | --- | --- | --- |
 | A | Hạ tầng: native XNET + kiểm tra khớp, trình chạy SPRT, sửa LMR ở nút PV | Viết code, vài giờ | Không |
 | B | SPRT: search null + LMR với search cũ (cùng mạng E) | 20–60 phút CPU | Không |
-| C | Chuyển đổi toàn bộ px0 thành shard | 2–3 giờ CPU | **Có** |
+| C | Chuyển đổi toàn bộ px0 thành shard | 30–40 phút CPU (sau khi tối ưu) | **Có** (đã quyết: giao máy khác, `research/team_jobs`) |
 | D | Thí nghiệm nhỏ: mạng (1.260 → 128)×2 → 1 trên 1M px0 so với 1M nhãn của ta; λ ∈ {0; 0,5; 0,75} trên 4M | Vài phút GPU mỗi lần; 3–4 lượt SPRT | **Có** |
 | E | Đường cong dữ liệu 1M/4M/16M với công thức tốt nhất | Khoảng 1 giờ GPU; 1–2 SPRT | **Có** |
 | F | Train lớn (toàn bộ 33M, có thể rộng hơn hoặc thêm bucket) | Khoảng 1–3 giờ GPU | **Có**, chỉ khi D–E đạt điều kiện dưới |
+
+## Kết quả đã có
+
+| Bước | Kết quả |
+| --- | --- |
+| A | Native XNET (1.260 → 128)×2 → 1 SCReLU khớp bit-exact với Python (9.168 lần đánh giá, cả push lẫn pop). Chậm hơn E khoảng 11% (1,22M so với 1,38M nps). Search cũ vẫn cho đúng chữ ký bench. SPRT trong `research/search/xmatch.py` (`--sprt 0 10`, tối thiểu 10 cặp, khai cuộc AB) |
+| B | Null + LMR (cờ 24) với search cũ, cùng mạng E, 10+0,1, 6 job: **+77 Elo [46; 109]**, 71/43/38 trên 152 ván; SPRT chấp nhận H1 sau 76 cặp. Độ sâu trung bình 8,4 so với 5,5. Kết quả ở `runs/sprt-E-nullLMR-vs-base`. Từ giờ mốc so sánh là **E + cờ 24** |
+| C (chuẩn bị) | `convert_px0.py` nhanh gấp khoảng 3,5 lần (worker trả mảng numpy, hàng đợi nối tiếp), output giống hệt từng byte trên 5.000 ván. Thử 5.000 ván: 407.089 thế train và 8.578 thế val, khoảng 81 thế giữ lại mỗi ván. Ước tính khoảng 438k ván, khoảng 34M thế, shard khoảng 5,1 GB. Giao chạy cùng SPRT cờ 88 với 24 qua `research/team_jobs` |
 
 ## 5. Điều kiện để đi tiếp lên train lớn
 

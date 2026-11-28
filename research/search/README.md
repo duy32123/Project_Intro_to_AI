@@ -10,6 +10,7 @@
 | `null` | 8 | Null move pruning (R = 2, hoặc 3 khi d ≥ 6) |
 | `lmr` | 16 | Late move reductions, r = ⌊0,5 + ln d · ln i / 2⌋ |
 | `lmr_soft` | 32 | LMR nhẹ hơn, từ nước thứ 5, chia 3 |
+| `lmr_nopv` | 64 | Không giảm LMR ở nút PV (beta − alpha > 1) |
 
 ## Kết quả
 
@@ -24,9 +25,9 @@
 | 24 (null + LMR) | **9,13 / 29,3** | 11,30 / 30,0 |
 | 40 (null + LMR nhẹ) | 8,20 / 40,2 | 10,21 / 33,4 |
 
-Chưa đấu ván nào với null + LMR.
+**Đấu thật** (`runs/sprt-E-nullLMR-vs-base`, SPRT [0; 10], 10+0,1, 6 job, khai cuộc A + B): cờ 24 với cờ 0, cùng mạng E: 71/43/38 trên 152 ván, **+77 Elo [46; 109]**, chấp nhận H1 sau 76 cặp. Độ sâu trung bình 8,4 so với 5,5.
 
-**Việc còn mở:** null move và LMR hiện áp dụng cả ở nút PV (`xtree.c`, chưa kiểm tra `beta − alpha > 1`). Đây là bước A trong `research/nnue/PLAN.md`.
+**Việc còn mở:** cờ 88 (24 + không giảm LMR ở nút PV) với cờ 24, giao cho máy khác chạy qua [`research/team_jobs`](../team_jobs/).
 
 ## Script
 

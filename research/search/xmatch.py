@@ -1,7 +1,7 @@
 """Paired match between two xtree configurations (research/search/xuci.py), both colours on every opening.
 Same nodes (CPU-independent, can run beside training):
     python -B research/search/xmatch.py --cand N1a=1 --base N=0 --nodes 50000 --openings A --out runs/search-n1a-nodes50k
-Clock (only on an idle machine):
+Clock (only on an idle machine; --jobs = number of performance cores, 6 on an i7-13620H):
     python -B research/search/xmatch.py --cand N1a=1 --base N=0 --clock 10 0.1 --openings B --jobs 4 --out runs/search-n1a-clock
 A side is NAME=FLAGS or NAME=FLAGS:STUDENT_BLOB. Score is the candidate's, bootstrapped over whole opening pairs.
 SPRT (stops when the log-likelihood ratio crosses a bound; pentanomial normal approximation over opening pairs):
@@ -131,7 +131,8 @@ def main():
     a = p.parse_args()
     (cn, ccmd, cinfo), (bn, bcmd, binfo) = side(a.cand), side(a.base)
     if cn == bn: p.error('Names must differ')
-    if a.clock and a.jobs > 6: p.error('Clock games: at most 6 jobs (6 performance cores)')
+    cores = (os.cpu_count() or 2) // 2   # physical cores on SMT machines; on hybrid CPUs use only the performance cores
+    if a.clock and a.jobs > cores: p.error(f'Clock games: at most one job per physical core ({cores} here)')
     sets = ['A', 'B'] if a.openings == 'AB' else [a.openings]
     manifests = [OPENINGS / f'openings_{x}.json' for x in sets]
     openings = [r['fen'] for m in manifests for r in json.loads(m.read_text())['openings']][:a.pairs]

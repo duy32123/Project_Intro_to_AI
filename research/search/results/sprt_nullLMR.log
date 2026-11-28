@@ -1,0 +1,241 @@
+1/400 NL vs N0: 1-0 (no_legal_moves, 57 plies)
+2/400 NL vs N0: 1/2-1/2 (repetition, 60 plies)
+3/400 NL vs N0: 1-0 (no_legal_moves, 73 plies)
+4/400 NL vs N0: 1-0 (no_legal_moves, 109 plies)
+5/400 N0 vs NL: 1-0 (no_legal_moves, 37 plies)
+  SPRT pairs 1 score 0.500 LLR +0.00 [-2.94, 2.94]
+6/400 NL vs N0: 1/2-1/2 (move_limit, 160 plies)
+7/400 NL vs N0: 1/2-1/2 (move_limit, 160 plies)
+8/400 N0 vs NL: 0-1 (no_legal_moves, 38 plies)
+  SPRT pairs 2 score 0.750 LLR +0.11 [-2.94, 2.94]
+9/400 N0 vs NL: 0-1 (no_legal_moves, 68 plies)
+  SPRT pairs 3 score 0.833 LLR +0.25 [-2.94, 2.94]
+10/400 N0 vs NL: 1/2-1/2 (repetition, 114 plies)
+  SPRT pairs 4 score 0.750 LLR +0.22 [-2.94, 2.94]
+11/400 NL vs N0: 1-0 (no_legal_moves, 24 plies)
+12/400 NL vs N0: 1-0 (no_legal_moves, 71 plies)
+13/400 NL vs N0: 1-0 (no_legal_moves, 55 plies)
+14/400 N0 vs NL: 0-1 (no_legal_moves, 155 plies)
+  SPRT pairs 5 score 0.750 LLR +0.35 [-2.94, 2.94]
+15/400 N0 vs NL: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 6 score 0.708 LLR +0.34 [-2.94, 2.94]
+16/400 NL vs N0: 1-0 (no_legal_moves, 63 plies)
+17/400 N0 vs NL: 1-0 (no_legal_moves, 50 plies)
+  SPRT pairs 7 score 0.679 LLR +0.36 [-2.94, 2.94]
+18/400 NL vs N0: 1-0 (no_legal_moves, 19 plies)
+19/400 N0 vs NL: 1-0 (no_legal_moves, 51 plies)
+  SPRT pairs 8 score 0.656 LLR +0.37 [-2.94, 2.94]
+20/400 N0 vs NL: 1/2-1/2 (repetition, 88 plies)
+  SPRT pairs 9 score 0.667 LLR +0.50 [-2.94, 2.94]
+21/400 N0 vs NL: 1-0 (no_legal_moves, 43 plies)
+  SPRT pairs 10 score 0.650 LLR +0.51 [-2.94, 2.94]
+22/400 N0 vs NL: 1-0 (no_legal_moves, 87 plies)
+  SPRT pairs 11 score 0.636 LLR +0.53 [-2.94, 2.94]
+23/400 NL vs N0: 1/2-1/2 (repetition, 96 plies)
+24/400 NL vs N0: 1-0 (no_legal_moves, 71 plies)
+25/400 NL vs N0: 1/2-1/2 (move_limit, 160 plies)
+26/400 NL vs N0: 0-1 (no_legal_moves, 30 plies)
+27/400 NL vs N0: 1-0 (no_legal_moves, 112 plies)
+28/400 NL vs N0: 1/2-1/2 (repetition, 92 plies)
+29/400 N0 vs NL: 0-1 (no_legal_moves, 86 plies)
+  SPRT pairs 12 score 0.646 LLR +0.66 [-2.94, 2.94]
+30/400 N0 vs NL: 1/2-1/2 (repetition, 35 plies)
+  SPRT pairs 13 score 0.615 LLR +0.46 [-2.94, 2.94]
+31/400 N0 vs NL: 1/2-1/2 (repetition, 52 plies)
+  SPRT pairs 14 score 0.625 LLR +0.56 [-2.94, 2.94]
+32/400 N0 vs NL: 1/2-1/2 (repetition, 47 plies)
+  SPRT pairs 15 score 0.617 LLR +0.58 [-2.94, 2.94]
+33/400 N0 vs NL: 0-1 (no_legal_moves, 69 plies)
+  SPRT pairs 16 score 0.641 LLR +0.66 [-2.94, 2.94]
+34/400 NL vs N0: 1-0 (no_legal_moves, 32 plies)
+35/400 NL vs N0: 1-0 (no_legal_moves, 37 plies)
+36/400 N0 vs NL: 1-0 (no_legal_moves, 63 plies)
+  SPRT pairs 17 score 0.618 LLR +0.52 [-2.94, 2.94]
+37/400 NL vs N0: 1-0 (no_legal_moves, 65 plies)
+38/400 NL vs N0: 1/2-1/2 (repetition, 99 plies)
+39/400 N0 vs NL: 1-0 (no_legal_moves, 42 plies)
+  SPRT pairs 18 score 0.611 LLR +0.54 [-2.94, 2.94]
+40/400 N0 vs NL: 1-0 (no_legal_moves, 55 plies)
+  SPRT pairs 19 score 0.605 LLR +0.56 [-2.94, 2.94]
+41/400 N0 vs NL: 1-0 (no_legal_moves, 33 plies)
+  SPRT pairs 20 score 0.600 LLR +0.58 [-2.94, 2.94]
+42/400 N0 vs NL: 0-1 (no_legal_moves, 38 plies)
+  SPRT pairs 21 score 0.607 LLR +0.67 [-2.94, 2.94]
+43/400 NL vs N0: 1-0 (no_legal_moves, 127 plies)
+44/400 NL vs N0: 1-0 (no_legal_moves, 102 plies)
+45/400 NL vs N0: 0-1 (no_legal_moves, 19 plies)
+46/400 NL vs N0: 1/2-1/2 (repetition, 46 plies)
+47/400 NL vs N0: 1/2-1/2 (repetition, 74 plies)
+48/400 N0 vs NL: 0-1 (no_legal_moves, 21 plies)
+  SPRT pairs 22 score 0.602 LLR +0.69 [-2.94, 2.94]
+49/400 NL vs N0: 0-1 (no_legal_moves, 92 plies)
+50/400 N0 vs NL: 0-1 (no_legal_moves, 27 plies)
+  SPRT pairs 23 score 0.609 LLR +0.79 [-2.94, 2.94]
+51/400 N0 vs NL: 1-0 (no_legal_moves, 96 plies)
+  SPRT pairs 24 score 0.604 LLR +0.81 [-2.94, 2.94]
+52/400 N0 vs NL: 0-1 (no_legal_moves, 61 plies)
+  SPRT pairs 25 score 0.610 LLR +0.92 [-2.94, 2.94]
+53/400 N0 vs NL: 1-0 (no_legal_moves, 153 plies)
+  SPRT pairs 26 score 0.606 LLR +0.94 [-2.94, 2.94]
+54/400 N0 vs NL: 0-1 (no_legal_moves, 70 plies)
+  SPRT pairs 27 score 0.602 LLR +0.96 [-2.94, 2.94]
+55/400 NL vs N0: 1/2-1/2 (repetition, 88 plies)
+56/400 NL vs N0: 1-0 (no_legal_moves, 58 plies)
+57/400 NL vs N0: 1-0 (no_legal_moves, 144 plies)
+58/400 NL vs N0: 1-0 (no_legal_moves, 116 plies)
+59/400 N0 vs NL: 1/2-1/2 (repetition, 58 plies)
+  SPRT pairs 28 score 0.598 LLR +0.98 [-2.94, 2.94]
+60/400 NL vs N0: 1/2-1/2 (repetition, 147 plies)
+61/400 NL vs N0: 0-1 (no_legal_moves, 145 plies)
+62/400 N0 vs NL: 0-1 (no_legal_moves, 79 plies)
+  SPRT pairs 29 score 0.612 LLR +1.06 [-2.94, 2.94]
+63/400 N0 vs NL: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 30 score 0.617 LLR +1.17 [-2.94, 2.94]
+64/400 N0 vs NL: 1/2-1/2 (repetition, 73 plies)
+  SPRT pairs 31 score 0.613 LLR +1.19 [-2.94, 2.94]
+65/400 NL vs N0: 0-1 (no_legal_moves, 118 plies)
+66/400 N0 vs NL: 1-0 (no_legal_moves, 152 plies)
+  SPRT pairs 32 score 0.609 LLR +1.21 [-2.94, 2.94]
+67/400 N0 vs NL: 0-1 (no_legal_moves, 77 plies)
+  SPRT pairs 33 score 0.606 LLR +1.24 [-2.94, 2.94]
+68/400 NL vs N0: 0-1 (no_legal_moves, 30 plies)
+69/400 NL vs N0: 1/2-1/2 (repetition, 32 plies)
+70/400 N0 vs NL: 0-1 (no_legal_moves, 40 plies)
+  SPRT pairs 34 score 0.603 LLR +1.26 [-2.94, 2.94]
+71/400 NL vs N0: 1/2-1/2 (repetition, 26 plies)
+72/400 NL vs N0: 0-1 (no_legal_moves, 125 plies)
+73/400 NL vs N0: 1/2-1/2 (repetition, 62 plies)
+74/400 N0 vs NL: 0-1 (no_legal_moves, 40 plies)
+  SPRT pairs 35 score 0.600 LLR +1.28 [-2.94, 2.94]
+75/400 NL vs N0: 1-0 (no_legal_moves, 36 plies)
+76/400 N0 vs NL: 0-1 (no_legal_moves, 35 plies)
+  SPRT pairs 36 score 0.597 LLR +1.31 [-2.94, 2.94]
+77/400 N0 vs NL: 1/2-1/2 (repetition, 38 plies)
+  SPRT pairs 37 score 0.595 LLR +1.33 [-2.94, 2.94]
+78/400 N0 vs NL: 0-1 (no_legal_moves, 55 plies)
+  SPRT pairs 38 score 0.599 LLR +1.44 [-2.94, 2.94]
+79/400 NL vs N0: 0-1 (no_legal_moves, 24 plies)
+80/400 NL vs N0: 1-0 (no_legal_moves, 78 plies)
+81/400 N0 vs NL: 1/2-1/2 (repetition, 40 plies)
+  SPRT pairs 39 score 0.603 LLR +1.56 [-2.94, 2.94]
+82/400 NL vs N0: 1-0 (no_legal_moves, 43 plies)
+83/400 N0 vs NL: 0-1 (no_legal_moves, 129 plies)
+  SPRT pairs 40 score 0.606 LLR +1.68 [-2.94, 2.94]
+84/400 NL vs N0: 1/2-1/2 (repetition, 63 plies)
+85/400 N0 vs NL: 1-0 (no_legal_moves, 35 plies)
+  SPRT pairs 41 score 0.604 LLR +1.70 [-2.94, 2.94]
+86/400 N0 vs NL: 0-1 (no_legal_moves, 90 plies)
+  SPRT pairs 42 score 0.601 LLR +1.73 [-2.94, 2.94]
+87/400 N0 vs NL: 1-0 (no_legal_moves, 124 plies)
+  SPRT pairs 43 score 0.599 LLR +1.75 [-2.94, 2.94]
+88/400 NL vs N0: 0-1 (no_legal_moves, 116 plies)
+89/400 NL vs N0: 1/2-1/2 (move_limit, 160 plies)
+90/400 NL vs N0: 0-1 (no_legal_moves, 43 plies)
+91/400 N0 vs NL: 0-1 (no_legal_moves, 134 plies)
+  SPRT pairs 44 score 0.602 LLR +1.87 [-2.94, 2.94]
+92/400 NL vs N0: 1-0 (no_legal_moves, 39 plies)
+93/400 N0 vs NL: 0-1 (no_legal_moves, 28 plies)
+  SPRT pairs 45 score 0.600 LLR +1.90 [-2.94, 2.94]
+94/400 N0 vs NL: 0-1 (no_legal_moves, 19 plies)
+  SPRT pairs 46 score 0.598 LLR +1.92 [-2.94, 2.94]
+95/400 NL vs N0: 1/2-1/2 (move_limit, 160 plies)
+96/400 N0 vs NL: 1-0 (no_legal_moves, 23 plies)
+  SPRT pairs 47 score 0.596 LLR +1.95 [-2.94, 2.94]
+97/400 NL vs N0: 1-0 (no_legal_moves, 35 plies)
+98/400 NL vs N0: 1/2-1/2 (repetition, 56 plies)
+99/400 N0 vs NL: 1/2-1/2 (repetition, 140 plies)
+  SPRT pairs 48 score 0.594 LLR +1.97 [-2.94, 2.94]
+100/400 NL vs N0: 1-0 (no_legal_moves, 125 plies)
+101/400 N0 vs NL: 0-1 (no_legal_moves, 90 plies)
+  SPRT pairs 49 score 0.597 LLR +2.10 [-2.94, 2.94]
+102/400 N0 vs NL: 1-0 (no_legal_moves, 57 plies)
+  SPRT pairs 50 score 0.595 LLR +2.12 [-2.94, 2.94]
+103/400 N0 vs NL: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 51 score 0.588 LLR +1.89 [-2.94, 2.94]
+104/400 NL vs N0: 1/2-1/2 (move_limit, 160 plies)
+105/400 N0 vs NL: 1/2-1/2 (repetition, 52 plies)
+  SPRT pairs 52 score 0.591 LLR +2.01 [-2.94, 2.94]
+106/400 NL vs N0: 1-0 (no_legal_moves, 64 plies)
+107/400 NL vs N0: 1/2-1/2 (repetition, 73 plies)
+108/400 NL vs N0: 1/2-1/2 (move_limit, 160 plies)
+109/400 NL vs N0: 1-0 (no_legal_moves, 48 plies)
+110/400 NL vs N0: 1-0 (no_legal_moves, 58 plies)
+111/400 N0 vs NL: 1/2-1/2 (repetition, 14 plies)
+  SPRT pairs 53 score 0.590 LLR +2.04 [-2.94, 2.94]
+112/400 N0 vs NL: 1-0 (no_legal_moves, 72 plies)
+  SPRT pairs 54 score 0.588 LLR +2.06 [-2.94, 2.94]
+113/400 N0 vs NL: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 55 score 0.586 LLR +2.09 [-2.94, 2.94]
+114/400 N0 vs NL: 0-1 (no_legal_moves, 43 plies)
+  SPRT pairs 56 score 0.594 LLR +2.15 [-2.94, 2.94]
+115/400 NL vs N0: 1/2-1/2 (repetition, 39 plies)
+116/400 N0 vs NL: 1-0 (no_legal_moves, 62 plies)
+  SPRT pairs 57 score 0.592 LLR +2.17 [-2.94, 2.94]
+117/400 N0 vs NL: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 58 score 0.591 LLR +2.19 [-2.94, 2.94]
+118/400 NL vs N0: 1-0 (no_legal_moves, 36 plies)
+119/400 NL vs N0: 1-0 (no_legal_moves, 49 plies)
+120/400 NL vs N0: 1-0 (no_legal_moves, 70 plies)
+121/400 N0 vs NL: 1-0 (no_legal_moves, 25 plies)
+  SPRT pairs 59 score 0.589 LLR +2.22 [-2.94, 2.94]
+122/400 NL vs N0: 1-0 (no_legal_moves, 89 plies)
+123/400 NL vs N0: 1-0 (no_legal_moves, 49 plies)
+124/400 N0 vs NL: 0-1 (no_legal_moves, 120 plies)
+  SPRT pairs 60 score 0.592 LLR +2.34 [-2.94, 2.94]
+125/400 N0 vs NL: 1-0 (no_legal_moves, 56 plies)
+  SPRT pairs 61 score 0.590 LLR +2.36 [-2.94, 2.94]
+126/400 NL vs N0: 1-0 (no_legal_moves, 31 plies)
+127/400 N0 vs NL: 1-0 (no_legal_moves, 110 plies)
+  SPRT pairs 62 score 0.589 LLR +2.39 [-2.94, 2.94]
+128/400 NL vs N0: 1-0 (no_legal_moves, 67 plies)
+129/400 N0 vs NL: 0-1 (no_legal_moves, 78 plies)
+  SPRT pairs 63 score 0.595 LLR +2.45 [-2.94, 2.94]
+130/400 N0 vs NL: 1/2-1/2 (repetition, 86 plies)
+  SPRT pairs 64 score 0.598 LLR +2.57 [-2.94, 2.94]
+131/400 N0 vs NL: 1-0 (no_legal_moves, 37 plies)
+  SPRT pairs 65 score 0.596 LLR +2.59 [-2.94, 2.94]
+132/400 NL vs N0: 1-0 (no_legal_moves, 117 plies)
+133/400 N0 vs NL: 1/2-1/2 (repetition, 38 plies)
+  SPRT pairs 66 score 0.598 LLR +2.71 [-2.94, 2.94]
+134/400 NL vs N0: 0-1 (no_legal_moves, 27 plies)
+135/400 NL vs N0: 0-1 (no_legal_moves, 39 plies)
+136/400 N0 vs NL: 0-1 (no_legal_moves, 9 plies)
+  SPRT pairs 67 score 0.597 LLR +2.74 [-2.94, 2.94]
+137/400 NL vs N0: 0-1 (no_legal_moves, 84 plies)
+138/400 NL vs N0: 1-0 (no_legal_moves, 28 plies)
+139/400 NL vs N0: 1-0 (no_legal_moves, 91 plies)
+140/400 N0 vs NL: 0-1 (no_legal_moves, 69 plies)
+  SPRT pairs 68 score 0.596 LLR +2.76 [-2.94, 2.94]
+141/400 NL vs N0: 1-0 (no_legal_moves, 64 plies)
+142/400 N0 vs NL: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 69 score 0.598 LLR +2.88 [-2.94, 2.94]
+143/400 N0 vs NL: 0-1 (no_legal_moves, 69 plies)
+  SPRT pairs 70 score 0.604 LLR +2.94 [-2.94, 2.94]
+144/400 NL vs N0: 0-1 (no_legal_moves, 25 plies)
+145/400 N0 vs NL: 0-1 (no_legal_moves, 134 plies)
+  SPRT pairs 71 score 0.602 LLR +2.96 [-2.94, 2.94]
+146/400 N0 vs NL: 0-1 (no_legal_moves, 19 plies)
+  SPRT pairs 72 score 0.601 LLR +2.99 [-2.94, 2.94]
+147/400 N0 vs NL: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 73 score 0.603 LLR +3.11 [-2.94, 2.94]
+148/400 N0 vs NL: 0-1 (no_legal_moves, 61 plies)
+  SPRT pairs 74 score 0.608 LLR +3.17 [-2.94, 2.94]
+149/400 NL vs N0: 1-0 (no_legal_moves, 45 plies)
+150/400 N0 vs NL: 0-1 (no_legal_moves, 28 plies)
+  SPRT pairs 75 score 0.613 LLR +3.23 [-2.94, 2.94]
+151/400 NL vs N0: 1/2-1/2 (move_limit, 160 plies)
+152/400 N0 vs NL: 1-0 (no_legal_moves, 95 plies)
+  SPRT pairs 76 score 0.609 LLR +3.02 [-2.94, 2.94]
+sprt-E-nullLMR-vs-base NL vs N0 [clock 10.0+0.1]: 71/43/38 score 0.609 CI [0.566, 0.651] -> candidate better | SPRT: H1 accepted (candidate gains)
+{
+ "NL": {
+  "mean_depth": 8.399053627760253,
+  "mean_nodes": 159201.15124430423,
+  "nps": 568274.9201004982
+ },
+ "N0": {
+  "mean_depth": 5.534822370735139,
+  "mean_nodes": 176767.70313049597,
+  "nps": 617173.7573569951
+ }
+}
