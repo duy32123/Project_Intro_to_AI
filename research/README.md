@@ -8,8 +8,9 @@ Các thí nghiệm theo thứ tự thời gian. Mỗi thư mục có README riê
 | 2 | [eval_pilot](eval_pilot/) | Mạng residual 32 chiều có dự đoán điểm Pikafish tốt hơn bảng vị trí tuyến tính không? | Có, offline: MAE 202 cp so với 234 cp |
 | 3 | [eval32](eval32/) | Đưa mạng đó (V1) vào search C của N thì có mạnh hơn không? | Không: **−92,5 Elo**. Sau quiescence, mạng xếp các nước cùng cha kém hơn N |
 | 4 | [distill](distill/) | **(Báo cáo chính)** Cùng search N: hàm đánh giá viết tay so với mạng nơ-ron (residual trên 5/8 N). Độ rộng 32/64 × lượng dữ liệu | **E (w32, 1,05M thế) mạnh nhất: +131 Elo (depth 5), +96 Elo (10+0,1)**. Dữ liệu quan trọng hơn độ rộng |
-| 5 | [search](search/) | Giữ TT giữa các nước, null move, LMR có giúp search N không? | Giữ TT: chưa phân biệt được. Null + LMR: sâu 9,1 thay vì 5,75 ply ở 0,2 s, nhưng chưa đấu ván nào |
-| 6 | [nnue](nnue/) | Vượt E bằng NNUE riêng + dữ liệu Pika Xiangqi Zero (px0)? | Đang làm: mới có thí nghiệm offline 1 seed và kế hoạch (`PLAN.md`) |
+| 5 | [search](search/) | Giữ TT giữa các nước, null move, LMR có giúp search N không? | Giữ TT: chưa phân biệt được. **Null + LMR: +77 Elo [46; 109]** so với search cũ (cùng mạng E, 10+0,1, SPRT chấp nhận H1) |
+| 6 | [nnue](nnue/) | Vượt E bằng NNUE riêng + dữ liệu Pika Xiangqi Zero (px0)? | Đang làm: native XNET khớp bit-exact, kế hoạch trong `PLAN.md` |
+| – | [team_jobs](team_jobs/) | Việc giao cho máy mạnh hơn: SPRT cờ 88 với 24, chuyển đổi px0 | Đang chờ chạy. Hướng dẫn từng bước trong README |
 
 Thư viện Python cho các thí nghiệm 3–6: `pip install -r research/requirements.txt` (NumPy, SciPy, PyTorch CPU, Zig 0.13 để build DLL trên Windows).
 
@@ -24,6 +25,8 @@ Thư viện Python cho các thí nghiệm 3–6: `pip install -r research/requir
 | `final-depth5`, `final-clock-j6` | distill | **Kết quả cuối**: A–E vs N, 100 cặp, depth 5 và 10+0,1 (6 job) |
 | `final-ladder-j6` | distill | **Kết quả cuối**: NE vs N; N và E (`N+32` + `cellE_v2.bin`) vs Fairy ±5 |
 | `search-n1a-*`, `search-n1b-*` | search | Giữ TT (N1a/N1b) vs N ở 50k nút/nước |
+| `sprt-E-nullLMR-vs-base` | search | SPRT null + LMR (cờ 24) vs search cũ, cùng mạng E, 10+0,1, 6 job |
+| `sprt-E-nopv-vs-nullLMR` | team_jobs | SPRT cờ 88 (không giảm LMR ở nút PV) vs cờ 24 (chạy trên máy khác) |
 
 Tên các mạng trong `distill`:
 

@@ -1,8 +1,8 @@
 """XNET (engine/native/xnet.h) on the Python side: blob format, quantisation, bit-exact reference eval, DLL build and
 native-vs-Python verification.
 Blob: b'XNET' + u16 H + u16 B + ft_w i16[1260][H] + ft_b i16[H] + out_w i16[B][2H] + out_b i32[B] (little endian).
-python -B research/nnue/xnet.py build --width 128 [--buckets 1]
-python -B research/nnue/xnet.py verify --width 128 [--blob FILE]     # random blob when no file is given
+python -B research/nnue/xnet.py build --width 128 [--buckets 1] [--out FILE] [--march native]
+python -B research/nnue/xnet.py verify --width 128 [--blob FILE]     # random blob when no file is given; --out FILE checks that build
 """
 import argparse
 import ctypes as ct
@@ -24,10 +24,27 @@ def dll_path(width, buckets=1):
     return NATIVE / f'windows-x64-xtree-x{width}b{buckets}.dll'
 
 
-def build(width, buckets=1):
-    out = dll_path(width, buckets)
-    cmd = [str(ROOT / 'tools/zig-0.13/ziglang/zig.exe'), 'cc', '-O3', '-march=native', '-target', 'x86_64-windows-gnu', '-shared',
+def zig():
+    """Zig 0.13: tools/zig-0.13 (`pip install ziglang==0.13.0 --target tools/zig-0.13`; tools/ is not in git), else the
+    `ziglang` pip package of the running Python."""
+    name = 'zig.exe' if os.name == 'nt' else 'zig'
+    local = ROOT / 'tools/zig-0.13/ziglang' / name
+    if local.exists(): return local
+    try:
+        import ziglang
+        return Path(ziglang.__file__).resolve().parent / name
+    except ImportError:
+        raise SystemExit('Zig not found: python -m pip install ziglang==0.13.0')
+
+
+def build(width, buckets=1, out=None, march='native'):
+    """out: default engine/native/windows-x64-xtree-x{H}b{B}.dll (Windows only). -march=native binaries may not run on
+    another CPU, so every machine builds its own copy (research/team_jobs builds into engine/native/local/)."""
+    out = Path(out) if out else dll_path(width, buckets); out.parent.mkdir(parents=True, exist_ok=True)
+    target = ['-target', 'x86_64-windows-gnu'] if os.name == 'nt' else ['-fPIC']
+    cmd = [str(zig()), 'cc', '-O3', f'-march={march}', *target, '-shared',
            f'-DXNET_H={width}', f'-DXNET_B={buckets}', '-I', str(NATIVE), str(NATIVE / 'xtree.c'), '-o', str(out)]
+    if os.name != 'nt': cmd.append('-lm')
     env = os.environ.copy(); cache = ROOT / 'research/search/build'
     env['ZIG_GLOBAL_CACHE_DIR'] = str(cache / 'zig-cache'); env['ZIG_LOCAL_CACHE_DIR'] = str(cache / 'zig-local')
     subprocess.run(cmd, cwd=ROOT, env=env, check=True)
@@ -105,10 +122,10 @@ def random_blob(width, buckets=1, seed=3160):
                     rng.normal(0, .5, (buckets, 2 * width)).clip(-1.98, 1.98), rng.normal(0, .1, buckets))
 
 
-def verify(width, blob, buckets=1, games=40, plies=120, seed=3160):
+def verify(width, blob, buckets=1, games=40, plies=120, seed=3160, dll=None):
     from board import Board
     model = unpack(blob); assert model[0] == width and model[1] == buckets
-    lib = ct.CDLL(str(dll_path(width, buckets))); I = ct.c_int
+    lib = ct.CDLL(str(dll or dll_path(width, buckets))); I = ct.c_int
     lib.xnet_trace.argtypes = [ct.POINTER(ct.c_int8), I, ct.c_void_p, ct.POINTER(I), I, ct.POINTER(I)]; lib.xnet_trace.restype = I
     lib.xnet_static.argtypes = [ct.POINTER(ct.c_int8), I, ct.c_void_p, I]; lib.xnet_static.restype = I
     net = struct_type(width, buckets).from_buffer_copy(blob[8:]); ptr = ct.addressof(net)
@@ -134,10 +151,11 @@ def verify(width, blob, buckets=1, games=40, plies=120, seed=3160):
 def main():
     p = argparse.ArgumentParser(); p.add_argument('stage', choices=['build', 'verify'])
     p.add_argument('--width', type=int, default=128); p.add_argument('--buckets', type=int, default=1); p.add_argument('--blob', type=Path)
+    p.add_argument('--out', type=Path); p.add_argument('--march', default='native')
     a = p.parse_args()
-    if a.stage == 'build': return build(a.width, a.buckets)
+    if a.stage == 'build': return build(a.width, a.buckets, a.out, a.march)
     blob = a.blob.read_bytes() if a.blob else random_blob(a.width, a.buckets)
-    verify(a.width, blob, a.buckets)
+    verify(a.width, blob, a.buckets, dll=a.out)
 
 
 if __name__ == '__main__':

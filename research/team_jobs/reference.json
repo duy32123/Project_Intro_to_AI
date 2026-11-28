@@ -1,0 +1,19 @@
+{
+  "note": "Measured 2026-11-28 on the reference machine (i7-13620H, Windows 11, Zig 0.13). bench.py run --depth 7 --student cellE_v2.bin; identical for -march=native and -march=x86_64_v2 builds, so any correct build must reproduce it.",
+  "bench": {
+    "24": {"signature": "ae6c70cb72c5a3fe", "nodes": 1897748, "seconds": 2.48},
+    "88": {"signature": "08aeba7cc4e97101", "nodes": 4988222, "seconds": 10.8}
+  },
+  "sprt_baseline_run": {
+    "dir": "runs/sprt-E-nullLMR-vs-base",
+    "result": "flags 24 vs flags 0, net E, 10+0.1, 6 jobs: 71/43/38, +77 Elo [46, 109], H1 accepted after 76 pairs",
+    "mean_depth": {"24": 8.4, "0": 5.53}
+  },
+  "px0_convert": {
+    "data_bin_bytes": 11115786240,
+    "estimated_games": 438000,
+    "estimated_train_positions": 34000000,
+    "estimated_shard_gb": 5.1,
+    "throughput_reference_games_per_s": 238
+  }
+}
