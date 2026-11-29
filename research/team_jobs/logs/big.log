@@ -1,0 +1,501 @@
+
+=== 2026-11-29 10:37:22 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/nnue/xnet.py build --width 128 --buckets 8 --out C:\Users\LOQ\Project_Intro_to_AI\engine\native\local\xtree-x128b8.dll
+built C:\Users\LOQ\Project_Intro_to_AI\engine\native\local\xtree-x128b8.dll
+
+=== 2026-11-29 10:49:56 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/nnue/xnet.py build --width 256 --buckets 8 --out C:\Users\LOQ\Project_Intro_to_AI\engine\native\local\xtree-x256b8.dll
+built C:\Users\LOQ\Project_Intro_to_AI\engine\native\local\xtree-x256b8.dll
+
+=== 2026-11-29 10:59:11 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/search/xmatch.py --cand x128b1_l50=24:C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x128b1_l50.bin --base E24=24:C:\Users\LOQ\Project_Intro_to_AI\research\distill\results\selected\cellE_v2.bin --clock 10 0.1 --openings AB --pairs 30 --jobs 8 --out runs/big-screen-x128b1_l50
+1/60 x128b1_l50 vs E24: 0-1 (no_legal_moves, 21 plies)
+2/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 31 plies)
+3/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 37 plies)
+4/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 13 plies)
+5/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 49 plies)
+6/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 53 plies)
+7/60 x128b1_l50 vs E24: 0-1 (no_legal_moves, 62 plies)
+8/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 65 plies)
+9/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 23 plies)
+10/60 E24 vs x128b1_l50: 0-1 (no_legal_moves, 43 plies)
+11/60 x128b1_l50 vs E24: 0-1 (no_legal_moves, 35 plies)
+12/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 135 plies)
+13/60 E24 vs x128b1_l50: 0-1 (no_legal_moves, 30 plies)
+14/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 33 plies)
+15/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 51 plies)
+16/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 79 plies)
+17/60 E24 vs x128b1_l50: 0-1 (no_legal_moves, 35 plies)
+18/60 E24 vs x128b1_l50: 0-1 (no_legal_moves, 106 plies)
+19/60 E24 vs x128b1_l50: 1/2-1/2 (repetition, 64 plies)
+20/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 65 plies)
+21/60 x128b1_l50 vs E24: 0-1 (no_legal_moves, 115 plies)
+22/60 E24 vs x128b1_l50: 1/2-1/2 (repetition, 49 plies)
+23/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 43 plies)
+24/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 40 plies)
+25/60 x128b1_l50 vs E24: 1/2-1/2 (repetition, 114 plies)
+26/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 41 plies)
+27/60 x128b1_l50 vs E24: 1/2-1/2 (repetition, 126 plies)
+28/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 35 plies)
+29/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 32 plies)
+30/60 E24 vs x128b1_l50: 0-1 (no_legal_moves, 77 plies)
+31/60 x128b1_l50 vs E24: 1/2-1/2 (repetition, 101 plies)
+32/60 x128b1_l50 vs E24: 0-1 (no_legal_moves, 37 plies)
+33/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 26 plies)
+34/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 71 plies)
+35/60 x128b1_l50 vs E24: 1/2-1/2 (move_limit, 160 plies)
+36/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 49 plies)
+37/60 E24 vs x128b1_l50: 0-1 (no_legal_moves, 33 plies)
+38/60 x128b1_l50 vs E24: 0-1 (no_legal_moves, 59 plies)
+39/60 E24 vs x128b1_l50: 0-1 (no_legal_moves, 110 plies)
+40/60 E24 vs x128b1_l50: 1/2-1/2 (repetition, 64 plies)
+41/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 46 plies)
+42/60 E24 vs x128b1_l50: 0-1 (no_legal_moves, 27 plies)
+43/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 60 plies)
+44/60 x128b1_l50 vs E24: 1/2-1/2 (repetition, 17 plies)
+45/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 49 plies)
+46/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 71 plies)
+47/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 150 plies)
+48/60 E24 vs x128b1_l50: 0-1 (no_legal_moves, 26 plies)
+49/60 x128b1_l50 vs E24: 0-1 (no_legal_moves, 69 plies)
+50/60 x128b1_l50 vs E24: 0-1 (no_legal_moves, 21 plies)
+51/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 31 plies)
+52/60 x128b1_l50 vs E24: 1/2-1/2 (repetition, 56 plies)
+53/60 x128b1_l50 vs E24: 1-0 (no_legal_moves, 56 plies)
+54/60 E24 vs x128b1_l50: 1-0 (no_legal_moves, 74 plies)
+55/60 x128b1_l50 vs E24: 1/2-1/2 (repetition, 40 plies)
+56/60 E24 vs x128b1_l50: 0-1 (no_legal_moves, 37 plies)
+57/60 E24 vs x128b1_l50: 0-1 (no_legal_moves, 67 plies)
+58/60 E24 vs x128b1_l50: 1/2-1/2 (repetition, 40 plies)
+59/60 E24 vs x128b1_l50: 0-1 (no_legal_moves, 136 plies)
+60/60 E24 vs x128b1_l50: 1/2-1/2 (move_limit, 160 plies)
+big-screen-x128b1_l50 x128b1_l50 vs E24 [clock 10.0+0.1]: 27/12/21 score 0.550 CI [0.500, 0.608] -> not distinguishable from 50%
+{
+ "x128b1_l50": {
+  "mean_depth": 9.025781678551837,
+  "mean_nodes": 271797.4190894131,
+  "nps": 905604.3535204107
+ },
+ "E24": {
+  "mean_depth": 9.093304061470912,
+  "mean_nodes": 283970.0406147091,
+  "nps": 944164.1533613227
+ }
+}
+
+=== 2026-11-29 11:01:54 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/search/xmatch.py --cand x128b8_l50=24:C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x128b8_l50.bin --base E24=24:C:\Users\LOQ\Project_Intro_to_AI\research\distill\results\selected\cellE_v2.bin --clock 10 0.1 --openings AB --pairs 30 --jobs 8 --out runs/big-screen-x128b8_l50
+1/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 31 plies)
+2/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 35 plies)
+3/60 x128b8_l50 vs E24: 0-1 (no_legal_moves, 35 plies)
+4/60 E24 vs x128b8_l50: 1-0 (no_legal_moves, 13 plies)
+5/60 x128b8_l50 vs E24: 0-1 (no_legal_moves, 54 plies)
+6/60 E24 vs x128b8_l50: 1-0 (no_legal_moves, 19 plies)
+7/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 67 plies)
+8/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 71 plies)
+9/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 73 plies)
+10/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 105 plies)
+11/60 x128b8_l50 vs E24: 0-1 (no_legal_moves, 29 plies)
+12/60 E24 vs x128b8_l50: 0-1 (no_legal_moves, 51 plies)
+13/60 E24 vs x128b8_l50: 0-1 (no_legal_moves, 33 plies)
+14/60 E24 vs x128b8_l50: 1-0 (no_legal_moves, 61 plies)
+15/60 E24 vs x128b8_l50: 1-0 (no_legal_moves, 71 plies)
+16/60 E24 vs x128b8_l50: 1-0 (no_legal_moves, 69 plies)
+17/60 E24 vs x128b8_l50: 0-1 (no_legal_moves, 62 plies)
+18/60 x128b8_l50 vs E24: 1/2-1/2 (repetition, 132 plies)
+19/60 E24 vs x128b8_l50: 1/2-1/2 (move_limit, 160 plies)
+20/60 x128b8_l50 vs E24: 1/2-1/2 (repetition, 42 plies)
+21/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 26 plies)
+22/60 x128b8_l50 vs E24: 0-1 (no_legal_moves, 48 plies)
+23/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 59 plies)
+24/60 x128b8_l50 vs E24: 1/2-1/2 (move_limit, 160 plies)
+25/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 81 plies)
+26/60 E24 vs x128b8_l50: 1-0 (no_legal_moves, 22 plies)
+27/60 E24 vs x128b8_l50: 1-0 (no_legal_moves, 35 plies)
+28/60 x128b8_l50 vs E24: 1/2-1/2 (repetition, 49 plies)
+29/60 E24 vs x128b8_l50: 1-0 (no_legal_moves, 77 plies)
+30/60 E24 vs x128b8_l50: 1-0 (no_legal_moves, 43 plies)
+31/60 x128b8_l50 vs E24: 0-1 (no_legal_moves, 35 plies)
+32/60 x128b8_l50 vs E24: 0-1 (no_legal_moves, 31 plies)
+33/60 E24 vs x128b8_l50: 1/2-1/2 (repetition, 67 plies)
+34/60 E24 vs x128b8_l50: 1/2-1/2 (repetition, 30 plies)
+35/60 E24 vs x128b8_l50: 0-1 (no_legal_moves, 59 plies)
+36/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 36 plies)
+37/60 E24 vs x128b8_l50: 1/2-1/2 (repetition, 109 plies)
+38/60 E24 vs x128b8_l50: 0-1 (no_legal_moves, 41 plies)
+39/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 59 plies)
+40/60 E24 vs x128b8_l50: 0-1 (no_legal_moves, 87 plies)
+41/60 x128b8_l50 vs E24: 0-1 (no_legal_moves, 77 plies)
+42/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 68 plies)
+43/60 x128b8_l50 vs E24: 1-0 (no_legal_moves, 73 plies)
+44/60 E24 vs x128b8_l50: 1/2-1/2 (repetition, 63 plies)
+45/60 x128b8_l50 vs E24: 0-1 (no_legal_moves, 50 plies)
+46/60 x128b8_l50 vs E24: 0-1 (no_legal_moves, 45 plies)
+47/60 E24 vs x128b8_l50: 1-0 (no_legal_moves, 25 plies)
+48/60 E24 vs x128b8_l50: 1-0 (no_legal_moves, 59 plies)
+49/60 E24 vs x128b8_l50: 1/2-1/2 (repetition, 23 plies)
+50/60 E24 vs x128b8_l50: 1/2-1/2 (repetition, 49 plies)
+51/60 E24 vs x128b8_l50: 0-1 (no_legal_moves, 71 plies)
+52/60 x128b8_l50 vs E24: 0-1 (no_legal_moves, 39 plies)
+53/60 x128b8_l50 vs E24: 1/2-1/2 (repetition, 76 plies)
+54/60 E24 vs x128b8_l50: 0-1 (no_legal_moves, 71 plies)
+55/60 x128b8_l50 vs E24: 1/2-1/2 (move_limit, 160 plies)
+56/60 x128b8_l50 vs E24: 0-1 (no_legal_moves, 97 plies)
+57/60 E24 vs x128b8_l50: 0-1 (no_legal_moves, 55 plies)
+58/60 E24 vs x128b8_l50: 0-1 (no_legal_moves, 43 plies)
+59/60 E24 vs x128b8_l50: 1-0 (no_legal_moves, 109 plies)
+60/60 E24 vs x128b8_l50: 1/2-1/2 (move_limit, 160 plies)
+big-screen-x128b8_l50 x128b8_l50 vs E24 [clock 10.0+0.1]: 23/14/23 score 0.500 CI [0.442, 0.567] -> not distinguishable from 50%
+{
+ "x128b8_l50": {
+  "mean_depth": 9.189518263631552,
+  "mean_nodes": 291888.26786659606,
+  "nps": 966633.2022686636
+ },
+ "E24": {
+  "mean_depth": 9.086726599682708,
+  "mean_nodes": 316806.5483870968,
+  "nps": 1058551.695042555
+ }
+}
+
+=== 2026-11-29 11:04:44 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/search/xmatch.py --cand x128b8_l25=24:C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x128b8_l25.bin --base E24=24:C:\Users\LOQ\Project_Intro_to_AI\research\distill\results\selected\cellE_v2.bin --clock 10 0.1 --openings AB --pairs 30 --jobs 8 --out runs/big-screen-x128b8_l25
+1/60 x128b8_l25 vs E24: 0-1 (no_legal_moves, 25 plies)
+2/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 25 plies)
+3/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 47 plies)
+4/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 17 plies)
+5/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 53 plies)
+6/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 61 plies)
+7/60 x128b8_l25 vs E24: 0-1 (no_legal_moves, 68 plies)
+8/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 69 plies)
+9/60 E24 vs x128b8_l25: 0-1 (no_legal_moves, 35 plies)
+10/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 19 plies)
+11/60 x128b8_l25 vs E24: 0-1 (no_legal_moves, 25 plies)
+12/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 113 plies)
+13/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 49 plies)
+14/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 59 plies)
+15/60 E24 vs x128b8_l25: 0-1 (no_legal_moves, 57 plies)
+16/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 99 plies)
+17/60 E24 vs x128b8_l25: 0-1 (no_legal_moves, 102 plies)
+18/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 53 plies)
+19/60 x128b8_l25 vs E24: 1/2-1/2 (repetition, 134 plies)
+20/60 x128b8_l25 vs E24: 1/2-1/2 (repetition, 127 plies)
+21/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 20 plies)
+22/60 x128b8_l25 vs E24: 1/2-1/2 (repetition, 35 plies)
+23/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 37 plies)
+24/60 E24 vs x128b8_l25: 1/2-1/2 (move_limit, 160 plies)
+25/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 18 plies)
+26/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 83 plies)
+27/60 E24 vs x128b8_l25: 1/2-1/2 (repetition, 50 plies)
+28/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 69 plies)
+29/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 35 plies)
+30/60 E24 vs x128b8_l25: 0-1 (no_legal_moves, 79 plies)
+31/60 x128b8_l25 vs E24: 0-1 (no_legal_moves, 19 plies)
+32/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 49 plies)
+33/60 E24 vs x128b8_l25: 1/2-1/2 (repetition, 151 plies)
+34/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 74 plies)
+35/60 x128b8_l25 vs E24: 1/2-1/2 (repetition, 70 plies)
+36/60 x128b8_l25 vs E24: 1/2-1/2 (repetition, 155 plies)
+37/60 x128b8_l25 vs E24: 1/2-1/2 (move_limit, 160 plies)
+38/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 74 plies)
+39/60 E24 vs x128b8_l25: 0-1 (no_legal_moves, 93 plies)
+40/60 x128b8_l25 vs E24: 0-1 (no_legal_moves, 103 plies)
+41/60 E24 vs x128b8_l25: 1/2-1/2 (repetition, 34 plies)
+42/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 53 plies)
+43/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 47 plies)
+44/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 54 plies)
+45/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 62 plies)
+46/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 26 plies)
+47/60 E24 vs x128b8_l25: 1/2-1/2 (repetition, 64 plies)
+48/60 E24 vs x128b8_l25: 1-0 (no_legal_moves, 47 plies)
+49/60 E24 vs x128b8_l25: 0-1 (no_legal_moves, 71 plies)
+50/60 x128b8_l25 vs E24: 0-1 (no_legal_moves, 51 plies)
+51/60 x128b8_l25 vs E24: 1/2-1/2 (repetition, 78 plies)
+52/60 x128b8_l25 vs E24: 1-0 (no_legal_moves, 53 plies)
+53/60 x128b8_l25 vs E24: 1/2-1/2 (repetition, 32 plies)
+54/60 x128b8_l25 vs E24: 0-1 (no_legal_moves, 37 plies)
+55/60 E24 vs x128b8_l25: 1/2-1/2 (repetition, 37 plies)
+56/60 E24 vs x128b8_l25: 0-1 (no_legal_moves, 43 plies)
+57/60 E24 vs x128b8_l25: 1/2-1/2 (repetition, 79 plies)
+58/60 E24 vs x128b8_l25: 1/2-1/2 (repetition, 134 plies)
+59/60 E24 vs x128b8_l25: 0-1 (no_legal_moves, 101 plies)
+60/60 E24 vs x128b8_l25: 0-1 (no_legal_moves, 51 plies)
+big-screen-x128b8_l25 x128b8_l25 vs E24 [clock 10.0+0.1]: 24/16/20 score 0.533 CI [0.492, 0.575] -> not distinguishable from 50%
+{
+ "x128b8_l25": {
+  "mean_depth": 9.436799184505606,
+  "mean_nodes": 319264.77166156983,
+  "nps": 1081521.314121186
+ },
+ "E24": {
+  "mean_depth": 9.391747325522159,
+  "mean_nodes": 347664.8262862965,
+  "nps": 1179458.8874439772
+ }
+}
+
+=== 2026-11-29 11:07:25 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/search/xmatch.py --cand x256b8_l50=24:C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x256b8_l50.bin --base E24=24:C:\Users\LOQ\Project_Intro_to_AI\research\distill\results\selected\cellE_v2.bin --clock 10 0.1 --openings AB --pairs 30 --jobs 8 --out runs/big-screen-x256b8_l50
+1/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 23 plies)
+2/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 13 plies)
+3/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 37 plies)
+4/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 45 plies)
+5/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 55 plies)
+6/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 67 plies)
+7/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 91 plies)
+8/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 19 plies)
+9/60 x256b8_l50 vs E24: 0-1 (no_legal_moves, 33 plies)
+10/60 x256b8_l50 vs E24: 0-1 (no_legal_moves, 137 plies)
+11/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 49 plies)
+12/60 x256b8_l50 vs E24: 1/2-1/2 (move_limit, 160 plies)
+13/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 73 plies)
+14/60 E24 vs x256b8_l50: 0-1 (no_legal_moves, 39 plies)
+15/60 E24 vs x256b8_l50: 1/2-1/2 (move_limit, 160 plies)
+16/60 E24 vs x256b8_l50: 0-1 (no_legal_moves, 85 plies)
+17/60 E24 vs x256b8_l50: 0-1 (no_legal_moves, 76 plies)
+18/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 75 plies)
+19/60 E24 vs x256b8_l50: 1/2-1/2 (move_limit, 160 plies)
+20/60 x256b8_l50 vs E24: 1/2-1/2 (move_limit, 160 plies)
+21/60 x256b8_l50 vs E24: 0-1 (no_legal_moves, 115 plies)
+22/60 x256b8_l50 vs E24: 1/2-1/2 (repetition, 66 plies)
+23/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 41 plies)
+24/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 55 plies)
+25/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 56 plies)
+26/60 E24 vs x256b8_l50: 0-1 (no_legal_moves, 47 plies)
+27/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 63 plies)
+28/60 E24 vs x256b8_l50: 1/2-1/2 (repetition, 71 plies)
+29/60 x256b8_l50 vs E24: 0-1 (no_legal_moves, 19 plies)
+30/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 28 plies)
+31/60 x256b8_l50 vs E24: 1/2-1/2 (move_limit, 160 plies)
+32/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 45 plies)
+33/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 140 plies)
+34/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 62 plies)
+35/60 x256b8_l50 vs E24: 0-1 (no_legal_moves, 37 plies)
+36/60 E24 vs x256b8_l50: 1/2-1/2 (repetition, 31 plies)
+37/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 72 plies)
+38/60 E24 vs x256b8_l50: 0-1 (no_legal_moves, 61 plies)
+39/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 81 plies)
+40/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 52 plies)
+41/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 96 plies)
+42/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 61 plies)
+43/60 x256b8_l50 vs E24: 1/2-1/2 (move_limit, 160 plies)
+44/60 E24 vs x256b8_l50: 1/2-1/2 (repetition, 61 plies)
+45/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 59 plies)
+46/60 x256b8_l50 vs E24: 0-1 (no_legal_moves, 43 plies)
+47/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 91 plies)
+48/60 E24 vs x256b8_l50: 0-1 (no_legal_moves, 135 plies)
+49/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 41 plies)
+50/60 x256b8_l50 vs E24: 0-1 (no_legal_moves, 31 plies)
+51/60 x256b8_l50 vs E24: 1-0 (no_legal_moves, 54 plies)
+52/60 x256b8_l50 vs E24: 1/2-1/2 (repetition, 48 plies)
+53/60 E24 vs x256b8_l50: 1/2-1/2 (repetition, 66 plies)
+54/60 E24 vs x256b8_l50: 0-1 (no_legal_moves, 44 plies)
+55/60 x256b8_l50 vs E24: 1/2-1/2 (move_limit, 160 plies)
+56/60 E24 vs x256b8_l50: 0-1 (no_legal_moves, 91 plies)
+57/60 E24 vs x256b8_l50: 0-1 (no_legal_moves, 23 plies)
+58/60 E24 vs x256b8_l50: 0-1 (no_legal_moves, 67 plies)
+59/60 E24 vs x256b8_l50: 1-0 (no_legal_moves, 76 plies)
+60/60 E24 vs x256b8_l50: 1/2-1/2 (repetition, 86 plies)
+big-screen-x256b8_l50 x256b8_l50 vs E24 [clock 10.0+0.1]: 26/14/20 score 0.550 CI [0.508, 0.600] -> candidate better
+{
+ "x256b8_l50": {
+  "mean_depth": 9.15158474965549,
+  "mean_nodes": 285570.98621956824,
+  "nps": 1005703.6790397993
+ },
+ "E24": {
+  "mean_depth": 9.331494252873563,
+  "mean_nodes": 335867.97977011494,
+  "nps": 1184798.3629891062
+ }
+}
+
+=== 2026-11-29 11:10:26 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/search/xmatch.py --cand x128b1_l50=24:C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x128b1_l50.bin --base E24=24:C:\Users\LOQ\Project_Intro_to_AI\research\distill\results\selected\cellE_v2.bin --clock 10 0.1 --openings AB --jobs 8 --sprt 0 10 --out runs/sprt-x128b1_l50-vs-E24
+1/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 23 plies)
+2/400 x128b1_l50 vs E24: 1/2-1/2 (repetition, 38 plies)
+3/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 54 plies)
+4/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 55 plies)
+5/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 72 plies)
+6/400 E24 vs x128b1_l50: 1/2-1/2 (repetition, 16 plies)
+  SPRT pairs 1 score 0.500 LLR +0.00 [-2.94, 2.94]
+7/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 81 plies)
+8/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 97 plies)
+9/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 28 plies)
+  SPRT pairs 2 score 0.500 LLR -0.21 [-2.94, 2.94]
+10/400 x128b1_l50 vs E24: 1/2-1/2 (repetition, 16 plies)
+11/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 155 plies)
+12/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 30 plies)
+  SPRT pairs 3 score 0.667 LLR +0.12 [-2.94, 2.94]
+13/400 E24 vs x128b1_l50: 1/2-1/2 (repetition, 38 plies)
+  SPRT pairs 4 score 0.688 LLR +0.24 [-2.94, 2.94]
+14/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 156 plies)
+  SPRT pairs 5 score 0.750 LLR +0.35 [-2.94, 2.94]
+15/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 107 plies)
+  SPRT pairs 6 score 0.708 LLR +0.34 [-2.94, 2.94]
+16/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 31 plies)
+17/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 13 plies)
+  SPRT pairs 7 score 0.679 LLR +0.36 [-2.94, 2.94]
+18/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 75 plies)
+19/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 83 plies)
+  SPRT pairs 8 score 0.625 LLR +0.22 [-2.94, 2.94]
+20/400 E24 vs x128b1_l50: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 9 score 0.639 LLR +0.30 [-2.94, 2.94]
+21/400 x128b1_l50 vs E24: 1/2-1/2 (repetition, 50 plies)
+22/400 x128b1_l50 vs E24: 1/2-1/2 (repetition, 60 plies)
+23/400 E24 vs x128b1_l50: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 10 score 0.650 LLR +0.39 [-2.94, 2.94]
+24/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 101 plies)
+25/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 66 plies)
+26/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 64 plies)
+  SPRT pairs 11 score 0.659 LLR +0.50 [-2.94, 2.94]
+27/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 95 plies)
+28/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 129 plies)
+  SPRT pairs 12 score 0.646 LLR +0.52 [-2.94, 2.94]
+29/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 42 plies)
+30/400 x128b1_l50 vs E24: 1/2-1/2 (move_limit, 160 plies)
+31/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 17 plies)
+32/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 115 plies)
+  SPRT pairs 13 score 0.654 LLR +0.63 [-2.94, 2.94]
+33/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 41 plies)
+34/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 29 plies)
+  SPRT pairs 14 score 0.643 LLR +0.65 [-2.94, 2.94]
+35/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 105 plies)
+  SPRT pairs 15 score 0.633 LLR +0.67 [-2.94, 2.94]
+36/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 63 plies)
+  SPRT pairs 16 score 0.625 LLR +0.69 [-2.94, 2.94]
+37/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 17 score 0.618 LLR +0.72 [-2.94, 2.94]
+38/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 86 plies)
+  SPRT pairs 18 score 0.611 LLR +0.74 [-2.94, 2.94]
+39/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 85 plies)
+  SPRT pairs 19 score 0.618 LLR +0.86 [-2.94, 2.94]
+40/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 70 plies)
+41/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 57 plies)
+  SPRT pairs 20 score 0.613 LLR +0.89 [-2.94, 2.94]
+42/400 x128b1_l50 vs E24: 1/2-1/2 (repetition, 51 plies)
+43/400 x128b1_l50 vs E24: 1/2-1/2 (repetition, 51 plies)
+44/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 59 plies)
+45/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 70 plies)
+46/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 30 plies)
+  SPRT pairs 21 score 0.607 LLR +0.91 [-2.94, 2.94]
+47/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 43 plies)
+48/400 x128b1_l50 vs E24: 1/2-1/2 (repetition, 86 plies)
+49/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 30 plies)
+  SPRT pairs 22 score 0.614 LLR +1.04 [-2.94, 2.94]
+50/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 41 plies)
+  SPRT pairs 23 score 0.609 LLR +1.06 [-2.94, 2.94]
+51/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 86 plies)
+52/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 47 plies)
+  SPRT pairs 24 score 0.604 LLR +1.09 [-2.94, 2.94]
+53/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 98 plies)
+  SPRT pairs 25 score 0.610 LLR +1.22 [-2.94, 2.94]
+54/400 x128b1_l50 vs E24: 1/2-1/2 (repetition, 53 plies)
+55/400 E24 vs x128b1_l50: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 26 score 0.615 LLR +1.35 [-2.94, 2.94]
+56/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 125 plies)
+  SPRT pairs 27 score 0.620 LLR +1.49 [-2.94, 2.94]
+57/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 100 plies)
+58/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 96 plies)
+  SPRT pairs 28 score 0.616 LLR +1.52 [-2.94, 2.94]
+59/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 134 plies)
+60/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 92 plies)
+61/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 101 plies)
+62/400 x128b1_l50 vs E24: 1/2-1/2 (repetition, 35 plies)
+63/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 97 plies)
+  SPRT pairs 29 score 0.621 LLR +1.66 [-2.94, 2.94]
+64/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 30 score 0.633 LLR +1.69 [-2.94, 2.94]
+65/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 26 plies)
+66/400 E24 vs x128b1_l50: 1/2-1/2 (repetition, 29 plies)
+  SPRT pairs 31 score 0.637 LLR +1.83 [-2.94, 2.94]
+67/400 x128b1_l50 vs E24: 1/2-1/2 (move_limit, 160 plies)
+68/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 76 plies)
+  SPRT pairs 32 score 0.633 LLR +1.85 [-2.94, 2.94]
+69/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 40 plies)
+  SPRT pairs 33 score 0.629 LLR +1.88 [-2.94, 2.94]
+70/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 85 plies)
+71/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 89 plies)
+  SPRT pairs 34 score 0.632 LLR +2.02 [-2.94, 2.94]
+72/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 73 plies)
+73/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 109 plies)
+  SPRT pairs 35 score 0.629 LLR +2.04 [-2.94, 2.94]
+74/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 50 plies)
+  SPRT pairs 36 score 0.632 LLR +2.19 [-2.94, 2.94]
+75/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 52 plies)
+76/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 146 plies)
+77/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 96 plies)
+78/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 83 plies)
+  SPRT pairs 37 score 0.628 LLR +2.21 [-2.94, 2.94]
+79/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 91 plies)
+  SPRT pairs 38 score 0.625 LLR +2.24 [-2.94, 2.94]
+80/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 36 plies)
+  SPRT pairs 39 score 0.622 LLR +2.26 [-2.94, 2.94]
+81/400 x128b1_l50 vs E24: 1/2-1/2 (repetition, 92 plies)
+82/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 112 plies)
+83/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 51 plies)
+84/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 26 plies)
+  SPRT pairs 40 score 0.625 LLR +2.41 [-2.94, 2.94]
+85/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 78 plies)
+  SPRT pairs 41 score 0.622 LLR +2.43 [-2.94, 2.94]
+86/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 38 plies)
+  SPRT pairs 42 score 0.619 LLR +2.46 [-2.94, 2.94]
+87/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 19 plies)
+88/400 x128b1_l50 vs E24: 1/2-1/2 (repetition, 74 plies)
+89/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 57 plies)
+  SPRT pairs 43 score 0.616 LLR +2.48 [-2.94, 2.94]
+90/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 81 plies)
+91/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 144 plies)
+  SPRT pairs 44 score 0.614 LLR +2.51 [-2.94, 2.94]
+92/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 21 plies)
+  SPRT pairs 45 score 0.611 LLR +2.53 [-2.94, 2.94]
+93/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 55 plies)
+94/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 36 plies)
+  SPRT pairs 46 score 0.614 LLR +2.68 [-2.94, 2.94]
+95/400 x128b1_l50 vs E24: 1/2-1/2 (move_limit, 160 plies)
+96/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 81 plies)
+97/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 66 plies)
+  SPRT pairs 47 score 0.622 LLR +2.69 [-2.94, 2.94]
+98/400 x128b1_l50 vs E24: 1/2-1/2 (repetition, 18 plies)
+99/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 35 plies)
+  SPRT pairs 48 score 0.620 LLR +2.72 [-2.94, 2.94]
+100/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 99 plies)
+101/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 77 plies)
+102/400 E24 vs x128b1_l50: 1/2-1/2 (repetition, 18 plies)
+  SPRT pairs 49 score 0.617 LLR +2.74 [-2.94, 2.94]
+103/400 E24 vs x128b1_l50: 0-1 (no_legal_moves, 62 plies)
+  SPRT pairs 50 score 0.620 LLR +2.89 [-2.94, 2.94]
+104/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 118 plies)
+105/400 x128b1_l50 vs E24: 0-1 (no_legal_moves, 57 plies)
+106/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 41 plies)
+  SPRT pairs 51 score 0.618 LLR +2.91 [-2.94, 2.94]
+107/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 68 plies)
+108/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 66 plies)
+109/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 159 plies)
+  SPRT pairs 52 score 0.615 LLR +2.94 [-2.94, 2.94]
+110/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 33 plies)
+111/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 38 plies)
+  SPRT pairs 53 score 0.613 LLR +2.96 [-2.94, 2.94]
+112/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 98 plies)
+113/400 E24 vs x128b1_l50: 1/2-1/2 (repetition, 84 plies)
+  SPRT pairs 54 score 0.616 LLR +3.11 [-2.94, 2.94]
+114/400 E24 vs x128b1_l50: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 55 score 0.618 LLR +3.26 [-2.94, 2.94]
+115/400 E24 vs x128b1_l50: 1/2-1/2 (repetition, 72 plies)
+  SPRT pairs 56 score 0.612 LLR +2.92 [-2.94, 2.94]
+116/400 E24 vs x128b1_l50: 1-0 (no_legal_moves, 20 plies)
+  SPRT pairs 57 score 0.610 LLR +2.94 [-2.94, 2.94]
+117/400 E24 vs x128b1_l50: 1/2-1/2 (repetition, 33 plies)
+  SPRT pairs 58 score 0.612 LLR +3.08 [-2.94, 2.94]
+118/400 x128b1_l50 vs E24: 1-0 (no_legal_moves, 100 plies)
+119/400 E24 vs x128b1_l50: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 59 score 0.614 LLR +3.22 [-2.94, 2.94]
+120/400 E24 vs x128b1_l50: 1/2-1/2 (repetition, 37 plies)
+  SPRT pairs 60 score 0.617 LLR +3.37 [-2.94, 2.94]
+sprt-x128b1_l50-vs-E24 x128b1_l50 vs E24 [clock 10.0+0.1]: 60/28/32 score 0.617 CI [0.575, 0.658] -> candidate better | SPRT: H1 accepted (candidate gains)
+{
+ "x128b1_l50": {
+  "mean_depth": 9.280099954566106,
+  "mean_nodes": 318551.63698318944,
+  "nps": 1133538.8669803957
+ },
+ "E24": {
+  "mean_depth": 9.2874715261959,
+  "mean_nodes": 334463.3804100228,
+  "nps": 1175224.2521202264
+ }
+}

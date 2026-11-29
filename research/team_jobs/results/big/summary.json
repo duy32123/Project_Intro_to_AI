@@ -1,0 +1,237 @@
+{
+  "candidates": {
+    "x128b1_l50": {
+      "width": 128,
+      "buckets": 1,
+      "lam": 0.5,
+      "train": {
+        "epoch": 10,
+        "train_loss": 0.012934708026482167,
+        "px0_val_mse_q": 0.015593831427395344,
+        "px0_val_mse_result": 0.059128399938344955,
+        "ours_val_mse": 0.01847199536859989,
+        "static_regret": 103.21646881103516,
+        "static_top1": 0.3270588235294118,
+        "parents": 425,
+        "seconds": 47.8
+      },
+      "quantisation": {
+        "positions": 2000,
+        "mean_abs_cp": 9.319573528125883,
+        "max_abs_cp": 48.425209045410156,
+        "eval_abs_p99_cp": 2484.0,
+        "eval_abs_max_cp": 5201.0
+      },
+      "screen": {
+        "W": 27,
+        "D": 12,
+        "L": 21,
+        "score": 0.55,
+        "delta_elo": 34.86007028756011,
+        "delta_elo_bootstrap_95": [
+          0.0,
+          76.49000087389534
+        ],
+        "search": {
+          "x128b1_l50": {
+            "mean_depth": 9.025781678551837,
+            "mean_nodes": 271797.4190894131,
+            "nps": 905604.3535204107
+          },
+          "E24": {
+            "mean_depth": 9.093304061470912,
+            "mean_nodes": 283970.0406147091,
+            "nps": 944164.1533613227
+          }
+        }
+      }
+    },
+    "x128b8_l50": {
+      "width": 128,
+      "buckets": 8,
+      "lam": 0.5,
+      "train": {
+        "epoch": 10,
+        "train_loss": 0.012571936506117924,
+        "px0_val_mse_q": 0.014674893580377102,
+        "px0_val_mse_result": 0.05810104310512543,
+        "ours_val_mse": 0.018378200009465218,
+        "static_regret": 84.70352935791016,
+        "static_top1": 0.36,
+        "parents": 425,
+        "seconds": 35.5
+      },
+      "quantisation": {
+        "positions": 2000,
+        "mean_abs_cp": 8.734402473188936,
+        "max_abs_cp": 42.80767059326172,
+        "eval_abs_p99_cp": 2777.0,
+        "eval_abs_max_cp": 4643.0
+      },
+      "screen": {
+        "W": 23,
+        "D": 14,
+        "L": 23,
+        "score": 0.5,
+        "delta_elo": 0.0,
+        "delta_elo_bootstrap_95": [
+          -40.71957324001497,
+          46.602227628574866
+        ],
+        "search": {
+          "x128b8_l50": {
+            "mean_depth": 9.189518263631552,
+            "mean_nodes": 291888.26786659606,
+            "nps": 966633.2022686636
+          },
+          "E24": {
+            "mean_depth": 9.086726599682708,
+            "mean_nodes": 316806.5483870968,
+            "nps": 1058551.695042555
+          }
+        }
+      }
+    },
+    "x128b8_l25": {
+      "width": 128,
+      "buckets": 8,
+      "lam": 0.25,
+      "train": {
+        "epoch": 10,
+        "train_loss": 0.007813589962884124,
+        "px0_val_mse_q": 0.014314284548163414,
+        "px0_val_mse_result": 0.05786200612783432,
+        "ours_val_mse": 0.018654031679034233,
+        "static_regret": 83.73882293701172,
+        "static_top1": 0.3623529411764706,
+        "parents": 425,
+        "seconds": 36.0
+      },
+      "quantisation": {
+        "positions": 2000,
+        "mean_abs_cp": 8.084548880249262,
+        "max_abs_cp": 49.226287841796875,
+        "eval_abs_p99_cp": 2843.0499999999993,
+        "eval_abs_max_cp": 5239.0
+      },
+      "screen": {
+        "W": 24,
+        "D": 16,
+        "L": 20,
+        "score": 0.5333333333333333,
+        "delta_elo": 23.196778791074692,
+        "delta_elo_bootstrap_95": [
+          -5.791129347449144,
+          52.51156585572756
+        ],
+        "search": {
+          "x128b8_l25": {
+            "mean_depth": 9.436799184505606,
+            "mean_nodes": 319264.77166156983,
+            "nps": 1081521.314121186
+          },
+          "E24": {
+            "mean_depth": 9.391747325522159,
+            "mean_nodes": 347664.8262862965,
+            "nps": 1179458.8874439772
+          }
+        }
+      }
+    },
+    "x256b8_l50": {
+      "width": 256,
+      "buckets": 8,
+      "lam": 0.5,
+      "train": {
+        "epoch": 10,
+        "train_loss": 0.011999936369929678,
+        "px0_val_mse_q": 0.014284560456871986,
+        "px0_val_mse_result": 0.05776134878396988,
+        "ours_val_mse": 0.018262844532728195,
+        "static_regret": 90.85176849365234,
+        "static_top1": 0.3411764705882353,
+        "parents": 425,
+        "seconds": 52.2
+      },
+      "quantisation": {
+        "positions": 2000,
+        "mean_abs_cp": 7.045293128684163,
+        "max_abs_cp": 29.81243896484375,
+        "eval_abs_p99_cp": 2845.7199999999993,
+        "eval_abs_max_cp": 5167.0
+      },
+      "screen": {
+        "W": 26,
+        "D": 14,
+        "L": 20,
+        "score": 0.55,
+        "delta_elo": 34.86007028756011,
+        "delta_elo_bootstrap_95": [
+          5.791129347449122,
+          70.43650362227247
+        ],
+        "search": {
+          "x256b8_l50": {
+            "mean_depth": 9.15158474965549,
+            "mean_nodes": 285570.98621956824,
+            "nps": 1005703.6790397993
+          },
+          "E24": {
+            "mean_depth": 9.331494252873563,
+            "mean_nodes": 335867.97977011494,
+            "nps": 1184798.3629891062
+          }
+        }
+      }
+    }
+  },
+  "epochs": 10,
+  "screen_pairs": 30,
+  "dry_run": false,
+  "selected": "x128b1_l50",
+  "sprt": {
+    "candidate": "x128b1_l50",
+    "baseline": "E24",
+    "pairs": 60,
+    "W": 60,
+    "D": 28,
+    "L": 32,
+    "score": 0.6166666666666667,
+    "score_bootstrap_95": [
+      0.575,
+      0.6583333333333333
+    ],
+    "delta_elo": 82.58955521976088,
+    "delta_elo_bootstrap_95": [
+      52.51156585572756,
+      113.93729382828238
+    ],
+    "verdict": "candidate better",
+    "search": {
+      "x128b1_l50": {
+        "mean_depth": 9.280099954566106,
+        "mean_nodes": 318551.63698318944,
+        "nps": 1133538.8669803957
+      },
+      "E24": {
+        "mean_depth": 9.2874715261959,
+        "mean_nodes": 334463.3804100228,
+        "nps": 1175224.2521202264
+      }
+    },
+    "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160",
+    "sprt": {
+      "elo0": 0.0,
+      "elo1": 10.0,
+      "alpha": 0.05,
+      "beta": 0.05,
+      "pairs": 60,
+      "llr": 3.3683366892546562,
+      "bounds": [
+        -2.9444389791664403,
+        2.9444389791664403
+      ],
+      "verdict": "H1 accepted (candidate gains)"
+    }
+  }
+}

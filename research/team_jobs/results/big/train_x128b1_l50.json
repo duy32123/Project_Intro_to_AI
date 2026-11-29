@@ -1,0 +1,153 @@
+{
+ "config": {
+  "name": "x128b1_l50",
+  "source": "px0",
+  "px0": "C:\\Users\\LOQ\\Project_Intro_to_AI\\research\\nnue\\data\\px0",
+  "positions": 0,
+  "lam": 0.5,
+  "width": 128,
+  "buckets": 1,
+  "epochs": 10,
+  "batch": 16384,
+  "lr": 0.001,
+  "power": 2.5,
+  "store": null,
+  "seed": 3160,
+  "verify_dll": "C:\\Users\\LOQ\\Project_Intro_to_AI\\engine\\native\\local\\xtree-x128b1.dll"
+ },
+ "train_positions": 32830804,
+ "final": {
+  "epoch": 10,
+  "train_loss": 0.012934708026482167,
+  "px0_val_mse_q": 0.015593831427395344,
+  "px0_val_mse_result": 0.059128399938344955,
+  "ours_val_mse": 0.01847199536859989,
+  "static_regret": 103.21646881103516,
+  "static_top1": 0.3270588235294118,
+  "parents": 425,
+  "seconds": 47.8
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.019961175870449547,
+   "px0_val_mse_q": 0.018532969057559967,
+   "px0_val_mse_result": 0.06219834089279175,
+   "ours_val_mse": 0.016235239803791046,
+   "static_regret": 101.12235260009766,
+   "static_top1": 0.36,
+   "parents": 425,
+   "seconds": 49.2
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.01431580406579941,
+   "px0_val_mse_q": 0.01701974682509899,
+   "px0_val_mse_result": 0.06055093929171562,
+   "ours_val_mse": 0.01717977598309517,
+   "static_regret": 94.80470275878906,
+   "static_top1": 0.35764705882352943,
+   "parents": 425,
+   "seconds": 48.0
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.013747850091999535,
+   "px0_val_mse_q": 0.016577301546931267,
+   "px0_val_mse_result": 0.060159556567668915,
+   "ours_val_mse": 0.017743637785315514,
+   "static_regret": 98.16706085205078,
+   "static_top1": 0.3458823529411765,
+   "parents": 425,
+   "seconds": 47.8
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.01348223823821889,
+   "px0_val_mse_q": 0.016233080998063087,
+   "px0_val_mse_result": 0.05978076532483101,
+   "ours_val_mse": 0.017973855137825012,
+   "static_regret": 100.02823638916016,
+   "static_top1": 0.32941176470588235,
+   "parents": 425,
+   "seconds": 47.8
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.013304078598155638,
+   "px0_val_mse_q": 0.016040481626987457,
+   "px0_val_mse_result": 0.059560179710388184,
+   "ours_val_mse": 0.018148064613342285,
+   "static_regret": 102.08470916748047,
+   "static_top1": 0.3341176470588235,
+   "parents": 425,
+   "seconds": 47.9
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.013168501997292435,
+   "px0_val_mse_q": 0.015824778005480766,
+   "px0_val_mse_result": 0.059329912066459656,
+   "ours_val_mse": 0.018291370943188667,
+   "static_regret": 102.63764953613281,
+   "static_top1": 0.33176470588235296,
+   "parents": 425,
+   "seconds": 47.8
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.013070387265817378,
+   "px0_val_mse_q": 0.01573718897998333,
+   "px0_val_mse_result": 0.059256765991449356,
+   "ours_val_mse": 0.01835881546139717,
+   "static_regret": 98.03058624267578,
+   "static_top1": 0.32941176470588235,
+   "parents": 425,
+   "seconds": 47.8
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.01299842453072715,
+   "px0_val_mse_q": 0.01563282683491707,
+   "px0_val_mse_result": 0.05915777385234833,
+   "ours_val_mse": 0.018421614542603493,
+   "static_regret": 101.9811782836914,
+   "static_top1": 0.3341176470588235,
+   "parents": 425,
+   "seconds": 47.8
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.012953331638443925,
+   "px0_val_mse_q": 0.015608467161655426,
+   "px0_val_mse_result": 0.059158168733119965,
+   "ours_val_mse": 0.018464231863617897,
+   "static_regret": 104.05176544189453,
+   "static_top1": 0.3270588235294118,
+   "parents": 425,
+   "seconds": 47.8
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.012934708026482167,
+   "px0_val_mse_q": 0.015593831427395344,
+   "px0_val_mse_result": 0.059128399938344955,
+   "ours_val_mse": 0.01847199536859989,
+   "static_regret": 103.21646881103516,
+   "static_top1": 0.3270588235294118,
+   "parents": 425,
+   "seconds": 47.8
+  }
+ ],
+ "quantisation": {
+  "positions": 2000,
+  "mean_abs_cp": 9.319573528125883,
+  "max_abs_cp": 48.425209045410156,
+  "eval_abs_p99_cp": 2484.0,
+  "eval_abs_max_cp": 5201.0
+ },
+ "blob": "research\\nnue\\runs\\x128b1_l50\\net.bin",
+ "blob_bytes": 323340,
+ "seconds": 500,
+ "native_checks": 9168
+}
