@@ -1,0 +1,32 @@
+{
+  "candidate": "x128b8_l25",
+  "baseline": "E24",
+  "pairs": 30,
+  "W": 24,
+  "D": 16,
+  "L": 20,
+  "score": 0.5333333333333333,
+  "score_bootstrap_95": [
+    0.49166666666666664,
+    0.575
+  ],
+  "delta_elo": 23.196778791074692,
+  "delta_elo_bootstrap_95": [
+    -5.791129347449144,
+    52.51156585572756
+  ],
+  "verdict": "not distinguishable from 50%",
+  "search": {
+    "x128b8_l25": {
+      "mean_depth": 9.436799184505606,
+      "mean_nodes": 319264.77166156983,
+      "nps": 1081521.314121186
+    },
+    "E24": {
+      "mean_depth": 9.391747325522159,
+      "mean_nodes": 347664.8262862965,
+      "nps": 1179458.8874439772
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160"
+}

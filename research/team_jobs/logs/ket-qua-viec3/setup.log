@@ -1,0 +1,12 @@
+
+=== 2026-11-29 01:50:55 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/nnue/xnet.py build --width 128 --out C:\Users\LOQ\Project_Intro_to_AI\engine\native\local\xtree-x128b1.dll
+built C:\Users\LOQ\Project_Intro_to_AI\engine\native\local\xtree-x128b1.dll
+
+=== 2026-11-29 01:51:15 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/nnue/xnet.py verify --width 128 --out C:\Users\LOQ\Project_Intro_to_AI\engine\native\local\xtree-x128b1.dll
+xnet verify width 128: 9168 evaluations equal (push + pop), 40 random games
+
+=== 2026-11-29 10:28:53 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/nnue/xnet.py build --width 128 --out C:\Users\LOQ\Project_Intro_to_AI\engine\native\local\xtree-x128b1.dll
+built C:\Users\LOQ\Project_Intro_to_AI\engine\native\local\xtree-x128b1.dll
+
+=== 2026-11-29 10:28:54 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/nnue/xnet.py verify --width 128 --out C:\Users\LOQ\Project_Intro_to_AI\engine\native\local\xtree-x128b1.dll
+xnet verify width 128: 9168 evaluations equal (push + pop), 40 random games

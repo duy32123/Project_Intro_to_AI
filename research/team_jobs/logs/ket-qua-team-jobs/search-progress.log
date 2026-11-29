@@ -1,0 +1,10 @@
+2026-11-27 07:31:53 search-n1a-nodes50k N1a vs N [nodes 50000]: 61/65/74 score 0.468 CI [0.438, 0.497] -> candidate worse
+2026-11-27 07:36:43 search-n1a-nodes50k-B N1a vs N [nodes 50000]: 64/71/65 score 0.497 CI [0.470, 0.522] -> not distinguishable from 50%
+2026-11-27 07:46:39 search-n1a-C-nodes50k N1a+C vs N+C [nodes 50000]: 76/54/70 score 0.515 CI [0.495, 0.535] -> not distinguishable from 50%
+2026-11-27 09:32:58 search-n1b-nodes50k-A N1b vs N [nodes 50000]: 69/65/66 score 0.507 CI [0.477, 0.540] -> not distinguishable from 50%
+2026-11-27 09:50:48 search-n1b-vs-n1a-nodes50k-A N1b vs N1a [nodes 50000]: 76/60/64 score 0.530 CI [0.500, 0.562] -> not distinguishable from 50%
+2026-11-27 10:10:39 search-n1b-C-nodes50k-A N1b+C vs N+C [nodes 50000]: 78/61/61 score 0.542 CI [0.512, 0.575] -> candidate better
+2026-11-27 10:29:57 search-n1b-nodes50k-B N1b vs N [nodes 50000]: 63/67/70 score 0.482 CI [0.455, 0.507] -> not distinguishable from 50%
+2026-11-27 10:42:21 search-n1b-C-nodes50k-B N1b+C vs N+C [nodes 50000]: 67/68/65 score 0.505 CI [0.480, 0.530] -> not distinguishable from 50%
+2026-11-28 17:21:07 sprt-E-nullLMR-vs-base NL vs N0 [clock 10.0+0.1]: 71/43/38 score 0.609 CI [0.566, 0.651] -> candidate better | SPRT: H1 accepted (candidate gains)
+2026-11-28 23:31:00 sprt-E-nopv-vs-nullLMR NOPV vs NL [clock 10.0+0.1]: 82/68/96 score 0.472 CI [0.445, 0.498] -> candidate worse | SPRT: H0 accepted (no gain)

@@ -1,0 +1,23 @@
+{
+  "games": 400039,
+  "games_without_rows": 12375,
+  "train_positions": 32830804,
+  "train_shards": 17,
+  "val_positions": 671375,
+  "val_shards": 1,
+  "shard_size": 2000000,
+  "data_bytes": 11115786240,
+  "limit_games": 0,
+  "tar_error": null,
+  "workers": 18,
+  "seconds": 492,
+  "filters": "record index >= 16, side to move not in check, best move not a capture; val = game id % 50 == 0",
+  "sources": {
+    "convert_px0.py": "fe5708f44d8a63b0f63a283c85109f80417c86ebd9c275d0786330bdf59c4d15",
+    "px0.py": "ea21e97a8a21a2b02d6f59652b791062805976547b28797c7ff48de41bf92f36",
+    "encode.py": "e5918c4ce2db57417259133016311df2ec3505d57954071dbb630db14733728c",
+    "policy_index.txt": "884bea3bbd05a119e7e8a2965993faaaa564fd46440bd249e9d728336cc89924"
+  },
+  "platform": "Windows-11-10.0.26200-SP0",
+  "finished": "2026-11-29 02:35:52"
+}

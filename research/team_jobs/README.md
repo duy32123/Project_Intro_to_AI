@@ -2,6 +2,8 @@
 
 > **Đã chạy xong (2026-11-29).** Kết quả: nhánh `ket-qua-team-jobs` (việc 1–2) và `ket-qua-viec3` (việc 3); tóm tắt ở `research/nnue/PLAN.md`. Hướng dẫn dưới đây giữ lại để chạy lại.
 
+Hai nhánh kết quả đã được gộp. Các log và manifest trùng tên được giữ nguyên theo máy tại `research/team_jobs/logs/ket-qua-team-jobs/`, `research/team_jobs/results/ket-qua-team-jobs/` và hai thư mục tương ứng `ket-qua-viec3/`. Các file tên chung trực tiếp trong `logs/` và `results/` giữ bản của việc 1–2; kết quả train và mạng của việc 3 nằm ở `results/big/`. `research/search/results/progress.log` chứa các dòng tiến độ của cả hai máy.
+
 > **Bạn được giao việc 3 (thí nghiệm lớn: train NNUE trên px0)?** Đọc [VIEC3_THI_NGHIEM_LON.md](VIEC3_THI_NGHIEM_LON.md) thay cho file này.
 
 Tài liệu này dành cho bạn trong nhóm chạy hộ hai việc. Không cần hiểu code: làm lần lượt các bước dưới đây, mọi lệnh chạy **từ thư mục gốc của repo**. Cả hai việc đều chạy lại được: nếu bị ngắt (Ctrl+C, mất điện, mất mạng), chạy lại đúng lệnh cũ thì nó làm tiếp, không mất phần đã xong.
