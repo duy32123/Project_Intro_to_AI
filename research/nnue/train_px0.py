@@ -29,6 +29,7 @@ sys.path.insert(0, str(HERE))
 import xnet  # noqa: E402
 
 DATA = HERE / 'data'
+EVAL_SETS = HERE / 'eval_sets'   # val.pt + val_children.pt (1.5 MB, in git; encode.py writes the same files to data/)
 PAD_KING = 11340          # pad id in the shards (palace-king features, encode.py)
 NPS = 1260                # eval32 features; row 1260 = padding (always zero)
 CLIP = 1.98
@@ -81,7 +82,9 @@ def storage_for(n, dev, override):
 
 
 def load_ours(name, limit=0):
-    d = torch.load(DATA / name)
+    path = DATA / name
+    if not path.exists() and (EVAL_SETS / name).exists(): path = EVAL_SETS / name
+    d = torch.load(path)
     if limit: d = {k: v[:limit] for k, v in d.items()}
     out = dict(ps=ps_ids(d['ids']), side=d['side'], score=d['score'])
     if 'cp' in d: out['cp'] = d['cp']
@@ -186,7 +189,9 @@ def main():
         tr = {k: v.to(store) for k, v in tr.items()}
         y = torch.sigmoid(tr['cp'] * tr['side'].float() / 400); bucket = material_bucket(tr['ps'])
     pv = load_px0('val', 200_000, a.px0) if a.px0.exists() else None
-    ov = load_ours('val.pt'); ch = load_ours('val_children.pt')
+    have_ours = all((DATA / f).exists() or (EVAL_SETS / f).exists() for f in ('val.pt', 'val_children.pt'))
+    ov = load_ours('val.pt') if have_ours else None; ch = load_ours('val_children.pt') if have_ours else None
+    if not have_ours: print('note: our validation sets not found; skipping ours_val_mse and static move choice', flush=True)
     n = len(tr['side']); ps = tr['ps']; side = tr['side']
     mir = mirror_table().to(dev)
     model = XNetModel(a.width, a.buckets).to(dev); opt = torch.optim.Adam(model.parameters(), lr=a.lr)
@@ -206,9 +211,10 @@ def main():
         if pv is not None:
             pp = torch.sigmoid(predict(model, pv, dev))
             st.update(px0_val_mse_q=float(((pp - pv['q']) ** 2).mean()), px0_val_mse_result=float(((pp - pv['result']) ** 2).mean()))
-        po = torch.sigmoid(predict(model, ov, dev))
-        st['ours_val_mse'] = float(((po - torch.sigmoid(ov['cp'] * ov['side'].float() / 400)) ** 2).mean())
-        st['static_regret'], st['static_top1'], st['parents'] = move_choice(predict(model, ch, dev), ch)
+        if ov is not None:
+            po = torch.sigmoid(predict(model, ov, dev))
+            st['ours_val_mse'] = float(((po - torch.sigmoid(ov['cp'] * ov['side'].float() / 400)) ** 2).mean())
+            st['static_regret'], st['static_top1'], st['parents'] = move_choice(predict(model, ch, dev), ch)
         st['seconds'] = round(time.perf_counter() - t0, 1); hist.append(st); print(json.dumps(st), flush=True)
     blob = model.export(); (out / 'net.bin').write_bytes(blob); torch.save(model.state_dict(), out / 'float.pt')
     qc = quantisation_check(model, blob, pv if pv is not None else ov); print('quantisation', json.dumps(qc), flush=True)
