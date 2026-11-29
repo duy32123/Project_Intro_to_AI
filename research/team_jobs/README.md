@@ -1,5 +1,7 @@
 # Hai việc chạy trên máy mạnh hơn (SPRT LMR + chuyển đổi px0)
 
+> **Đã chạy xong (2026-11-29).** Kết quả: nhánh `ket-qua-team-jobs` (việc 1–2) và `ket-qua-viec3` (việc 3); tóm tắt ở `research/nnue/PLAN.md`. Hướng dẫn dưới đây giữ lại để chạy lại.
+
 > **Bạn được giao việc 3 (thí nghiệm lớn: train NNUE trên px0)?** Đọc [VIEC3_THI_NGHIEM_LON.md](VIEC3_THI_NGHIEM_LON.md) thay cho file này.
 
 Tài liệu này dành cho bạn trong nhóm chạy hộ hai việc. Không cần hiểu code: làm lần lượt các bước dưới đây, mọi lệnh chạy **từ thư mục gốc của repo**. Cả hai việc đều chạy lại được: nếu bị ngắt (Ctrl+C, mất điện, mất mạng), chạy lại đúng lệnh cũ thì nó làm tiếp, không mất phần đã xong.

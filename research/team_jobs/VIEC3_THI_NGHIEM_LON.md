@@ -1,5 +1,7 @@
 # Việc 3 · Thí nghiệm lớn: train NNUE trên toàn bộ px0 rồi đấu với bot E
 
+> **Đã chạy xong (2026-11-29).** Kết quả: nhánh `ket-qua-team-jobs` (việc 1–2) và `ket-qua-viec3` (việc 3); tóm tắt ở `research/nnue/PLAN.md`. Hướng dẫn dưới đây giữ lại để chạy lại.
+
 Tài liệu này dành cho bạn thứ hai trong nhóm. Không cần hiểu code: làm lần lượt từng bước, mọi lệnh chạy **từ thư mục gốc của repo**. Mọi bước đều chạy lại được: bị ngắt (Ctrl+C, mất điện, mất mạng) thì chạy lại **đúng lệnh cũ**, nó bỏ qua phần đã xong và làm tiếp.
 
 ## Việc này làm gì

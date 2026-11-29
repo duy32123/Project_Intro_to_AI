@@ -27,7 +27,9 @@
 
 **Đấu thật** (`runs/sprt-E-nullLMR-vs-base`, SPRT [0; 10], 10+0,1, 6 job, khai cuộc A + B): cờ 24 với cờ 0, cùng mạng E: 71/43/38 trên 152 ván, **+77 Elo [46; 109]**, chấp nhận H1 sau 76 cặp. Độ sâu trung bình 8,4 so với 5,5.
 
-**Việc còn mở:** cờ 88 (24 + không giảm LMR ở nút PV) với cờ 24, giao cho máy khác chạy qua [`research/team_jobs`](../team_jobs/).
+**Không giảm LMR ở nút PV** (`runs/sprt-E-nopv-vs-nullLMR`, nhánh `ket-qua-team-jobs`; máy Mac chip Apple, 6 job, SPRT [0; 10]): cờ 88 với cờ 24, cùng mạng E: 82/68/96, **−20 Elo [−38; −1]**, chấp nhận H0. Độ sâu 8,8 so với 10,3. Ở 10+0,1, mất khoảng 1,5 ply thiệt hơn phần chính xác thu được ở nút PV. **Giữ cờ 24.**
+
+Search tốt nhất: **cờ 24 (null + LMR)**. Chữ ký bench khớp từng nút trên Windows x64 và macOS ARM.
 
 ## Script
 

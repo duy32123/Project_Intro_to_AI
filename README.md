@@ -26,6 +26,16 @@ So với Fairy-Stockfish Skill Level 5 (10 + 0,1): N hơn +10 [−19; +40], **E 
 
 Chi tiết: [research/distill](research/distill/).
 
+### Sau báo cáo: search mới và NNUE riêng
+
+| Thay đổi | So với | ΔElo (10 + 0,1, SPRT) |
+|---|---|---|
+| Search null move + LMR (cờ 24), mạng E | Search cũ, mạng E | **+77 [+46; +109]** |
+| Thêm "không giảm LMR ở nút PV" (cờ 88) | Cờ 24 | −20 [−38; −1], bỏ |
+| **NNUE riêng `x128b1_l50`** (train trên 32,8M thế px0), cờ 24 | E, cờ 24 | **+83 [+53; +114]** |
+
+Mỗi dòng đo trên một máy khác nhau, nên không cộng thẳng các con số. Chi tiết: [research/search](research/search/), [research/nnue](research/nnue/).
+
 ## Chơi thử
 
 Windows x64, Python 3.10+: nhấp đúp **`CHOI_NGAY.bat`**. Script tự cài NumPy nếu thiếu và mở http://127.0.0.1:8766. Trên Linux x64:
