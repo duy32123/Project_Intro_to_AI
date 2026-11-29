@@ -3,7 +3,7 @@ Same nodes (CPU-independent, can run beside training):
     python -B research/search/xmatch.py --cand N1a=1 --base N=0 --nodes 50000 --openings A --out runs/search-n1a-nodes50k
 Clock (only on an idle machine; --jobs = number of performance cores, 6 on an i7-13620H):
     python -B research/search/xmatch.py --cand N1a=1 --base N=0 --clock 10 0.1 --openings B --jobs 4 --out runs/search-n1a-clock
-A side is NAME=FLAGS or NAME=FLAGS:STUDENT_BLOB. Score is the candidate's, bootstrapped over whole opening pairs.
+A side is NAME=FLAGS, NAME=FLAGS:STUDENT_BLOB or NAME=fairy:SKILL (Fairy-Stockfish, skill -20..20). Score is the candidate's, bootstrapped over whole opening pairs.
 SPRT (stops when the log-likelihood ratio crosses a bound; pentanomial normal approximation over opening pairs):
     python -B research/search/xmatch.py ... --clock 10 0.1 --openings AB --jobs 6 --sprt 0 10 --out runs/...
 """
@@ -41,7 +41,7 @@ def game_go(commands, fen, red, black, go, limit):
     engines = {}; b = Board(fen); moves = []; traces = []
     try:
         for side, name in ((1, red), (-1, black)):
-            e = Engine(commands[name], None); engines[side] = e
+            e = Engine(*commands[name]); engines[side] = e
             e.send('ucinewgame'); e.ready()
         while True:
             legal = {uci(m): m for m in b.legal()}
@@ -110,12 +110,20 @@ def summarize(out, cand, base):
 
 
 def side(spec):
-    name, rest = spec.split('=', 1); flags, _, blob = rest.partition(':')
+    """NAME=FLAGS[:BLOB] (xuci) or NAME=fairy:SKILL (Fairy-Stockfish 14 largeboard, 1 thread, 16 MB hash, classical eval).
+    Returns name, (command, skill or None), info."""
+    name, rest = spec.split('=', 1)
+    if rest.startswith('fairy:'):
+        from ladder_match import fairy_binary
+        skill = int(rest.split(':', 1)[1]); assert -20 <= skill <= 20, skill
+        exe = fairy_binary(None)
+        return name, ([str(exe)], skill), dict(engine='Fairy-Stockfish 14 largeboard', skill=skill, sha256=digest(exe))
+    flags, _, blob = rest.partition(':')
     cmd = [sys.executable, '-B', str(HERE / 'xuci.py'), '--flags', str(int(flags))]
     info = dict(flags=int(flags))
     if blob:
         path = Path(blob).resolve(strict=True); cmd += ['--student', str(path)]; info.update(student=str(path), student_sha256=digest(path))
-    return name, cmd, info
+    return name, (cmd, None), info
 
 
 def main():
@@ -164,7 +172,7 @@ def main():
             path = out / f'game-{2 * i + s + 1:04d}.json'
             if path.exists(): r = json.loads(path.read_text())
             else:
-                if a.clock: r = game({k: (v, None) for k, v in commands.items()}, fen, red, black, a.clock[0], a.clock[1], a.limit)
+                if a.clock: r = game(commands, fen, red, black, a.clock[0], a.clock[1], a.limit)
                 else: r = game_go(commands, fen, red, black, f'go nodes {a.nodes}' if a.nodes else f'go depth {a.depth}', a.limit)
                 tmp = path.with_suffix('.tmp'); tmp.write_text(json.dumps(r)); tmp.replace(path)
             v = {'1-0': 1., '0-1': 0., '1/2-1/2': .5}[r['result']]; got.append(v if r['red'] == cn else 1 - v)

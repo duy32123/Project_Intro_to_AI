@@ -11,6 +11,10 @@
 | `lmr` | 16 | Late move reductions, r = ⌊0,5 + ln d · ln i / 2⌋ |
 | `lmr_soft` | 32 | LMR nhẹ hơn, từ nước thứ 5, chia 3 |
 | `lmr_nopv` | 64 | Không giảm LMR ở nút PV (beta − alpha > 1) |
+| `checkext` | 128 | Check extension: bên đi bị chiếu thì search sâu thêm 1 ply |
+| `rfp` | 256 | Reverse futility pruning: d ≤ 6, nút không phải PV, điểm tĩnh − 120·d ≥ beta thì cắt |
+| `asp` | 512 | Aspiration window ở gốc từ d ≥ 4, ±40, trượt thì nới đôi |
+| `tm` | 1024 | Quản lý thời gian: giới hạn mềm 0,7 × ngân sách, cứng 2,5 × (≤ 40% đồng hồ còn lại); xử lý trong `xuci.py` |
 
 ## Kết quả
 

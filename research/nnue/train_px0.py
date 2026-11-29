@@ -116,6 +116,15 @@ class XNetModel(torch.nn.Module):
     def clip(self):
         self.ft_w.clamp_(-CLIP, CLIP); self.ft_w[NPS].zero_(); self.ft_b.clamp_(-CLIP, CLIP); self.out_w.clamp_(-CLIP, CLIP)
 
+    @torch.no_grad()
+    def load_blob(self, blob):
+        """Start from an exported net (dequantised: int / QA, int / QB, int / (QA*QB))."""
+        h, b, ft_w, ft_b, out_w, out_b = xnet.unpack(blob)
+        assert (h, b) == (self.width, self.buckets), f'blob is width {h} buckets {b}'
+        t = lambda a, sc: torch.tensor(a / sc, dtype=torch.float32, device=self.ft_w.device)
+        self.ft_w[:NPS] = t(ft_w, xnet.QA); self.ft_w[NPS].zero_(); self.ft_b.copy_(t(ft_b, xnet.QA))
+        self.out_w.copy_(t(out_w, xnet.QB)); self.out_b.copy_(t(out_b, xnet.QA * xnet.QB))
+
     def export(self):
         g = lambda t: t.detach().cpu().double().numpy()
         return xnet.quantize(g(self.ft_w[:NPS]), g(self.ft_b), g(self.out_w), g(self.out_b))
@@ -172,6 +181,11 @@ def main():
     p.add_argument('--width', type=int, default=128); p.add_argument('--buckets', type=int, choices=[1, 8], default=1)
     p.add_argument('--epochs', type=int, default=12); p.add_argument('--batch', type=int, default=16384)
     p.add_argument('--lr', type=float, default=1e-3); p.add_argument('--power', type=float, default=2.5)
+    p.add_argument('--init-blob', type=Path, help='start from this exported net (fine-tuning) instead of random weights')
+    p.add_argument('--extra', type=Path, help='directory with extra shards (research/nnue/dagger.py build): train_000.pt, val_000.pt')
+    p.add_argument('--extra-frac', type=float, default=0.1, help='share of every batch drawn from --extra (with replacement)')
+    p.add_argument('--extra-lam', type=float, default=0.0, help='weight of the game result in the --extra target (0 = Pikafish only)')
+    p.add_argument('--pct-start', type=float, default=.05, help='OneCycle warm-up share')
     p.add_argument('--store', choices=['cpu', 'cuda'], help='where the training set lives (default: GPU if it fits)')
     p.add_argument('--seed', type=int, default=3160); p.add_argument('--verify-dll', type=Path,
                    help='native build with the same width/buckets (xnet.py build --out ...): checks native == Python')
@@ -193,19 +207,40 @@ def main():
     ov = load_ours('val.pt') if have_ours else None; ch = load_ours('val_children.pt') if have_ours else None
     if not have_ours: print('note: our validation sets not found; skipping ours_val_mse and static move choice', flush=True)
     n = len(tr['side']); ps = tr['ps']; side = tr['side']
+    ex = load_px0('train', 0, a.extra, store) if a.extra else None; exv = load_px0('val', 0, a.extra) if a.extra else None
+    k_extra = int(round(a.batch * a.extra_frac)) if ex is not None else 0; main_bs = a.batch - k_extra
+    if ex is not None:
+        ye = (a.extra_lam * ex['result'] + (1 - a.extra_lam) * ex['q']).float()
+        print(f'extra: {len(ex["side"])} train positions from {a.extra}, {k_extra} per batch of {a.batch}', flush=True)
     mir = mirror_table().to(dev)
-    model = XNetModel(a.width, a.buckets).to(dev); opt = torch.optim.Adam(model.parameters(), lr=a.lr)
-    steps = a.epochs * math.ceil(n / a.batch); sched = torch.optim.lr_scheduler.OneCycleLR(opt, a.lr, total_steps=steps, pct_start=.05)
+    model = XNetModel(a.width, a.buckets).to(dev)
+    if a.init_blob: model.load_blob(a.init_blob.read_bytes()); print(f'init from {a.init_blob}', flush=True)
+    opt = torch.optim.Adam(model.parameters(), lr=a.lr)
+    steps = a.epochs * math.ceil(n / main_bs); sched = torch.optim.lr_scheduler.OneCycleLR(opt, a.lr, total_steps=steps, pct_start=a.pct_start)
+    def extra_metrics(st):
+        if exv is not None:
+            pe = torch.sigmoid(predict(model, exv, dev))
+            st.update(extra_val_mse_q=float(((pe - exv['q']) ** 2).mean()), extra_val_mse_result=float(((pe - exv['result']) ** 2).mean()))
+    if a.init_blob:
+        model.eval(); st0 = dict(epoch=0)
+        if pv is not None:
+            pp = torch.sigmoid(predict(model, pv, dev)); st0['px0_val_mse_q'] = float(((pp - pv['q']) ** 2).mean())
+        extra_metrics(st0); print(json.dumps(st0), flush=True)
     out = HERE / 'runs' / a.name; out.mkdir(parents=True, exist_ok=True); hist = []
     print(f'{a.name}: {a.source} {n} positions, width {a.width}, buckets {a.buckets}, lam {a.lam if a.source == "px0" else "-"}, '
           f'compute {dev}, data in {store}', flush=True)
     for ep in range(1, a.epochs + 1):
         t0 = time.perf_counter(); model.train(); order = torch.randperm(n, device=store); total = 0.
-        for i in range(0, n, a.batch):
-            bi = order[i:i + a.batch]; x = ps[bi].to(dev, non_blocking=True).long()
+        for i in range(0, n, main_bs):
+            bi = order[i:i + main_bs]; x = ps[bi].to(dev, non_blocking=True).long()
+            sd, bk, yy = side[bi].to(dev), bucket[bi].to(dev), y[bi].to(dev)
+            if k_extra:
+                ei = torch.randint(len(ex['side']), (k_extra,), device=store)
+                x = torch.cat([x, ex['ps'][ei].to(dev).long()]); sd = torch.cat([sd, ex['side'][ei].to(dev)])
+                bk = torch.cat([bk, ex['bucket'][ei].to(dev)]); yy = torch.cat([yy, ye[ei].to(dev)])
             if torch.rand(()) < .5: x = mir[x]
-            o = model(x, side[bi].to(dev), bucket[bi].to(dev))
-            loss = (torch.sigmoid(o) - y[bi].to(dev)).abs().pow(a.power).mean()
+            o = model(x, sd, bk)
+            loss = (torch.sigmoid(o) - yy).abs().pow(a.power).mean()
             opt.zero_grad(set_to_none=True); loss.backward(); opt.step(); sched.step(); model.clip(); total += float(loss.detach()) * len(bi)
         model.eval(); st = dict(epoch=ep, train_loss=total / n)
         if pv is not None:
@@ -215,6 +250,7 @@ def main():
             po = torch.sigmoid(predict(model, ov, dev))
             st['ours_val_mse'] = float(((po - torch.sigmoid(ov['cp'] * ov['side'].float() / 400)) ** 2).mean())
             st['static_regret'], st['static_top1'], st['parents'] = move_choice(predict(model, ch, dev), ch)
+        extra_metrics(st)
         st['seconds'] = round(time.perf_counter() - t0, 1); hist.append(st); print(json.dumps(st), flush=True)
     blob = model.export(); (out / 'net.bin').write_bytes(blob); torch.save(model.state_dict(), out / 'float.pt')
     qc = quantisation_check(model, blob, pv if pv is not None else ov); print('quantisation', json.dumps(qc), flush=True)

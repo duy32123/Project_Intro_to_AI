@@ -23,6 +23,15 @@
        the net output for the side to move (no handwritten term); width XNET_H and buckets XNET_B are compile-time.
      XF_LMR_SOFT (32) = gentler LMR (used instead of XF_LMR's table when set): move index >= 5 and
        r = floor(0.5 + ln(d) ln(i+1) / 3).
+     XF_CHECKEXT (128) = check extension: a node whose side to move is in check is searched one ply deeper (also at
+       d == 0, before quiescence), only while ply + d < MAX_PLY - 8 so the stack stays bounded.
+     XF_RFP (256) = reverse futility pruning: non-PV node (beta - alpha == 1), ply > 0, d <= RFP_DEPTH, not in check,
+       |beta| below mate scores and static eval - RFP_MARGIN * d >= beta: return the static eval.
+     XF_ASP (512) = aspiration windows at the root from d >= 4: window +-ASP_DELTA around the previous iteration's
+       score; a fail low or fail high widens that side (delta doubles) and searches again.
+     XF_TM (1024) = time management helper: the cancel callback may return 2 ("soft limit passed"), which never aborts
+       a running iteration but stops the next one from starting. Return value 1 still aborts at once. The limits
+       themselves are set by the caller (research/search/xuci.py).
    Entry.ply holds the absolute ply root_ply+ply; mate scores are stored node-relative. Within one search both are
    exact re-encodings, so flags==0 is unchanged. */
 #include <stdint.h>
@@ -44,6 +53,19 @@
 #define XF_LMR 16
 #define XF_LMR_SOFT 32
 #define XF_LMR_NOPV 64
+#define XF_CHECKEXT 128
+#define XF_RFP 256
+#define XF_ASP 512
+#define XF_TM 1024
+#ifndef RFP_DEPTH
+#define RFP_DEPTH 6
+#endif
+#ifndef RFP_MARGIN
+#define RFP_MARGIN 120
+#endif
+#ifndef ASP_DELTA
+#define ASP_DELTA 40
+#endif
 #define MATE_BOUND (MATE_SCORE-1000)
 
 typedef int (*Cancel)(void);
@@ -164,7 +186,7 @@ static int draw(const Tree *t,int ply){
 static int stopped(Tree *t){
     t->nodes++;
     if(t->max_nodes && t->nodes>t->max_nodes)t->aborted=1;
-    else if((t->nodes&255)==1 && t->cancel())t->aborted=1;
+    else if((t->nodes&255)==1 && t->cancel()==1)t->aborted=1;
     return t->aborted;
 }
 static void order(Tree *t,Frame *f,int n,int ply,int hashmove,int table_mode){
@@ -246,6 +268,11 @@ static int from_tt(int s,int ply){return s>MATE_BOUND?s-ply:s<-MATE_BOUND?s+ply:
 static int search(Tree *t,int d,int alpha,int beta,int ply){
     if(stopped(t)||draw(t,ply))return 0;
     Frame *f=t->stack+ply;
+    int checked=-1;   /* side to move in check: -1 = not computed yet */
+    if((t->flags&XF_CHECKEXT) && ply && ply+d<MAX_PLY-8){
+        checked=attacked(t->b,t->kings[t->side>0],-t->side,1);
+        if(checked)d++;
+    }
     if(!d){
         if(t->play)return quiet_search(t,alpha,beta,ply,3);
         return legal(t->b,t->side,t->kings[t->side>0],1,f->moves)?static_eval(t):-MATE_SCORE+ply;
@@ -263,7 +290,11 @@ static int search(Tree *t,int d,int alpha,int beta,int ply){
     }
     int n=legal(t->b,t->side,t->kings[t->side>0],0,f->moves);
     if(!n)return -MATE_SCORE+ply;
-    int incheck=(t->flags&(XF_NULL|XF_LMR|XF_LMR_SOFT)) ? attacked(t->b,t->kings[t->side>0],-t->side,1) : 0;
+    int incheck=checked>=0 ? checked : (t->flags&(XF_NULL|XF_LMR|XF_LMR_SOFT|XF_RFP)) ? attacked(t->b,t->kings[t->side>0],-t->side,1) : 0;
+    if((t->flags&XF_RFP) && ply && beta-alpha==1 && d<=RFP_DEPTH && !incheck && beta<MATE_BOUND && beta>-MATE_BOUND){
+        int ev=static_eval(t);
+        if(ev-RFP_MARGIN*d>=beta)return ev;
+    }
     if((t->flags&XF_NULL) && ply && d>=3 && !incheck && !t->no_null[ply] && beta<MATE_BOUND && beta>-MATE_BOUND
        && static_eval(t)>=beta && has_pieces(t)){
         int R=d>=6?3:2;NullUndo nu;push_null(t,&nu);
@@ -345,8 +376,21 @@ EXPORT int xsearch(const Piece *board,int side,int redking,int blackking,int sco
     out[0]=-1;out[1]=0;out[2]=0;
     if(!draw(t,0) && legal(t->b,side,t->kings[side>0],1,t->stack[0].moves))out[0]=t->stack[0].moves[0];
     for(int d=1;d<=depth && out[0]>=0;d++){
+        if((flags&XF_TM) && d>1 && t->cancel()==2)break;   /* soft limit: do not start another iteration */
         t->root_pick=-1;
-        int val=search(t,d,-INF,INF,0);
+        int val;
+        if((flags&XF_ASP) && d>=4 && out[1]>-MATE_BOUND && out[1]<MATE_BOUND){
+            int delta=ASP_DELTA,lo=out[1]-delta,hi=out[1]+delta;
+            for(;;){
+                val=search(t,d,lo,hi,0);
+                if(t->aborted)break;
+                if(val<=lo){lo=lo-delta<=-MATE_BOUND?-INF:lo-delta;delta*=2;}
+                else if(val>=hi){hi=hi+delta>=MATE_BOUND?INF:hi+delta;delta*=2;}
+                else break;
+                if(lo==-INF && hi==INF){val=search(t,d,-INF,INF,0);break;}
+            }
+        }
+        else val=search(t,d,-INF,INF,0);
         if(t->aborted)break;
         out[0]=t->root_pick;out[1]=val;out[2]=d;
         if(play && val>=MATE_SCORE-d)break;

@@ -24,6 +24,7 @@ Chi tiết, bảng 4 mạng và hạn chế: `PLAN.md` mục 6. Mạng và log: 
 | `download_px0.py` | Tải `data.bin` (11,1 GB) từ Kaggle, tải tiếp được khi bị ngắt |
 | `convert_px0.py` | Lọc px0 thành shard huấn luyện (`data/px0/{train,val}_NNN.pt` + `manifest.json`) |
 | `train_px0.py` | Train mạng XNET (1.260 → H)×2 → 1 hoặc 8 bucket, SCReLU, loss sigmoid, trên shard px0 hoặc nhãn của ta. Xuất `runs/<tên>/net.bin`, kiểm tra lượng tử hóa và native |
+| `dagger.py` | Học từ ván của chính bot: chơi với Fairy 20 và tự đấu, Pikafish chấm WDL ở depth 12, đóng gói thành shard cho `train_px0.py --extra` (chạy qua `research/team_jobs/run.py dagger`) |
 | `xnet.py` | Định dạng blob XNET, lượng tử hóa, bản Python bit-exact, build và kiểm tra DLL |
 | `engine/native/xnet.h` | NNUE SCReLU kiểu bullet cho native, đã nối vào `xtree.c` (evaluator 3) |
 

@@ -26,7 +26,14 @@ def main():
         try:
             get = lambda k, d: int(tokens[tokens.index(k) + 1]) if k in tokens else d
             e = XSearch((3 if blob[:4] == b'XNET' else 2) if blob else 0, blob, a.flags, stop, keep)
-            r = e.run(b, get('depth', 64), budget(tokens, b.side), get('nodes', 0))
+            seconds = budget(tokens, b.side); soft = None
+            clock = ('wtime' if b.side == 1 else 'btime')
+            if a.flags & FLAGS['tm'] and seconds and clock in tokens:
+                # XF_TM: no new iteration after 0.7 x the usual allowance; a running one may continue up to 2.5 x
+                # (never more than 40% of the remaining clock).
+                remaining = get(clock, 0) / 1000
+                soft, seconds = 0.7 * seconds, max(seconds, min(2.5 * seconds, 0.4 * remaining - 0.03))
+            r = e.run(b, get('depth', 64), seconds, get('nodes', 0), soft)
             output(f"info depth {r['depth']} score cp {r['score']} nodes {r['nodes']} time {int(1000 * r['seconds'])}")
             output('bestmove ' + convert(r['move'] or '0000', 1))
         except Exception as exc:
