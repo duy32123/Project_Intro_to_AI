@@ -106,7 +106,8 @@ def main():
     a = p.parse_args()
     if a.stage == 'verify': return verify(a.depth)
     if a.stage == 'seq': return seq(a.flags, a.depth, a.student)
-    e = XSearch(2, a.student.read_bytes(), a.flags) if a.student else XSearch(0, None, a.flags)
+    blob = a.student.read_bytes() if a.student else None
+    e = XSearch(3 if blob[:4] == b'XNET' else 2, blob, a.flags) if blob else XSearch(0, None, a.flags)
     r = run(e, a.depth)
     print(f'flags={a.flags} depth={a.depth} signature={r["signature"][:16]} nodes={r["total_nodes"]} seconds={r["seconds"]:.2f}')
 

@@ -13,3 +13,6 @@
 2026-11-29 11:07:25 big-screen-x128b8_l25 x128b8_l25 vs E24 [clock 10.0+0.1]: 24/16/20 score 0.533 CI [0.492, 0.575] -> not distinguishable from 50%
 2026-11-29 11:10:26 big-screen-x256b8_l50 x256b8_l50 vs E24 [clock 10.0+0.1]: 26/14/20 score 0.550 CI [0.508, 0.600] -> candidate better
 2026-11-29 11:16:11 sprt-x128b1_l50-vs-E24 x128b1_l50 vs E24 [clock 10.0+0.1]: 60/28/32 score 0.617 CI [0.575, 0.658] -> candidate better | SPRT: H1 accepted (candidate gains)
+2026-11-29 21:04:42 fairy-x128b1-F20 X128 vs F20 [clock 10.0+0.1]: 34/15/51 score 0.415 CI [0.365, 0.460] -> candidate worse
+2026-11-29 21:11:34 fairy-x128b1-F17 X128 vs F17 [clock 10.0+0.1]: 55/7/38 score 0.585 CI [0.525, 0.650] -> candidate better
+2026-11-29 21:18:23 fairy-x128b1-F14 X128 vs F14 [clock 10.0+0.1]: 48/10/42 score 0.530 CI [0.470, 0.590] -> not distinguishable from 50%

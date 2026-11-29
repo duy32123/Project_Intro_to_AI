@@ -1,0 +1,32 @@
+{
+  "candidate": "X128",
+  "baseline": "F17",
+  "pairs": 50,
+  "W": 55,
+  "D": 7,
+  "L": 38,
+  "score": 0.585,
+  "score_bootstrap_95": [
+    0.525,
+    0.65
+  ],
+  "delta_elo": 59.643107748035064,
+  "delta_elo_bootstrap_95": [
+    17.386277512436138,
+    107.53812491703201
+  ],
+  "verdict": "candidate better",
+  "search": {
+    "X128": {
+      "mean_depth": 7.553832902670112,
+      "mean_nodes": 93003.20901521677,
+      "nps": 318811.72153818794
+    },
+    "F17": {
+      "mean_depth": 15.912568306010929,
+      "mean_nodes": 48288.12884670693,
+      "nps": 135071.5558061144
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160"
+}

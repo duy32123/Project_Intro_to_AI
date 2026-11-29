@@ -21,7 +21,7 @@ HERE = Path(__file__).resolve().parent
 SOURCE = ROOT / 'engine/native/xtree.c'
 BINARY = ROOT / 'engine/native' / ('windows-x64-xtree.dll' if os.name == 'nt' else 'linux-x64-xtree.so')
 if os.environ.get('XTREE_DLL'): BINARY = Path(os.environ['XTREE_DLL']).resolve()   # dev build beside a loaded DLL
-FLAGS = dict(keep_tt=1, tt_scores=2, tt_deeper=4, null=8, lmr=16, lmr_soft=32, lmr_nopv=64)   # flags=0 is the locked N search. 1 = N1a (needs Keep); 2|4 = N1b
+FLAGS = dict(keep_tt=1, tt_scores=2, tt_deeper=4, null=8, lmr=16, lmr_soft=32, lmr_nopv=64, checkext=128, rfp=256, asp=512, tm=1024)   # flags=0 is the locked N search. 1 = N1a (needs Keep); 2|4 = N1b
 _lib = None
 PST_C = (ct.c_int * 1350)(*[PST.get((p, s), 0) for p in range(-7, 8) for s in range(90)])
 Z_C = (ct.c_uint64 * 1350)(*[Z.get((p, s), 0) for p in range(-7, 8) for s in range(90)])
@@ -85,11 +85,17 @@ class XSearch:
             self.net = Network.from_buffer_copy(blob[8:]) if blob else None
         assert (evaluator >= 2) == (blob is not None)
 
-    def run(self, b, depth=64, seconds=None, nodes=0):
+    def run(self, b, depth=64, seconds=None, nodes=0, soft=None):
+        """seconds = hard limit. soft (with flags & tm): after this many seconds no new iteration starts."""
         prior = list(b.count.elements()); history = (ct.c_uint64 * len(prior))(*prior)
         out = (ct.c_int * 3)(); count = ct.c_uint64(); start = time.monotonic()
         end = start + seconds if seconds else float('inf')
-        cancel = Cancel(lambda: int((self.stop is not None and self.stop.is_set()) or time.monotonic() >= end))
+        soft_end = start + soft if soft else float('inf')
+        def check():
+            now = time.monotonic()
+            if (self.stop is not None and self.stop.is_set()) or now >= end: return 1
+            return 2 if now >= soft_end else 0
+        cancel = Cancel(check)
         rc = lib().xsearch((ct.c_int8 * 90)(*b.a), b.side, b.kings[1], b.kings[-1], b.score, b.ply, b.key, TURN, Z_C, PST_C,
                            history, len(prior), min(depth, 80), int(self.play_mode), 1, None, cancel, out, ct.byref(count),
                            self.evaluator, ct.addressof(self.net) if self.net else None, nodes, self.flags,
