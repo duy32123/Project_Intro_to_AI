@@ -22,7 +22,7 @@ def main():
                 for name in r['moves']:
                     m = {uci(x): x for x in b.legal()}.get(name)
                     if m is None: break
-                    f.write(struct.pack('90bbh', *b.a, b.side, m[0] * 90 + m[1])); positions += 1
+                    f.write(struct.pack('<90bbh', *b.a, b.side, m[0] * 90 + m[1])); positions += 1
                     b.push(m)
                 games += 1
     print(f'{games} games, {positions} positions from {len(dirs)} runs -> {out.relative_to(ROOT)}')

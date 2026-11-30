@@ -2,7 +2,7 @@
    1. Legality test: share of candidate moves for which xlegal() still runs attacked() (old legal(): every one).
    2. Check density: share of positions where the side to move is in check, share of legal moves that give check,
       share of moves actually played that give check.
-   zig cc -O2 -DXMOVEGEN_STATS -I engine/native research/search/geometry_stats.c -o geometry_stats.exe */
+   tools/zig-0.13/ziglang/zig.exe cc -O2 -target x86_64-windows-gnu -DXMOVEGEN_STATS -I engine/native research/search/geometry_stats.c -o research/search/build/geometry_stats.exe */
 #include <stdio.h>
 #include <string.h>
 #include "movegen.c"

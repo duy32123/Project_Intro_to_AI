@@ -6,10 +6,12 @@ Việc này chỉ train 2 mạng giống hệt nhau, khác mỗi đặc trưng, 
 
 ## Lệnh
 
-Như việc 3: thư mục gốc repo, `.venv` đã kích hoạt, shard px0 vẫn ở `research/nnue/data/px0/`.
+Như việc 3: thư mục gốc repo, `.venv` đã kích hoạt, shard px0 vẫn ở `research/nnue/data/px0/`. Code nằm trên nhánh `team-jobs` (nếu bạn còn ở nhánh `ket-qua-viec4` thì lệnh `checkout` dưới đây sẽ chuyển về).
 
 ```
-git pull
+git fetch origin
+git checkout team-jobs
+git pull origin team-jobs
 python -B research/nnue/train_palace.py --features plain  --name palace_pilot_plain
 python -B research/nnue/train_palace.py --features palace --name palace_pilot_palace
 ```

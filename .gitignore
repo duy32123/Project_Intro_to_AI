@@ -33,3 +33,7 @@ runs/relabel/
 runs/elo-*/
 ladder_results/
 sibling_results.json
+
+# geometry_dump.py / geometry_stats.c outputs (49 MB, rebuilt from runs/)
+research/search/build/geometry_positions.bin
+research/search/build/*.exe
