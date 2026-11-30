@@ -118,6 +118,11 @@ def side(spec):
         skill = int(rest.split(':', 1)[1]); assert -20 <= skill <= 20, skill
         exe = fairy_binary(None)
         return name, ([str(exe)], skill), dict(engine='Fairy-Stockfish 14 largeboard', skill=skill, sha256=digest(exe))
+    if rest.startswith('pikafish:'):   # NAME=pikafish:depth:D or NAME=pikafish:nodes:N (research/search/pikafish_proxy.py)
+        _, kind, n = rest.split(':'); assert kind in ('depth', 'nodes'), kind
+        from pikafish_proxy import EXE
+        return name, ([sys.executable, '-B', str(HERE / 'pikafish_proxy.py'), f'--{kind}', str(int(n))], None), \
+            dict(engine='Pikafish 2026-09-06', limit=f'{kind} {int(n)}', sha256=digest(EXE))
     flags, _, blob = rest.partition(':'); flags, _, margin = flags.partition('@')
     cmd = [sys.executable, '-B', str(HERE / 'xuci.py'), '--flags', str(int(flags))]
     info = dict(flags=int(flags))

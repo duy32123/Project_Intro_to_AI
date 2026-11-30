@@ -21,7 +21,7 @@ HERE = Path(__file__).resolve().parent
 SOURCE = ROOT / 'engine/native/xtree.c'
 BINARY = ROOT / 'engine/native' / ('windows-x64-xtree.dll' if os.name == 'nt' else 'linux-x64-xtree.so')
 if os.environ.get('XTREE_DLL'): BINARY = Path(os.environ['XTREE_DLL']).resolve()   # dev build beside a loaded DLL
-FLAGS = dict(keep_tt=1, tt_scores=2, tt_deeper=4, null=8, lmr=16, lmr_soft=32, lmr_nopv=64, checkext=128, rfp=256, asp=512, tm=1024, checkext_pv=2048, checkext_deep=4096, lmp=8192, futility=16384)   # flags=0 is the locked N search. 1 = N1a (needs Keep); 2|4 = N1b
+FLAGS = dict(keep_tt=1, tt_scores=2, tt_deeper=4, null=8, lmr=16, lmr_soft=32, lmr_nopv=64, checkext=128, rfp=256, asp=512, tm=1024, checkext_pv=2048, checkext_deep=4096, lmp=8192, futility=16384, qsee=32768)   # flags=0 is the locked N search. 1 = N1a (needs Keep); 2|4 = N1b
 _lib = None
 PST_C = (ct.c_int * 1350)(*[PST.get((p, s), 0) for p in range(-7, 8) for s in range(90)])
 Z_C = (ct.c_uint64 * 1350)(*[Z.get((p, s), 0) for p in range(-7, 8) for s in range(90)])

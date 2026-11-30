@@ -19,6 +19,7 @@
 | `checkext_deep` | 4096 | Như 2048 nhưng ở mọi nút có d ≥ 3 (bật cả hai thì một trong hai điều kiện là đủ) |
 | `lmp` | 8192 | Late move pruning: nút không phải PV, không bị chiếu, d ≤ 3: bỏ nước yên tĩnh thứ i ≥ 3 + d² (trừ killer và nước chiếu) |
 | `futility` | 16384 | Futility pruning: cùng điều kiện, nếu điểm tĩnh + 100 + 100·d ≤ alpha thì bỏ mọi nước yên tĩnh trừ nước đầu, killer và nước chiếu |
+| `qsee` | 32768 | Quiescence (không bị chiếu) bỏ nước ăn quân có SEE âm. SEE diễn lại chuỗi đổi quân trên ô đích, mỗi bên ăn lại bằng quân rẻ nhất; bàn cờ cập nhật sau mỗi lần ăn nên ngòi pháo, chân mã, mắt tượng được tính đúng |
 
 ## Kết quả
 
@@ -52,10 +53,12 @@
 | 3352 (= 1304 + 2048) với 1304 | 144/109/144 (198 cặp) | ±0 | bị ngắt, LLR −1,07 | |
 | 9496 (= 1304 + LMP) với 1304, bộ sinh nước nhanh | 351/297/320 | **+11** [3; 20] | H1 (484 cặp) | 11,06 / 10,39 |
 | 17688 (= 1304 + futility) với 1304, bộ sinh nước nhanh | 232/197/211 | **+11** [2; 21] | H1 (320 cặp) | 9,91 / 9,73 |
+| 25880 (= LMP + futility) với 9496 | 346/311/343 | +1 [−8; 9] | không kết luận (hết 500 cặp), LLR −2,09 | 10,98 / 10,92 |
+| 42264 (= 9496 + SEE trong quiescence) với 9496 | 118/99/129 | −11 [−25; 3] | H0 (173 cặp) | 10,66 / 10,48 |
 
 Ở độ sâu cố định 8, so với 1304: check extension cũ (1432) tăng 45% số nút, 3352 tăng 16%, 5400 tăng 20%. Ngay cả khi chỉ cho mở rộng 1 lần trên mỗi đường đi, số nút vẫn tăng khoảng 40%: cái tốn là mở rộng gần lá, không phải chuỗi chiếu dài.
 
-Search tốt nhất: **cờ 1304 (null + LMR + quản lý thời gian + RFP biên 120)**. Cờ 0 vẫn khớp N; cờ 24, 88, 1304, 1432 khớp từng nút với các bản build trước. Chữ ký bench khớp từng nút trên Windows x64 và macOS ARM.
+Search tốt nhất: **cờ 9496 (null + LMR + quản lý thời gian + RFP biên 120 + LMP)**. Futility một mình cũng +11, nhưng thêm vào LMP thì không cộng thêm (+1): hai cách cắt cùng bỏ những nước yên tĩnh cuối danh sách ở nút gần lá. Cờ 0 vẫn khớp N; cờ 24, 88, 1304, 1432 khớp từng nút với các bản build trước. Chữ ký bench khớp từng nút trên Windows x64 và macOS ARM.
 
 ## Bộ sinh nước nhanh (`engine/native/xmovegen.h`)
 
@@ -87,6 +90,15 @@ Tốc độ (12 thế, độ sâu 8, mạng `x128b1_l50`, 1 luồng): cờ 1304 
 Dòng 2 là lý do bộ sinh nước nhanh bỏ được gần nửa số lần gọi `attacked()`: tướng bị giam trong cung và không có quân đi chéo xa, nên chỉ các nước chạm hàng/cột của tướng hoặc ô chéo cạnh tướng mới có thể làm lộ tướng. Dòng cuối là lý do LMP và futility không bao giờ bỏ nước chiếu: nước chiếu hiếm trong danh sách nhưng được đi thường gấp ba lần.
 
 Chạy lại: `python -B research/search/geometry_dump.py`, rồi `tools/zig-0.13/ziglang/zig.exe cc -O2 -target x86_64-windows-gnu -DXMOVEGEN_STATS -I engine/native research/search/geometry_stats.c -o research/search/build/geometry_stats.exe` và chạy file exe.
+
+## Đối chiếu engine ngoài (bot chốt, cờ 9496, 10+0,1)
+
+| Đối thủ | W/D/L | ΔElo [95%] |
+|---|---|---|
+| Fairy-Stockfish 14 skill 20 (100 ván) | 46/21/33 | +45 [17; 74] |
+| Pikafish độ sâu 3 / 5 / 7 / 9 (40 ván mỗi mức) | 25/9/6 · 23/9/8 · 16/13/11 · 14/8/18 | +179 · +137 · +44 · −35 |
+
+Pikafish làm đối thủ qua `pikafish_proxy.py` (`xmatch.py --base P7=pikafish:depth:7`). Tổng hợp toàn bộ: [../TONG_HOP_KET_QUA.md](../TONG_HOP_KET_QUA.md).
 
 ## Script
 

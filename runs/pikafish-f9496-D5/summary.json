@@ -1,0 +1,32 @@
+{
+  "candidate": "X9496",
+  "baseline": "P5",
+  "pairs": 20,
+  "W": 23,
+  "D": 9,
+  "L": 8,
+  "score": 0.6875,
+  "score_bootstrap_95": [
+    0.6,
+    0.775
+  ],
+  "delta_elo": 136.9690723288825,
+  "delta_elo_bootstrap_95": [
+    70.43650362227247,
+    214.84767375797915
+  ],
+  "verdict": "candidate better",
+  "search": {
+    "X9496": {
+      "mean_depth": 11.60287443267776,
+      "mean_nodes": 273182.22692889563,
+      "nps": 900185.5065548909
+    },
+    "P5": {
+      "mean_depth": 5.0,
+      "mean_nodes": 593.4767353165522,
+      "nps": 332230.0673528216
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160"
+}

@@ -1,0 +1,53 @@
+1/40 X9496 vs P9: 1-0 (no_legal_moves, 21 plies)
+2/40 X9496 vs P9: 1-0 (no_legal_moves, 39 plies)
+3/40 X9496 vs P9: 0-1 (no_legal_moves, 67 plies)
+4/40 X9496 vs P9: 0-1 (no_legal_moves, 91 plies)
+5/40 X9496 vs P9: 0-1 (no_legal_moves, 132 plies)
+6/40 X9496 vs P9: 1/2-1/2 (move_limit, 160 plies)
+7/40 P9 vs X9496: 1-0 (no_legal_moves, 47 plies)
+8/40 P9 vs X9496: 1-0 (no_legal_moves, 77 plies)
+9/40 P9 vs X9496: 1/2-1/2 (repetition, 22 plies)
+10/40 P9 vs X9496: 1-0 (no_legal_moves, 90 plies)
+11/40 X9496 vs P9: 1-0 (no_legal_moves, 25 plies)
+12/40 P9 vs X9496: 0-1 (no_legal_moves, 117 plies)
+13/40 P9 vs X9496: 1/2-1/2 (repetition, 100 plies)
+14/40 X9496 vs P9: 0-1 (no_legal_moves, 23 plies)
+15/40 X9496 vs P9: 1-0 (no_legal_moves, 81 plies)
+16/40 X9496 vs P9: 1-0 (no_legal_moves, 41 plies)
+17/40 P9 vs X9496: 1/2-1/2 (repetition, 50 plies)
+18/40 P9 vs X9496: 0-1 (no_legal_moves, 19 plies)
+19/40 X9496 vs P9: 0-1 (no_legal_moves, 60 plies)
+20/40 X9496 vs P9: 1-0 (no_legal_moves, 108 plies)
+21/40 X9496 vs P9: 1-0 (no_legal_moves, 51 plies)
+22/40 X9496 vs P9: 1/2-1/2 (repetition, 47 plies)
+23/40 P9 vs X9496: 1/2-1/2 (repetition, 89 plies)
+24/40 P9 vs X9496: 1-0 (no_legal_moves, 101 plies)
+25/40 X9496 vs P9: 1-0 (no_legal_moves, 18 plies)
+26/40 P9 vs X9496: 0-1 (no_legal_moves, 52 plies)
+27/40 P9 vs X9496: 1-0 (no_legal_moves, 72 plies)
+28/40 X9496 vs P9: 0-1 (no_legal_moves, 46 plies)
+29/40 P9 vs X9496: 1-0 (no_legal_moves, 38 plies)
+30/40 P9 vs X9496: 1-0 (no_legal_moves, 109 plies)
+31/40 P9 vs X9496: 1-0 (no_legal_moves, 115 plies)
+32/40 X9496 vs P9: 0-1 (no_legal_moves, 39 plies)
+33/40 X9496 vs P9: 1/2-1/2 (repetition, 43 plies)
+34/40 X9496 vs P9: 1/2-1/2 (repetition, 38 plies)
+35/40 P9 vs X9496: 0-1 (no_legal_moves, 74 plies)
+36/40 P9 vs X9496: 0-1 (no_legal_moves, 53 plies)
+37/40 X9496 vs P9: 0-1 (no_legal_moves, 89 plies)
+38/40 P9 vs X9496: 0-1 (no_legal_moves, 49 plies)
+39/40 P9 vs X9496: 1-0 (no_legal_moves, 139 plies)
+40/40 P9 vs X9496: 1-0 (no_legal_moves, 128 plies)
+pikafish-f9496-D9 X9496 vs P9 [clock 10.0+0.1]: 14/8/18 score 0.450 CI [0.362, 0.537] -> not distinguishable from 50%
+{
+ "X9496": {
+  "mean_depth": 11.560869565217391,
+  "mean_nodes": 284276.1123188406,
+  "nps": 918365.4288471097
+ },
+ "P9": {
+  "mean_depth": 9.0,
+  "mean_nodes": 2793.8826086956524,
+  "nps": 469423.5858529323
+ }
+}

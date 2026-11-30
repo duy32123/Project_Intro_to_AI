@@ -68,7 +68,7 @@ Mục tiêu: bot mạnh hơn E (mạng w32 + search cũ) khi đấu thật ở 1
 
 | Bộ sinh nước nhanh | `engine/native/xmovegen.h`: cùng nước, cùng thứ tự (search khớp từng nút), nhanh ×2,1. Cờ 1304 bản nhanh với bản cũ: 78/50/50, **+55 Elo [31; 82], H1** sau 89 cặp; độ sâu 11,2 so với 10,2. `runs/sprt-fastgen-vs-oldgen-f1304` |
 
-**Mốc hiện tại (2026-11-30): `x128b1_l50` + cờ 1304** (null + LMR + quản lý thời gian + RFP biên 120), **với bộ sinh nước nhanh**.
+**Mốc hiện tại (2026-11-30): `x128b1_l50` + cờ 9496** (null + LMR + quản lý thời gian + RFP biên 120 + LMP), **với bộ sinh nước nhanh**. LMP +11 so với 1304; thêm futility không có lợi (+1 [−8; 9]).
 
 ## 5. Điều kiện để đi tiếp lên train lớn
 

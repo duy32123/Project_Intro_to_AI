@@ -1,0 +1,53 @@
+1/40 X9496 vs P3: 1-0 (no_legal_moves, 19 plies)
+2/40 X9496 vs P3: 1-0 (no_legal_moves, 27 plies)
+3/40 X9496 vs P3: 1-0 (no_legal_moves, 26 plies)
+4/40 X9496 vs P3: 1-0 (no_legal_moves, 37 plies)
+5/40 X9496 vs P3: 1/2-1/2 (repetition, 54 plies)
+6/40 X9496 vs P3: 1-0 (no_legal_moves, 62 plies)
+7/40 P3 vs X9496: 1/2-1/2 (repetition, 36 plies)
+8/40 P3 vs X9496: 1-0 (no_legal_moves, 75 plies)
+9/40 P3 vs X9496: 1-0 (no_legal_moves, 74 plies)
+10/40 P3 vs X9496: 0-1 (no_legal_moves, 43 plies)
+11/40 P3 vs X9496: 1-0 (no_legal_moves, 103 plies)
+12/40 X9496 vs P3: 1-0 (no_legal_moves, 17 plies)
+13/40 X9496 vs P3: 1-0 (no_legal_moves, 29 plies)
+14/40 X9496 vs P3: 1-0 (no_legal_moves, 37 plies)
+15/40 P3 vs X9496: 1/2-1/2 (move_limit, 160 plies)
+16/40 P3 vs X9496: 1/2-1/2 (repetition, 44 plies)
+17/40 X9496 vs P3: 1-0 (no_legal_moves, 60 plies)
+18/40 P3 vs X9496: 0-1 (no_legal_moves, 44 plies)
+19/40 X9496 vs P3: 0-1 (no_legal_moves, 119 plies)
+20/40 X9496 vs P3: 1-0 (no_legal_moves, 73 plies)
+21/40 P3 vs X9496: 1/2-1/2 (repetition, 118 plies)
+22/40 P3 vs X9496: 0-1 (no_legal_moves, 15 plies)
+23/40 X9496 vs P3: 1-0 (no_legal_moves, 39 plies)
+24/40 X9496 vs P3: 1-0 (no_legal_moves, 65 plies)
+25/40 P3 vs X9496: 1-0 (no_legal_moves, 96 plies)
+26/40 P3 vs X9496: 0-1 (no_legal_moves, 32 plies)
+27/40 X9496 vs P3: 1-0 (no_legal_moves, 34 plies)
+28/40 P3 vs X9496: 1/2-1/2 (repetition, 66 plies)
+29/40 X9496 vs P3: 1/2-1/2 (repetition, 75 plies)
+30/40 P3 vs X9496: 1/2-1/2 (move_limit, 160 plies)
+31/40 P3 vs X9496: 1-0 (no_legal_moves, 58 plies)
+32/40 P3 vs X9496: 0-1 (no_legal_moves, 30 plies)
+33/40 X9496 vs P3: 1/2-1/2 (move_limit, 160 plies)
+34/40 X9496 vs P3: 1-0 (no_legal_moves, 149 plies)
+35/40 X9496 vs P3: 1-0 (no_legal_moves, 98 plies)
+36/40 P3 vs X9496: 0-1 (no_legal_moves, 25 plies)
+37/40 P3 vs X9496: 0-1 (no_legal_moves, 50 plies)
+38/40 X9496 vs P3: 1-0 (no_legal_moves, 142 plies)
+39/40 P3 vs X9496: 0-1 (no_legal_moves, 45 plies)
+40/40 P3 vs X9496: 0-1 (no_legal_moves, 29 plies)
+pikafish-f9496-D3 X9496 vs P3 [clock 10.0+0.1]: 25/9/6 score 0.738 CI [0.662, 0.812] -> candidate better
+{
+ "X9496": {
+  "mean_depth": 10.670962850644427,
+  "mean_nodes": 184370.53525398028,
+  "nps": 598741.9350850726
+ },
+ "P3": {
+  "mean_depth": 3.0,
+  "mean_nodes": 223.21745788667687,
+  "nps": 133696.47721981755
+ }
+}

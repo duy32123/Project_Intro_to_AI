@@ -1,0 +1,45 @@
+{
+  "candidate": "C42264",
+  "baseline": "B9496",
+  "pairs": 173,
+  "W": 118,
+  "D": 99,
+  "L": 129,
+  "score": 0.4841040462427746,
+  "score_bootstrap_95": [
+    0.4638728323699422,
+    0.5043352601156069
+  ],
+  "delta_elo": -11.049363630139162,
+  "delta_elo_bootstrap_95": [
+    -25.147550884069545,
+    3.0125227665637486
+  ],
+  "verdict": "not distinguishable from 50%",
+  "search": {
+    "C42264": {
+      "mean_depth": 10.65795470730665,
+      "mean_nodes": 136974.37316621564,
+      "nps": 469473.7819459213
+    },
+    "B9496": {
+      "mean_depth": 10.476122695893531,
+      "mean_nodes": 144668.84698597965,
+      "nps": 497356.5781118918
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160",
+  "sprt": {
+    "elo0": 0.0,
+    "elo1": 10.0,
+    "alpha": 0.05,
+    "beta": 0.05,
+    "pairs": 173,
+    "llr": -3.041563540916681,
+    "bounds": [
+      -2.9444389791664403,
+      2.9444389791664403
+    ],
+    "verdict": "H0 accepted (no gain)"
+  }
+}
