@@ -1,0 +1,156 @@
+{
+  "base": "research\\team_jobs\\results\\big\\x128b1_l50.bin",
+  "round": 1,
+  "data": {
+    "play": {
+      "games": 3000,
+      "vs_fairy20": 1741,
+      "score_vs_fairy20": 0.4804709936817921,
+      "selfplay": 1259,
+      "mean_plies": 71.69233333333334,
+      "nodes": 20000
+    },
+    "positions": 163557,
+    "build": {
+      "labelled": 163557,
+      "dropped_capture_best": 25844,
+      "train": 125035,
+      "val": 12678,
+      "q_mean": 0.5078040228735954,
+      "q_decisive_share": 0.8272643659775263
+    },
+    "depth": 12
+  },
+  "dg1": {
+    "train": {
+      "epoch": 2,
+      "train_loss": 0.012783320199246518,
+      "px0_val_mse_q": 0.0157329048961401,
+      "px0_val_mse_result": 0.05931505188345909,
+      "ours_val_mse": 0.020047156140208244,
+      "static_regret": 95.08470916748047,
+      "static_top1": 0.3458823529411765,
+      "parents": 425,
+      "extra_val_mse_q": 0.015901468694210052,
+      "extra_val_mse_result": 0.051911164075136185,
+      "seconds": 5.5
+    },
+    "quantisation": {
+      "positions": 2000,
+      "mean_abs_cp": 10.42276458570361,
+      "max_abs_cp": 53.7786865234375,
+      "eval_abs_p99_cp": 2496.8899999999994,
+      "eval_abs_max_cp": 5296.0
+    },
+    "sprt": {
+      "candidate": "dg1",
+      "baseline": "X128",
+      "pairs": 200,
+      "W": 139,
+      "D": 113,
+      "L": 148,
+      "score": 0.48875,
+      "score_bootstrap_95": [
+        0.46875,
+        0.50875
+      ],
+      "delta_elo": -7.8186202445899955,
+      "delta_elo_bootstrap_95": [
+        -21.74306492903708,
+        6.08074353991737
+      ],
+      "verdict": "not distinguishable from 50%",
+      "search": {
+        "dg1": {
+          "mean_depth": 9.646144570241844,
+          "mean_nodes": 390741.3680578817,
+          "nps": 1388757.7344132548
+        },
+        "X128": {
+          "mean_depth": 9.629093831625477,
+          "mean_nodes": 388663.88748241914,
+          "nps": 1381093.3137652487
+        }
+      },
+      "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160",
+      "sprt": {
+        "elo0": 0.0,
+        "elo1": 10.0,
+        "alpha": 0.05,
+        "beta": 0.05,
+        "pairs": 200,
+        "llr": -2.713074012742664,
+        "bounds": [
+          -2.9444389791664403,
+          2.9444389791664403
+        ],
+        "verdict": "inconclusive (openings exhausted)"
+      }
+    }
+  },
+  "dg1_ctrl": {
+    "train": {
+      "epoch": 2,
+      "train_loss": 0.01277618565273285,
+      "px0_val_mse_q": 0.015715301036834717,
+      "px0_val_mse_result": 0.05934533849358559,
+      "ours_val_mse": 0.018420211970806122,
+      "static_regret": 95.86353302001953,
+      "static_top1": 0.33647058823529413,
+      "parents": 425,
+      "seconds": 4.9
+    },
+    "quantisation": {
+      "positions": 2000,
+      "mean_abs_cp": 9.386561491340398,
+      "max_abs_cp": 43.77044677734375,
+      "eval_abs_p99_cp": 2472.4199999999996,
+      "eval_abs_max_cp": 5175.0
+    },
+    "sprt": {
+      "candidate": "dg1_ctrl",
+      "baseline": "X128",
+      "pairs": 200,
+      "W": 133,
+      "D": 135,
+      "L": 132,
+      "score": 0.50125,
+      "score_bootstrap_95": [
+        0.48125,
+        0.52125
+      ],
+      "delta_elo": 0.8685907733736115,
+      "delta_elo_bootstrap_95": [
+        -13.034946881436815,
+        14.77491240205391
+      ],
+      "verdict": "not distinguishable from 50%",
+      "search": {
+        "dg1_ctrl": {
+          "mean_depth": 9.720671106557377,
+          "mean_nodes": 391033.7001152664,
+          "nps": 1411406.371096071
+        },
+        "X128": {
+          "mean_depth": 9.717267430693386,
+          "mean_nodes": 392029.76406940265,
+          "nps": 1413575.238043842
+        }
+      },
+      "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160",
+      "sprt": {
+        "elo0": 0.0,
+        "elo1": 10.0,
+        "alpha": 0.05,
+        "beta": 0.05,
+        "pairs": 200,
+        "llr": -0.8420246865087742,
+        "bounds": [
+          -2.9444389791664403,
+          2.9444389791664403
+        ],
+        "verdict": "inconclusive (openings exhausted)"
+      }
+    }
+  }
+}

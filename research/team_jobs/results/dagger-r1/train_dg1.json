@@ -1,0 +1,76 @@
+{
+ "config": {
+  "name": "dg1",
+  "source": "px0",
+  "px0": "C:\\Users\\LOQ\\Project_Intro_to_AI\\research\\nnue\\data\\px0",
+  "positions": 4000000,
+  "lam": 0.5,
+  "width": 128,
+  "buckets": 1,
+  "epochs": 2,
+  "batch": 16384,
+  "lr": 0.0002,
+  "power": 2.5,
+  "init_blob": "C:\\Users\\LOQ\\Project_Intro_to_AI\\research\\team_jobs\\results\\big\\x128b1_l50.bin",
+  "extra": "C:\\Users\\LOQ\\Project_Intro_to_AI\\research\\nnue\\data\\dagger\\r1\\extra",
+  "extra_frac": 0.1,
+  "extra_lam": 0.0,
+  "pct_start": 0.05,
+  "store": null,
+  "seed": 3160,
+  "verify_dll": "C:\\Users\\LOQ\\Project_Intro_to_AI\\engine\\native\\local\\xtree-x128b1.dll"
+ },
+ "train_positions": 4000000,
+ "final": {
+  "epoch": 2,
+  "train_loss": 0.012783320199246518,
+  "px0_val_mse_q": 0.0157329048961401,
+  "px0_val_mse_result": 0.05931505188345909,
+  "ours_val_mse": 0.020047156140208244,
+  "static_regret": 95.08470916748047,
+  "static_top1": 0.3458823529411765,
+  "parents": 425,
+  "extra_val_mse_q": 0.015901468694210052,
+  "extra_val_mse_result": 0.051911164075136185,
+  "seconds": 5.5
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.01297218811946828,
+   "px0_val_mse_q": 0.015751751139760017,
+   "px0_val_mse_result": 0.05937802791595459,
+   "ours_val_mse": 0.019822243601083755,
+   "static_regret": 94.34117889404297,
+   "static_top1": 0.3458823529411765,
+   "parents": 425,
+   "extra_val_mse_q": 0.016108829528093338,
+   "extra_val_mse_result": 0.051846615970134735,
+   "seconds": 5.8
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.012783320199246518,
+   "px0_val_mse_q": 0.0157329048961401,
+   "px0_val_mse_result": 0.05931505188345909,
+   "ours_val_mse": 0.020047156140208244,
+   "static_regret": 95.08470916748047,
+   "static_top1": 0.3458823529411765,
+   "parents": 425,
+   "extra_val_mse_q": 0.015901468694210052,
+   "extra_val_mse_result": 0.051911164075136185,
+   "seconds": 5.5
+  }
+ ],
+ "quantisation": {
+  "positions": 2000,
+  "mean_abs_cp": 10.42276458570361,
+  "max_abs_cp": 53.7786865234375,
+  "eval_abs_p99_cp": 2496.8899999999994,
+  "eval_abs_max_cp": 5296.0
+ },
+ "blob": "research\\nnue\\runs\\dg1\\net.bin",
+ "blob_bytes": 323340,
+ "seconds": 16,
+ "native_checks": 9168
+}

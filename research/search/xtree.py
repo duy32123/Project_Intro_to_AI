@@ -21,7 +21,7 @@ HERE = Path(__file__).resolve().parent
 SOURCE = ROOT / 'engine/native/xtree.c'
 BINARY = ROOT / 'engine/native' / ('windows-x64-xtree.dll' if os.name == 'nt' else 'linux-x64-xtree.so')
 if os.environ.get('XTREE_DLL'): BINARY = Path(os.environ['XTREE_DLL']).resolve()   # dev build beside a loaded DLL
-FLAGS = dict(keep_tt=1, tt_scores=2, tt_deeper=4, null=8, lmr=16, lmr_soft=32, lmr_nopv=64, checkext=128, rfp=256, asp=512, tm=1024)   # flags=0 is the locked N search. 1 = N1a (needs Keep); 2|4 = N1b
+FLAGS = dict(keep_tt=1, tt_scores=2, tt_deeper=4, null=8, lmr=16, lmr_soft=32, lmr_nopv=64, checkext=128, rfp=256, asp=512, tm=1024, checkext_pv=2048, checkext_deep=4096)   # flags=0 is the locked N search. 1 = N1a (needs Keep); 2|4 = N1b
 _lib = None
 PST_C = (ct.c_int * 1350)(*[PST.get((p, s), 0) for p in range(-7, 8) for s in range(90)])
 Z_C = (ct.c_uint64 * 1350)(*[Z.get((p, s), 0) for p in range(-7, 8) for s in range(90)])
@@ -56,7 +56,14 @@ def lib():
         _lib.xkeep_new.restype = ct.c_void_p; _lib.xkeep_new.argtypes = []
         _lib.xkeep_clear.restype = None; _lib.xkeep_clear.argtypes = [ct.c_void_p]
         _lib.xkeep_free.restype = None; _lib.xkeep_free.argtypes = [ct.c_void_p]
+        if hasattr(_lib, 'xset_rfp_margin'): _lib.xset_rfp_margin.restype = None; _lib.xset_rfp_margin.argtypes = [I]
     return _lib
+
+
+def set_rfp_margin(margin):
+    """XF_RFP margin per depth for this process (default RFP_MARGIN = 120 in xtree.c)."""
+    if not hasattr(lib(), 'xset_rfp_margin'): raise RuntimeError(f'{BINARY} predates xset_rfp_margin: rebuild it')
+    lib().xset_rfp_margin(int(margin))
 
 
 class Keep:

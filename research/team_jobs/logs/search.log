@@ -1,0 +1,2082 @@
+
+=== 2026-11-29 22:40:59 C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B research/search/xmatch.py --cand checkext=152:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --base F24=24:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --clock 10 0.1 --openings AB --jobs 6 --sprt 0 10 --out runs/sprt-checkext-vs-f24
+1/400 checkext vs F24: 1-0 (no_legal_moves, 31 plies)
+2/400 checkext vs F24: 1/2-1/2 (repetition, 60 plies)
+3/400 checkext vs F24: 1-0 (no_legal_moves, 71 plies)
+4/400 checkext vs F24: 0-1 (no_legal_moves, 76 plies)
+5/400 checkext vs F24: 0-1 (no_legal_moves, 112 plies)
+6/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+7/400 F24 vs checkext: 0-1 (no_legal_moves, 38 plies)
+  SPRT pairs 1 score 0.500 LLR +0.00 [-2.94, 2.94]
+8/400 F24 vs checkext: 1-0 (no_legal_moves, 115 plies)
+  SPRT pairs 2 score 0.500 LLR -0.21 [-2.94, 2.94]
+9/400 checkext vs F24: 1/2-1/2 (repetition, 18 plies)
+10/400 F24 vs checkext: 0-1 (no_legal_moves, 116 plies)
+  SPRT pairs 3 score 0.583 LLR +0.24 [-2.94, 2.94]
+11/400 F24 vs checkext: 1/2-1/2 (repetition, 16 plies)
+  SPRT pairs 4 score 0.562 LLR +0.27 [-2.94, 2.94]
+12/400 checkext vs F24: 1-0 (no_legal_moves, 40 plies)
+13/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 5 score 0.600 LLR +0.45 [-2.94, 2.94]
+14/400 F24 vs checkext: 1/2-1/2 (repetition, 96 plies)
+  SPRT pairs 6 score 0.583 LLR +0.47 [-2.94, 2.94]
+15/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 7 score 0.536 LLR +0.11 [-2.94, 2.94]
+16/400 checkext vs F24: 1-0 (no_legal_moves, 19 plies)
+17/400 checkext vs F24: 1/2-1/2 (repetition, 44 plies)
+18/400 F24 vs checkext: 1-0 (no_legal_moves, 19 plies)
+  SPRT pairs 8 score 0.531 LLR +0.12 [-2.94, 2.94]
+19/400 checkext vs F24: 1-0 (no_legal_moves, 67 plies)
+20/400 F24 vs checkext: 1-0 (no_legal_moves, 64 plies)
+  SPRT pairs 9 score 0.528 LLR +0.13 [-2.94, 2.94]
+21/400 checkext vs F24: 1/2-1/2 (repetition, 45 plies)
+22/400 F24 vs checkext: 1-0 (no_legal_moves, 39 plies)
+  SPRT pairs 10 score 0.500 LLR -0.04 [-2.94, 2.94]
+23/400 checkext vs F24: 1/2-1/2 (repetition, 53 plies)
+24/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+25/400 F24 vs checkext: 1/2-1/2 (repetition, 42 plies)
+  SPRT pairs 11 score 0.500 LLR -0.05 [-2.94, 2.94]
+26/400 F24 vs checkext: 1-0 (no_legal_moves, 97 plies)
+  SPRT pairs 12 score 0.500 LLR -0.06 [-2.94, 2.94]
+27/400 checkext vs F24: 0-1 (no_legal_moves, 121 plies)
+28/400 checkext vs F24: 1-0 (no_legal_moves, 153 plies)
+29/400 checkext vs F24: 0-1 (no_legal_moves, 54 plies)
+30/400 F24 vs checkext: 1/2-1/2 (repetition, 93 plies)
+  SPRT pairs 13 score 0.500 LLR -0.07 [-2.94, 2.94]
+31/400 checkext vs F24: 0-1 (no_legal_moves, 114 plies)
+32/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 14 score 0.500 LLR -0.08 [-2.94, 2.94]
+33/400 F24 vs checkext: 0-1 (no_legal_moves, 83 plies)
+  SPRT pairs 15 score 0.500 LLR -0.09 [-2.94, 2.94]
+34/400 checkext vs F24: 1-0 (no_legal_moves, 33 plies)
+35/400 F24 vs checkext: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 16 score 0.500 LLR -0.11 [-2.94, 2.94]
+36/400 checkext vs F24: 1-0 (no_legal_moves, 43 plies)
+37/400 F24 vs checkext: 0-1 (no_legal_moves, 68 plies)
+  SPRT pairs 17 score 0.500 LLR -0.12 [-2.94, 2.94]
+38/400 F24 vs checkext: 0-1 (no_legal_moves, 62 plies)
+  SPRT pairs 18 score 0.500 LLR -0.13 [-2.94, 2.94]
+39/400 F24 vs checkext: 1-0 (no_legal_moves, 29 plies)
+  SPRT pairs 19 score 0.500 LLR -0.15 [-2.94, 2.94]
+40/400 checkext vs F24: 1-0 (no_legal_moves, 52 plies)
+41/400 F24 vs checkext: 1-0 (no_legal_moves, 31 plies)
+  SPRT pairs 20 score 0.500 LLR -0.17 [-2.94, 2.94]
+42/400 checkext vs F24: 0-1 (no_legal_moves, 68 plies)
+43/400 checkext vs F24: 0-1 (no_legal_moves, 47 plies)
+44/400 checkext vs F24: 0-1 (no_legal_moves, 57 plies)
+45/400 checkext vs F24: 0-1 (no_legal_moves, 62 plies)
+46/400 F24 vs checkext: 1-0 (no_legal_moves, 48 plies)
+  SPRT pairs 21 score 0.500 LLR -0.18 [-2.94, 2.94]
+47/400 F24 vs checkext: 0-1 (no_legal_moves, 27 plies)
+  SPRT pairs 22 score 0.500 LLR -0.20 [-2.94, 2.94]
+48/400 checkext vs F24: 0-1 (no_legal_moves, 63 plies)
+49/400 F24 vs checkext: 1/2-1/2 (repetition, 50 plies)
+  SPRT pairs 23 score 0.489 LLR -0.44 [-2.94, 2.94]
+50/400 checkext vs F24: 0-1 (no_legal_moves, 53 plies)
+51/400 checkext vs F24: 0-1 (no_legal_moves, 50 plies)
+52/400 F24 vs checkext: 0-1 (no_legal_moves, 74 plies)
+  SPRT pairs 24 score 0.490 LLR -0.47 [-2.94, 2.94]
+53/400 F24 vs checkext: 0-1 (no_legal_moves, 87 plies)
+  SPRT pairs 25 score 0.490 LLR -0.50 [-2.94, 2.94]
+54/400 F24 vs checkext: 1/2-1/2 (repetition, 68 plies)
+  SPRT pairs 26 score 0.481 LLR -0.70 [-2.94, 2.94]
+55/400 F24 vs checkext: 0-1 (no_legal_moves, 37 plies)
+  SPRT pairs 27 score 0.481 LLR -0.74 [-2.94, 2.94]
+56/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+57/400 checkext vs F24: 1-0 (no_legal_moves, 98 plies)
+58/400 F24 vs checkext: 0-1 (no_legal_moves, 116 plies)
+  SPRT pairs 28 score 0.482 LLR -0.77 [-2.94, 2.94]
+59/400 checkext vs F24: 0-1 (no_legal_moves, 147 plies)
+60/400 checkext vs F24: 0-1 (no_legal_moves, 103 plies)
+61/400 checkext vs F24: 1-0 (no_legal_moves, 122 plies)
+62/400 checkext vs F24: 1/2-1/2 (repetition, 65 plies)
+63/400 F24 vs checkext: 1-0 (no_legal_moves, 108 plies)
+  SPRT pairs 29 score 0.483 LLR -0.81 [-2.94, 2.94]
+64/400 F24 vs checkext: 1-0 (no_legal_moves, 152 plies)
+  SPRT pairs 30 score 0.475 LLR -1.00 [-2.94, 2.94]
+65/400 F24 vs checkext: 1/2-1/2 (repetition, 68 plies)
+  SPRT pairs 31 score 0.484 LLR -0.66 [-2.94, 2.94]
+66/400 F24 vs checkext: 1-0 (no_legal_moves, 76 plies)
+  SPRT pairs 32 score 0.469 LLR -0.79 [-2.94, 2.94]
+67/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 33 score 0.462 LLR -0.92 [-2.94, 2.94]
+68/400 checkext vs F24: 0-1 (no_legal_moves, 32 plies)
+69/400 checkext vs F24: 1/2-1/2 (repetition, 52 plies)
+70/400 checkext vs F24: 0-1 (no_legal_moves, 37 plies)
+71/400 checkext vs F24: 1/2-1/2 (repetition, 31 plies)
+72/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 34 score 0.463 LLR -0.95 [-2.94, 2.94]
+73/400 F24 vs checkext: 0-1 (no_legal_moves, 46 plies)
+  SPRT pairs 35 score 0.464 LLR -0.98 [-2.94, 2.94]
+74/400 checkext vs F24: 0-1 (no_legal_moves, 99 plies)
+75/400 F24 vs checkext: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 36 score 0.472 LLR -0.77 [-2.94, 2.94]
+76/400 checkext vs F24: 1-0 (no_legal_moves, 46 plies)
+77/400 F24 vs checkext: 0-1 (no_legal_moves, 101 plies)
+  SPRT pairs 37 score 0.473 LLR -0.79 [-2.94, 2.94]
+78/400 checkext vs F24: 1-0 (no_legal_moves, 50 plies)
+79/400 F24 vs checkext: 0-1 (no_legal_moves, 71 plies)
+  SPRT pairs 38 score 0.474 LLR -0.82 [-2.94, 2.94]
+80/400 checkext vs F24: 0-1 (no_legal_moves, 68 plies)
+81/400 F24 vs checkext: 0-1 (no_legal_moves, 150 plies)
+  SPRT pairs 39 score 0.481 LLR -0.63 [-2.94, 2.94]
+82/400 F24 vs checkext: 1-0 (no_legal_moves, 54 plies)
+  SPRT pairs 40 score 0.481 LLR -0.65 [-2.94, 2.94]
+83/400 checkext vs F24: 0-1 (no_legal_moves, 60 plies)
+84/400 F24 vs checkext: 1-0 (no_legal_moves, 66 plies)
+  SPRT pairs 41 score 0.482 LLR -0.67 [-2.94, 2.94]
+85/400 checkext vs F24: 1-0 (no_legal_moves, 43 plies)
+86/400 checkext vs F24: 1/2-1/2 (repetition, 60 plies)
+87/400 F24 vs checkext: 0-1 (no_legal_moves, 80 plies)
+  SPRT pairs 42 score 0.482 LLR -0.69 [-2.94, 2.94]
+88/400 checkext vs F24: 1/2-1/2 (repetition, 51 plies)
+89/400 F24 vs checkext: 1-0 (no_legal_moves, 41 plies)
+  SPRT pairs 43 score 0.483 LLR -0.71 [-2.94, 2.94]
+90/400 checkext vs F24: 0-1 (no_legal_moves, 17 plies)
+91/400 F24 vs checkext: 0-1 (no_legal_moves, 76 plies)
+  SPRT pairs 44 score 0.483 LLR -0.73 [-2.94, 2.94]
+92/400 checkext vs F24: 0-1 (no_legal_moves, 90 plies)
+93/400 F24 vs checkext: 1/2-1/2 (repetition, 45 plies)
+  SPRT pairs 45 score 0.483 LLR -0.75 [-2.94, 2.94]
+94/400 checkext vs F24: 1-0 (no_legal_moves, 25 plies)
+95/400 F24 vs checkext: 0-1 (no_legal_moves, 27 plies)
+  SPRT pairs 46 score 0.484 LLR -0.77 [-2.94, 2.94]
+96/400 checkext vs F24: 1-0 (no_legal_moves, 33 plies)
+97/400 F24 vs checkext: 0-1 (no_legal_moves, 104 plies)
+  SPRT pairs 47 score 0.489 LLR -0.57 [-2.94, 2.94]
+98/400 F24 vs checkext: 1-0 (no_legal_moves, 39 plies)
+  SPRT pairs 48 score 0.490 LLR -0.59 [-2.94, 2.94]
+99/400 checkext vs F24: 1-0 (no_legal_moves, 91 plies)
+100/400 F24 vs checkext: 0-1 (no_legal_moves, 82 plies)
+  SPRT pairs 49 score 0.490 LLR -0.60 [-2.94, 2.94]
+101/400 checkext vs F24: 1-0 (no_legal_moves, 67 plies)
+102/400 checkext vs F24: 1/2-1/2 (repetition, 40 plies)
+103/400 checkext vs F24: 1/2-1/2 (repetition, 40 plies)
+104/400 F24 vs checkext: 1-0 (no_legal_moves, 77 plies)
+  SPRT pairs 50 score 0.490 LLR -0.62 [-2.94, 2.94]
+105/400 checkext vs F24: 1/2-1/2 (repetition, 38 plies)
+106/400 F24 vs checkext: 1/2-1/2 (repetition, 18 plies)
+  SPRT pairs 51 score 0.490 LLR -0.64 [-2.94, 2.94]
+107/400 F24 vs checkext: 1-0 (no_legal_moves, 41 plies)
+  SPRT pairs 52 score 0.490 LLR -0.66 [-2.94, 2.94]
+108/400 F24 vs checkext: 1-0 (no_legal_moves, 79 plies)
+  SPRT pairs 53 score 0.491 LLR -0.68 [-2.94, 2.94]
+109/400 checkext vs F24: 1-0 (no_legal_moves, 38 plies)
+110/400 checkext vs F24: 1-0 (no_legal_moves, 30 plies)
+111/400 F24 vs checkext: 1/2-1/2 (repetition, 84 plies)
+  SPRT pairs 54 score 0.491 LLR -0.69 [-2.94, 2.94]
+112/400 checkext vs F24: 1/2-1/2 (repetition, 41 plies)
+113/400 F24 vs checkext: 1-0 (no_legal_moves, 26 plies)
+  SPRT pairs 55 score 0.491 LLR -0.71 [-2.94, 2.94]
+114/400 checkext vs F24: 1/2-1/2 (repetition, 69 plies)
+115/400 F24 vs checkext: 1-0 (no_legal_moves, 44 plies)
+  SPRT pairs 56 score 0.491 LLR -0.73 [-2.94, 2.94]
+116/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 57 score 0.491 LLR -0.75 [-2.94, 2.94]
+117/400 checkext vs F24: 1/2-1/2 (repetition, 57 plies)
+118/400 F24 vs checkext: 1/2-1/2 (repetition, 67 plies)
+  SPRT pairs 58 score 0.491 LLR -0.77 [-2.94, 2.94]
+119/400 checkext vs F24: 1-0 (no_legal_moves, 63 plies)
+120/400 checkext vs F24: 1-0 (no_legal_moves, 36 plies)
+121/400 F24 vs checkext: 1/2-1/2 (repetition, 69 plies)
+  SPRT pairs 59 score 0.492 LLR -0.79 [-2.94, 2.94]
+122/400 F24 vs checkext: 1-0 (no_legal_moves, 17 plies)
+  SPRT pairs 60 score 0.492 LLR -0.81 [-2.94, 2.94]
+123/400 F24 vs checkext: 1-0 (no_legal_moves, 24 plies)
+  SPRT pairs 61 score 0.492 LLR -0.83 [-2.94, 2.94]
+124/400 checkext vs F24: 1-0 (no_legal_moves, 33 plies)
+125/400 checkext vs F24: 1-0 (no_legal_moves, 79 plies)
+126/400 checkext vs F24: 1-0 (no_legal_moves, 41 plies)
+127/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+128/400 F24 vs checkext: 1-0 (no_legal_moves, 148 plies)
+  SPRT pairs 62 score 0.488 LLR -1.01 [-2.94, 2.94]
+129/400 checkext vs F24: 0-1 (no_legal_moves, 84 plies)
+130/400 F24 vs checkext: 1-0 (no_legal_moves, 41 plies)
+  SPRT pairs 63 score 0.488 LLR -1.04 [-2.94, 2.94]
+131/400 F24 vs checkext: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 64 score 0.488 LLR -1.06 [-2.94, 2.94]
+132/400 F24 vs checkext: 1/2-1/2 (repetition, 94 plies)
+  SPRT pairs 65 score 0.492 LLR -0.81 [-2.94, 2.94]
+133/400 checkext vs F24: 1/2-1/2 (repetition, 46 plies)
+134/400 checkext vs F24: 0-1 (no_legal_moves, 25 plies)
+135/400 checkext vs F24: 0-1 (no_legal_moves, 33 plies)
+136/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 66 score 0.492 LLR -0.83 [-2.94, 2.94]
+137/400 checkext vs F24: 1-0 (no_legal_moves, 65 plies)
+138/400 F24 vs checkext: 0-1 (no_legal_moves, 15 plies)
+  SPRT pairs 67 score 0.493 LLR -0.84 [-2.94, 2.94]
+139/400 F24 vs checkext: 1-0 (no_legal_moves, 141 plies)
+  SPRT pairs 68 score 0.485 LLR -1.07 [-2.94, 2.94]
+140/400 F24 vs checkext: 0-1 (no_legal_moves, 59 plies)
+  SPRT pairs 69 score 0.486 LLR -1.09 [-2.94, 2.94]
+141/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 70 score 0.486 LLR -1.11 [-2.94, 2.94]
+142/400 checkext vs F24: 0-1 (no_legal_moves, 47 plies)
+143/400 checkext vs F24: 0-1 (no_legal_moves, 97 plies)
+144/400 checkext vs F24: 1-0 (no_legal_moves, 138 plies)
+145/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 71 score 0.489 LLR -0.90 [-2.94, 2.94]
+146/400 checkext vs F24: 1-0 (no_legal_moves, 77 plies)
+147/400 checkext vs F24: 1-0 (no_legal_moves, 97 plies)
+148/400 F24 vs checkext: 0-1 (no_legal_moves, 59 plies)
+  SPRT pairs 72 score 0.490 LLR -0.92 [-2.94, 2.94]
+149/400 F24 vs checkext: 1-0 (no_legal_moves, 94 plies)
+  SPRT pairs 73 score 0.483 LLR -1.12 [-2.94, 2.94]
+150/400 checkext vs F24: 1-0 (no_legal_moves, 23 plies)
+151/400 F24 vs checkext: 1-0 (no_legal_moves, 148 plies)
+  SPRT pairs 74 score 0.483 LLR -1.14 [-2.94, 2.94]
+152/400 F24 vs checkext: 1-0 (no_legal_moves, 99 plies)
+  SPRT pairs 75 score 0.483 LLR -1.16 [-2.94, 2.94]
+153/400 F24 vs checkext: 1-0 (no_legal_moves, 27 plies)
+  SPRT pairs 76 score 0.484 LLR -1.18 [-2.94, 2.94]
+154/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+155/400 F24 vs checkext: 1-0 (no_legal_moves, 89 plies)
+  SPRT pairs 77 score 0.484 LLR -1.20 [-2.94, 2.94]
+156/400 checkext vs F24: 0-1 (no_legal_moves, 56 plies)
+157/400 checkext vs F24: 1-0 (no_legal_moves, 43 plies)
+158/400 checkext vs F24: 1-0 (no_legal_moves, 35 plies)
+159/400 checkext vs F24: 0-1 (no_legal_moves, 54 plies)
+160/400 checkext vs F24: 1-0 (no_legal_moves, 95 plies)
+161/400 F24 vs checkext: 1-0 (no_legal_moves, 45 plies)
+  SPRT pairs 78 score 0.484 LLR -1.22 [-2.94, 2.94]
+162/400 F24 vs checkext: 0-1 (no_legal_moves, 106 plies)
+  SPRT pairs 79 score 0.484 LLR -1.24 [-2.94, 2.94]
+163/400 F24 vs checkext: 0-1 (no_legal_moves, 50 plies)
+  SPRT pairs 80 score 0.484 LLR -1.26 [-2.94, 2.94]
+164/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 81 score 0.485 LLR -1.28 [-2.94, 2.94]
+165/400 F24 vs checkext: 1-0 (no_legal_moves, 53 plies)
+  SPRT pairs 82 score 0.485 LLR -1.30 [-2.94, 2.94]
+166/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 83 score 0.488 LLR -1.10 [-2.94, 2.94]
+167/400 checkext vs F24: 1-0 (no_legal_moves, 43 plies)
+168/400 checkext vs F24: 0-1 (no_legal_moves, 71 plies)
+169/400 checkext vs F24: 1-0 (no_legal_moves, 87 plies)
+170/400 checkext vs F24: 1-0 (no_legal_moves, 70 plies)
+171/400 checkext vs F24: 0-1 (no_legal_moves, 30 plies)
+172/400 F24 vs checkext: 0-1 (no_legal_moves, 31 plies)
+  SPRT pairs 84 score 0.488 LLR -1.12 [-2.94, 2.94]
+173/400 F24 vs checkext: 1-0 (no_legal_moves, 45 plies)
+  SPRT pairs 85 score 0.488 LLR -1.13 [-2.94, 2.94]
+174/400 F24 vs checkext: 1/2-1/2 (repetition, 46 plies)
+  SPRT pairs 86 score 0.491 LLR -0.94 [-2.94, 2.94]
+175/400 checkext vs F24: 0-1 (no_legal_moves, 126 plies)
+176/400 F24 vs checkext: 0-1 (no_legal_moves, 68 plies)
+  SPRT pairs 87 score 0.491 LLR -0.95 [-2.94, 2.94]
+177/400 F24 vs checkext: 1-0 (no_legal_moves, 105 plies)
+  SPRT pairs 88 score 0.491 LLR -0.97 [-2.94, 2.94]
+178/400 checkext vs F24: 0-1 (no_legal_moves, 58 plies)
+179/400 checkext vs F24: 0-1 (no_legal_moves, 90 plies)
+180/400 checkext vs F24: 1-0 (no_legal_moves, 47 plies)
+181/400 checkext vs F24: 1-0 (no_legal_moves, 74 plies)
+182/400 F24 vs checkext: 0-1 (no_legal_moves, 52 plies)
+  SPRT pairs 89 score 0.492 LLR -0.99 [-2.94, 2.94]
+183/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+184/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 90 score 0.489 LLR -1.14 [-2.94, 2.94]
+185/400 F24 vs checkext: 0-1 (no_legal_moves, 86 plies)
+  SPRT pairs 91 score 0.489 LLR -1.16 [-2.94, 2.94]
+186/400 F24 vs checkext: 1/2-1/2 (repetition, 34 plies)
+  SPRT pairs 92 score 0.492 LLR -0.97 [-2.94, 2.94]
+187/400 F24 vs checkext: 1-0 (no_legal_moves, 40 plies)
+  SPRT pairs 93 score 0.492 LLR -0.98 [-2.94, 2.94]
+188/400 checkext vs F24: 1-0 (no_legal_moves, 34 plies)
+189/400 checkext vs F24: 0-1 (no_legal_moves, 56 plies)
+190/400 checkext vs F24: 1-0 (no_legal_moves, 93 plies)
+191/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+192/400 F24 vs checkext: 0-1 (no_legal_moves, 156 plies)
+  SPRT pairs 94 score 0.495 LLR -0.80 [-2.94, 2.94]
+193/400 F24 vs checkext: 1-0 (no_legal_moves, 50 plies)
+  SPRT pairs 95 score 0.495 LLR -0.81 [-2.94, 2.94]
+194/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+195/400 F24 vs checkext: 1-0 (no_legal_moves, 47 plies)
+  SPRT pairs 96 score 0.495 LLR -0.82 [-2.94, 2.94]
+196/400 checkext vs F24: 0-1 (no_legal_moves, 21 plies)
+197/400 F24 vs checkext: 0-1 (no_legal_moves, 88 plies)
+  SPRT pairs 97 score 0.495 LLR -0.84 [-2.94, 2.94]
+198/400 F24 vs checkext: 0-1 (no_legal_moves, 37 plies)
+  SPRT pairs 98 score 0.495 LLR -0.85 [-2.94, 2.94]
+199/400 F24 vs checkext: 0-1 (no_legal_moves, 145 plies)
+  SPRT pairs 99 score 0.497 LLR -0.66 [-2.94, 2.94]
+200/400 checkext vs F24: 1-0 (no_legal_moves, 46 plies)
+201/400 checkext vs F24: 0-1 (no_legal_moves, 147 plies)
+202/400 checkext vs F24: 0-1 (no_legal_moves, 78 plies)
+203/400 F24 vs checkext: 1-0 (no_legal_moves, 12 plies)
+  SPRT pairs 100 score 0.497 LLR -0.68 [-2.94, 2.94]
+204/400 F24 vs checkext: 1-0 (no_legal_moves, 100 plies)
+  SPRT pairs 101 score 0.495 LLR -0.84 [-2.94, 2.94]
+205/400 checkext vs F24: 0-1 (no_legal_moves, 60 plies)
+206/400 checkext vs F24: 0-1 (no_legal_moves, 49 plies)
+207/400 F24 vs checkext: 0-1 (no_legal_moves, 74 plies)
+  SPRT pairs 102 score 0.495 LLR -0.85 [-2.94, 2.94]
+208/400 checkext vs F24: 1-0 (no_legal_moves, 147 plies)
+209/400 F24 vs checkext: 0-1 (no_legal_moves, 21 plies)
+  SPRT pairs 103 score 0.495 LLR -0.87 [-2.94, 2.94]
+210/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 104 score 0.493 LLR -1.03 [-2.94, 2.94]
+211/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+212/400 checkext vs F24: 0-1 (no_legal_moves, 45 plies)
+213/400 checkext vs F24: 1/2-1/2 (repetition, 37 plies)
+214/400 F24 vs checkext: 0-1 (no_legal_moves, 150 plies)
+  SPRT pairs 105 score 0.493 LLR -1.04 [-2.94, 2.94]
+215/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 106 score 0.495 LLR -0.86 [-2.94, 2.94]
+216/400 F24 vs checkext: 0-1 (no_legal_moves, 77 plies)
+  SPRT pairs 107 score 0.495 LLR -0.87 [-2.94, 2.94]
+217/400 F24 vs checkext: 1-0 (no_legal_moves, 113 plies)
+  SPRT pairs 108 score 0.493 LLR -1.03 [-2.94, 2.94]
+218/400 checkext vs F24: 1-0 (no_legal_moves, 55 plies)
+219/400 checkext vs F24: 1/2-1/2 (repetition, 154 plies)
+220/400 checkext vs F24: 0-1 (no_legal_moves, 24 plies)
+221/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 109 score 0.493 LLR -1.04 [-2.94, 2.94]
+222/400 checkext vs F24: 0-1 (no_legal_moves, 59 plies)
+223/400 checkext vs F24: 0-1 (no_legal_moves, 76 plies)
+224/400 F24 vs checkext: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 110 score 0.493 LLR -1.06 [-2.94, 2.94]
+225/400 F24 vs checkext: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 111 score 0.493 LLR -1.07 [-2.94, 2.94]
+226/400 F24 vs checkext: 0-1 (no_legal_moves, 136 plies)
+  SPRT pairs 112 score 0.496 LLR -0.89 [-2.94, 2.94]
+227/400 F24 vs checkext: 0-1 (no_legal_moves, 50 plies)
+  SPRT pairs 113 score 0.496 LLR -0.90 [-2.94, 2.94]
+228/400 F24 vs checkext: 0-1 (no_legal_moves, 51 plies)
+  SPRT pairs 114 score 0.496 LLR -0.91 [-2.94, 2.94]
+229/400 checkext vs F24: 1-0 (no_legal_moves, 24 plies)
+230/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+231/400 checkext vs F24: 0-1 (no_legal_moves, 56 plies)
+232/400 checkext vs F24: 1-0 (no_legal_moves, 121 plies)
+233/400 checkext vs F24: 1-0 (no_legal_moves, 49 plies)
+234/400 F24 vs checkext: 0-1 (no_legal_moves, 20 plies)
+  SPRT pairs 115 score 0.498 LLR -0.73 [-2.94, 2.94]
+235/400 checkext vs F24: 1-0 (no_legal_moves, 61 plies)
+236/400 F24 vs checkext: 1-0 (no_legal_moves, 49 plies)
+  SPRT pairs 116 score 0.498 LLR -0.74 [-2.94, 2.94]
+237/400 F24 vs checkext: 1-0 (no_legal_moves, 72 plies)
+  SPRT pairs 117 score 0.498 LLR -0.75 [-2.94, 2.94]
+238/400 F24 vs checkext: 0-1 (no_legal_moves, 56 plies)
+  SPRT pairs 118 score 0.498 LLR -0.77 [-2.94, 2.94]
+239/400 F24 vs checkext: 1-0 (no_legal_moves, 65 plies)
+  SPRT pairs 119 score 0.498 LLR -0.78 [-2.94, 2.94]
+240/400 F24 vs checkext: 1-0 (no_legal_moves, 95 plies)
+  SPRT pairs 120 score 0.498 LLR -0.79 [-2.94, 2.94]
+241/400 checkext vs F24: 1-0 (no_legal_moves, 114 plies)
+242/400 checkext vs F24: 1-0 (no_legal_moves, 46 plies)
+243/400 checkext vs F24: 1-0 (no_legal_moves, 39 plies)
+244/400 checkext vs F24: 1-0 (no_legal_moves, 61 plies)
+245/400 checkext vs F24: 0-1 (no_legal_moves, 123 plies)
+246/400 F24 vs checkext: 1-0 (no_legal_moves, 32 plies)
+  SPRT pairs 121 score 0.498 LLR -0.80 [-2.94, 2.94]
+247/400 checkext vs F24: 1-0 (no_legal_moves, 62 plies)
+248/400 F24 vs checkext: 1/2-1/2 (repetition, 49 plies)
+  SPRT pairs 122 score 0.500 LLR -0.62 [-2.94, 2.94]
+249/400 F24 vs checkext: 0-1 (no_legal_moves, 80 plies)
+  SPRT pairs 123 score 0.504 LLR -0.25 [-2.94, 2.94]
+250/400 F24 vs checkext: 1-0 (no_legal_moves, 120 plies)
+  SPRT pairs 124 score 0.504 LLR -0.25 [-2.94, 2.94]
+251/400 checkext vs F24: 1/2-1/2 (repetition, 59 plies)
+252/400 F24 vs checkext: 1-0 (no_legal_moves, 64 plies)
+  SPRT pairs 125 score 0.504 LLR -0.26 [-2.94, 2.94]
+253/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 126 score 0.502 LLR -0.42 [-2.94, 2.94]
+254/400 checkext vs F24: 0-1 (no_legal_moves, 69 plies)
+255/400 checkext vs F24: 0-1 (no_legal_moves, 129 plies)
+256/400 checkext vs F24: 1-0 (no_legal_moves, 138 plies)
+257/400 F24 vs checkext: 0-1 (no_legal_moves, 23 plies)
+  SPRT pairs 127 score 0.502 LLR -0.43 [-2.94, 2.94]
+258/400 F24 vs checkext: 0-1 (no_legal_moves, 103 plies)
+  SPRT pairs 128 score 0.504 LLR -0.27 [-2.94, 2.94]
+259/400 checkext vs F24: 0-1 (no_legal_moves, 99 plies)
+260/400 F24 vs checkext: 1/2-1/2 (repetition, 44 plies)
+  SPRT pairs 129 score 0.502 LLR -0.43 [-2.94, 2.94]
+261/400 checkext vs F24: 1-0 (no_legal_moves, 34 plies)
+262/400 checkext vs F24: 0-1 (no_legal_moves, 135 plies)
+263/400 checkext vs F24: 1-0 (no_legal_moves, 58 plies)
+264/400 checkext vs F24: 1-0 (no_legal_moves, 29 plies)
+265/400 F24 vs checkext: 0-1 (no_legal_moves, 67 plies)
+  SPRT pairs 130 score 0.502 LLR -0.44 [-2.94, 2.94]
+266/400 F24 vs checkext: 1-0 (no_legal_moves, 38 plies)
+  SPRT pairs 131 score 0.502 LLR -0.44 [-2.94, 2.94]
+267/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 132 score 0.504 LLR -0.28 [-2.94, 2.94]
+268/400 F24 vs checkext: 1-0 (no_legal_moves, 27 plies)
+  SPRT pairs 133 score 0.504 LLR -0.29 [-2.94, 2.94]
+269/400 F24 vs checkext: 1-0 (no_legal_moves, 66 plies)
+  SPRT pairs 134 score 0.504 LLR -0.30 [-2.94, 2.94]
+270/400 F24 vs checkext: 0-1 (no_legal_moves, 127 plies)
+  SPRT pairs 135 score 0.504 LLR -0.31 [-2.94, 2.94]
+271/400 checkext vs F24: 0-1 (no_legal_moves, 61 plies)
+272/400 checkext vs F24: 1-0 (no_legal_moves, 60 plies)
+273/400 checkext vs F24: 1/2-1/2 (repetition, 85 plies)
+274/400 checkext vs F24: 1/2-1/2 (repetition, 128 plies)
+275/400 checkext vs F24: 0-1 (no_legal_moves, 64 plies)
+276/400 F24 vs checkext: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 136 score 0.504 LLR -0.31 [-2.94, 2.94]
+277/400 F24 vs checkext: 1/2-1/2 (repetition, 43 plies)
+  SPRT pairs 137 score 0.505 LLR -0.15 [-2.94, 2.94]
+278/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+279/400 F24 vs checkext: 1-0 (no_legal_moves, 71 plies)
+  SPRT pairs 138 score 0.504 LLR -0.31 [-2.94, 2.94]
+280/400 checkext vs F24: 1-0 (no_legal_moves, 27 plies)
+281/400 F24 vs checkext: 0-1 (no_legal_moves, 136 plies)
+  SPRT pairs 139 score 0.505 LLR -0.16 [-2.94, 2.94]
+282/400 F24 vs checkext: 1/2-1/2 (repetition, 25 plies)
+  SPRT pairs 140 score 0.505 LLR -0.16 [-2.94, 2.94]
+283/400 F24 vs checkext: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 141 score 0.505 LLR -0.17 [-2.94, 2.94]
+284/400 F24 vs checkext: 1-0 (no_legal_moves, 23 plies)
+  SPRT pairs 142 score 0.505 LLR -0.17 [-2.94, 2.94]
+285/400 checkext vs F24: 1-0 (no_legal_moves, 82 plies)
+286/400 checkext vs F24: 1-0 (no_legal_moves, 52 plies)
+287/400 checkext vs F24: 0-1 (no_legal_moves, 17 plies)
+288/400 checkext vs F24: 1/2-1/2 (repetition, 30 plies)
+289/400 checkext vs F24: 1-0 (no_legal_moves, 68 plies)
+290/400 F24 vs checkext: 0-1 (no_legal_moves, 49 plies)
+  SPRT pairs 143 score 0.505 LLR -0.18 [-2.94, 2.94]
+291/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+292/400 checkext vs F24: 0-1 (no_legal_moves, 21 plies)
+293/400 F24 vs checkext: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 144 score 0.505 LLR -0.19 [-2.94, 2.94]
+294/400 F24 vs checkext: 1-0 (no_legal_moves, 110 plies)
+  SPRT pairs 145 score 0.505 LLR -0.19 [-2.94, 2.94]
+295/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 146 score 0.507 LLR -0.03 [-2.94, 2.94]
+296/400 F24 vs checkext: 0-1 (no_legal_moves, 23 plies)
+  SPRT pairs 147 score 0.507 LLR -0.04 [-2.94, 2.94]
+297/400 F24 vs checkext: 0-1 (no_legal_moves, 149 plies)
+  SPRT pairs 148 score 0.508 LLR +0.12 [-2.94, 2.94]
+298/400 checkext vs F24: 0-1 (no_legal_moves, 34 plies)
+299/400 checkext vs F24: 1-0 (no_legal_moves, 40 plies)
+300/400 checkext vs F24: 1/2-1/2 (repetition, 88 plies)
+301/400 checkext vs F24: 1-0 (no_legal_moves, 110 plies)
+302/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 149 score 0.508 LLR +0.12 [-2.94, 2.94]
+303/400 checkext vs F24: 1-0 (no_legal_moves, 101 plies)
+304/400 F24 vs checkext: 1-0 (no_legal_moves, 44 plies)
+  SPRT pairs 150 score 0.508 LLR +0.11 [-2.94, 2.94]
+305/400 F24 vs checkext: 1-0 (no_legal_moves, 50 plies)
+  SPRT pairs 151 score 0.508 LLR +0.11 [-2.94, 2.94]
+306/400 F24 vs checkext: 1/2-1/2 (repetition, 68 plies)
+  SPRT pairs 152 score 0.508 LLR +0.10 [-2.94, 2.94]
+307/400 F24 vs checkext: 1/2-1/2 (repetition, 110 plies)
+  SPRT pairs 153 score 0.507 LLR -0.07 [-2.94, 2.94]
+308/400 F24 vs checkext: 1-0 (no_legal_moves, 89 plies)
+  SPRT pairs 154 score 0.506 LLR -0.07 [-2.94, 2.94]
+309/400 checkext vs F24: 0-1 (no_legal_moves, 99 plies)
+310/400 checkext vs F24: 0-1 (no_legal_moves, 19 plies)
+311/400 checkext vs F24: 1/2-1/2 (repetition, 83 plies)
+312/400 checkext vs F24: 1-0 (no_legal_moves, 40 plies)
+313/400 checkext vs F24: 0-1 (no_legal_moves, 78 plies)
+314/400 checkext vs F24: 0-1 (no_legal_moves, 148 plies)
+315/400 F24 vs checkext: 1/2-1/2 (repetition, 77 plies)
+  SPRT pairs 155 score 0.505 LLR -0.24 [-2.94, 2.94]
+316/400 F24 vs checkext: 1-0 (no_legal_moves, 96 plies)
+  SPRT pairs 156 score 0.502 LLR -0.53 [-2.94, 2.94]
+317/400 F24 vs checkext: 1/2-1/2 (repetition, 37 plies)
+  SPRT pairs 157 score 0.503 LLR -0.38 [-2.94, 2.94]
+318/400 checkext vs F24: 0-1 (no_legal_moves, 41 plies)
+319/400 F24 vs checkext: 0-1 (no_legal_moves, 88 plies)
+  SPRT pairs 158 score 0.503 LLR -0.39 [-2.94, 2.94]
+320/400 checkext vs F24: 0-1 (no_legal_moves, 50 plies)
+321/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 159 score 0.503 LLR -0.39 [-2.94, 2.94]
+322/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 160 score 0.502 LLR -0.54 [-2.94, 2.94]
+323/400 checkext vs F24: 1-0 (no_legal_moves, 48 plies)
+324/400 checkext vs F24: 0-1 (no_legal_moves, 155 plies)
+325/400 F24 vs checkext: 0-1 (no_legal_moves, 77 plies)
+  SPRT pairs 161 score 0.502 LLR -0.55 [-2.94, 2.94]
+326/400 checkext vs F24: 1-0 (no_legal_moves, 83 plies)
+327/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 162 score 0.500 LLR -0.70 [-2.94, 2.94]
+328/400 checkext vs F24: 1-0 (no_legal_moves, 80 plies)
+329/400 checkext vs F24: 1-0 (no_legal_moves, 51 plies)
+330/400 F24 vs checkext: 0-1 (no_legal_moves, 61 plies)
+  SPRT pairs 163 score 0.500 LLR -0.71 [-2.94, 2.94]
+331/400 F24 vs checkext: 1-0 (no_legal_moves, 68 plies)
+  SPRT pairs 164 score 0.500 LLR -0.72 [-2.94, 2.94]
+332/400 checkext vs F24: 1/2-1/2 (repetition, 15 plies)
+333/400 F24 vs checkext: 0-1 (no_legal_moves, 19 plies)
+  SPRT pairs 165 score 0.502 LLR -0.56 [-2.94, 2.94]
+334/400 checkext vs F24: 0-1 (no_legal_moves, 28 plies)
+335/400 checkext vs F24: 1-0 (no_legal_moves, 38 plies)
+336/400 F24 vs checkext: 1/2-1/2 (repetition, 40 plies)
+  SPRT pairs 166 score 0.503 LLR -0.41 [-2.94, 2.94]
+337/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 167 score 0.504 LLR -0.27 [-2.94, 2.94]
+338/400 F24 vs checkext: 1-0 (no_legal_moves, 66 plies)
+  SPRT pairs 168 score 0.504 LLR -0.27 [-2.94, 2.94]
+339/400 F24 vs checkext: 1-0 (no_legal_moves, 16 plies)
+  SPRT pairs 169 score 0.504 LLR -0.28 [-2.94, 2.94]
+340/400 checkext vs F24: 0-1 (no_legal_moves, 53 plies)
+341/400 checkext vs F24: 0-1 (no_legal_moves, 40 plies)
+342/400 checkext vs F24: 0-1 (no_legal_moves, 51 plies)
+343/400 F24 vs checkext: 0-1 (no_legal_moves, 100 plies)
+  SPRT pairs 170 score 0.504 LLR -0.28 [-2.94, 2.94]
+344/400 checkext vs F24: 1-0 (no_legal_moves, 149 plies)
+345/400 checkext vs F24: 0-1 (no_legal_moves, 94 plies)
+346/400 F24 vs checkext: 0-1 (no_legal_moves, 71 plies)
+  SPRT pairs 171 score 0.504 LLR -0.29 [-2.94, 2.94]
+347/400 F24 vs checkext: 0-1 (no_legal_moves, 44 plies)
+  SPRT pairs 172 score 0.504 LLR -0.30 [-2.94, 2.94]
+348/400 F24 vs checkext: 0-1 (no_legal_moves, 37 plies)
+  SPRT pairs 173 score 0.504 LLR -0.30 [-2.94, 2.94]
+349/400 checkext vs F24: 0-1 (no_legal_moves, 52 plies)
+350/400 checkext vs F24: 1-0 (no_legal_moves, 50 plies)
+351/400 F24 vs checkext: 0-1 (no_legal_moves, 68 plies)
+  SPRT pairs 174 score 0.504 LLR -0.31 [-2.94, 2.94]
+352/400 F24 vs checkext: 0-1 (no_legal_moves, 46 plies)
+  SPRT pairs 175 score 0.504 LLR -0.32 [-2.94, 2.94]
+353/400 checkext vs F24: 1/2-1/2 (repetition, 85 plies)
+354/400 checkext vs F24: 1-0 (no_legal_moves, 91 plies)
+355/400 F24 vs checkext: 0-1 (no_legal_moves, 114 plies)
+  SPRT pairs 176 score 0.507 LLR -0.01 [-2.94, 2.94]
+356/400 F24 vs checkext: 1-0 (no_legal_moves, 44 plies)
+  SPRT pairs 177 score 0.507 LLR -0.01 [-2.94, 2.94]
+357/400 checkext vs F24: 0-1 (no_legal_moves, 39 plies)
+358/400 checkext vs F24: 1-0 (no_legal_moves, 67 plies)
+359/400 F24 vs checkext: 0-1 (no_legal_moves, 75 plies)
+  SPRT pairs 178 score 0.508 LLR +0.13 [-2.94, 2.94]
+360/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+361/400 F24 vs checkext: 0-1 (no_legal_moves, 35 plies)
+  SPRT pairs 179 score 0.508 LLR +0.13 [-2.94, 2.94]
+362/400 checkext vs F24: 1/2-1/2 (repetition, 71 plies)
+363/400 F24 vs checkext: 1-0 (no_legal_moves, 137 plies)
+  SPRT pairs 180 score 0.508 LLR +0.12 [-2.94, 2.94]
+364/400 F24 vs checkext: 1-0 (no_legal_moves, 51 plies)
+  SPRT pairs 181 score 0.508 LLR +0.12 [-2.94, 2.94]
+365/400 checkext vs F24: 1-0 (no_legal_moves, 67 plies)
+366/400 checkext vs F24: 1-0 (no_legal_moves, 57 plies)
+367/400 checkext vs F24: 1/2-1/2 (repetition, 35 plies)
+368/400 checkext vs F24: 1/2-1/2 (repetition, 67 plies)
+369/400 F24 vs checkext: 1-0 (no_legal_moves, 126 plies)
+  SPRT pairs 182 score 0.507 LLR -0.04 [-2.94, 2.94]
+370/400 F24 vs checkext: 1/2-1/2 (repetition, 39 plies)
+  SPRT pairs 183 score 0.508 LLR +0.11 [-2.94, 2.94]
+371/400 F24 vs checkext: 0-1 (no_legal_moves, 148 plies)
+  SPRT pairs 184 score 0.510 LLR +0.25 [-2.94, 2.94]
+372/400 checkext vs F24: 1-0 (no_legal_moves, 30 plies)
+373/400 F24 vs checkext: 1-0 (no_legal_moves, 79 plies)
+  SPRT pairs 185 score 0.509 LLR +0.25 [-2.94, 2.94]
+374/400 F24 vs checkext: 1/2-1/2 (repetition, 73 plies)
+  SPRT pairs 186 score 0.509 LLR +0.24 [-2.94, 2.94]
+375/400 checkext vs F24: 0-1 (no_legal_moves, 29 plies)
+376/400 F24 vs checkext: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 187 score 0.509 LLR +0.24 [-2.94, 2.94]
+377/400 checkext vs F24: 0-1 (no_legal_moves, 124 plies)
+378/400 F24 vs checkext: 1-0 (no_legal_moves, 60 plies)
+  SPRT pairs 188 score 0.509 LLR +0.24 [-2.94, 2.94]
+379/400 checkext vs F24: 1-0 (no_legal_moves, 120 plies)
+380/400 checkext vs F24: 1/2-1/2 (repetition, 76 plies)
+381/400 F24 vs checkext: 0-1 (no_legal_moves, 47 plies)
+  SPRT pairs 189 score 0.509 LLR +0.23 [-2.94, 2.94]
+382/400 checkext vs F24: 1/2-1/2 (repetition, 53 plies)
+383/400 F24 vs checkext: 1/2-1/2 (repetition, 40 plies)
+  SPRT pairs 190 score 0.509 LLR +0.23 [-2.94, 2.94]
+384/400 F24 vs checkext: 1/2-1/2 (repetition, 149 plies)
+  SPRT pairs 191 score 0.508 LLR +0.08 [-2.94, 2.94]
+385/400 checkext vs F24: 1/2-1/2 (move_limit, 160 plies)
+386/400 F24 vs checkext: 0-1 (no_legal_moves, 151 plies)
+  SPRT pairs 192 score 0.510 LLR +0.35 [-2.94, 2.94]
+387/400 checkext vs F24: 1-0 (no_legal_moves, 91 plies)
+388/400 F24 vs checkext: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 193 score 0.509 LLR +0.20 [-2.94, 2.94]
+389/400 checkext vs F24: 0-1 (no_legal_moves, 76 plies)
+390/400 checkext vs F24: 0-1 (no_legal_moves, 65 plies)
+391/400 F24 vs checkext: 0-1 (no_legal_moves, 14 plies)
+  SPRT pairs 194 score 0.509 LLR +0.20 [-2.94, 2.94]
+392/400 checkext vs F24: 1/2-1/2 (repetition, 56 plies)
+393/400 checkext vs F24: 0-1 (no_legal_moves, 88 plies)
+394/400 F24 vs checkext: 1-0 (no_legal_moves, 91 plies)
+  SPRT pairs 195 score 0.509 LLR +0.20 [-2.94, 2.94]
+395/400 F24 vs checkext: 1-0 (no_legal_moves, 129 plies)
+  SPRT pairs 196 score 0.508 LLR +0.05 [-2.94, 2.94]
+396/400 F24 vs checkext: 0-1 (no_legal_moves, 59 plies)
+  SPRT pairs 197 score 0.508 LLR +0.05 [-2.94, 2.94]
+397/400 checkext vs F24: 1/2-1/2 (repetition, 61 plies)
+398/400 F24 vs checkext: 1-0 (no_legal_moves, 60 plies)
+  SPRT pairs 198 score 0.506 LLR -0.10 [-2.94, 2.94]
+399/400 F24 vs checkext: 0-1 (no_legal_moves, 36 plies)
+  SPRT pairs 199 score 0.506 LLR -0.10 [-2.94, 2.94]
+400/400 F24 vs checkext: 0-1 (no_legal_moves, 128 plies)
+  SPRT pairs 200 score 0.507 LLR +0.03 [-2.94, 2.94]
+sprt-checkext-vs-f24 checkext vs F24 [clock 10.0+0.1]: 153/100/147 score 0.507 CI [0.485, 0.530] -> not distinguishable from 50% | SPRT: inconclusive (openings exhausted)
+{
+ "checkext": {
+  "mean_depth": 7.033313582197643,
+  "mean_nodes": 95527.37197972217,
+  "nps": 336571.88448955084
+ },
+ "F24": {
+  "mean_depth": 7.681357048748353,
+  "mean_nodes": 94803.00415019762,
+  "nps": 334610.1181557648
+ }
+}
+
+=== 2026-11-29 23:06:27 C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B research/search/xmatch.py --cand rfp=280:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --base F24=24:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --clock 10 0.1 --openings AB --jobs 6 --sprt 0 10 --out runs/sprt-rfp-vs-f24
+1/400 rfp vs F24: 1-0 (no_legal_moves, 47 plies)
+2/400 rfp vs F24: 1/2-1/2 (repetition, 101 plies)
+3/400 rfp vs F24: 1-0 (no_legal_moves, 115 plies)
+4/400 rfp vs F24: 1/2-1/2 (repetition, 142 plies)
+5/400 rfp vs F24: 0-1 (no_legal_moves, 158 plies)
+6/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+7/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 1 score 0.750 LLR +0.00 [-2.94, 2.94]
+8/400 F24 vs rfp: 1-0 (no_legal_moves, 51 plies)
+  SPRT pairs 2 score 0.500 LLR -0.00 [-2.94, 2.94]
+9/400 F24 vs rfp: 1-0 (no_legal_moves, 83 plies)
+  SPRT pairs 3 score 0.500 LLR -0.01 [-2.94, 2.94]
+10/400 F24 vs rfp: 1/2-1/2 (repetition, 98 plies)
+  SPRT pairs 4 score 0.500 LLR -0.01 [-2.94, 2.94]
+11/400 F24 vs rfp: 1/2-1/2 (repetition, 68 plies)
+  SPRT pairs 5 score 0.500 LLR -0.02 [-2.94, 2.94]
+12/400 rfp vs F24: 1/2-1/2 (repetition, 16 plies)
+13/400 rfp vs F24: 1-0 (no_legal_moves, 25 plies)
+14/400 rfp vs F24: 1/2-1/2 (repetition, 31 plies)
+15/400 rfp vs F24: 1-0 (no_legal_moves, 40 plies)
+16/400 F24 vs rfp: 1/2-1/2 (repetition, 16 plies)
+  SPRT pairs 6 score 0.500 LLR -0.03 [-2.94, 2.94]
+17/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 7 score 0.464 LLR -0.17 [-2.94, 2.94]
+18/400 rfp vs F24: 1-0 (no_legal_moves, 67 plies)
+19/400 F24 vs rfp: 1-0 (no_legal_moves, 27 plies)
+  SPRT pairs 8 score 0.469 LLR -0.20 [-2.94, 2.94]
+20/400 F24 vs rfp: 1/2-1/2 (repetition, 31 plies)
+  SPRT pairs 9 score 0.472 LLR -0.23 [-2.94, 2.94]
+21/400 F24 vs rfp: 1-0 (no_legal_moves, 66 plies)
+  SPRT pairs 10 score 0.475 LLR -0.26 [-2.94, 2.94]
+22/400 rfp vs F24: 0-1 (no_legal_moves, 61 plies)
+23/400 F24 vs rfp: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 11 score 0.477 LLR -0.29 [-2.94, 2.94]
+24/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+25/400 rfp vs F24: 1-0 (no_legal_moves, 103 plies)
+26/400 rfp vs F24: 0-1 (no_legal_moves, 115 plies)
+27/400 F24 vs rfp: 0-1 (no_legal_moves, 87 plies)
+  SPRT pairs 12 score 0.479 LLR -0.32 [-2.94, 2.94]
+28/400 rfp vs F24: 0-1 (no_legal_moves, 46 plies)
+29/400 rfp vs F24: 1/2-1/2 (repetition, 108 plies)
+30/400 F24 vs rfp: 1-0 (no_legal_moves, 67 plies)
+  SPRT pairs 13 score 0.481 LLR -0.35 [-2.94, 2.94]
+31/400 F24 vs rfp: 1/2-1/2 (repetition, 110 plies)
+  SPRT pairs 14 score 0.482 LLR -0.39 [-2.94, 2.94]
+32/400 F24 vs rfp: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 15 score 0.483 LLR -0.42 [-2.94, 2.94]
+33/400 F24 vs rfp: 0-1 (no_legal_moves, 113 plies)
+  SPRT pairs 16 score 0.484 LLR -0.46 [-2.94, 2.94]
+34/400 rfp vs F24: 1-0 (no_legal_moves, 41 plies)
+35/400 rfp vs F24: 0-1 (no_legal_moves, 100 plies)
+36/400 rfp vs F24: 1-0 (no_legal_moves, 53 plies)
+37/400 rfp vs F24: 1-0 (no_legal_moves, 48 plies)
+38/400 rfp vs F24: 1-0 (no_legal_moves, 37 plies)
+39/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 17 score 0.485 LLR -0.50 [-2.94, 2.94]
+40/400 F24 vs rfp: 1-0 (no_legal_moves, 33 plies)
+  SPRT pairs 18 score 0.486 LLR -0.53 [-2.94, 2.94]
+41/400 F24 vs rfp: 0-1 (no_legal_moves, 48 plies)
+  SPRT pairs 19 score 0.487 LLR -0.57 [-2.94, 2.94]
+42/400 F24 vs rfp: 1-0 (no_legal_moves, 36 plies)
+  SPRT pairs 20 score 0.487 LLR -0.61 [-2.94, 2.94]
+43/400 F24 vs rfp: 0-1 (no_legal_moves, 42 plies)
+  SPRT pairs 21 score 0.512 LLR +0.07 [-2.94, 2.94]
+44/400 F24 vs rfp: 1-0 (no_legal_moves, 69 plies)
+  SPRT pairs 22 score 0.511 LLR +0.07 [-2.94, 2.94]
+45/400 rfp vs F24: 0-1 (no_legal_moves, 56 plies)
+46/400 rfp vs F24: 0-1 (no_legal_moves, 103 plies)
+47/400 rfp vs F24: 1-0 (no_legal_moves, 122 plies)
+48/400 rfp vs F24: 0-1 (no_legal_moves, 39 plies)
+49/400 rfp vs F24: 1/2-1/2 (repetition, 30 plies)
+50/400 F24 vs rfp: 1/2-1/2 (repetition, 19 plies)
+  SPRT pairs 23 score 0.522 LLR +0.23 [-2.94, 2.94]
+51/400 F24 vs rfp: 0-1 (no_legal_moves, 51 plies)
+  SPRT pairs 24 score 0.521 LLR +0.23 [-2.94, 2.94]
+52/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+53/400 F24 vs rfp: 1-0 (no_legal_moves, 45 plies)
+  SPRT pairs 25 score 0.510 LLR +0.05 [-2.94, 2.94]
+54/400 F24 vs rfp: 0-1 (no_legal_moves, 53 plies)
+  SPRT pairs 26 score 0.510 LLR +0.04 [-2.94, 2.94]
+55/400 F24 vs rfp: 0-1 (no_legal_moves, 80 plies)
+  SPRT pairs 27 score 0.509 LLR +0.04 [-2.94, 2.94]
+56/400 rfp vs F24: 1-0 (no_legal_moves, 42 plies)
+57/400 rfp vs F24: 1-0 (no_legal_moves, 50 plies)
+58/400 rfp vs F24: 1-0 (no_legal_moves, 64 plies)
+59/400 rfp vs F24: 1-0 (no_legal_moves, 60 plies)
+60/400 rfp vs F24: 1/2-1/2 (repetition, 58 plies)
+61/400 F24 vs rfp: 1/2-1/2 (repetition, 73 plies)
+  SPRT pairs 28 score 0.518 LLR +0.20 [-2.94, 2.94]
+62/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 29 score 0.517 LLR +0.20 [-2.94, 2.94]
+63/400 rfp vs F24: 0-1 (no_legal_moves, 21 plies)
+64/400 F24 vs rfp: 1/2-1/2 (repetition, 126 plies)
+  SPRT pairs 30 score 0.525 LLR +0.34 [-2.94, 2.94]
+65/400 F24 vs rfp: 0-1 (no_legal_moves, 109 plies)
+  SPRT pairs 31 score 0.532 LLR +0.48 [-2.94, 2.94]
+66/400 F24 vs rfp: 1-0 (no_legal_moves, 122 plies)
+  SPRT pairs 32 score 0.531 LLR +0.49 [-2.94, 2.94]
+67/400 F24 vs rfp: 0-1 (no_legal_moves, 21 plies)
+  SPRT pairs 33 score 0.530 LLR +0.50 [-2.94, 2.94]
+68/400 rfp vs F24: 1/2-1/2 (repetition, 79 plies)
+69/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 34 score 0.537 LLR +0.64 [-2.94, 2.94]
+70/400 rfp vs F24: 0-1 (no_legal_moves, 32 plies)
+71/400 rfp vs F24: 1-0 (no_legal_moves, 24 plies)
+72/400 rfp vs F24: 0-1 (no_legal_moves, 67 plies)
+73/400 F24 vs rfp: 0-1 (no_legal_moves, 62 plies)
+  SPRT pairs 35 score 0.543 LLR +0.78 [-2.94, 2.94]
+74/400 F24 vs rfp: 0-1 (no_legal_moves, 34 plies)
+  SPRT pairs 36 score 0.542 LLR +0.79 [-2.94, 2.94]
+75/400 rfp vs F24: 0-1 (no_legal_moves, 90 plies)
+76/400 rfp vs F24: 1-0 (no_legal_moves, 98 plies)
+77/400 F24 vs rfp: 1/2-1/2 (repetition, 43 plies)
+  SPRT pairs 37 score 0.547 LLR +0.92 [-2.94, 2.94]
+78/400 F24 vs rfp: 0-1 (no_legal_moves, 51 plies)
+  SPRT pairs 38 score 0.546 LLR +0.94 [-2.94, 2.94]
+79/400 rfp vs F24: 1-0 (no_legal_moves, 50 plies)
+80/400 rfp vs F24: 1/2-1/2 (repetition, 27 plies)
+81/400 rfp vs F24: 0-1 (no_legal_moves, 68 plies)
+82/400 F24 vs rfp: 0-1 (no_legal_moves, 75 plies)
+  SPRT pairs 39 score 0.558 LLR +1.04 [-2.94, 2.94]
+83/400 F24 vs rfp: 1/2-1/2 (repetition, 33 plies)
+  SPRT pairs 40 score 0.556 LLR +1.06 [-2.94, 2.94]
+84/400 rfp vs F24: 1-0 (no_legal_moves, 53 plies)
+85/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 41 score 0.549 LLR +0.87 [-2.94, 2.94]
+86/400 F24 vs rfp: 0-1 (no_legal_moves, 58 plies)
+  SPRT pairs 42 score 0.548 LLR +0.89 [-2.94, 2.94]
+87/400 rfp vs F24: 0-1 (no_legal_moves, 52 plies)
+88/400 rfp vs F24: 0-1 (no_legal_moves, 32 plies)
+89/400 F24 vs rfp: 1-0 (no_legal_moves, 120 plies)
+  SPRT pairs 43 score 0.547 LLR +0.90 [-2.94, 2.94]
+90/400 F24 vs rfp: 1-0 (no_legal_moves, 37 plies)
+  SPRT pairs 44 score 0.545 LLR +0.92 [-2.94, 2.94]
+91/400 rfp vs F24: 0-1 (no_legal_moves, 19 plies)
+92/400 F24 vs rfp: 0-1 (no_legal_moves, 40 plies)
+  SPRT pairs 45 score 0.544 LLR +0.93 [-2.94, 2.94]
+93/400 rfp vs F24: 1-0 (no_legal_moves, 41 plies)
+94/400 rfp vs F24: 1-0 (no_legal_moves, 49 plies)
+95/400 rfp vs F24: 0-1 (no_legal_moves, 104 plies)
+96/400 F24 vs rfp: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 46 score 0.543 LLR +0.95 [-2.94, 2.94]
+97/400 F24 vs rfp: 1/2-1/2 (repetition, 96 plies)
+  SPRT pairs 47 score 0.537 LLR +0.77 [-2.94, 2.94]
+98/400 F24 vs rfp: 1-0 (no_legal_moves, 27 plies)
+  SPRT pairs 48 score 0.536 LLR +0.78 [-2.94, 2.94]
+99/400 F24 vs rfp: 1-0 (no_legal_moves, 45 plies)
+  SPRT pairs 49 score 0.536 LLR +0.79 [-2.94, 2.94]
+100/400 rfp vs F24: 1/2-1/2 (repetition, 36 plies)
+101/400 F24 vs rfp: 0-1 (no_legal_moves, 74 plies)
+  SPRT pairs 50 score 0.535 LLR +0.80 [-2.94, 2.94]
+102/400 rfp vs F24: 1-0 (no_legal_moves, 133 plies)
+103/400 rfp vs F24: 1-0 (no_legal_moves, 87 plies)
+104/400 rfp vs F24: 1/2-1/2 (repetition, 67 plies)
+105/400 rfp vs F24: 1-0 (no_legal_moves, 40 plies)
+106/400 F24 vs rfp: 1-0 (no_legal_moves, 43 plies)
+  SPRT pairs 51 score 0.534 LLR +0.81 [-2.94, 2.94]
+107/400 F24 vs rfp: 1/2-1/2 (repetition, 85 plies)
+  SPRT pairs 52 score 0.534 LLR +0.82 [-2.94, 2.94]
+108/400 F24 vs rfp: 1-0 (no_legal_moves, 65 plies)
+  SPRT pairs 53 score 0.533 LLR +0.83 [-2.94, 2.94]
+109/400 F24 vs rfp: 1/2-1/2 (repetition, 47 plies)
+  SPRT pairs 54 score 0.532 LLR +0.84 [-2.94, 2.94]
+110/400 rfp vs F24: 1/2-1/2 (repetition, 143 plies)
+111/400 rfp vs F24: 1/2-1/2 (repetition, 31 plies)
+112/400 F24 vs rfp: 1-0 (no_legal_moves, 52 plies)
+  SPRT pairs 55 score 0.532 LLR +0.85 [-2.94, 2.94]
+113/400 rfp vs F24: 1/2-1/2 (repetition, 32 plies)
+114/400 rfp vs F24: 1-0 (no_legal_moves, 38 plies)
+115/400 rfp vs F24: 1-0 (no_legal_moves, 21 plies)
+116/400 F24 vs rfp: 1/2-1/2 (repetition, 82 plies)
+  SPRT pairs 56 score 0.531 LLR +0.86 [-2.94, 2.94]
+117/400 rfp vs F24: 1-0 (no_legal_moves, 114 plies)
+118/400 F24 vs rfp: 1-0 (no_legal_moves, 43 plies)
+  SPRT pairs 57 score 0.531 LLR +0.87 [-2.94, 2.94]
+119/400 F24 vs rfp: 1-0 (no_legal_moves, 86 plies)
+  SPRT pairs 58 score 0.526 LLR +0.68 [-2.94, 2.94]
+120/400 F24 vs rfp: 1-0 (no_legal_moves, 76 plies)
+  SPRT pairs 59 score 0.525 LLR +0.68 [-2.94, 2.94]
+121/400 F24 vs rfp: 0-1 (no_legal_moves, 84 plies)
+  SPRT pairs 60 score 0.529 LLR +0.82 [-2.94, 2.94]
+122/400 rfp vs F24: 1-0 (no_legal_moves, 40 plies)
+123/400 rfp vs F24: 1-0 (no_legal_moves, 27 plies)
+124/400 F24 vs rfp: 1/2-1/2 (repetition, 35 plies)
+  SPRT pairs 61 score 0.533 LLR +0.96 [-2.94, 2.94]
+125/400 rfp vs F24: 1-0 (no_legal_moves, 43 plies)
+126/400 F24 vs rfp: 1-0 (no_legal_moves, 32 plies)
+  SPRT pairs 62 score 0.532 LLR +0.97 [-2.94, 2.94]
+127/400 F24 vs rfp: 1-0 (no_legal_moves, 23 plies)
+  SPRT pairs 63 score 0.532 LLR +0.98 [-2.94, 2.94]
+128/400 rfp vs F24: 1/2-1/2 (repetition, 65 plies)
+129/400 rfp vs F24: 1-0 (no_legal_moves, 59 plies)
+130/400 F24 vs rfp: 1-0 (no_legal_moves, 27 plies)
+  SPRT pairs 64 score 0.531 LLR +0.99 [-2.94, 2.94]
+131/400 rfp vs F24: 0-1 (no_legal_moves, 38 plies)
+132/400 rfp vs F24: 1/2-1/2 (repetition, 104 plies)
+133/400 rfp vs F24: 1-0 (no_legal_moves, 99 plies)
+134/400 F24 vs rfp: 1-0 (no_legal_moves, 113 plies)
+  SPRT pairs 65 score 0.531 LLR +1.00 [-2.94, 2.94]
+135/400 F24 vs rfp: 0-1 (no_legal_moves, 46 plies)
+  SPRT pairs 66 score 0.530 LLR +1.01 [-2.94, 2.94]
+136/400 rfp vs F24: 0-1 (no_legal_moves, 11 plies)
+137/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 67 score 0.530 LLR +1.02 [-2.94, 2.94]
+138/400 F24 vs rfp: 0-1 (no_legal_moves, 50 plies)
+  SPRT pairs 68 score 0.533 LLR +1.16 [-2.94, 2.94]
+139/400 rfp vs F24: 0-1 (no_legal_moves, 117 plies)
+140/400 F24 vs rfp: 0-1 (no_legal_moves, 15 plies)
+  SPRT pairs 69 score 0.533 LLR +1.17 [-2.94, 2.94]
+141/400 rfp vs F24: 0-1 (no_legal_moves, 47 plies)
+142/400 F24 vs rfp: 1-0 (no_legal_moves, 107 plies)
+  SPRT pairs 70 score 0.532 LLR +1.18 [-2.94, 2.94]
+143/400 rfp vs F24: 1-0 (no_legal_moves, 84 plies)
+144/400 rfp vs F24: 1-0 (no_legal_moves, 57 plies)
+145/400 rfp vs F24: 1-0 (no_legal_moves, 148 plies)
+146/400 F24 vs rfp: 0-1 (no_legal_moves, 99 plies)
+  SPRT pairs 71 score 0.532 LLR +1.19 [-2.94, 2.94]
+147/400 rfp vs F24: 1/2-1/2 (repetition, 38 plies)
+148/400 F24 vs rfp: 1-0 (no_legal_moves, 27 plies)
+  SPRT pairs 72 score 0.531 LLR +1.20 [-2.94, 2.94]
+149/400 F24 vs rfp: 0-1 (no_legal_moves, 59 plies)
+  SPRT pairs 73 score 0.531 LLR +1.21 [-2.94, 2.94]
+150/400 F24 vs rfp: 1/2-1/2 (repetition, 63 plies)
+  SPRT pairs 74 score 0.534 LLR +1.36 [-2.94, 2.94]
+151/400 F24 vs rfp: 1-0 (no_legal_moves, 62 plies)
+  SPRT pairs 75 score 0.533 LLR +1.37 [-2.94, 2.94]
+152/400 F24 vs rfp: 1/2-1/2 (repetition, 43 plies)
+  SPRT pairs 76 score 0.533 LLR +1.38 [-2.94, 2.94]
+153/400 rfp vs F24: 1/2-1/2 (repetition, 68 plies)
+154/400 rfp vs F24: 1-0 (no_legal_moves, 35 plies)
+155/400 rfp vs F24: 1-0 (no_legal_moves, 75 plies)
+156/400 rfp vs F24: 0-1 (no_legal_moves, 76 plies)
+157/400 F24 vs rfp: 0-1 (no_legal_moves, 37 plies)
+  SPRT pairs 77 score 0.536 LLR +1.53 [-2.94, 2.94]
+158/400 F24 vs rfp: 1-0 (no_legal_moves, 23 plies)
+  SPRT pairs 78 score 0.535 LLR +1.54 [-2.94, 2.94]
+159/400 rfp vs F24: 0-1 (no_legal_moves, 60 plies)
+160/400 F24 vs rfp: 1-0 (no_legal_moves, 37 plies)
+  SPRT pairs 79 score 0.535 LLR +1.56 [-2.94, 2.94]
+161/400 rfp vs F24: 0-1 (no_legal_moves, 92 plies)
+162/400 rfp vs F24: 0-1 (no_legal_moves, 27 plies)
+163/400 F24 vs rfp: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 80 score 0.534 LLR +1.57 [-2.94, 2.94]
+164/400 F24 vs rfp: 1/2-1/2 (repetition, 58 plies)
+  SPRT pairs 81 score 0.531 LLR +1.34 [-2.94, 2.94]
+165/400 F24 vs rfp: 1/2-1/2 (repetition, 43 plies)
+  SPRT pairs 82 score 0.527 LLR +1.12 [-2.94, 2.94]
+166/400 rfp vs F24: 1-0 (no_legal_moves, 37 plies)
+167/400 rfp vs F24: 1-0 (no_legal_moves, 127 plies)
+168/400 F24 vs rfp: 1-0 (no_legal_moves, 27 plies)
+  SPRT pairs 83 score 0.527 LLR +1.13 [-2.94, 2.94]
+169/400 rfp vs F24: 1-0 (no_legal_moves, 145 plies)
+170/400 F24 vs rfp: 0-1 (no_legal_moves, 105 plies)
+  SPRT pairs 84 score 0.527 LLR +1.14 [-2.94, 2.94]
+171/400 rfp vs F24: 1/2-1/2 (repetition, 61 plies)
+172/400 F24 vs rfp: 1-0 (no_legal_moves, 61 plies)
+  SPRT pairs 85 score 0.526 LLR +1.14 [-2.94, 2.94]
+173/400 rfp vs F24: 1/2-1/2 (repetition, 94 plies)
+174/400 rfp vs F24: 0-1 (no_legal_moves, 76 plies)
+175/400 F24 vs rfp: 1-0 (no_legal_moves, 50 plies)
+  SPRT pairs 86 score 0.523 LLR +0.93 [-2.94, 2.94]
+176/400 rfp vs F24: 0-1 (no_legal_moves, 70 plies)
+177/400 F24 vs rfp: 1-0 (no_legal_moves, 83 plies)
+  SPRT pairs 87 score 0.523 LLR +0.94 [-2.94, 2.94]
+178/400 rfp vs F24: 0-1 (no_legal_moves, 92 plies)
+179/400 rfp vs F24: 1-0 (no_legal_moves, 34 plies)
+180/400 F24 vs rfp: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 88 score 0.523 LLR +0.95 [-2.94, 2.94]
+181/400 F24 vs rfp: 0-1 (no_legal_moves, 132 plies)
+  SPRT pairs 89 score 0.525 LLR +1.10 [-2.94, 2.94]
+182/400 F24 vs rfp: 0-1 (no_legal_moves, 90 plies)
+  SPRT pairs 90 score 0.525 LLR +1.10 [-2.94, 2.94]
+183/400 rfp vs F24: 1/2-1/2 (repetition, 91 plies)
+184/400 F24 vs rfp: 0-1 (no_legal_moves, 94 plies)
+  SPRT pairs 91 score 0.525 LLR +1.11 [-2.94, 2.94]
+185/400 F24 vs rfp: 1-0 (no_legal_moves, 100 plies)
+  SPRT pairs 92 score 0.524 LLR +1.12 [-2.94, 2.94]
+186/400 rfp vs F24: 1-0 (no_legal_moves, 123 plies)
+187/400 rfp vs F24: 1-0 (no_legal_moves, 85 plies)
+188/400 rfp vs F24: 1-0 (no_legal_moves, 24 plies)
+189/400 rfp vs F24: 0-1 (no_legal_moves, 149 plies)
+190/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 93 score 0.524 LLR +1.12 [-2.94, 2.94]
+191/400 rfp vs F24: 0-1 (no_legal_moves, 66 plies)
+192/400 F24 vs rfp: 1/2-1/2 (repetition, 30 plies)
+  SPRT pairs 94 score 0.527 LLR +1.28 [-2.94, 2.94]
+193/400 F24 vs rfp: 1-0 (no_legal_moves, 28 plies)
+  SPRT pairs 95 score 0.526 LLR +1.28 [-2.94, 2.94]
+194/400 rfp vs F24: 0-1 (no_legal_moves, 15 plies)
+195/400 F24 vs rfp: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 96 score 0.526 LLR +1.29 [-2.94, 2.94]
+196/400 F24 vs rfp: 0-1 (no_legal_moves, 25 plies)
+  SPRT pairs 97 score 0.526 LLR +1.30 [-2.94, 2.94]
+197/400 F24 vs rfp: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 98 score 0.526 LLR +1.31 [-2.94, 2.94]
+198/400 rfp vs F24: 1/2-1/2 (repetition, 78 plies)
+199/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 99 score 0.523 LLR +1.09 [-2.94, 2.94]
+200/400 rfp vs F24: 0-1 (no_legal_moves, 64 plies)
+201/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+202/400 rfp vs F24: 1-0 (no_legal_moves, 46 plies)
+203/400 rfp vs F24: 1/2-1/2 (repetition, 46 plies)
+204/400 F24 vs rfp: 1/2-1/2 (repetition, 31 plies)
+  SPRT pairs 100 score 0.522 LLR +1.09 [-2.94, 2.94]
+205/400 rfp vs F24: 0-1 (no_legal_moves, 28 plies)
+206/400 F24 vs rfp: 1-0 (no_legal_moves, 22 plies)
+  SPRT pairs 101 score 0.522 LLR +1.10 [-2.94, 2.94]
+207/400 rfp vs F24: 0-1 (no_legal_moves, 47 plies)
+208/400 F24 vs rfp: 0-1 (no_legal_moves, 74 plies)
+  SPRT pairs 102 score 0.522 LLR +1.11 [-2.94, 2.94]
+209/400 F24 vs rfp: 0-1 (no_legal_moves, 70 plies)
+  SPRT pairs 103 score 0.522 LLR +1.11 [-2.94, 2.94]
+210/400 F24 vs rfp: 1/2-1/2 (repetition, 84 plies)
+  SPRT pairs 104 score 0.522 LLR +1.12 [-2.94, 2.94]
+211/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 105 score 0.521 LLR +1.12 [-2.94, 2.94]
+212/400 F24 vs rfp: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 106 score 0.521 LLR +1.13 [-2.94, 2.94]
+213/400 rfp vs F24: 1/2-1/2 (repetition, 108 plies)
+214/400 rfp vs F24: 0-1 (no_legal_moves, 91 plies)
+215/400 rfp vs F24: 1/2-1/2 (repetition, 66 plies)
+216/400 rfp vs F24: 0-1 (no_legal_moves, 34 plies)
+217/400 rfp vs F24: 1-0 (no_legal_moves, 57 plies)
+218/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+219/400 F24 vs rfp: 0-1 (no_legal_moves, 39 plies)
+  SPRT pairs 107 score 0.521 LLR +1.13 [-2.94, 2.94]
+220/400 F24 vs rfp: 1-0 (no_legal_moves, 91 plies)
+  SPRT pairs 108 score 0.519 LLR +0.91 [-2.94, 2.94]
+221/400 F24 vs rfp: 0-1 (no_legal_moves, 64 plies)
+  SPRT pairs 109 score 0.518 LLR +0.91 [-2.94, 2.94]
+222/400 F24 vs rfp: 1-0 (no_legal_moves, 45 plies)
+  SPRT pairs 110 score 0.518 LLR +0.92 [-2.94, 2.94]
+223/400 rfp vs F24: 0-1 (no_legal_moves, 28 plies)
+224/400 F24 vs rfp: 1/2-1/2 (repetition, 58 plies)
+  SPRT pairs 111 score 0.518 LLR +0.92 [-2.94, 2.94]
+225/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 112 score 0.518 LLR +0.92 [-2.94, 2.94]
+226/400 rfp vs F24: 0-1 (no_legal_moves, 69 plies)
+227/400 F24 vs rfp: 0-1 (no_legal_moves, 36 plies)
+  SPRT pairs 113 score 0.518 LLR +0.92 [-2.94, 2.94]
+228/400 rfp vs F24: 1/2-1/2 (repetition, 56 plies)
+229/400 rfp vs F24: 1/2-1/2 (repetition, 111 plies)
+230/400 rfp vs F24: 1-0 (no_legal_moves, 32 plies)
+231/400 rfp vs F24: 1-0 (no_legal_moves, 59 plies)
+232/400 rfp vs F24: 0-1 (no_legal_moves, 98 plies)
+233/400 F24 vs rfp: 1-0 (no_legal_moves, 53 plies)
+  SPRT pairs 114 score 0.515 LLR +0.71 [-2.94, 2.94]
+234/400 F24 vs rfp: 1-0 (no_legal_moves, 34 plies)
+  SPRT pairs 115 score 0.515 LLR +0.71 [-2.94, 2.94]
+235/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 116 score 0.513 LLR +0.50 [-2.94, 2.94]
+236/400 F24 vs rfp: 1-0 (no_legal_moves, 45 plies)
+  SPRT pairs 117 score 0.513 LLR +0.50 [-2.94, 2.94]
+237/400 F24 vs rfp: 0-1 (no_legal_moves, 42 plies)
+  SPRT pairs 118 score 0.513 LLR +0.50 [-2.94, 2.94]
+238/400 rfp vs F24: 1/2-1/2 (repetition, 26 plies)
+239/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 119 score 0.513 LLR +0.49 [-2.94, 2.94]
+240/400 rfp vs F24: 1-0 (no_legal_moves, 95 plies)
+241/400 rfp vs F24: 1-0 (no_legal_moves, 86 plies)
+242/400 rfp vs F24: 1-0 (no_legal_moves, 70 plies)
+243/400 rfp vs F24: 0-1 (no_legal_moves, 20 plies)
+244/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+245/400 F24 vs rfp: 1/2-1/2 (repetition, 77 plies)
+  SPRT pairs 120 score 0.512 LLR +0.49 [-2.94, 2.94]
+246/400 F24 vs rfp: 1-0 (no_legal_moves, 77 plies)
+  SPRT pairs 121 score 0.512 LLR +0.49 [-2.94, 2.94]
+247/400 F24 vs rfp: 1/2-1/2 (repetition, 75 plies)
+  SPRT pairs 122 score 0.514 LLR +0.67 [-2.94, 2.94]
+248/400 F24 vs rfp: 1/2-1/2 (repetition, 63 plies)
+  SPRT pairs 123 score 0.512 LLR +0.46 [-2.94, 2.94]
+249/400 F24 vs rfp: 1-0 (no_legal_moves, 84 plies)
+  SPRT pairs 124 score 0.512 LLR +0.46 [-2.94, 2.94]
+250/400 rfp vs F24: 1-0 (no_legal_moves, 56 plies)
+251/400 F24 vs rfp: 1-0 (no_legal_moves, 117 plies)
+  SPRT pairs 125 score 0.510 LLR +0.26 [-2.94, 2.94]
+252/400 rfp vs F24: 0-1 (no_legal_moves, 55 plies)
+253/400 rfp vs F24: 1-0 (no_legal_moves, 96 plies)
+254/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+255/400 F24 vs rfp: 1/2-1/2 (repetition, 65 plies)
+  SPRT pairs 126 score 0.512 LLR +0.43 [-2.94, 2.94]
+256/400 rfp vs F24: 0-1 (no_legal_moves, 147 plies)
+257/400 rfp vs F24: 0-1 (no_legal_moves, 49 plies)
+258/400 F24 vs rfp: 1/2-1/2 (repetition, 28 plies)
+  SPRT pairs 127 score 0.510 LLR +0.24 [-2.94, 2.94]
+259/400 F24 vs rfp: 0-1 (no_legal_moves, 75 plies)
+  SPRT pairs 128 score 0.510 LLR +0.24 [-2.94, 2.94]
+260/400 rfp vs F24: 0-1 (no_legal_moves, 53 plies)
+261/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 129 score 0.512 LLR +0.41 [-2.94, 2.94]
+262/400 F24 vs rfp: 0-1 (no_legal_moves, 33 plies)
+  SPRT pairs 130 score 0.512 LLR +0.41 [-2.94, 2.94]
+263/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 131 score 0.511 LLR +0.40 [-2.94, 2.94]
+264/400 rfp vs F24: 1-0 (no_legal_moves, 72 plies)
+265/400 F24 vs rfp: 0-1 (no_legal_moves, 143 plies)
+  SPRT pairs 132 score 0.511 LLR +0.40 [-2.94, 2.94]
+266/400 rfp vs F24: 1-0 (no_legal_moves, 92 plies)
+267/400 rfp vs F24: 1-0 (no_legal_moves, 39 plies)
+268/400 rfp vs F24: 1-0 (no_legal_moves, 41 plies)
+269/400 F24 vs rfp: 1-0 (no_legal_moves, 22 plies)
+  SPRT pairs 133 score 0.511 LLR +0.40 [-2.94, 2.94]
+270/400 rfp vs F24: 1-0 (no_legal_moves, 61 plies)
+271/400 rfp vs F24: 0-1 (no_legal_moves, 39 plies)
+272/400 F24 vs rfp: 1-0 (no_legal_moves, 29 plies)
+  SPRT pairs 134 score 0.511 LLR +0.40 [-2.94, 2.94]
+273/400 F24 vs rfp: 1-0 (no_legal_moves, 96 plies)
+  SPRT pairs 135 score 0.511 LLR +0.39 [-2.94, 2.94]
+274/400 rfp vs F24: 1/2-1/2 (repetition, 25 plies)
+275/400 F24 vs rfp: 0-1 (no_legal_moves, 63 plies)
+  SPRT pairs 136 score 0.511 LLR +0.39 [-2.94, 2.94]
+276/400 rfp vs F24: 0-1 (no_legal_moves, 109 plies)
+277/400 rfp vs F24: 0-1 (no_legal_moves, 58 plies)
+278/400 F24 vs rfp: 0-1 (no_legal_moves, 144 plies)
+  SPRT pairs 137 score 0.515 LLR +0.70 [-2.94, 2.94]
+279/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 138 score 0.516 LLR +0.86 [-2.94, 2.94]
+280/400 rfp vs F24: 1-0 (no_legal_moves, 41 plies)
+281/400 F24 vs rfp: 0-1 (no_legal_moves, 83 plies)
+  SPRT pairs 139 score 0.518 LLR +1.02 [-2.94, 2.94]
+282/400 F24 vs rfp: 1-0 (no_legal_moves, 15 plies)
+  SPRT pairs 140 score 0.518 LLR +1.02 [-2.94, 2.94]
+283/400 F24 vs rfp: 1/2-1/2 (repetition, 39 plies)
+  SPRT pairs 141 score 0.516 LLR +0.83 [-2.94, 2.94]
+284/400 F24 vs rfp: 0-1 (no_legal_moves, 36 plies)
+  SPRT pairs 142 score 0.516 LLR +0.83 [-2.94, 2.94]
+285/400 rfp vs F24: 0-1 (no_legal_moves, 23 plies)
+286/400 rfp vs F24: 1/2-1/2 (repetition, 55 plies)
+287/400 rfp vs F24: 0-1 (no_legal_moves, 31 plies)
+288/400 rfp vs F24: 1/2-1/2 (repetition, 57 plies)
+289/400 F24 vs rfp: 0-1 (no_legal_moves, 25 plies)
+  SPRT pairs 143 score 0.516 LLR +0.83 [-2.94, 2.94]
+290/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+291/400 F24 vs rfp: 1/2-1/2 (repetition, 54 plies)
+  SPRT pairs 144 score 0.516 LLR +0.83 [-2.94, 2.94]
+292/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+293/400 F24 vs rfp: 1-0 (no_legal_moves, 40 plies)
+  SPRT pairs 145 score 0.514 LLR +0.64 [-2.94, 2.94]
+294/400 rfp vs F24: 0-1 (no_legal_moves, 45 plies)
+295/400 F24 vs rfp: 0-1 (no_legal_moves, 99 plies)
+  SPRT pairs 146 score 0.514 LLR +0.64 [-2.94, 2.94]
+296/400 F24 vs rfp: 0-1 (no_legal_moves, 27 plies)
+  SPRT pairs 147 score 0.514 LLR +0.64 [-2.94, 2.94]
+297/400 rfp vs F24: 1-0 (no_legal_moves, 52 plies)
+298/400 rfp vs F24: 0-1 (no_legal_moves, 36 plies)
+299/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 148 score 0.514 LLR +0.64 [-2.94, 2.94]
+300/400 rfp vs F24: 1-0 (no_legal_moves, 113 plies)
+301/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 149 score 0.513 LLR +0.64 [-2.94, 2.94]
+302/400 F24 vs rfp: 0-1 (no_legal_moves, 48 plies)
+  SPRT pairs 150 score 0.513 LLR +0.64 [-2.94, 2.94]
+303/400 rfp vs F24: 1/2-1/2 (repetition, 20 plies)
+304/400 rfp vs F24: 1-0 (no_legal_moves, 90 plies)
+305/400 rfp vs F24: 1-0 (no_legal_moves, 40 plies)
+306/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+307/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 151 score 0.515 LLR +0.80 [-2.94, 2.94]
+308/400 F24 vs rfp: 1-0 (no_legal_moves, 77 plies)
+  SPRT pairs 152 score 0.515 LLR +0.80 [-2.94, 2.94]
+309/400 rfp vs F24: 0-1 (no_legal_moves, 19 plies)
+310/400 rfp vs F24: 1/2-1/2 (repetition, 45 plies)
+311/400 F24 vs rfp: 0-1 (no_legal_moves, 66 plies)
+  SPRT pairs 153 score 0.516 LLR +0.96 [-2.94, 2.94]
+312/400 F24 vs rfp: 1/2-1/2 (repetition, 93 plies)
+  SPRT pairs 154 score 0.518 LLR +1.11 [-2.94, 2.94]
+313/400 F24 vs rfp: 1/2-1/2 (repetition, 34 plies)
+  SPRT pairs 155 score 0.516 LLR +0.93 [-2.94, 2.94]
+314/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 156 score 0.516 LLR +0.93 [-2.94, 2.94]
+315/400 F24 vs rfp: 1/2-1/2 (repetition, 144 plies)
+  SPRT pairs 157 score 0.518 LLR +1.08 [-2.94, 2.94]
+316/400 rfp vs F24: 1/2-1/2 (repetition, 55 plies)
+317/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 158 score 0.517 LLR +1.08 [-2.94, 2.94]
+318/400 rfp vs F24: 0-1 (no_legal_moves, 96 plies)
+319/400 rfp vs F24: 0-1 (no_legal_moves, 75 plies)
+320/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+321/400 F24 vs rfp: 0-1 (no_legal_moves, 17 plies)
+  SPRT pairs 159 score 0.517 LLR +1.08 [-2.94, 2.94]
+322/400 F24 vs rfp: 1/2-1/2 (repetition, 33 plies)
+  SPRT pairs 160 score 0.516 LLR +0.90 [-2.94, 2.94]
+323/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+324/400 F24 vs rfp: 1-0 (no_legal_moves, 100 plies)
+  SPRT pairs 161 score 0.514 LLR +0.72 [-2.94, 2.94]
+325/400 rfp vs F24: 1-0 (no_legal_moves, 24 plies)
+326/400 F24 vs rfp: 0-1 (no_legal_moves, 84 plies)
+  SPRT pairs 162 score 0.515 LLR +0.87 [-2.94, 2.94]
+327/400 rfp vs F24: 1-0 (no_legal_moves, 52 plies)
+328/400 rfp vs F24: 1-0 (no_legal_moves, 151 plies)
+329/400 rfp vs F24: 1/2-1/2 (repetition, 15 plies)
+330/400 F24 vs rfp: 0-1 (no_legal_moves, 81 plies)
+  SPRT pairs 163 score 0.517 LLR +1.02 [-2.94, 2.94]
+331/400 F24 vs rfp: 1-0 (no_legal_moves, 60 plies)
+  SPRT pairs 164 score 0.517 LLR +1.02 [-2.94, 2.94]
+332/400 rfp vs F24: 1/2-1/2 (repetition, 88 plies)
+333/400 F24 vs rfp: 0-1 (no_legal_moves, 33 plies)
+  SPRT pairs 165 score 0.518 LLR +1.16 [-2.94, 2.94]
+334/400 F24 vs rfp: 1-0 (no_legal_moves, 68 plies)
+  SPRT pairs 166 score 0.518 LLR +1.17 [-2.94, 2.94]
+335/400 F24 vs rfp: 1/2-1/2 (repetition, 52 plies)
+  SPRT pairs 167 score 0.519 LLR +1.31 [-2.94, 2.94]
+336/400 rfp vs F24: 0-1 (no_legal_moves, 54 plies)
+337/400 rfp vs F24: 0-1 (no_legal_moves, 35 plies)
+338/400 rfp vs F24: 1-0 (no_legal_moves, 54 plies)
+339/400 F24 vs rfp: 1-0 (no_legal_moves, 51 plies)
+  SPRT pairs 168 score 0.518 LLR +1.13 [-2.94, 2.94]
+340/400 F24 vs rfp: 0-1 (no_legal_moves, 46 plies)
+  SPRT pairs 169 score 0.518 LLR +1.14 [-2.94, 2.94]
+341/400 rfp vs F24: 1-0 (no_legal_moves, 93 plies)
+342/400 F24 vs rfp: 0-1 (no_legal_moves, 41 plies)
+  SPRT pairs 170 score 0.518 LLR +1.14 [-2.94, 2.94]
+343/400 rfp vs F24: 0-1 (no_legal_moves, 42 plies)
+344/400 rfp vs F24: 0-1 (no_legal_moves, 119 plies)
+345/400 F24 vs rfp: 1-0 (no_legal_moves, 74 plies)
+  SPRT pairs 171 score 0.518 LLR +1.14 [-2.94, 2.94]
+346/400 F24 vs rfp: 0-1 (no_legal_moves, 39 plies)
+  SPRT pairs 172 score 0.517 LLR +1.14 [-2.94, 2.94]
+347/400 F24 vs rfp: 1-0 (no_legal_moves, 65 plies)
+  SPRT pairs 173 score 0.517 LLR +1.14 [-2.94, 2.94]
+348/400 rfp vs F24: 0-1 (no_legal_moves, 58 plies)
+349/400 rfp vs F24: 0-1 (no_legal_moves, 76 plies)
+350/400 F24 vs rfp: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 174 score 0.517 LLR +1.14 [-2.94, 2.94]
+351/400 rfp vs F24: 1-0 (no_legal_moves, 48 plies)
+352/400 F24 vs rfp: 0-1 (no_legal_moves, 44 plies)
+  SPRT pairs 175 score 0.517 LLR +1.15 [-2.94, 2.94]
+353/400 F24 vs rfp: 1/2-1/2 (repetition, 21 plies)
+  SPRT pairs 176 score 0.518 LLR +1.30 [-2.94, 2.94]
+354/400 rfp vs F24: 1/2-1/2 (repetition, 98 plies)
+355/400 F24 vs rfp: 0-1 (no_legal_moves, 104 plies)
+  SPRT pairs 177 score 0.518 LLR +1.30 [-2.94, 2.94]
+356/400 rfp vs F24: 1-0 (no_legal_moves, 112 plies)
+357/400 rfp vs F24: 1-0 (no_legal_moves, 31 plies)
+358/400 rfp vs F24: 1-0 (no_legal_moves, 158 plies)
+359/400 F24 vs rfp: 1-0 (no_legal_moves, 65 plies)
+  SPRT pairs 178 score 0.517 LLR +1.11 [-2.94, 2.94]
+360/400 F24 vs rfp: 1-0 (no_legal_moves, 55 plies)
+  SPRT pairs 179 score 0.517 LLR +1.12 [-2.94, 2.94]
+361/400 rfp vs F24: 0-1 (no_legal_moves, 145 plies)
+362/400 rfp vs F24: 0-1 (no_legal_moves, 90 plies)
+363/400 F24 vs rfp: 0-1 (no_legal_moves, 97 plies)
+  SPRT pairs 180 score 0.519 LLR +1.37 [-2.94, 2.94]
+364/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 181 score 0.521 LLR +1.51 [-2.94, 2.94]
+365/400 rfp vs F24: 1/2-1/2 (repetition, 74 plies)
+366/400 rfp vs F24: 1-0 (no_legal_moves, 81 plies)
+367/400 rfp vs F24: 0-1 (no_legal_moves, 46 plies)
+368/400 F24 vs rfp: 0-1 (no_legal_moves, 73 plies)
+  SPRT pairs 182 score 0.521 LLR +1.51 [-2.94, 2.94]
+369/400 F24 vs rfp: 0-1 (no_legal_moves, 112 plies)
+  SPRT pairs 183 score 0.520 LLR +1.51 [-2.94, 2.94]
+370/400 F24 vs rfp: 1/2-1/2 (repetition, 43 plies)
+  SPRT pairs 184 score 0.522 LLR +1.65 [-2.94, 2.94]
+371/400 F24 vs rfp: 0-1 (no_legal_moves, 50 plies)
+  SPRT pairs 185 score 0.522 LLR +1.66 [-2.94, 2.94]
+372/400 rfp vs F24: 1/2-1/2 (repetition, 56 plies)
+373/400 rfp vs F24: 1-0 (no_legal_moves, 74 plies)
+374/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 186 score 0.522 LLR +1.66 [-2.94, 2.94]
+375/400 rfp vs F24: 0-1 (no_legal_moves, 84 plies)
+376/400 rfp vs F24: 0-1 (no_legal_moves, 49 plies)
+377/400 F24 vs rfp: 1-0 (no_legal_moves, 52 plies)
+  SPRT pairs 187 score 0.521 LLR +1.67 [-2.94, 2.94]
+378/400 rfp vs F24: 1-0 (no_legal_moves, 100 plies)
+379/400 F24 vs rfp: 0-1 (no_legal_moves, 106 plies)
+  SPRT pairs 188 score 0.523 LLR +1.81 [-2.94, 2.94]
+380/400 F24 vs rfp: 0-1 (no_legal_moves, 65 plies)
+  SPRT pairs 189 score 0.522 LLR +1.81 [-2.94, 2.94]
+381/400 F24 vs rfp: 0-1 (no_legal_moves, 66 plies)
+  SPRT pairs 190 score 0.522 LLR +1.81 [-2.94, 2.94]
+382/400 rfp vs F24: 0-1 (no_legal_moves, 16 plies)
+383/400 rfp vs F24: 1/2-1/2 (repetition, 68 plies)
+384/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+385/400 F24 vs rfp: 1-0 (no_legal_moves, 122 plies)
+  SPRT pairs 191 score 0.522 LLR +1.82 [-2.94, 2.94]
+386/400 rfp vs F24: 1-0 (no_legal_moves, 55 plies)
+387/400 F24 vs rfp: 0-1 (no_legal_moves, 38 plies)
+  SPRT pairs 192 score 0.522 LLR +1.82 [-2.94, 2.94]
+388/400 F24 vs rfp: 0-1 (no_legal_moves, 31 plies)
+  SPRT pairs 193 score 0.523 LLR +1.97 [-2.94, 2.94]
+389/400 rfp vs F24: 1/2-1/2 (move_limit, 160 plies)
+390/400 rfp vs F24: 0-1 (no_legal_moves, 49 plies)
+391/400 rfp vs F24: 1/2-1/2 (repetition, 53 plies)
+392/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 194 score 0.523 LLR +1.97 [-2.94, 2.94]
+393/400 rfp vs F24: 0-1 (no_legal_moves, 64 plies)
+394/400 F24 vs rfp: 1/2-1/2 (repetition, 114 plies)
+  SPRT pairs 195 score 0.524 LLR +2.11 [-2.94, 2.94]
+395/400 F24 vs rfp: 0-1 (no_legal_moves, 37 plies)
+  SPRT pairs 196 score 0.524 LLR +2.12 [-2.94, 2.94]
+396/400 F24 vs rfp: 1-0 (no_legal_moves, 107 plies)
+  SPRT pairs 197 score 0.523 LLR +1.93 [-2.94, 2.94]
+397/400 F24 vs rfp: 1/2-1/2 (repetition, 49 plies)
+  SPRT pairs 198 score 0.523 LLR +1.94 [-2.94, 2.94]
+398/400 F24 vs rfp: 0-1 (no_legal_moves, 50 plies)
+  SPRT pairs 199 score 0.523 LLR +1.94 [-2.94, 2.94]
+399/400 rfp vs F24: 1/2-1/2 (repetition, 102 plies)
+400/400 F24 vs rfp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 200 score 0.522 LLR +1.95 [-2.94, 2.94]
+sprt-rfp-vs-f24 rfp vs F24 [clock 10.0+0.1]: 149/120/131 score 0.522 CI [0.501, 0.544] -> candidate better | SPRT: inconclusive (openings exhausted)
+{
+ "rfp": {
+  "mean_depth": 8.596277542082934,
+  "mean_nodes": 94467.86423977009,
+  "nps": 329215.42877800437
+ },
+ "F24": {
+  "mean_depth": 7.753268980625728,
+  "mean_nodes": 96834.97733963169,
+  "nps": 336646.17033885274
+ }
+}
+
+=== 2026-11-29 23:31:28 C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B research/search/xmatch.py --cand asp=536:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --base F24=24:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --clock 10 0.1 --openings AB --jobs 6 --sprt 0 10 --out runs/sprt-asp-vs-f24
+1/400 asp vs F24: 1/2-1/2 (repetition, 30 plies)
+2/400 asp vs F24: 1-0 (no_legal_moves, 71 plies)
+3/400 asp vs F24: 1/2-1/2 (repetition, 101 plies)
+4/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+5/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+6/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+7/400 F24 vs asp: 0-1 (no_legal_moves, 72 plies)
+  SPRT pairs 1 score 0.750 LLR +0.00 [-2.94, 2.94]
+8/400 asp vs F24: 1/2-1/2 (repetition, 16 plies)
+9/400 F24 vs asp: 1-0 (no_legal_moves, 67 plies)
+  SPRT pairs 2 score 0.625 LLR +0.22 [-2.94, 2.94]
+10/400 F24 vs asp: 1-0 (no_legal_moves, 77 plies)
+  SPRT pairs 3 score 0.500 LLR -0.01 [-2.94, 2.94]
+11/400 F24 vs asp: 1/2-1/2 (repetition, 16 plies)
+  SPRT pairs 4 score 0.500 LLR -0.01 [-2.94, 2.94]
+12/400 asp vs F24: 1-0 (no_legal_moves, 30 plies)
+13/400 asp vs F24: 1/2-1/2 (repetition, 36 plies)
+14/400 F24 vs asp: 1-0 (no_legal_moves, 141 plies)
+  SPRT pairs 5 score 0.450 LLR -0.12 [-2.94, 2.94]
+15/400 F24 vs asp: 0-1 (no_legal_moves, 146 plies)
+  SPRT pairs 6 score 0.500 LLR -0.01 [-2.94, 2.94]
+16/400 F24 vs asp: 1-0 (no_legal_moves, 34 plies)
+  SPRT pairs 7 score 0.500 LLR -0.02 [-2.94, 2.94]
+17/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 8 score 0.500 LLR -0.03 [-2.94, 2.94]
+18/400 asp vs F24: 1-0 (no_legal_moves, 27 plies)
+19/400 asp vs F24: 1-0 (no_legal_moves, 111 plies)
+20/400 F24 vs asp: 1/2-1/2 (repetition, 34 plies)
+  SPRT pairs 9 score 0.500 LLR -0.03 [-2.94, 2.94]
+21/400 F24 vs asp: 1-0 (no_legal_moves, 19 plies)
+  SPRT pairs 10 score 0.500 LLR -0.04 [-2.94, 2.94]
+22/400 asp vs F24: 0-1 (no_legal_moves, 64 plies)
+23/400 asp vs F24: 0-1 (no_legal_moves, 106 plies)
+24/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+25/400 asp vs F24: 1-0 (no_legal_moves, 51 plies)
+26/400 F24 vs asp: 1/2-1/2 (repetition, 40 plies)
+  SPRT pairs 11 score 0.477 LLR -0.17 [-2.94, 2.94]
+27/400 F24 vs asp: 1-0 (no_legal_moves, 105 plies)
+  SPRT pairs 12 score 0.479 LLR -0.19 [-2.94, 2.94]
+28/400 asp vs F24: 0-1 (no_legal_moves, 123 plies)
+29/400 F24 vs asp: 0-1 (no_legal_moves, 65 plies)
+  SPRT pairs 13 score 0.500 LLR -0.05 [-2.94, 2.94]
+30/400 F24 vs asp: 0-1 (no_legal_moves, 128 plies)
+  SPRT pairs 14 score 0.500 LLR -0.05 [-2.94, 2.94]
+31/400 asp vs F24: 1/2-1/2 (repetition, 67 plies)
+32/400 F24 vs asp: 0-1 (no_legal_moves, 53 plies)
+  SPRT pairs 15 score 0.500 LLR -0.06 [-2.94, 2.94]
+33/400 asp vs F24: 1-0 (no_legal_moves, 14 plies)
+34/400 asp vs F24: 1-0 (no_legal_moves, 27 plies)
+35/400 asp vs F24: 0-1 (no_legal_moves, 114 plies)
+36/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 16 score 0.516 LLR +0.07 [-2.94, 2.94]
+37/400 asp vs F24: 1-0 (no_legal_moves, 59 plies)
+38/400 F24 vs asp: 0-1 (no_legal_moves, 62 plies)
+  SPRT pairs 17 score 0.529 LLR +0.19 [-2.94, 2.94]
+39/400 F24 vs asp: 1-0 (no_legal_moves, 35 plies)
+  SPRT pairs 18 score 0.528 LLR +0.20 [-2.94, 2.94]
+40/400 F24 vs asp: 1-0 (no_legal_moves, 42 plies)
+  SPRT pairs 19 score 0.526 LLR +0.20 [-2.94, 2.94]
+41/400 asp vs F24: 0-1 (no_legal_moves, 60 plies)
+42/400 F24 vs asp: 0-1 (no_legal_moves, 98 plies)
+  SPRT pairs 20 score 0.525 LLR +0.21 [-2.94, 2.94]
+43/400 asp vs F24: 0-1 (no_legal_moves, 43 plies)
+44/400 F24 vs asp: 1-0 (no_legal_moves, 61 plies)
+  SPRT pairs 21 score 0.524 LLR +0.22 [-2.94, 2.94]
+45/400 asp vs F24: 1/2-1/2 (repetition, 45 plies)
+46/400 asp vs F24: 0-1 (no_legal_moves, 60 plies)
+47/400 asp vs F24: 1/2-1/2 (repetition, 32 plies)
+48/400 asp vs F24: 0-1 (no_legal_moves, 33 plies)
+49/400 F24 vs asp: 1/2-1/2 (repetition, 40 plies)
+  SPRT pairs 22 score 0.523 LLR +0.22 [-2.94, 2.94]
+50/400 F24 vs asp: 1/2-1/2 (repetition, 131 plies)
+  SPRT pairs 23 score 0.511 LLR +0.05 [-2.94, 2.94]
+51/400 F24 vs asp: 1/2-1/2 (repetition, 32 plies)
+  SPRT pairs 24 score 0.510 LLR +0.05 [-2.94, 2.94]
+52/400 F24 vs asp: 0-1 (no_legal_moves, 101 plies)
+  SPRT pairs 25 score 0.510 LLR +0.05 [-2.94, 2.94]
+53/400 F24 vs asp: 0-1 (no_legal_moves, 37 plies)
+  SPRT pairs 26 score 0.510 LLR +0.04 [-2.94, 2.94]
+54/400 F24 vs asp: 0-1 (no_legal_moves, 100 plies)
+  SPRT pairs 27 score 0.509 LLR +0.04 [-2.94, 2.94]
+55/400 asp vs F24: 0-1 (no_legal_moves, 50 plies)
+56/400 asp vs F24: 1/2-1/2 (repetition, 42 plies)
+57/400 asp vs F24: 1-0 (no_legal_moves, 54 plies)
+58/400 asp vs F24: 1/2-1/2 (repetition, 72 plies)
+59/400 asp vs F24: 1-0 (no_legal_moves, 66 plies)
+60/400 asp vs F24: 0-1 (no_legal_moves, 105 plies)
+61/400 F24 vs asp: 1/2-1/2 (repetition, 85 plies)
+  SPRT pairs 28 score 0.509 LLR +0.03 [-2.94, 2.94]
+62/400 F24 vs asp: 1-0 (no_legal_moves, 50 plies)
+  SPRT pairs 29 score 0.509 LLR +0.03 [-2.94, 2.94]
+63/400 F24 vs asp: 1/2-1/2 (repetition, 155 plies)
+  SPRT pairs 30 score 0.500 LLR -0.15 [-2.94, 2.94]
+64/400 asp vs F24: 0-1 (no_legal_moves, 21 plies)
+65/400 F24 vs asp: 1-0 (no_legal_moves, 134 plies)
+  SPRT pairs 31 score 0.500 LLR -0.16 [-2.94, 2.94]
+66/400 F24 vs asp: 1-0 (no_legal_moves, 126 plies)
+  SPRT pairs 32 score 0.492 LLR -0.32 [-2.94, 2.94]
+67/400 F24 vs asp: 1/2-1/2 (repetition, 60 plies)
+  SPRT pairs 33 score 0.485 LLR -0.47 [-2.94, 2.94]
+68/400 asp vs F24: 0-1 (no_legal_moves, 44 plies)
+69/400 asp vs F24: 0-1 (no_legal_moves, 48 plies)
+70/400 F24 vs asp: 0-1 (no_legal_moves, 21 plies)
+  SPRT pairs 34 score 0.485 LLR -0.49 [-2.94, 2.94]
+71/400 asp vs F24: 0-1 (no_legal_moves, 43 plies)
+72/400 F24 vs asp: 0-1 (no_legal_moves, 34 plies)
+  SPRT pairs 35 score 0.486 LLR -0.51 [-2.94, 2.94]
+73/400 asp vs F24: 1-0 (no_legal_moves, 48 plies)
+74/400 asp vs F24: 0-1 (no_legal_moves, 87 plies)
+75/400 asp vs F24: 1-0 (no_legal_moves, 101 plies)
+76/400 F24 vs asp: 0-1 (no_legal_moves, 112 plies)
+  SPRT pairs 36 score 0.486 LLR -0.53 [-2.94, 2.94]
+77/400 asp vs F24: 0-1 (no_legal_moves, 24 plies)
+78/400 asp vs F24: 1-0 (no_legal_moves, 80 plies)
+79/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 37 score 0.480 LLR -0.68 [-2.94, 2.94]
+80/400 F24 vs asp: 0-1 (no_legal_moves, 99 plies)
+  SPRT pairs 38 score 0.480 LLR -0.70 [-2.94, 2.94]
+81/400 F24 vs asp: 1-0 (no_legal_moves, 142 plies)
+  SPRT pairs 39 score 0.481 LLR -0.72 [-2.94, 2.94]
+82/400 F24 vs asp: 0-1 (no_legal_moves, 52 plies)
+  SPRT pairs 40 score 0.481 LLR -0.75 [-2.94, 2.94]
+83/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 41 score 0.488 LLR -0.54 [-2.94, 2.94]
+84/400 asp vs F24: 0-1 (no_legal_moves, 44 plies)
+85/400 F24 vs asp: 1-0 (no_legal_moves, 82 plies)
+  SPRT pairs 42 score 0.488 LLR -0.56 [-2.94, 2.94]
+86/400 asp vs F24: 1-0 (no_legal_moves, 55 plies)
+87/400 asp vs F24: 1/2-1/2 (repetition, 62 plies)
+88/400 asp vs F24: 0-1 (no_legal_moves, 21 plies)
+89/400 asp vs F24: 1/2-1/2 (repetition, 65 plies)
+90/400 F24 vs asp: 0-1 (no_legal_moves, 52 plies)
+  SPRT pairs 43 score 0.488 LLR -0.58 [-2.94, 2.94]
+91/400 F24 vs asp: 0-1 (no_legal_moves, 21 plies)
+  SPRT pairs 44 score 0.489 LLR -0.59 [-2.94, 2.94]
+92/400 F24 vs asp: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 45 score 0.489 LLR -0.61 [-2.94, 2.94]
+93/400 asp vs F24: 1-0 (no_legal_moves, 23 plies)
+94/400 F24 vs asp: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 46 score 0.495 LLR -0.41 [-2.94, 2.94]
+95/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+96/400 F24 vs asp: 0-1 (no_legal_moves, 56 plies)
+  SPRT pairs 47 score 0.500 LLR -0.23 [-2.94, 2.94]
+97/400 F24 vs asp: 1-0 (no_legal_moves, 23 plies)
+  SPRT pairs 48 score 0.500 LLR -0.24 [-2.94, 2.94]
+98/400 F24 vs asp: 0-1 (no_legal_moves, 50 plies)
+  SPRT pairs 49 score 0.505 LLR -0.07 [-2.94, 2.94]
+99/400 asp vs F24: 1-0 (no_legal_moves, 101 plies)
+100/400 asp vs F24: 1/2-1/2 (repetition, 68 plies)
+101/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+102/400 asp vs F24: 1/2-1/2 (repetition, 45 plies)
+103/400 F24 vs asp: 1-0 (no_legal_moves, 43 plies)
+  SPRT pairs 50 score 0.500 LLR -0.23 [-2.94, 2.94]
+104/400 asp vs F24: 1/2-1/2 (repetition, 142 plies)
+105/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+106/400 F24 vs asp: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 51 score 0.495 LLR -0.38 [-2.94, 2.94]
+107/400 F24 vs asp: 1-0 (no_legal_moves, 133 plies)
+  SPRT pairs 52 score 0.495 LLR -0.39 [-2.94, 2.94]
+108/400 asp vs F24: 1-0 (no_legal_moves, 38 plies)
+109/400 F24 vs asp: 1-0 (no_legal_moves, 48 plies)
+  SPRT pairs 53 score 0.491 LLR -0.54 [-2.94, 2.94]
+110/400 F24 vs asp: 1/2-1/2 (repetition, 53 plies)
+  SPRT pairs 54 score 0.491 LLR -0.55 [-2.94, 2.94]
+111/400 F24 vs asp: 1-0 (no_legal_moves, 72 plies)
+  SPRT pairs 55 score 0.486 LLR -0.70 [-2.94, 2.94]
+112/400 asp vs F24: 1/2-1/2 (repetition, 31 plies)
+113/400 F24 vs asp: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 56 score 0.487 LLR -0.71 [-2.94, 2.94]
+114/400 asp vs F24: 1-0 (no_legal_moves, 54 plies)
+115/400 asp vs F24: 1/2-1/2 (repetition, 37 plies)
+116/400 asp vs F24: 1-0 (no_legal_moves, 100 plies)
+117/400 asp vs F24: 1-0 (no_legal_moves, 50 plies)
+118/400 F24 vs asp: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 57 score 0.487 LLR -0.73 [-2.94, 2.94]
+119/400 F24 vs asp: 1-0 (no_legal_moves, 108 plies)
+  SPRT pairs 58 score 0.483 LLR -0.87 [-2.94, 2.94]
+120/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+121/400 F24 vs asp: 1-0 (no_legal_moves, 22 plies)
+  SPRT pairs 59 score 0.483 LLR -0.89 [-2.94, 2.94]
+122/400 F24 vs asp: 0-1 (no_legal_moves, 134 plies)
+  SPRT pairs 60 score 0.487 LLR -0.71 [-2.94, 2.94]
+123/400 F24 vs asp: 1-0 (no_legal_moves, 74 plies)
+  SPRT pairs 61 score 0.488 LLR -0.73 [-2.94, 2.94]
+124/400 asp vs F24: 1-0 (no_legal_moves, 57 plies)
+125/400 F24 vs asp: 1-0 (no_legal_moves, 49 plies)
+  SPRT pairs 62 score 0.484 LLR -0.87 [-2.94, 2.94]
+126/400 F24 vs asp: 1/2-1/2 (repetition, 27 plies)
+  SPRT pairs 63 score 0.488 LLR -0.70 [-2.94, 2.94]
+127/400 asp vs F24: 1/2-1/2 (repetition, 138 plies)
+128/400 asp vs F24: 1-0 (no_legal_moves, 85 plies)
+129/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+130/400 asp vs F24: 0-1 (no_legal_moves, 82 plies)
+131/400 asp vs F24: 1/2-1/2 (repetition, 69 plies)
+132/400 F24 vs asp: 1-0 (no_legal_moves, 107 plies)
+  SPRT pairs 64 score 0.484 LLR -0.84 [-2.94, 2.94]
+133/400 F24 vs asp: 1-0 (no_legal_moves, 55 plies)
+  SPRT pairs 65 score 0.485 LLR -0.85 [-2.94, 2.94]
+134/400 asp vs F24: 1/2-1/2 (repetition, 125 plies)
+135/400 asp vs F24: 0-1 (no_legal_moves, 13 plies)
+136/400 F24 vs asp: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 66 score 0.481 LLR -0.98 [-2.94, 2.94]
+137/400 F24 vs asp: 0-1 (no_legal_moves, 68 plies)
+  SPRT pairs 67 score 0.481 LLR -1.00 [-2.94, 2.94]
+138/400 F24 vs asp: 0-1 (no_legal_moves, 21 plies)
+  SPRT pairs 68 score 0.482 LLR -1.02 [-2.94, 2.94]
+139/400 F24 vs asp: 0-1 (no_legal_moves, 156 plies)
+  SPRT pairs 69 score 0.486 LLR -0.86 [-2.94, 2.94]
+140/400 asp vs F24: 1/2-1/2 (repetition, 51 plies)
+141/400 asp vs F24: 0-1 (no_legal_moves, 93 plies)
+142/400 asp vs F24: 0-1 (no_legal_moves, 29 plies)
+143/400 asp vs F24: 1-0 (no_legal_moves, 94 plies)
+144/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 70 score 0.486 LLR -0.87 [-2.94, 2.94]
+145/400 asp vs F24: 1-0 (no_legal_moves, 65 plies)
+146/400 F24 vs asp: 0-1 (no_legal_moves, 41 plies)
+  SPRT pairs 71 score 0.486 LLR -0.89 [-2.94, 2.94]
+147/400 F24 vs asp: 0-1 (no_legal_moves, 71 plies)
+  SPRT pairs 72 score 0.486 LLR -0.91 [-2.94, 2.94]
+148/400 F24 vs asp: 1/2-1/2 (repetition, 140 plies)
+  SPRT pairs 73 score 0.486 LLR -0.92 [-2.94, 2.94]
+149/400 F24 vs asp: 1-0 (no_legal_moves, 108 plies)
+  SPRT pairs 74 score 0.486 LLR -0.94 [-2.94, 2.94]
+150/400 asp vs F24: 1-0 (no_legal_moves, 31 plies)
+151/400 asp vs F24: 1/2-1/2 (repetition, 61 plies)
+152/400 asp vs F24: 1/2-1/2 (repetition, 92 plies)
+153/400 F24 vs asp: 1-0 (no_legal_moves, 83 plies)
+  SPRT pairs 75 score 0.487 LLR -0.96 [-2.94, 2.94]
+154/400 F24 vs asp: 1-0 (no_legal_moves, 55 plies)
+  SPRT pairs 76 score 0.487 LLR -0.97 [-2.94, 2.94]
+155/400 asp vs F24: 1-0 (no_legal_moves, 65 plies)
+156/400 F24 vs asp: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 77 score 0.484 LLR -1.12 [-2.94, 2.94]
+157/400 asp vs F24: 1/2-1/2 (repetition, 51 plies)
+158/400 asp vs F24: 0-1 (no_legal_moves, 114 plies)
+159/400 F24 vs asp: 1-0 (no_legal_moves, 43 plies)
+  SPRT pairs 78 score 0.484 LLR -1.13 [-2.94, 2.94]
+160/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 79 score 0.484 LLR -1.15 [-2.94, 2.94]
+161/400 F24 vs asp: 0-1 (no_legal_moves, 40 plies)
+  SPRT pairs 80 score 0.484 LLR -1.17 [-2.94, 2.94]
+162/400 F24 vs asp: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 81 score 0.488 LLR -0.99 [-2.94, 2.94]
+163/400 asp vs F24: 0-1 (no_legal_moves, 27 plies)
+164/400 asp vs F24: 0-1 (no_legal_moves, 120 plies)
+165/400 asp vs F24: 1-0 (no_legal_moves, 125 plies)
+166/400 asp vs F24: 1-0 (no_legal_moves, 48 plies)
+167/400 asp vs F24: 1-0 (no_legal_moves, 69 plies)
+168/400 asp vs F24: 1-0 (no_legal_moves, 111 plies)
+169/400 F24 vs asp: 0-1 (no_legal_moves, 63 plies)
+  SPRT pairs 82 score 0.488 LLR -1.01 [-2.94, 2.94]
+170/400 F24 vs asp: 1/2-1/2 (repetition, 60 plies)
+  SPRT pairs 83 score 0.485 LLR -1.15 [-2.94, 2.94]
+171/400 F24 vs asp: 1-0 (no_legal_moves, 33 plies)
+  SPRT pairs 84 score 0.485 LLR -1.17 [-2.94, 2.94]
+172/400 asp vs F24: 0-1 (no_legal_moves, 30 plies)
+173/400 F24 vs asp: 1-0 (no_legal_moves, 76 plies)
+  SPRT pairs 85 score 0.485 LLR -1.19 [-2.94, 2.94]
+174/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 86 score 0.488 LLR -1.01 [-2.94, 2.94]
+175/400 F24 vs asp: 1-0 (no_legal_moves, 77 plies)
+  SPRT pairs 87 score 0.489 LLR -1.02 [-2.94, 2.94]
+176/400 F24 vs asp: 0-1 (no_legal_moves, 34 plies)
+  SPRT pairs 88 score 0.489 LLR -1.04 [-2.94, 2.94]
+177/400 asp vs F24: 1-0 (no_legal_moves, 125 plies)
+178/400 asp vs F24: 0-1 (no_legal_moves, 50 plies)
+179/400 asp vs F24: 1-0 (no_legal_moves, 38 plies)
+180/400 asp vs F24: 1/2-1/2 (repetition, 101 plies)
+181/400 asp vs F24: 1/2-1/2 (repetition, 28 plies)
+182/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+183/400 F24 vs asp: 1-0 (no_legal_moves, 62 plies)
+  SPRT pairs 89 score 0.489 LLR -1.06 [-2.94, 2.94]
+184/400 F24 vs asp: 0-1 (no_legal_moves, 90 plies)
+  SPRT pairs 90 score 0.492 LLR -0.88 [-2.94, 2.94]
+185/400 F24 vs asp: 1/2-1/2 (repetition, 70 plies)
+  SPRT pairs 91 score 0.492 LLR -0.89 [-2.94, 2.94]
+186/400 F24 vs asp: 0-1 (no_legal_moves, 110 plies)
+  SPRT pairs 92 score 0.492 LLR -0.91 [-2.94, 2.94]
+187/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 93 score 0.495 LLR -0.74 [-2.94, 2.94]
+188/400 asp vs F24: 1-0 (no_legal_moves, 36 plies)
+189/400 F24 vs asp: 1/2-1/2 (repetition, 99 plies)
+  SPRT pairs 94 score 0.495 LLR -0.75 [-2.94, 2.94]
+190/400 asp vs F24: 1-0 (no_legal_moves, 130 plies)
+191/400 asp vs F24: 0-1 (no_legal_moves, 71 plies)
+192/400 asp vs F24: 1-0 (no_legal_moves, 111 plies)
+193/400 asp vs F24: 0-1 (no_legal_moves, 102 plies)
+194/400 F24 vs asp: 1-0 (no_legal_moves, 36 plies)
+  SPRT pairs 95 score 0.495 LLR -0.76 [-2.94, 2.94]
+195/400 asp vs F24: 1/2-1/2 (repetition, 22 plies)
+196/400 asp vs F24: 0-1 (no_legal_moves, 23 plies)
+197/400 F24 vs asp: 1/2-1/2 (repetition, 47 plies)
+  SPRT pairs 96 score 0.497 LLR -0.59 [-2.94, 2.94]
+198/400 F24 vs asp: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 97 score 0.497 LLR -0.60 [-2.94, 2.94]
+199/400 F24 vs asp: 0-1 (no_legal_moves, 27 plies)
+  SPRT pairs 98 score 0.497 LLR -0.62 [-2.94, 2.94]
+200/400 F24 vs asp: 1/2-1/2 (repetition, 67 plies)
+  SPRT pairs 99 score 0.497 LLR -0.63 [-2.94, 2.94]
+201/400 F24 vs asp: 0-1 (no_legal_moves, 114 plies)
+  SPRT pairs 100 score 0.497 LLR -0.64 [-2.94, 2.94]
+202/400 F24 vs asp: 1/2-1/2 (repetition, 140 plies)
+  SPRT pairs 101 score 0.495 LLR -0.79 [-2.94, 2.94]
+203/400 asp vs F24: 1-0 (no_legal_moves, 48 plies)
+204/400 asp vs F24: 1/2-1/2 (repetition, 38 plies)
+205/400 asp vs F24: 0-1 (no_legal_moves, 80 plies)
+206/400 asp vs F24: 0-1 (no_legal_moves, 25 plies)
+207/400 asp vs F24: 0-1 (no_legal_moves, 74 plies)
+208/400 F24 vs asp: 0-1 (no_legal_moves, 50 plies)
+  SPRT pairs 102 score 0.495 LLR -0.81 [-2.94, 2.94]
+209/400 asp vs F24: 1-0 (no_legal_moves, 105 plies)
+210/400 F24 vs asp: 0-1 (no_legal_moves, 59 plies)
+  SPRT pairs 103 score 0.495 LLR -0.82 [-2.94, 2.94]
+211/400 F24 vs asp: 1-0 (no_legal_moves, 74 plies)
+  SPRT pairs 104 score 0.495 LLR -0.83 [-2.94, 2.94]
+212/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 105 score 0.495 LLR -0.84 [-2.94, 2.94]
+213/400 F24 vs asp: 0-1 (no_legal_moves, 88 plies)
+  SPRT pairs 106 score 0.495 LLR -0.86 [-2.94, 2.94]
+214/400 asp vs F24: 0-1 (no_legal_moves, 69 plies)
+215/400 F24 vs asp: 1-0 (no_legal_moves, 79 plies)
+  SPRT pairs 107 score 0.495 LLR -0.87 [-2.94, 2.94]
+216/400 asp vs F24: 1/2-1/2 (repetition, 114 plies)
+217/400 asp vs F24: 1-0 (no_legal_moves, 51 plies)
+218/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+219/400 asp vs F24: 0-1 (no_legal_moves, 74 plies)
+220/400 F24 vs asp: 0-1 (no_legal_moves, 63 plies)
+  SPRT pairs 108 score 0.495 LLR -0.88 [-2.94, 2.94]
+221/400 F24 vs asp: 1-0 (no_legal_moves, 63 plies)
+  SPRT pairs 109 score 0.495 LLR -0.90 [-2.94, 2.94]
+222/400 F24 vs asp: 1/2-1/2 (repetition, 50 plies)
+  SPRT pairs 110 score 0.495 LLR -0.91 [-2.94, 2.94]
+223/400 asp vs F24: 0-1 (no_legal_moves, 36 plies)
+224/400 asp vs F24: 0-1 (no_legal_moves, 141 plies)
+225/400 F24 vs asp: 0-1 (no_legal_moves, 82 plies)
+  SPRT pairs 111 score 0.495 LLR -0.92 [-2.94, 2.94]
+226/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 112 score 0.496 LLR -0.94 [-2.94, 2.94]
+227/400 asp vs F24: 1/2-1/2 (repetition, 48 plies)
+228/400 F24 vs asp: 0-1 (no_legal_moves, 48 plies)
+  SPRT pairs 113 score 0.496 LLR -0.95 [-2.94, 2.94]
+229/400 asp vs F24: 0-1 (no_legal_moves, 62 plies)
+230/400 asp vs F24: 0-1 (no_legal_moves, 118 plies)
+231/400 F24 vs asp: 0-1 (no_legal_moves, 111 plies)
+  SPRT pairs 114 score 0.496 LLR -0.96 [-2.94, 2.94]
+232/400 asp vs F24: 1-0 (no_legal_moves, 32 plies)
+233/400 asp vs F24: 1-0 (no_legal_moves, 95 plies)
+234/400 F24 vs asp: 1-0 (no_legal_moves, 91 plies)
+  SPRT pairs 115 score 0.493 LLR -1.13 [-2.94, 2.94]
+235/400 F24 vs asp: 1-0 (no_legal_moves, 17 plies)
+  SPRT pairs 116 score 0.494 LLR -1.15 [-2.94, 2.94]
+236/400 F24 vs asp: 1-0 (no_legal_moves, 40 plies)
+  SPRT pairs 117 score 0.494 LLR -1.16 [-2.94, 2.94]
+237/400 F24 vs asp: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 118 score 0.494 LLR -1.18 [-2.94, 2.94]
+238/400 F24 vs asp: 0-1 (no_legal_moves, 86 plies)
+  SPRT pairs 119 score 0.494 LLR -1.19 [-2.94, 2.94]
+239/400 asp vs F24: 1-0 (no_legal_moves, 91 plies)
+240/400 asp vs F24: 1-0 (no_legal_moves, 43 plies)
+241/400 asp vs F24: 1-0 (no_legal_moves, 42 plies)
+242/400 asp vs F24: 1-0 (no_legal_moves, 78 plies)
+243/400 asp vs F24: 0-1 (no_legal_moves, 36 plies)
+244/400 asp vs F24: 1/2-1/2 (repetition, 76 plies)
+245/400 F24 vs asp: 0-1 (no_legal_moves, 18 plies)
+  SPRT pairs 120 score 0.494 LLR -1.21 [-2.94, 2.94]
+246/400 F24 vs asp: 1-0 (no_legal_moves, 85 plies)
+  SPRT pairs 121 score 0.494 LLR -1.22 [-2.94, 2.94]
+247/400 F24 vs asp: 1-0 (no_legal_moves, 84 plies)
+  SPRT pairs 122 score 0.494 LLR -1.24 [-2.94, 2.94]
+248/400 F24 vs asp: 1-0 (no_legal_moves, 111 plies)
+  SPRT pairs 123 score 0.494 LLR -1.25 [-2.94, 2.94]
+249/400 asp vs F24: 1-0 (no_legal_moves, 42 plies)
+250/400 F24 vs asp: 1-0 (no_legal_moves, 108 plies)
+  SPRT pairs 124 score 0.494 LLR -1.27 [-2.94, 2.94]
+251/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 125 score 0.494 LLR -1.29 [-2.94, 2.94]
+252/400 F24 vs asp: 1-0 (no_legal_moves, 50 plies)
+  SPRT pairs 126 score 0.494 LLR -1.30 [-2.94, 2.94]
+253/400 asp vs F24: 0-1 (no_legal_moves, 67 plies)
+254/400 asp vs F24: 1-0 (no_legal_moves, 116 plies)
+255/400 asp vs F24: 0-1 (no_legal_moves, 43 plies)
+256/400 asp vs F24: 1-0 (no_legal_moves, 120 plies)
+257/400 F24 vs asp: 1/2-1/2 (repetition, 28 plies)
+  SPRT pairs 127 score 0.492 LLR -1.48 [-2.94, 2.94]
+258/400 F24 vs asp: 0-1 (no_legal_moves, 63 plies)
+  SPRT pairs 128 score 0.492 LLR -1.49 [-2.94, 2.94]
+259/400 asp vs F24: 0-1 (no_legal_moves, 139 plies)
+260/400 F24 vs asp: 1-0 (no_legal_moves, 116 plies)
+  SPRT pairs 129 score 0.492 LLR -1.51 [-2.94, 2.94]
+261/400 asp vs F24: 0-1 (no_legal_moves, 153 plies)
+262/400 asp vs F24: 1-0 (no_legal_moves, 84 plies)
+263/400 F24 vs asp: 1-0 (no_legal_moves, 102 plies)
+  SPRT pairs 130 score 0.492 LLR -1.53 [-2.94, 2.94]
+264/400 asp vs F24: 1-0 (no_legal_moves, 44 plies)
+265/400 asp vs F24: 1-0 (no_legal_moves, 23 plies)
+266/400 F24 vs asp: 0-1 (no_legal_moves, 59 plies)
+  SPRT pairs 131 score 0.492 LLR -1.55 [-2.94, 2.94]
+267/400 F24 vs asp: 0-1 (no_legal_moves, 59 plies)
+  SPRT pairs 132 score 0.492 LLR -1.56 [-2.94, 2.94]
+268/400 F24 vs asp: 1-0 (no_legal_moves, 38 plies)
+  SPRT pairs 133 score 0.492 LLR -1.58 [-2.94, 2.94]
+269/400 F24 vs asp: 1-0 (no_legal_moves, 39 plies)
+  SPRT pairs 134 score 0.493 LLR -1.60 [-2.94, 2.94]
+270/400 asp vs F24: 1/2-1/2 (repetition, 33 plies)
+271/400 asp vs F24: 1-0 (no_legal_moves, 85 plies)
+272/400 F24 vs asp: 1-0 (no_legal_moves, 102 plies)
+  SPRT pairs 135 score 0.493 LLR -1.62 [-2.94, 2.94]
+273/400 asp vs F24: 0-1 (no_legal_moves, 31 plies)
+274/400 asp vs F24: 1/2-1/2 (repetition, 35 plies)
+275/400 asp vs F24: 1-0 (no_legal_moves, 52 plies)
+276/400 F24 vs asp: 1/2-1/2 (repetition, 35 plies)
+  SPRT pairs 136 score 0.493 LLR -1.63 [-2.94, 2.94]
+277/400 F24 vs asp: 0-1 (no_legal_moves, 31 plies)
+  SPRT pairs 137 score 0.493 LLR -1.65 [-2.94, 2.94]
+278/400 F24 vs asp: 1/2-1/2 (repetition, 25 plies)
+  SPRT pairs 138 score 0.493 LLR -1.67 [-2.94, 2.94]
+279/400 asp vs F24: 1-0 (no_legal_moves, 39 plies)
+280/400 asp vs F24: 0-1 (no_legal_moves, 112 plies)
+281/400 F24 vs asp: 0-1 (no_legal_moves, 156 plies)
+  SPRT pairs 139 score 0.496 LLR -1.14 [-2.94, 2.94]
+282/400 F24 vs asp: 1-0 (no_legal_moves, 21 plies)
+  SPRT pairs 140 score 0.496 LLR -1.16 [-2.94, 2.94]
+283/400 F24 vs asp: 1-0 (no_legal_moves, 126 plies)
+  SPRT pairs 141 score 0.496 LLR -1.17 [-2.94, 2.94]
+284/400 asp vs F24: 1/2-1/2 (repetition, 115 plies)
+285/400 F24 vs asp: 0-1 (no_legal_moves, 52 plies)
+  SPRT pairs 142 score 0.496 LLR -1.18 [-2.94, 2.94]
+286/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+287/400 asp vs F24: 1-0 (no_legal_moves, 71 plies)
+288/400 asp vs F24: 1-0 (no_legal_moves, 98 plies)
+289/400 asp vs F24: 0-1 (no_legal_moves, 37 plies)
+290/400 F24 vs asp: 0-1 (no_legal_moves, 47 plies)
+  SPRT pairs 143 score 0.498 LLR -0.98 [-2.94, 2.94]
+291/400 asp vs F24: 1/2-1/2 (repetition, 108 plies)
+292/400 asp vs F24: 0-1 (no_legal_moves, 29 plies)
+293/400 F24 vs asp: 0-1 (no_legal_moves, 43 plies)
+  SPRT pairs 144 score 0.498 LLR -0.99 [-2.94, 2.94]
+294/400 F24 vs asp: 1/2-1/2 (repetition, 155 plies)
+  SPRT pairs 145 score 0.498 LLR -1.00 [-2.94, 2.94]
+295/400 F24 vs asp: 1-0 (no_legal_moves, 58 plies)
+  SPRT pairs 146 score 0.498 LLR -1.02 [-2.94, 2.94]
+296/400 F24 vs asp: 0-1 (no_legal_moves, 25 plies)
+  SPRT pairs 147 score 0.498 LLR -1.03 [-2.94, 2.94]
+297/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 148 score 0.500 LLR -0.82 [-2.94, 2.94]
+298/400 asp vs F24: 1-0 (no_legal_moves, 56 plies)
+299/400 F24 vs asp: 1-0 (no_legal_moves, 142 plies)
+  SPRT pairs 149 score 0.498 LLR -1.01 [-2.94, 2.94]
+300/400 asp vs F24: 1-0 (no_legal_moves, 85 plies)
+301/400 F24 vs asp: 1/2-1/2 (repetition, 41 plies)
+  SPRT pairs 150 score 0.500 LLR -0.81 [-2.94, 2.94]
+302/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+303/400 asp vs F24: 1/2-1/2 (repetition, 123 plies)
+304/400 asp vs F24: 1/2-1/2 (repetition, 109 plies)
+305/400 asp vs F24: 1/2-1/2 (repetition, 84 plies)
+306/400 F24 vs asp: 1/2-1/2 (repetition, 61 plies)
+  SPRT pairs 151 score 0.502 LLR -0.62 [-2.94, 2.94]
+307/400 F24 vs asp: 0-1 (no_legal_moves, 32 plies)
+  SPRT pairs 152 score 0.503 LLR -0.43 [-2.94, 2.94]
+308/400 asp vs F24: 0-1 (no_legal_moves, 23 plies)
+309/400 F24 vs asp: 1/2-1/2 (repetition, 91 plies)
+  SPRT pairs 153 score 0.503 LLR -0.44 [-2.94, 2.94]
+310/400 asp vs F24: 0-1 (no_legal_moves, 128 plies)
+311/400 F24 vs asp: 1-0 (no_legal_moves, 88 plies)
+  SPRT pairs 154 score 0.502 LLR -0.62 [-2.94, 2.94]
+312/400 F24 vs asp: 0-1 (no_legal_moves, 87 plies)
+  SPRT pairs 155 score 0.503 LLR -0.44 [-2.94, 2.94]
+313/400 asp vs F24: 0-1 (no_legal_moves, 26 plies)
+314/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+315/400 F24 vs asp: 1-0 (no_legal_moves, 76 plies)
+  SPRT pairs 156 score 0.500 LLR -0.75 [-2.94, 2.94]
+316/400 asp vs F24: 0-1 (no_legal_moves, 78 plies)
+317/400 asp vs F24: 1-0 (no_legal_moves, 156 plies)
+318/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 157 score 0.498 LLR -0.91 [-2.94, 2.94]
+319/400 F24 vs asp: 0-1 (no_legal_moves, 88 plies)
+  SPRT pairs 158 score 0.498 LLR -0.92 [-2.94, 2.94]
+320/400 asp vs F24: 0-1 (no_legal_moves, 55 plies)
+321/400 asp vs F24: 1/2-1/2 (repetition, 20 plies)
+322/400 F24 vs asp: 1/2-1/2 (repetition, 41 plies)
+  SPRT pairs 159 score 0.497 LLR -1.07 [-2.94, 2.94]
+323/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 160 score 0.497 LLR -1.09 [-2.94, 2.94]
+324/400 F24 vs asp: 1-0 (no_legal_moves, 60 plies)
+  SPRT pairs 161 score 0.497 LLR -1.10 [-2.94, 2.94]
+325/400 asp vs F24: 0-1 (no_legal_moves, 85 plies)
+326/400 F24 vs asp: 0-1 (no_legal_moves, 113 plies)
+  SPRT pairs 162 score 0.497 LLR -1.11 [-2.94, 2.94]
+327/400 asp vs F24: 1-0 (no_legal_moves, 60 plies)
+328/400 asp vs F24: 1-0 (no_legal_moves, 66 plies)
+329/400 asp vs F24: 1/2-1/2 (repetition, 15 plies)
+330/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 163 score 0.497 LLR -1.12 [-2.94, 2.94]
+331/400 F24 vs asp: 0-1 (no_legal_moves, 19 plies)
+  SPRT pairs 164 score 0.498 LLR -0.95 [-2.94, 2.94]
+332/400 asp vs F24: 1-0 (no_legal_moves, 101 plies)
+333/400 F24 vs asp: 0-1 (no_legal_moves, 87 plies)
+  SPRT pairs 165 score 0.498 LLR -0.96 [-2.94, 2.94]
+334/400 F24 vs asp: 1-0 (no_legal_moves, 62 plies)
+  SPRT pairs 166 score 0.498 LLR -0.97 [-2.94, 2.94]
+335/400 F24 vs asp: 1-0 (no_legal_moves, 36 plies)
+  SPRT pairs 167 score 0.499 LLR -0.98 [-2.94, 2.94]
+336/400 asp vs F24: 1-0 (no_legal_moves, 31 plies)
+337/400 asp vs F24: 0-1 (no_legal_moves, 56 plies)
+338/400 F24 vs asp: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 168 score 0.499 LLR -0.99 [-2.94, 2.94]
+339/400 asp vs F24: 0-1 (no_legal_moves, 59 plies)
+340/400 asp vs F24: 1-0 (no_legal_moves, 90 plies)
+341/400 F24 vs asp: 0-1 (no_legal_moves, 34 plies)
+  SPRT pairs 169 score 0.499 LLR -1.00 [-2.94, 2.94]
+342/400 F24 vs asp: 1/2-1/2 (repetition, 47 plies)
+  SPRT pairs 170 score 0.500 LLR -0.83 [-2.94, 2.94]
+343/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+344/400 F24 vs asp: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 171 score 0.500 LLR -0.83 [-2.94, 2.94]
+345/400 asp vs F24: 0-1 (no_legal_moves, 62 plies)
+346/400 F24 vs asp: 0-1 (no_legal_moves, 37 plies)
+  SPRT pairs 172 score 0.501 LLR -0.66 [-2.94, 2.94]
+347/400 asp vs F24: 0-1 (no_legal_moves, 58 plies)
+348/400 F24 vs asp: 0-1 (no_legal_moves, 129 plies)
+  SPRT pairs 173 score 0.501 LLR -0.67 [-2.94, 2.94]
+349/400 asp vs F24: 0-1 (no_legal_moves, 90 plies)
+350/400 asp vs F24: 1-0 (no_legal_moves, 50 plies)
+351/400 F24 vs asp: 0-1 (no_legal_moves, 62 plies)
+  SPRT pairs 174 score 0.501 LLR -0.68 [-2.94, 2.94]
+352/400 F24 vs asp: 0-1 (no_legal_moves, 42 plies)
+  SPRT pairs 175 score 0.501 LLR -0.69 [-2.94, 2.94]
+353/400 F24 vs asp: 0-1 (no_legal_moves, 50 plies)
+  SPRT pairs 176 score 0.501 LLR -0.70 [-2.94, 2.94]
+354/400 asp vs F24: 1-0 (no_legal_moves, 65 plies)
+355/400 F24 vs asp: 1-0 (no_legal_moves, 38 plies)
+  SPRT pairs 177 score 0.501 LLR -0.71 [-2.94, 2.94]
+356/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+357/400 asp vs F24: 1-0 (no_legal_moves, 63 plies)
+358/400 asp vs F24: 0-1 (no_legal_moves, 63 plies)
+359/400 asp vs F24: 1-0 (no_legal_moves, 130 plies)
+360/400 F24 vs asp: 1-0 (no_legal_moves, 75 plies)
+  SPRT pairs 178 score 0.501 LLR -0.72 [-2.94, 2.94]
+361/400 asp vs F24: 0-1 (no_legal_moves, 74 plies)
+362/400 F24 vs asp: 0-1 (no_legal_moves, 55 plies)
+  SPRT pairs 179 score 0.503 LLR -0.54 [-2.94, 2.94]
+363/400 F24 vs asp: 1-0 (no_legal_moves, 83 plies)
+  SPRT pairs 180 score 0.503 LLR -0.55 [-2.94, 2.94]
+364/400 F24 vs asp: 0-1 (no_legal_moves, 115 plies)
+  SPRT pairs 181 score 0.506 LLR -0.20 [-2.94, 2.94]
+365/400 F24 vs asp: 0-1 (no_legal_moves, 129 plies)
+  SPRT pairs 182 score 0.505 LLR -0.20 [-2.94, 2.94]
+366/400 asp vs F24: 1/2-1/2 (repetition, 26 plies)
+367/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+368/400 F24 vs asp: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 183 score 0.504 LLR -0.37 [-2.94, 2.94]
+369/400 asp vs F24: 1-0 (no_legal_moves, 87 plies)
+370/400 asp vs F24: 1/2-1/2 (repetition, 39 plies)
+371/400 asp vs F24: 1-0 (no_legal_moves, 46 plies)
+372/400 F24 vs asp: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 184 score 0.505 LLR -0.21 [-2.94, 2.94]
+373/400 F24 vs asp: 1/2-1/2 (repetition, 51 plies)
+  SPRT pairs 185 score 0.505 LLR -0.21 [-2.94, 2.94]
+374/400 F24 vs asp: 1-0 (no_legal_moves, 41 plies)
+  SPRT pairs 186 score 0.505 LLR -0.22 [-2.94, 2.94]
+375/400 asp vs F24: 1/2-1/2 (repetition, 98 plies)
+376/400 F24 vs asp: 1/2-1/2 (repetition, 61 plies)
+  SPRT pairs 187 score 0.505 LLR -0.23 [-2.94, 2.94]
+377/400 F24 vs asp: 1/2-1/2 (repetition, 57 plies)
+  SPRT pairs 188 score 0.507 LLR -0.07 [-2.94, 2.94]
+378/400 asp vs F24: 0-1 (no_legal_moves, 49 plies)
+379/400 asp vs F24: 0-1 (no_legal_moves, 65 plies)
+380/400 F24 vs asp: 0-1 (no_legal_moves, 48 plies)
+  SPRT pairs 189 score 0.508 LLR +0.09 [-2.94, 2.94]
+381/400 F24 vs asp: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 190 score 0.508 LLR +0.09 [-2.94, 2.94]
+382/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+383/400 asp vs F24: 1/2-1/2 (repetition, 77 plies)
+384/400 asp vs F24: 1-0 (no_legal_moves, 111 plies)
+385/400 F24 vs asp: 1/2-1/2 (repetition, 32 plies)
+  SPRT pairs 191 score 0.508 LLR +0.08 [-2.94, 2.94]
+386/400 F24 vs asp: 1-0 (no_legal_moves, 112 plies)
+  SPRT pairs 192 score 0.505 LLR -0.23 [-2.94, 2.94]
+387/400 asp vs F24: 0-1 (no_legal_moves, 68 plies)
+388/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+389/400 asp vs F24: 0-1 (no_legal_moves, 31 plies)
+390/400 F24 vs asp: 1-0 (no_legal_moves, 75 plies)
+  SPRT pairs 193 score 0.505 LLR -0.24 [-2.94, 2.94]
+391/400 F24 vs asp: 1-0 (no_legal_moves, 116 plies)
+  SPRT pairs 194 score 0.504 LLR -0.40 [-2.94, 2.94]
+392/400 F24 vs asp: 0-1 (no_legal_moves, 29 plies)
+  SPRT pairs 195 score 0.504 LLR -0.40 [-2.94, 2.94]
+393/400 F24 vs asp: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 196 score 0.504 LLR -0.41 [-2.94, 2.94]
+394/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+395/400 F24 vs asp: 0-1 (no_legal_moves, 102 plies)
+  SPRT pairs 197 score 0.505 LLR -0.26 [-2.94, 2.94]
+396/400 asp vs F24: 0-1 (no_legal_moves, 112 plies)
+397/400 asp vs F24: 1/2-1/2 (move_limit, 160 plies)
+398/400 F24 vs asp: 1-0 (no_legal_moves, 56 plies)
+  SPRT pairs 198 score 0.504 LLR -0.41 [-2.94, 2.94]
+399/400 F24 vs asp: 0-1 (no_legal_moves, 44 plies)
+  SPRT pairs 199 score 0.504 LLR -0.42 [-2.94, 2.94]
+400/400 F24 vs asp: 0-1 (no_legal_moves, 106 plies)
+  SPRT pairs 200 score 0.505 LLR -0.27 [-2.94, 2.94]
+sprt-asp-vs-f24 asp vs F24 [clock 10.0+0.1]: 146/112/142 score 0.505 CI [0.484, 0.526] -> not distinguishable from 50% | SPRT: inconclusive (openings exhausted)
+{
+ "asp": {
+  "mean_depth": 7.722352634324466,
+  "mean_nodes": 98006.56794470527,
+  "nps": 346749.47036663303
+ },
+ "F24": {
+  "mean_depth": 7.7842191066188455,
+  "mean_nodes": 98529.17013368112,
+  "nps": 348646.96800664935
+ }
+}
+
+=== 2026-11-29 23:57:10 C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B research/search/xmatch.py --cand tm=1048:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --base F24=24:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --clock 10 0.1 --openings AB --jobs 6 --sprt 0 10 --out runs/sprt-tm-vs-f24
+1/400 tm vs F24: 0-1 (no_legal_moves, 48 plies)
+2/400 tm vs F24: 1/2-1/2 (repetition, 72 plies)
+3/400 tm vs F24: 1-0 (no_legal_moves, 93 plies)
+4/400 tm vs F24: 1/2-1/2 (repetition, 101 plies)
+5/400 tm vs F24: 1-0 (no_legal_moves, 117 plies)
+6/400 tm vs F24: 1/2-1/2 (move_limit, 160 plies)
+7/400 F24 vs tm: 1-0 (no_legal_moves, 117 plies)
+  SPRT pairs 1 score 0.000 LLR +0.00 [-2.94, 2.94]
+8/400 F24 vs tm: 0-1 (no_legal_moves, 84 plies)
+  SPRT pairs 2 score 0.500 LLR -0.00 [-2.94, 2.94]
+9/400 F24 vs tm: 0-1 (no_legal_moves, 134 plies)
+  SPRT pairs 3 score 0.583 LLR +0.02 [-2.94, 2.94]
+10/400 tm vs F24: 1/2-1/2 (repetition, 16 plies)
+11/400 F24 vs tm: 1/2-1/2 (repetition, 60 plies)
+  SPRT pairs 4 score 0.562 LLR +0.02 [-2.94, 2.94]
+12/400 F24 vs tm: 1/2-1/2 (repetition, 124 plies)
+  SPRT pairs 5 score 0.550 LLR +0.03 [-2.94, 2.94]
+13/400 F24 vs tm: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 6 score 0.583 LLR +0.07 [-2.94, 2.94]
+14/400 F24 vs tm: 1/2-1/2 (repetition, 16 plies)
+  SPRT pairs 7 score 0.571 LLR +0.08 [-2.94, 2.94]
+15/400 tm vs F24: 1-0 (no_legal_moves, 19 plies)
+16/400 tm vs F24: 1-0 (no_legal_moves, 36 plies)
+17/400 tm vs F24: 1/2-1/2 (repetition, 34 plies)
+18/400 F24 vs tm: 1-0 (no_legal_moves, 23 plies)
+  SPRT pairs 8 score 0.562 LLR +0.09 [-2.94, 2.94]
+19/400 tm vs F24: 1-0 (no_legal_moves, 81 plies)
+20/400 F24 vs tm: 1/2-1/2 (repetition, 34 plies)
+  SPRT pairs 9 score 0.556 LLR +0.09 [-2.94, 2.94]
+21/400 tm vs F24: 1-0 (no_legal_moves, 110 plies)
+22/400 F24 vs tm: 1-0 (no_legal_moves, 80 plies)
+  SPRT pairs 10 score 0.550 LLR +0.10 [-2.94, 2.94]
+23/400 tm vs F24: 1/2-1/2 (move_limit, 160 plies)
+24/400 tm vs F24: 1/2-1/2 (move_limit, 160 plies)
+25/400 F24 vs tm: 1/2-1/2 (repetition, 38 plies)
+  SPRT pairs 11 score 0.545 LLR +0.11 [-2.94, 2.94]
+26/400 F24 vs tm: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 12 score 0.562 LLR +0.18 [-2.94, 2.94]
+27/400 tm vs F24: 1-0 (no_legal_moves, 67 plies)
+28/400 tm vs F24: 1/2-1/2 (repetition, 132 plies)
+29/400 F24 vs tm: 1/2-1/2 (repetition, 156 plies)
+  SPRT pairs 13 score 0.577 LLR +0.25 [-2.94, 2.94]
+30/400 tm vs F24: 1/2-1/2 (repetition, 43 plies)
+31/400 F24 vs tm: 1/2-1/2 (repetition, 66 plies)
+  SPRT pairs 14 score 0.571 LLR +0.27 [-2.94, 2.94]
+32/400 tm vs F24: 1-0 (no_legal_moves, 25 plies)
+33/400 F24 vs tm: 1-0 (no_legal_moves, 77 plies)
+  SPRT pairs 15 score 0.567 LLR +0.28 [-2.94, 2.94]
+34/400 tm vs F24: 0-1 (no_legal_moves, 96 plies)
+35/400 F24 vs tm: 0-1 (no_legal_moves, 125 plies)
+  SPRT pairs 16 score 0.578 LLR +0.37 [-2.94, 2.94]
+36/400 tm vs F24: 1-0 (no_legal_moves, 24 plies)
+37/400 F24 vs tm: 0-1 (no_legal_moves, 76 plies)
+  SPRT pairs 17 score 0.588 LLR +0.45 [-2.94, 2.94]
+38/400 F24 vs tm: 1-0 (no_legal_moves, 37 plies)
+  SPRT pairs 18 score 0.583 LLR +0.47 [-2.94, 2.94]
+39/400 tm vs F24: 1-0 (no_legal_moves, 69 plies)
+40/400 F24 vs tm: 0-1 (no_legal_moves, 52 plies)
+  SPRT pairs 19 score 0.579 LLR +0.49 [-2.94, 2.94]
+41/400 F24 vs tm: 1-0 (no_legal_moves, 28 plies)
+  SPRT pairs 20 score 0.575 LLR +0.51 [-2.94, 2.94]
+42/400 tm vs F24: 0-1 (no_legal_moves, 37 plies)
+43/400 tm vs F24: 1/2-1/2 (repetition, 71 plies)
+44/400 F24 vs tm: 1-0 (no_legal_moves, 29 plies)
+  SPRT pairs 21 score 0.571 LLR +0.53 [-2.94, 2.94]
+45/400 tm vs F24: 1-0 (no_legal_moves, 76 plies)
+46/400 tm vs F24: 1/2-1/2 (repetition, 34 plies)
+47/400 tm vs F24: 0-1 (no_legal_moves, 74 plies)
+48/400 F24 vs tm: 0-1 (no_legal_moves, 49 plies)
+  SPRT pairs 22 score 0.568 LLR +0.55 [-2.94, 2.94]
+49/400 F24 vs tm: 1/2-1/2 (repetition, 38 plies)
+  SPRT pairs 23 score 0.565 LLR +0.57 [-2.94, 2.94]
+50/400 tm vs F24: 0-1 (no_legal_moves, 49 plies)
+51/400 F24 vs tm: 1/2-1/2 (repetition, 38 plies)
+  SPRT pairs 24 score 0.562 LLR +0.59 [-2.94, 2.94]
+52/400 F24 vs tm: 1-0 (no_legal_moves, 70 plies)
+  SPRT pairs 25 score 0.560 LLR +0.60 [-2.94, 2.94]
+53/400 F24 vs tm: 0-1 (no_legal_moves, 39 plies)
+  SPRT pairs 26 score 0.558 LLR +0.62 [-2.94, 2.94]
+54/400 tm vs F24: 1/2-1/2 (repetition, 48 plies)
+55/400 F24 vs tm: 0-1 (no_legal_moves, 64 plies)
+  SPRT pairs 27 score 0.556 LLR +0.64 [-2.94, 2.94]
+56/400 tm vs F24: 1/2-1/2 (repetition, 28 plies)
+57/400 tm vs F24: 1/2-1/2 (repetition, 81 plies)
+58/400 tm vs F24: 1-0 (no_legal_moves, 60 plies)
+59/400 tm vs F24: 1-0 (no_legal_moves, 78 plies)
+60/400 F24 vs tm: 0-1 (no_legal_moves, 84 plies)
+  SPRT pairs 28 score 0.562 LLR +0.75 [-2.94, 2.94]
+61/400 tm vs F24: 0-1 (no_legal_moves, 101 plies)
+62/400 F24 vs tm: 0-1 (no_legal_moves, 103 plies)
+  SPRT pairs 29 score 0.569 LLR +0.87 [-2.94, 2.94]
+63/400 F24 vs tm: 1-0 (no_legal_moves, 70 plies)
+  SPRT pairs 30 score 0.567 LLR +0.89 [-2.94, 2.94]
+64/400 F24 vs tm: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 31 score 0.565 LLR +0.91 [-2.94, 2.94]
+65/400 tm vs F24: 0-1 (no_legal_moves, 21 plies)
+66/400 F24 vs tm: 1-0 (no_legal_moves, 88 plies)
+  SPRT pairs 32 score 0.562 LLR +0.93 [-2.94, 2.94]
+67/400 F24 vs tm: 0-1 (no_legal_moves, 21 plies)
+  SPRT pairs 33 score 0.561 LLR +0.95 [-2.94, 2.94]
+68/400 tm vs F24: 1/2-1/2 (repetition, 102 plies)
+69/400 F24 vs tm: 0-1 (no_legal_moves, 89 plies)
+  SPRT pairs 34 score 0.559 LLR +0.97 [-2.94, 2.94]
+70/400 tm vs F24: 1/2-1/2 (repetition, 48 plies)
+71/400 tm vs F24: 0-1 (no_legal_moves, 56 plies)
+72/400 tm vs F24: 1-0 (no_legal_moves, 38 plies)
+73/400 F24 vs tm: 0-1 (no_legal_moves, 36 plies)
+  SPRT pairs 35 score 0.557 LLR +0.99 [-2.94, 2.94]
+74/400 F24 vs tm: 0-1 (no_legal_moves, 47 plies)
+  SPRT pairs 36 score 0.562 LLR +1.12 [-2.94, 2.94]
+75/400 F24 vs tm: 0-1 (no_legal_moves, 56 plies)
+  SPRT pairs 37 score 0.568 LLR +1.24 [-2.94, 2.94]
+76/400 tm vs F24: 0-1 (no_legal_moves, 83 plies)
+77/400 tm vs F24: 1-0 (no_legal_moves, 121 plies)
+78/400 tm vs F24: 0-1 (no_legal_moves, 24 plies)
+79/400 tm vs F24: 1-0 (no_legal_moves, 50 plies)
+80/400 F24 vs tm: 0-1 (no_legal_moves, 55 plies)
+  SPRT pairs 38 score 0.566 LLR +1.27 [-2.94, 2.94]
+81/400 F24 vs tm: 1/2-1/2 (repetition, 79 plies)
+  SPRT pairs 39 score 0.571 LLR +1.39 [-2.94, 2.94]
+82/400 F24 vs tm: 0-1 (no_legal_moves, 28 plies)
+  SPRT pairs 40 score 0.569 LLR +1.42 [-2.94, 2.94]
+83/400 tm vs F24: 1-0 (no_legal_moves, 111 plies)
+84/400 F24 vs tm: 1/2-1/2 (repetition, 57 plies)
+  SPRT pairs 41 score 0.573 LLR +1.55 [-2.94, 2.94]
+85/400 tm vs F24: 0-1 (no_legal_moves, 32 plies)
+86/400 tm vs F24: 1-0 (no_legal_moves, 43 plies)
+87/400 F24 vs tm: 1-0 (no_legal_moves, 112 plies)
+  SPRT pairs 42 score 0.571 LLR +1.57 [-2.94, 2.94]
+88/400 F24 vs tm: 0-1 (no_legal_moves, 72 plies)
+  SPRT pairs 43 score 0.581 LLR +1.62 [-2.94, 2.94]
+89/400 tm vs F24: 1/2-1/2 (move_limit, 160 plies)
+90/400 F24 vs tm: 1-0 (no_legal_moves, 49 plies)
+  SPRT pairs 44 score 0.580 LLR +1.65 [-2.94, 2.94]
+91/400 tm vs F24: 0-1 (no_legal_moves, 35 plies)
+92/400 tm vs F24: 0-1 (no_legal_moves, 122 plies)
+93/400 F24 vs tm: 0-1 (no_legal_moves, 94 plies)
+  SPRT pairs 45 score 0.578 LLR +1.67 [-2.94, 2.94]
+94/400 tm vs F24: 1-0 (no_legal_moves, 33 plies)
+95/400 F24 vs tm: 0-1 (no_legal_moves, 33 plies)
+  SPRT pairs 46 score 0.576 LLR +1.70 [-2.94, 2.94]
+96/400 tm vs F24: 1-0 (no_legal_moves, 61 plies)
+97/400 F24 vs tm: 1/2-1/2 (repetition, 66 plies)
+  SPRT pairs 47 score 0.574 LLR +1.73 [-2.94, 2.94]
+98/400 F24 vs tm: 1-0 (no_legal_moves, 31 plies)
+  SPRT pairs 48 score 0.573 LLR +1.75 [-2.94, 2.94]
+99/400 tm vs F24: 1-0 (no_legal_moves, 77 plies)
+100/400 F24 vs tm: 0-1 (no_legal_moves, 92 plies)
+  SPRT pairs 49 score 0.571 LLR +1.78 [-2.94, 2.94]
+101/400 tm vs F24: 1-0 (no_legal_moves, 57 plies)
+102/400 tm vs F24: 1/2-1/2 (repetition, 51 plies)
+103/400 tm vs F24: 1/2-1/2 (repetition, 43 plies)
+104/400 tm vs F24: 1-0 (no_legal_moves, 88 plies)
+105/400 F24 vs tm: 1-0 (no_legal_moves, 61 plies)
+  SPRT pairs 50 score 0.570 LLR +1.80 [-2.94, 2.94]
+106/400 F24 vs tm: 1-0 (no_legal_moves, 129 plies)
+  SPRT pairs 51 score 0.569 LLR +1.82 [-2.94, 2.94]
+107/400 F24 vs tm: 1-0 (no_legal_moves, 51 plies)
+  SPRT pairs 52 score 0.567 LLR +1.85 [-2.94, 2.94]
+108/400 F24 vs tm: 1/2-1/2 (repetition, 46 plies)
+  SPRT pairs 53 score 0.566 LLR +1.87 [-2.94, 2.94]
+109/400 tm vs F24: 1-0 (no_legal_moves, 34 plies)
+110/400 F24 vs tm: 1/2-1/2 (repetition, 67 plies)
+  SPRT pairs 54 score 0.569 LLR +2.01 [-2.94, 2.94]
+111/400 tm vs F24: 1-0 (no_legal_moves, 38 plies)
+112/400 tm vs F24: 1-0 (no_legal_moves, 54 plies)
+113/400 F24 vs tm: 1-0 (no_legal_moves, 24 plies)
+  SPRT pairs 55 score 0.568 LLR +2.03 [-2.94, 2.94]
+114/400 F24 vs tm: 0-1 (no_legal_moves, 133 plies)
+  SPRT pairs 56 score 0.571 LLR +2.16 [-2.94, 2.94]
+115/400 tm vs F24: 1-0 (no_legal_moves, 51 plies)
+116/400 F24 vs tm: 1-0 (no_legal_moves, 26 plies)
+  SPRT pairs 57 score 0.570 LLR +2.19 [-2.94, 2.94]
+117/400 tm vs F24: 1-0 (no_legal_moves, 31 plies)
+118/400 tm vs F24: 1-0 (no_legal_moves, 30 plies)
+119/400 F24 vs tm: 1-0 (no_legal_moves, 17 plies)
+  SPRT pairs 58 score 0.569 LLR +2.22 [-2.94, 2.94]
+120/400 tm vs F24: 1-0 (no_legal_moves, 92 plies)
+121/400 F24 vs tm: 1/2-1/2 (repetition, 79 plies)
+  SPRT pairs 59 score 0.572 LLR +2.35 [-2.94, 2.94]
+122/400 F24 vs tm: 1-0 (no_legal_moves, 20 plies)
+  SPRT pairs 60 score 0.571 LLR +2.38 [-2.94, 2.94]
+123/400 F24 vs tm: 1/2-1/2 (repetition, 67 plies)
+  SPRT pairs 61 score 0.574 LLR +2.51 [-2.94, 2.94]
+124/400 tm vs F24: 1-0 (no_legal_moves, 41 plies)
+125/400 tm vs F24: 1/2-1/2 (move_limit, 160 plies)
+126/400 tm vs F24: 1-0 (no_legal_moves, 71 plies)
+127/400 tm vs F24: 1-0 (no_legal_moves, 87 plies)
+128/400 F24 vs tm: 1-0 (no_legal_moves, 114 plies)
+  SPRT pairs 62 score 0.573 LLR +2.54 [-2.94, 2.94]
+129/400 tm vs F24: 0-1 (no_legal_moves, 114 plies)
+130/400 F24 vs tm: 1-0 (no_legal_moves, 77 plies)
+  SPRT pairs 63 score 0.571 LLR +2.57 [-2.94, 2.94]
+131/400 F24 vs tm: 1-0 (no_legal_moves, 79 plies)
+  SPRT pairs 64 score 0.570 LLR +2.59 [-2.94, 2.94]
+132/400 F24 vs tm: 0-1 (no_legal_moves, 52 plies)
+  SPRT pairs 65 score 0.569 LLR +2.62 [-2.94, 2.94]
+133/400 F24 vs tm: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 66 score 0.568 LLR +2.65 [-2.94, 2.94]
+134/400 F24 vs tm: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 67 score 0.571 LLR +2.79 [-2.94, 2.94]
+135/400 tm vs F24: 0-1 (no_legal_moves, 15 plies)
+136/400 tm vs F24: 1/2-1/2 (move_limit, 160 plies)
+137/400 F24 vs tm: 0-1 (no_legal_moves, 15 plies)
+  SPRT pairs 68 score 0.570 LLR +2.82 [-2.94, 2.94]
+138/400 tm vs F24: 1-0 (no_legal_moves, 99 plies)
+139/400 tm vs F24: 1/2-1/2 (move_limit, 160 plies)
+140/400 F24 vs tm: 0-1 (no_legal_moves, 46 plies)
+  SPRT pairs 69 score 0.572 LLR +2.96 [-2.94, 2.94]
+141/400 tm vs F24: 1-0 (no_legal_moves, 84 plies)
+142/400 tm vs F24: 0-1 (no_legal_moves, 79 plies)
+143/400 tm vs F24: 0-1 (no_legal_moves, 59 plies)
+144/400 F24 vs tm: 1-0 (no_legal_moves, 99 plies)
+  SPRT pairs 70 score 0.571 LLR +2.98 [-2.94, 2.94]
+145/400 F24 vs tm: 0-1 (no_legal_moves, 35 plies)
+  SPRT pairs 71 score 0.570 LLR +3.01 [-2.94, 2.94]
+146/400 F24 vs tm: 1-0 (no_legal_moves, 92 plies)
+  SPRT pairs 72 score 0.569 LLR +3.04 [-2.94, 2.94]
+147/400 F24 vs tm: 0-1 (no_legal_moves, 103 plies)
+  SPRT pairs 73 score 0.572 LLR +3.18 [-2.94, 2.94]
+148/400 F24 vs tm: 1-0 (no_legal_moves, 102 plies)
+  SPRT pairs 74 score 0.564 LLR +2.39 [-2.94, 2.94]
+sprt-tm-vs-f24 tm vs F24 [clock 10.0+0.1]: 62/43/43 score 0.564 CI [0.527, 0.601] -> candidate better | SPRT: H1 accepted (candidate gains)
+{
+ "tm": {
+  "mean_depth": 7.983139752716373,
+  "mean_nodes": 102892.05638816036,
+  "nps": 340518.98509055283
+ },
+ "F24": {
+  "mean_depth": 7.743570489956824,
+  "mean_nodes": 98631.05256241787,
+  "nps": 340927.5670659707
+ }
+}

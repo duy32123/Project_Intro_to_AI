@@ -26,9 +26,15 @@
      XF_CHECKEXT (128) = check extension: a node whose side to move is in check is searched one ply deeper (also at
        d == 0, before quiescence), only while ply + d < MAX_PLY - 8 so the stack stays bounded.
      XF_RFP (256) = reverse futility pruning: non-PV node (beta - alpha == 1), ply > 0, d <= RFP_DEPTH, not in check,
-       |beta| below mate scores and static eval - RFP_MARGIN * d >= beta: return the static eval.
+       |beta| below mate scores and static eval - margin * d >= beta: return the static eval. margin defaults to
+       RFP_MARGIN and can be changed per process with xset_rfp_margin (one engine process = one player).
      XF_ASP (512) = aspiration windows at the root from d >= 4: window +-ASP_DELTA around the previous iteration's
        score; a fail low or fail high widens that side (delta doubles) and searches again.
+     XF_CHECKEXT_PV (2048) / XF_CHECKEXT_DEEP (4096) = lighter check extensions (ignored when XF_CHECKEXT is set):
+       a node in check at ply > 0 is searched one ply deeper only when d >= 1 (never at the horizon: quiescence
+       already searches every evasion), only while the path holds fewer than root_depth / CHECKEXT_LITE_DIV
+       extensions, and only in a PV node (beta - alpha > 1, flag 2048) or with d >= 3 (flag 4096); with both flags
+       either condition suffices.
      XF_TM (1024) = time management helper: the cancel callback may return 2 ("soft limit passed"), which never aborts
        a running iteration but stops the next one from starting. Return value 1 still aborts at once. The limits
        themselves are set by the caller (research/search/xuci.py).
@@ -57,16 +63,22 @@
 #define XF_RFP 256
 #define XF_ASP 512
 #define XF_TM 1024
+#define XF_CHECKEXT_PV 2048
+#define XF_CHECKEXT_DEEP 4096
 #ifndef RFP_DEPTH
 #define RFP_DEPTH 6
 #endif
 #ifndef RFP_MARGIN
 #define RFP_MARGIN 120
 #endif
+#ifndef CHECKEXT_LITE_DIV
+#define CHECKEXT_LITE_DIV 2
+#endif
 #ifndef ASP_DELTA
 #define ASP_DELTA 40
 #endif
 #define MATE_BOUND (MATE_SCORE-1000)
+static int rfp_margin=RFP_MARGIN;
 
 typedef int (*Cancel)(void);
 typedef struct {
@@ -99,6 +111,7 @@ typedef struct {
     uint64_t nodes;
     int aborted,play,with_bounds,flags;
     int no_null[MAX_PLY];
+    int exts[MAX_PLY],root_depth;   /* XF_CHECKEXT_PV/DEEP: extensions used on the path to ply; current iteration */
     uint64_t max_nodes;
     uint32_t gen;
     Entry *tt;
@@ -273,6 +286,12 @@ static int search(Tree *t,int d,int alpha,int beta,int ply){
         checked=attacked(t->b,t->kings[t->side>0],-t->side,1);
         if(checked)d++;
     }
+    else if(!(t->flags&XF_CHECKEXT) && (t->flags&(XF_CHECKEXT_PV|XF_CHECKEXT_DEEP)) && ply && d>0){
+        t->exts[ply]=t->exts[ply-1];
+        checked=attacked(t->b,t->kings[t->side>0],-t->side,1);
+        int where=((t->flags&XF_CHECKEXT_PV) && beta-alpha>1) || ((t->flags&XF_CHECKEXT_DEEP) && d>=3);
+        if(checked && where && CHECKEXT_LITE_DIV*t->exts[ply]<t->root_depth && ply+d<MAX_PLY-8){d++;t->exts[ply]++;}
+    }
     if(!d){
         if(t->play)return quiet_search(t,alpha,beta,ply,3);
         return legal(t->b,t->side,t->kings[t->side>0],1,f->moves)?static_eval(t):-MATE_SCORE+ply;
@@ -293,7 +312,7 @@ static int search(Tree *t,int d,int alpha,int beta,int ply){
     int incheck=checked>=0 ? checked : (t->flags&(XF_NULL|XF_LMR|XF_LMR_SOFT|XF_RFP)) ? attacked(t->b,t->kings[t->side>0],-t->side,1) : 0;
     if((t->flags&XF_RFP) && ply && beta-alpha==1 && d<=RFP_DEPTH && !incheck && beta<MATE_BOUND && beta>-MATE_BOUND){
         int ev=static_eval(t);
-        if(ev-RFP_MARGIN*d>=beta)return ev;
+        if(ev-rfp_margin*d>=beta)return ev;
     }
     if((t->flags&XF_NULL) && ply && d>=3 && !incheck && !t->no_null[ply] && beta<MATE_BOUND && beta>-MATE_BOUND
        && static_eval(t)>=beta && has_pieces(t)){
@@ -341,6 +360,7 @@ static int search(Tree *t,int d,int alpha,int beta,int ply){
     *entry=(Entry){t->key,t->ctx,to_tt(best,ply),d,t->root_ply+ply,choice,best<=orig?3:best>=beta?2:1,t->gen};
     return best;
 }
+EXPORT void xset_rfp_margin(int margin){rfp_margin=margin;}
 EXPORT void *xkeep_new(void){
     Keep *k=calloc(1,sizeof(Keep));if(!k)return 0;
     k->tt=calloc(TT_SIZE,sizeof(Entry));if(!k->tt){free(k);return 0;}
@@ -377,7 +397,7 @@ EXPORT int xsearch(const Piece *board,int side,int redking,int blackking,int sco
     if(!draw(t,0) && legal(t->b,side,t->kings[side>0],1,t->stack[0].moves))out[0]=t->stack[0].moves[0];
     for(int d=1;d<=depth && out[0]>=0;d++){
         if((flags&XF_TM) && d>1 && t->cancel()==2)break;   /* soft limit: do not start another iteration */
-        t->root_pick=-1;
+        t->root_pick=-1;t->root_depth=d;
         int val;
         if((flags&XF_ASP) && d>=4 && out[1]>-MATE_BOUND && out[1]<MATE_BOUND){
             int delta=ASP_DELTA,lo=out[1]-delta,hi=out[1]+delta;

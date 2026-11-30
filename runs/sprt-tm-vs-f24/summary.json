@@ -1,0 +1,45 @@
+{
+  "candidate": "tm",
+  "baseline": "F24",
+  "pairs": 74,
+  "W": 62,
+  "D": 43,
+  "L": 43,
+  "score": 0.5641891891891891,
+  "score_bootstrap_95": [
+    0.527027027027027,
+    0.6013513513513513
+  ],
+  "delta_elo": 44.85070433933371,
+  "delta_elo_bootstrap_95": [
+    18.7986250704894,
+    71.4151980011074
+  ],
+  "verdict": "candidate better",
+  "search": {
+    "tm": {
+      "mean_depth": 7.983139752716373,
+      "mean_nodes": 102892.05638816036,
+      "nps": 340518.98509055283
+    },
+    "F24": {
+      "mean_depth": 7.743570489956824,
+      "mean_nodes": 98631.05256241787,
+      "nps": 340927.5670659707
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160",
+  "sprt": {
+    "elo0": 0.0,
+    "elo1": 10.0,
+    "alpha": 0.05,
+    "beta": 0.05,
+    "pairs": 74,
+    "llr": 2.3851856296191096,
+    "bounds": [
+      -2.9444389791664403,
+      2.9444389791664403
+    ],
+    "verdict": "H1 accepted (candidate gains)"
+  }
+}

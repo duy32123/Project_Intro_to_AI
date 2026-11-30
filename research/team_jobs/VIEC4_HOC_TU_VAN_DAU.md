@@ -4,6 +4,10 @@ Bot mạnh nhất hiện tại là `x128b1_l50` + cờ 24. Việc này cho nó �
 
 Mọi lệnh chạy từ thư mục gốc của repo, trong `.venv` đã cài như việc 3. Mỗi bước đều chạy lại được: bị ngắt thì chạy lại đúng lệnh cũ, nó làm tiếp từ chỗ dở.
 
+## Kết quả vòng 1 (đã chạy, 2026-11-30)
+
+**Không có lợi.** dg1 với `x128b1_l50` (cờ 24): 139/113/148, **−8 Elo [−22; 6]**, LLR −2,71, hết 200 khai cuộc. Mạng đối chứng (train y hệt nhưng không có thế mới): 133/135/132, +1 [−13; 15]. Mạng có học được thế của chính nó (MSE trên các thế đó 0,0171 → 0,0159), nhưng không đổi thành Elo. Nhiều khả năng là vì ở độ sâu khoảng 9–10, search đã che phần lớn lỗi tĩnh nhỏ, và 125k thế chỉ chiếm khoảng 3% số mẫu khi train. Số liệu ở `research/team_jobs/results/dagger-r1/summary.json`.
+
 ## Lệnh
 
 ```

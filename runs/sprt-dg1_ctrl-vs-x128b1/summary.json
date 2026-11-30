@@ -1,0 +1,45 @@
+{
+  "candidate": "dg1_ctrl",
+  "baseline": "X128",
+  "pairs": 200,
+  "W": 133,
+  "D": 135,
+  "L": 132,
+  "score": 0.50125,
+  "score_bootstrap_95": [
+    0.48125,
+    0.52125
+  ],
+  "delta_elo": 0.8685907733736115,
+  "delta_elo_bootstrap_95": [
+    -13.034946881436815,
+    14.77491240205391
+  ],
+  "verdict": "not distinguishable from 50%",
+  "search": {
+    "dg1_ctrl": {
+      "mean_depth": 9.720671106557377,
+      "mean_nodes": 391033.7001152664,
+      "nps": 1411406.371096071
+    },
+    "X128": {
+      "mean_depth": 9.717267430693386,
+      "mean_nodes": 392029.76406940265,
+      "nps": 1413575.238043842
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160",
+  "sprt": {
+    "elo0": 0.0,
+    "elo1": 10.0,
+    "alpha": 0.05,
+    "beta": 0.05,
+    "pairs": 200,
+    "llr": -0.8420246865087742,
+    "bounds": [
+      -2.9444389791664403,
+      2.9444389791664403
+    ],
+    "verdict": "inconclusive (openings exhausted)"
+  }
+}

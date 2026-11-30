@@ -1,0 +1,1 @@
+{"red": "B1304", "black": "C1304m160", "result": "0-1", "reason": "no_legal_moves", "fen": "1rb2a3/4k4/8b/p1p1p1p1p/9/1c4B2/P1P1c1P1P/6N2/9/RNBAKA2R b - - 0 1", "moves": ["b4e4"], "clocks": {"1": 10.0, "-1": 10.094188900000153}, "traces": [{"side": -1, "elapsed": 0.005811099999846192, "clock_before": 10.0, "clock_after": 9.994188900000154, "depth": 1, "nodes": 124, "time": 0}]}

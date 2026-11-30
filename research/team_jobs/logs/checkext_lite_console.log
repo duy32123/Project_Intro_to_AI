@@ -1,0 +1,1454 @@
+[11:28:07] Python 3.11.9 on Windows-10-10.0.26300-SP0, 16 logical CPUs
+[11:28:07] ok   numpy
+[11:28:10] ok   torch
+[11:28:11] ok   GPU NVIDIA GeForce RTX 5050 Laptop GPU, 8.0 GB (job 3 trains on it)
+[11:28:11] ok   net E (cellE_v2.bin) matches
+[11:28:11] ok   disk free 84 GB (job 2 needs ~6 GB more: data.bin 11.1 GB + shards ~5.1 GB)
+[11:28:11]      clock jobs: use the number of PHYSICAL performance cores (xmatch allows at most 8 here)
+[11:28:11]      Intel 12th-14th gen / Core Ultra: count only P-cores (e.g. i7-13700H = 6, i9-13900HX = 8)
+[11:28:11] $ C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B research/nnue/xnet.py build --width 128 --out C:\Users\PC\Downloads\XiangqiLab_Elo\engine\native\local\xtree-x128b1.dll
+built C:\Users\PC\Downloads\XiangqiLab_Elo\engine\native\local\xtree-x128b1.dll
+[11:28:11] $ C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B research/nnue/xnet.py verify --width 128 --out C:\Users\PC\Downloads\XiangqiLab_Elo\engine\native\local\xtree-x128b1.dll
+xnet verify width 128: 9168 evaluations equal (push + pop), 40 random games
+[11:28:15] flags=24 depth=7 signature=ae6c70cb72c5a3fe nodes=1897748 seconds=2.20
+[11:28:23] flags=88 depth=7 signature=08aeba7cc4e97101 nodes=4988222 seconds=8.14
+[11:28:23] bench signatures match the reference machine (same search, node for node)
+[11:28:24] setup done -> research/team_jobs/results/setup.json
+[11:28:24] $ C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B research/search/xmatch.py --cand C3352=3352:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --base B1304=1304:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --clock 10 0.1 --pairs 500 --openings ABC --jobs 6 --sprt 0 10 --out runs/sprt-f3352-vs-f1304
+1/1000 C3352 vs B1304: 0-1 (no_legal_moves, 16 plies)
+2/1000 B1304 vs C3352: 0-1 (no_legal_moves, 16 plies)
+  SPRT pairs 1 score 0.500 LLR +0.00 [-2.94, 2.94]
+3/1000 C3352 vs B1304: 1-0 (no_legal_moves, 69 plies)
+4/1000 C3352 vs B1304: 0-1 (no_legal_moves, 91 plies)
+5/1000 C3352 vs B1304: 1-0 (no_legal_moves, 87 plies)
+6/1000 C3352 vs B1304: 1-0 (no_legal_moves, 101 plies)
+7/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+8/1000 B1304 vs C3352: 1/2-1/2 (repetition, 35 plies)
+  SPRT pairs 2 score 0.375 LLR -0.24 [-2.94, 2.94]
+9/1000 B1304 vs C3352: 1-0 (no_legal_moves, 85 plies)
+  SPRT pairs 3 score 0.417 LLR -0.28 [-2.94, 2.94]
+10/1000 B1304 vs C3352: 1-0 (no_legal_moves, 65 plies)
+  SPRT pairs 4 score 0.438 LLR -0.34 [-2.94, 2.94]
+11/1000 B1304 vs C3352: 0-1 (no_legal_moves, 72 plies)
+  SPRT pairs 5 score 0.550 LLR +0.05 [-2.94, 2.94]
+12/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+13/1000 C3352 vs B1304: 1-0 (no_legal_moves, 71 plies)
+14/1000 B1304 vs C3352: 0-1 (no_legal_moves, 116 plies)
+  SPRT pairs 6 score 0.583 LLR +0.12 [-2.94, 2.94]
+15/1000 C3352 vs B1304: 1/2-1/2 (repetition, 56 plies)
+16/1000 C3352 vs B1304: 1/2-1/2 (repetition, 68 plies)
+17/1000 C3352 vs B1304: 1/2-1/2 (repetition, 91 plies)
+18/1000 B1304 vs C3352: 1-0 (no_legal_moves, 148 plies)
+  SPRT pairs 7 score 0.536 LLR +0.05 [-2.94, 2.94]
+19/1000 B1304 vs C3352: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 8 score 0.531 LLR +0.05 [-2.94, 2.94]
+20/1000 C3352 vs B1304: 0-1 (no_legal_moves, 1 plies)
+21/1000 C3352 vs B1304: 0-1 (no_legal_moves, 63 plies)
+22/1000 B1304 vs C3352: 0-1 (no_legal_moves, 1 plies)
+  SPRT pairs 9 score 0.528 LLR +0.06 [-2.94, 2.94]
+23/1000 B1304 vs C3352: 1-0 (no_legal_moves, 82 plies)
+  SPRT pairs 10 score 0.500 LLR -0.02 [-2.94, 2.94]
+24/1000 B1304 vs C3352: 1/2-1/2 (repetition, 40 plies)
+  SPRT pairs 11 score 0.500 LLR -0.03 [-2.94, 2.94]
+25/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 12 score 0.500 LLR -0.03 [-2.94, 2.94]
+26/1000 C3352 vs B1304: 1/2-1/2 (repetition, 70 plies)
+27/1000 B1304 vs C3352: 0-1 (no_legal_moves, 81 plies)
+  SPRT pairs 13 score 0.500 LLR -0.03 [-2.94, 2.94]
+28/1000 C3352 vs B1304: 1-0 (no_legal_moves, 104 plies)
+29/1000 C3352 vs B1304: 1-0 (no_legal_moves, 85 plies)
+30/1000 C3352 vs B1304: 1/2-1/2 (repetition, 112 plies)
+31/1000 C3352 vs B1304: 1-0 (no_legal_moves, 45 plies)
+32/1000 B1304 vs C3352: 1-0 (no_legal_moves, 55 plies)
+  SPRT pairs 14 score 0.482 LLR -0.13 [-2.94, 2.94]
+33/1000 B1304 vs C3352: 1-0 (no_legal_moves, 25 plies)
+  SPRT pairs 15 score 0.483 LLR -0.14 [-2.94, 2.94]
+34/1000 B1304 vs C3352: 1-0 (no_legal_moves, 47 plies)
+  SPRT pairs 16 score 0.484 LLR -0.15 [-2.94, 2.94]
+35/1000 C3352 vs B1304: 0-1 (no_legal_moves, 34 plies)
+36/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+37/1000 B1304 vs C3352: 1-0 (no_legal_moves, 152 plies)
+  SPRT pairs 17 score 0.485 LLR -0.16 [-2.94, 2.94]
+38/1000 B1304 vs C3352: 1/2-1/2 (repetition, 138 plies)
+  SPRT pairs 18 score 0.486 LLR -0.18 [-2.94, 2.94]
+39/1000 C3352 vs B1304: 1-0 (no_legal_moves, 67 plies)
+40/1000 B1304 vs C3352: 0-1 (no_legal_moves, 38 plies)
+  SPRT pairs 19 score 0.487 LLR -0.19 [-2.94, 2.94]
+41/1000 C3352 vs B1304: 0-1 (no_legal_moves, 60 plies)
+42/1000 C3352 vs B1304: 1-0 (no_legal_moves, 21 plies)
+43/1000 C3352 vs B1304: 1/2-1/2 (repetition, 84 plies)
+44/1000 C3352 vs B1304: 1-0 (no_legal_moves, 61 plies)
+45/1000 B1304 vs C3352: 1-0 (no_legal_moves, 132 plies)
+  SPRT pairs 20 score 0.475 LLR -0.30 [-2.94, 2.94]
+46/1000 B1304 vs C3352: 1-0 (no_legal_moves, 15 plies)
+  SPRT pairs 21 score 0.476 LLR -0.32 [-2.94, 2.94]
+47/1000 B1304 vs C3352: 1/2-1/2 (repetition, 103 plies)
+  SPRT pairs 22 score 0.489 LLR -0.19 [-2.94, 2.94]
+48/1000 B1304 vs C3352: 0-1 (no_legal_moves, 86 plies)
+  SPRT pairs 23 score 0.489 LLR -0.20 [-2.94, 2.94]
+49/1000 C3352 vs B1304: 0-1 (no_legal_moves, 37 plies)
+50/1000 C3352 vs B1304: 0-1 (no_legal_moves, 41 plies)
+51/1000 C3352 vs B1304: 0-1 (no_legal_moves, 87 plies)
+52/1000 C3352 vs B1304: 1/2-1/2 (repetition, 93 plies)
+53/1000 B1304 vs C3352: 0-1 (no_legal_moves, 149 plies)
+  SPRT pairs 24 score 0.500 LLR -0.08 [-2.94, 2.94]
+54/1000 B1304 vs C3352: 1-0 (no_legal_moves, 135 plies)
+  SPRT pairs 25 score 0.500 LLR -0.09 [-2.94, 2.94]
+55/1000 B1304 vs C3352: 0-1 (no_legal_moves, 41 plies)
+  SPRT pairs 26 score 0.500 LLR -0.09 [-2.94, 2.94]
+56/1000 B1304 vs C3352: 0-1 (no_legal_moves, 63 plies)
+  SPRT pairs 27 score 0.500 LLR -0.10 [-2.94, 2.94]
+57/1000 B1304 vs C3352: 1/2-1/2 (repetition, 78 plies)
+  SPRT pairs 28 score 0.491 LLR -0.22 [-2.94, 2.94]
+58/1000 B1304 vs C3352: 1/2-1/2 (repetition, 75 plies)
+  SPRT pairs 29 score 0.491 LLR -0.24 [-2.94, 2.94]
+59/1000 C3352 vs B1304: 1-0 (no_legal_moves, 105 plies)
+60/1000 C3352 vs B1304: 1-0 (no_legal_moves, 62 plies)
+61/1000 C3352 vs B1304: 1/2-1/2 (repetition, 155 plies)
+62/1000 C3352 vs B1304: 1-0 (no_legal_moves, 49 plies)
+63/1000 C3352 vs B1304: 0-1 (no_legal_moves, 130 plies)
+64/1000 B1304 vs C3352: 1-0 (no_legal_moves, 56 plies)
+  SPRT pairs 30 score 0.492 LLR -0.25 [-2.94, 2.94]
+65/1000 C3352 vs B1304: 1-0 (no_legal_moves, 124 plies)
+66/1000 B1304 vs C3352: 1-0 (no_legal_moves, 109 plies)
+  SPRT pairs 31 score 0.492 LLR -0.26 [-2.94, 2.94]
+67/1000 B1304 vs C3352: 1/2-1/2 (repetition, 76 plies)
+  SPRT pairs 32 score 0.492 LLR -0.27 [-2.94, 2.94]
+68/1000 B1304 vs C3352: 1-0 (no_legal_moves, 65 plies)
+  SPRT pairs 33 score 0.492 LLR -0.29 [-2.94, 2.94]
+69/1000 B1304 vs C3352: 1-0 (no_legal_moves, 50 plies)
+  SPRT pairs 34 score 0.493 LLR -0.30 [-2.94, 2.94]
+70/1000 C3352 vs B1304: 1-0 (no_legal_moves, 37 plies)
+71/1000 C3352 vs B1304: 1-0 (no_legal_moves, 41 plies)
+72/1000 B1304 vs C3352: 0-1 (no_legal_moves, 76 plies)
+  SPRT pairs 35 score 0.493 LLR -0.31 [-2.94, 2.94]
+73/1000 C3352 vs B1304: 1-0 (no_legal_moves, 87 plies)
+74/1000 C3352 vs B1304: 1-0 (no_legal_moves, 45 plies)
+75/1000 B1304 vs C3352: 1-0 (no_legal_moves, 39 plies)
+  SPRT pairs 36 score 0.493 LLR -0.33 [-2.94, 2.94]
+76/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+77/1000 C3352 vs B1304: 1-0 (no_legal_moves, 56 plies)
+78/1000 B1304 vs C3352: 1-0 (no_legal_moves, 139 plies)
+  SPRT pairs 37 score 0.493 LLR -0.34 [-2.94, 2.94]
+79/1000 B1304 vs C3352: 1/2-1/2 (repetition, 31 plies)
+  SPRT pairs 38 score 0.493 LLR -0.35 [-2.94, 2.94]
+80/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 39 score 0.500 LLR -0.18 [-2.94, 2.94]
+81/1000 B1304 vs C3352: 1-0 (no_legal_moves, 87 plies)
+  SPRT pairs 40 score 0.500 LLR -0.19 [-2.94, 2.94]
+82/1000 C3352 vs B1304: 1-0 (no_legal_moves, 86 plies)
+83/1000 B1304 vs C3352: 1-0 (no_legal_moves, 70 plies)
+  SPRT pairs 41 score 0.500 LLR -0.20 [-2.94, 2.94]
+84/1000 C3352 vs B1304: 0-1 (no_legal_moves, 43 plies)
+85/1000 C3352 vs B1304: 1-0 (no_legal_moves, 100 plies)
+86/1000 C3352 vs B1304: 1/2-1/2 (repetition, 124 plies)
+87/1000 C3352 vs B1304: 1-0 (no_legal_moves, 70 plies)
+88/1000 B1304 vs C3352: 1/2-1/2 (repetition, 98 plies)
+  SPRT pairs 42 score 0.506 LLR -0.03 [-2.94, 2.94]
+89/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+90/1000 B1304 vs C3352: 1-0 (no_legal_moves, 26 plies)
+  SPRT pairs 43 score 0.506 LLR -0.04 [-2.94, 2.94]
+91/1000 B1304 vs C3352: 1-0 (no_legal_moves, 82 plies)
+  SPRT pairs 44 score 0.506 LLR -0.04 [-2.94, 2.94]
+92/1000 C3352 vs B1304: 0-1 (no_legal_moves, 51 plies)
+93/1000 B1304 vs C3352: 1-0 (no_legal_moves, 100 plies)
+  SPRT pairs 45 score 0.500 LLR -0.21 [-2.94, 2.94]
+94/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 46 score 0.495 LLR -0.36 [-2.94, 2.94]
+95/1000 B1304 vs C3352: 1/2-1/2 (repetition, 94 plies)
+  SPRT pairs 47 score 0.495 LLR -0.37 [-2.94, 2.94]
+96/1000 C3352 vs B1304: 0-1 (no_legal_moves, 62 plies)
+97/1000 B1304 vs C3352: 0-1 (no_legal_moves, 69 plies)
+  SPRT pairs 48 score 0.495 LLR -0.39 [-2.94, 2.94]
+98/1000 C3352 vs B1304: 1-0 (no_legal_moves, 55 plies)
+99/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+100/1000 C3352 vs B1304: 0-1 (no_legal_moves, 117 plies)
+101/1000 B1304 vs C3352: 0-1 (no_legal_moves, 56 plies)
+  SPRT pairs 49 score 0.495 LLR -0.40 [-2.94, 2.94]
+102/1000 C3352 vs B1304: 0-1 (no_legal_moves, 95 plies)
+103/1000 B1304 vs C3352: 1-0 (no_legal_moves, 53 plies)
+  SPRT pairs 50 score 0.495 LLR -0.41 [-2.94, 2.94]
+104/1000 C3352 vs B1304: 1-0 (no_legal_moves, 111 plies)
+105/1000 B1304 vs C3352: 0-1 (no_legal_moves, 49 plies)
+  SPRT pairs 51 score 0.495 LLR -0.43 [-2.94, 2.94]
+106/1000 B1304 vs C3352: 0-1 (no_legal_moves, 99 plies)
+  SPRT pairs 52 score 0.495 LLR -0.44 [-2.94, 2.94]
+107/1000 B1304 vs C3352: 1-0 (no_legal_moves, 110 plies)
+  SPRT pairs 53 score 0.491 LLR -0.60 [-2.94, 2.94]
+108/1000 C3352 vs B1304: 0-1 (no_legal_moves, 11 plies)
+109/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+110/1000 C3352 vs B1304: 1/2-1/2 (repetition, 82 plies)
+111/1000 C3352 vs B1304: 0-1 (no_legal_moves, 29 plies)
+112/1000 B1304 vs C3352: 1-0 (no_legal_moves, 71 plies)
+  SPRT pairs 54 score 0.491 LLR -0.62 [-2.94, 2.94]
+113/1000 B1304 vs C3352: 1-0 (no_legal_moves, 25 plies)
+  SPRT pairs 55 score 0.486 LLR -0.77 [-2.94, 2.94]
+114/1000 C3352 vs B1304: 1-0 (no_legal_moves, 74 plies)
+115/1000 B1304 vs C3352: 1-0 (no_legal_moves, 64 plies)
+  SPRT pairs 56 score 0.478 LLR -0.94 [-2.94, 2.94]
+116/1000 C3352 vs B1304: 1-0 (no_legal_moves, 55 plies)
+117/1000 C3352 vs B1304: 1-0 (no_legal_moves, 37 plies)
+118/1000 B1304 vs C3352: 1/2-1/2 (repetition, 132 plies)
+  SPRT pairs 57 score 0.478 LLR -0.97 [-2.94, 2.94]
+119/1000 B1304 vs C3352: 1-0 (no_legal_moves, 48 plies)
+  SPRT pairs 58 score 0.478 LLR -0.99 [-2.94, 2.94]
+120/1000 B1304 vs C3352: 0-1 (no_legal_moves, 133 plies)
+  SPRT pairs 59 score 0.479 LLR -1.01 [-2.94, 2.94]
+121/1000 C3352 vs B1304: 0-1 (no_legal_moves, 58 plies)
+122/1000 B1304 vs C3352: 1-0 (no_legal_moves, 43 plies)
+  SPRT pairs 60 score 0.479 LLR -1.03 [-2.94, 2.94]
+123/1000 C3352 vs B1304: 0-1 (no_legal_moves, 31 plies)
+124/1000 B1304 vs C3352: 1-0 (no_legal_moves, 85 plies)
+  SPRT pairs 61 score 0.480 LLR -1.05 [-2.94, 2.94]
+125/1000 C3352 vs B1304: 1-0 (no_legal_moves, 63 plies)
+126/1000 B1304 vs C3352: 0-1 (no_legal_moves, 72 plies)
+  SPRT pairs 62 score 0.480 LLR -1.07 [-2.94, 2.94]
+127/1000 B1304 vs C3352: 0-1 (no_legal_moves, 33 plies)
+  SPRT pairs 63 score 0.480 LLR -1.09 [-2.94, 2.94]
+128/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+129/1000 C3352 vs B1304: 1-0 (no_legal_moves, 52 plies)
+130/1000 C3352 vs B1304: 0-1 (no_legal_moves, 138 plies)
+131/1000 B1304 vs C3352: 1-0 (no_legal_moves, 77 plies)
+  SPRT pairs 64 score 0.480 LLR -1.11 [-2.94, 2.94]
+132/1000 C3352 vs B1304: 0-1 (no_legal_moves, 70 plies)
+133/1000 B1304 vs C3352: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 65 score 0.481 LLR -1.14 [-2.94, 2.94]
+134/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+135/1000 C3352 vs B1304: 1-0 (no_legal_moves, 54 plies)
+136/1000 B1304 vs C3352: 1-0 (no_legal_moves, 153 plies)
+  SPRT pairs 66 score 0.477 LLR -1.28 [-2.94, 2.94]
+137/1000 B1304 vs C3352: 0-1 (no_legal_moves, 64 plies)
+  SPRT pairs 67 score 0.478 LLR -1.30 [-2.94, 2.94]
+138/1000 C3352 vs B1304: 0-1 (no_legal_moves, 51 plies)
+139/1000 B1304 vs C3352: 0-1 (no_legal_moves, 156 plies)
+  SPRT pairs 68 score 0.478 LLR -1.33 [-2.94, 2.94]
+140/1000 B1304 vs C3352: 1-0 (no_legal_moves, 39 plies)
+  SPRT pairs 69 score 0.475 LLR -1.47 [-2.94, 2.94]
+141/1000 B1304 vs C3352: 1-0 (no_legal_moves, 32 plies)
+  SPRT pairs 70 score 0.475 LLR -1.49 [-2.94, 2.94]
+142/1000 C3352 vs B1304: 0-1 (no_legal_moves, 19 plies)
+143/1000 B1304 vs C3352: 0-1 (no_legal_moves, 15 plies)
+  SPRT pairs 71 score 0.475 LLR -1.52 [-2.94, 2.94]
+144/1000 C3352 vs B1304: 0-1 (no_legal_moves, 43 plies)
+145/1000 C3352 vs B1304: 0-1 (no_legal_moves, 86 plies)
+146/1000 B1304 vs C3352: 0-1 (no_legal_moves, 55 plies)
+  SPRT pairs 72 score 0.476 LLR -1.55 [-2.94, 2.94]
+147/1000 C3352 vs B1304: 1-0 (no_legal_moves, 114 plies)
+148/1000 C3352 vs B1304: 1-0 (no_legal_moves, 100 plies)
+149/1000 B1304 vs C3352: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 73 score 0.476 LLR -1.57 [-2.94, 2.94]
+150/1000 B1304 vs C3352: 1/2-1/2 (repetition, 31 plies)
+  SPRT pairs 74 score 0.480 LLR -1.36 [-2.94, 2.94]
+151/1000 C3352 vs B1304: 0-1 (no_legal_moves, 44 plies)
+152/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+153/1000 B1304 vs C3352: 0-1 (no_legal_moves, 140 plies)
+  SPRT pairs 75 score 0.480 LLR -1.38 [-2.94, 2.94]
+154/1000 B1304 vs C3352: 0-1 (no_legal_moves, 42 plies)
+  SPRT pairs 76 score 0.480 LLR -1.40 [-2.94, 2.94]
+155/1000 B1304 vs C3352: 1-0 (no_legal_moves, 94 plies)
+  SPRT pairs 77 score 0.481 LLR -1.43 [-2.94, 2.94]
+156/1000 C3352 vs B1304: 1-0 (no_legal_moves, 24 plies)
+157/1000 C3352 vs B1304: 1-0 (no_legal_moves, 87 plies)
+158/1000 C3352 vs B1304: 1-0 (no_legal_moves, 94 plies)
+159/1000 C3352 vs B1304: 1-0 (no_legal_moves, 26 plies)
+160/1000 B1304 vs C3352: 0-1 (no_legal_moves, 83 plies)
+  SPRT pairs 78 score 0.484 LLR -1.22 [-2.94, 2.94]
+161/1000 B1304 vs C3352: 1-0 (no_legal_moves, 36 plies)
+  SPRT pairs 79 score 0.484 LLR -1.24 [-2.94, 2.94]
+162/1000 B1304 vs C3352: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 80 score 0.491 LLR -0.79 [-2.94, 2.94]
+163/1000 B1304 vs C3352: 1-0 (no_legal_moves, 90 plies)
+  SPRT pairs 81 score 0.491 LLR -0.80 [-2.94, 2.94]
+164/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+165/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 82 score 0.494 LLR -0.64 [-2.94, 2.94]
+166/1000 C3352 vs B1304: 1-0 (no_legal_moves, 71 plies)
+167/1000 C3352 vs B1304: 1-0 (no_legal_moves, 145 plies)
+168/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+169/1000 B1304 vs C3352: 0-1 (no_legal_moves, 28 plies)
+  SPRT pairs 83 score 0.500 LLR -0.32 [-2.94, 2.94]
+170/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+171/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 84 score 0.500 LLR -0.32 [-2.94, 2.94]
+172/1000 C3352 vs B1304: 1/2-1/2 (repetition, 123 plies)
+173/1000 C3352 vs B1304: 0-1 (no_legal_moves, 34 plies)
+174/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 85 score 0.503 LLR -0.19 [-2.94, 2.94]
+175/1000 B1304 vs C3352: 0-1 (no_legal_moves, 103 plies)
+  SPRT pairs 86 score 0.506 LLR -0.06 [-2.94, 2.94]
+176/1000 B1304 vs C3352: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 87 score 0.503 LLR -0.19 [-2.94, 2.94]
+177/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+178/1000 B1304 vs C3352: 1/2-1/2 (repetition, 123 plies)
+  SPRT pairs 88 score 0.503 LLR -0.20 [-2.94, 2.94]
+179/1000 C3352 vs B1304: 0-1 (no_legal_moves, 35 plies)
+180/1000 C3352 vs B1304: 0-1 (no_legal_moves, 40 plies)
+181/1000 B1304 vs C3352: 0-1 (no_legal_moves, 134 plies)
+  SPRT pairs 89 score 0.503 LLR -0.21 [-2.94, 2.94]
+182/1000 B1304 vs C3352: 0-1 (no_legal_moves, 49 plies)
+  SPRT pairs 90 score 0.503 LLR -0.21 [-2.94, 2.94]
+183/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+184/1000 C3352 vs B1304: 1/2-1/2 (repetition, 140 plies)
+185/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 91 score 0.503 LLR -0.22 [-2.94, 2.94]
+186/1000 B1304 vs C3352: 0-1 (no_legal_moves, 58 plies)
+  SPRT pairs 92 score 0.503 LLR -0.22 [-2.94, 2.94]
+187/1000 B1304 vs C3352: 1/2-1/2 (repetition, 44 plies)
+  SPRT pairs 93 score 0.503 LLR -0.23 [-2.94, 2.94]
+188/1000 C3352 vs B1304: 1-0 (no_legal_moves, 86 plies)
+189/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+190/1000 C3352 vs B1304: 0-1 (no_legal_moves, 52 plies)
+191/1000 B1304 vs C3352: 1/2-1/2 (repetition, 52 plies)
+  SPRT pairs 94 score 0.503 LLR -0.24 [-2.94, 2.94]
+192/1000 C3352 vs B1304: 0-1 (no_legal_moves, 66 plies)
+193/1000 C3352 vs B1304: 1/2-1/2 (repetition, 36 plies)
+194/1000 B1304 vs C3352: 1-0 (no_legal_moves, 55 plies)
+  SPRT pairs 95 score 0.500 LLR -0.37 [-2.94, 2.94]
+195/1000 B1304 vs C3352: 1-0 (no_legal_moves, 76 plies)
+  SPRT pairs 96 score 0.500 LLR -0.38 [-2.94, 2.94]
+196/1000 B1304 vs C3352: 0-1 (no_legal_moves, 66 plies)
+  SPRT pairs 97 score 0.500 LLR -0.39 [-2.94, 2.94]
+197/1000 B1304 vs C3352: 0-1 (no_legal_moves, 92 plies)
+  SPRT pairs 98 score 0.500 LLR -0.40 [-2.94, 2.94]
+198/1000 C3352 vs B1304: 1-0 (no_legal_moves, 157 plies)
+199/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 99 score 0.500 LLR -0.41 [-2.94, 2.94]
+200/1000 C3352 vs B1304: 0-1 (no_legal_moves, 52 plies)
+201/1000 C3352 vs B1304: 1-0 (no_legal_moves, 34 plies)
+202/1000 C3352 vs B1304: 0-1 (no_legal_moves, 82 plies)
+203/1000 C3352 vs B1304: 0-1 (no_legal_moves, 112 plies)
+204/1000 C3352 vs B1304: 1-0 (no_legal_moves, 44 plies)
+205/1000 B1304 vs C3352: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 100 score 0.500 LLR -0.41 [-2.94, 2.94]
+206/1000 B1304 vs C3352: 0-1 (no_legal_moves, 62 plies)
+  SPRT pairs 101 score 0.500 LLR -0.42 [-2.94, 2.94]
+207/1000 B1304 vs C3352: 0-1 (no_legal_moves, 44 plies)
+  SPRT pairs 102 score 0.500 LLR -0.43 [-2.94, 2.94]
+208/1000 B1304 vs C3352: 1-0 (no_legal_moves, 108 plies)
+  SPRT pairs 103 score 0.500 LLR -0.44 [-2.94, 2.94]
+209/1000 B1304 vs C3352: 1-0 (no_legal_moves, 44 plies)
+  SPRT pairs 104 score 0.500 LLR -0.45 [-2.94, 2.94]
+210/1000 B1304 vs C3352: 1/2-1/2 (repetition, 156 plies)
+  SPRT pairs 105 score 0.498 LLR -0.59 [-2.94, 2.94]
+211/1000 C3352 vs B1304: 1-0 (no_legal_moves, 26 plies)
+212/1000 C3352 vs B1304: 1/2-1/2 (repetition, 143 plies)
+213/1000 C3352 vs B1304: 1-0 (no_legal_moves, 124 plies)
+214/1000 C3352 vs B1304: 0-1 (no_legal_moves, 50 plies)
+215/1000 C3352 vs B1304: 0-1 (no_legal_moves, 36 plies)
+216/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+217/1000 B1304 vs C3352: 1-0 (no_legal_moves, 76 plies)
+  SPRT pairs 106 score 0.498 LLR -0.60 [-2.94, 2.94]
+218/1000 B1304 vs C3352: 1/2-1/2 (repetition, 43 plies)
+  SPRT pairs 107 score 0.500 LLR -0.45 [-2.94, 2.94]
+219/1000 B1304 vs C3352: 0-1 (no_legal_moves, 46 plies)
+  SPRT pairs 108 score 0.500 LLR -0.46 [-2.94, 2.94]
+220/1000 B1304 vs C3352: 1/2-1/2 (repetition, 94 plies)
+  SPRT pairs 109 score 0.500 LLR -0.47 [-2.94, 2.94]
+221/1000 B1304 vs C3352: 0-1 (no_legal_moves, 98 plies)
+  SPRT pairs 110 score 0.500 LLR -0.48 [-2.94, 2.94]
+222/1000 B1304 vs C3352: 0-1 (no_legal_moves, 96 plies)
+  SPRT pairs 111 score 0.502 LLR -0.33 [-2.94, 2.94]
+223/1000 C3352 vs B1304: 0-1 (no_legal_moves, 93 plies)
+224/1000 C3352 vs B1304: 0-1 (no_legal_moves, 91 plies)
+225/1000 C3352 vs B1304: 0-1 (no_legal_moves, 96 plies)
+226/1000 C3352 vs B1304: 1-0 (no_legal_moves, 56 plies)
+227/1000 C3352 vs B1304: 1/2-1/2 (repetition, 73 plies)
+228/1000 B1304 vs C3352: 0-1 (no_legal_moves, 37 plies)
+  SPRT pairs 112 score 0.502 LLR -0.33 [-2.94, 2.94]
+229/1000 C3352 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+230/1000 B1304 vs C3352: 0-1 (no_legal_moves, 141 plies)
+  SPRT pairs 113 score 0.502 LLR -0.34 [-2.94, 2.94]
+231/1000 B1304 vs C3352: 1-0 (no_legal_moves, 62 plies)
+  SPRT pairs 114 score 0.502 LLR -0.35 [-2.94, 2.94]
+232/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 115 score 0.500 LLR -0.50 [-2.94, 2.94]
+233/1000 C3352 vs B1304: 0-1 (no_legal_moves, 90 plies)
+234/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 116 score 0.500 LLR -0.51 [-2.94, 2.94]
+235/1000 C3352 vs B1304: 1-0 (no_legal_moves, 33 plies)
+236/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 117 score 0.500 LLR -0.52 [-2.94, 2.94]
+237/1000 B1304 vs C3352: 1-0 (no_legal_moves, 17 plies)
+  SPRT pairs 118 score 0.500 LLR -0.52 [-2.94, 2.94]
+238/1000 C3352 vs B1304: 1-0 (no_legal_moves, 71 plies)
+239/1000 C3352 vs B1304: 1-0 (no_legal_moves, 29 plies)
+240/1000 C3352 vs B1304: 0-1 (no_legal_moves, 110 plies)
+241/1000 C3352 vs B1304: 1/2-1/2 (repetition, 62 plies)
+242/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 119 score 0.498 LLR -0.67 [-2.94, 2.94]
+243/1000 B1304 vs C3352: 1-0 (no_legal_moves, 35 plies)
+  SPRT pairs 120 score 0.498 LLR -0.68 [-2.94, 2.94]
+244/1000 C3352 vs B1304: 0-1 (no_legal_moves, 62 plies)
+245/1000 C3352 vs B1304: 0-1 (no_legal_moves, 24 plies)
+246/1000 B1304 vs C3352: 1-0 (no_legal_moves, 149 plies)
+  SPRT pairs 121 score 0.498 LLR -0.69 [-2.94, 2.94]
+247/1000 C3352 vs B1304: 1-0 (no_legal_moves, 45 plies)
+248/1000 B1304 vs C3352: 1/2-1/2 (repetition, 70 plies)
+  SPRT pairs 122 score 0.498 LLR -0.70 [-2.94, 2.94]
+249/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 123 score 0.496 LLR -0.85 [-2.94, 2.94]
+250/1000 B1304 vs C3352: 0-1 (no_legal_moves, 34 plies)
+  SPRT pairs 124 score 0.496 LLR -0.86 [-2.94, 2.94]
+251/1000 B1304 vs C3352: 0-1 (no_legal_moves, 70 plies)
+  SPRT pairs 125 score 0.496 LLR -0.88 [-2.94, 2.94]
+252/1000 C3352 vs B1304: 1-0 (no_legal_moves, 27 plies)
+253/1000 C3352 vs B1304: 1/2-1/2 (repetition, 36 plies)
+254/1000 C3352 vs B1304: 1-0 (no_legal_moves, 133 plies)
+255/1000 B1304 vs C3352: 1-0 (no_legal_moves, 91 plies)
+  SPRT pairs 126 score 0.496 LLR -0.89 [-2.94, 2.94]
+256/1000 C3352 vs B1304: 1-0 (no_legal_moves, 114 plies)
+257/1000 B1304 vs C3352: 1-0 (no_legal_moves, 27 plies)
+  SPRT pairs 127 score 0.496 LLR -0.90 [-2.94, 2.94]
+258/1000 B1304 vs C3352: 1/2-1/2 (repetition, 22 plies)
+  SPRT pairs 128 score 0.496 LLR -0.91 [-2.94, 2.94]
+259/1000 C3352 vs B1304: 0-1 (no_legal_moves, 158 plies)
+260/1000 B1304 vs C3352: 1-0 (no_legal_moves, 57 plies)
+  SPRT pairs 129 score 0.496 LLR -0.92 [-2.94, 2.94]
+261/1000 C3352 vs B1304: 0-1 (no_legal_moves, 60 plies)
+262/1000 C3352 vs B1304: 0-1 (no_legal_moves, 73 plies)
+263/1000 B1304 vs C3352: 1-0 (no_legal_moves, 106 plies)
+  SPRT pairs 130 score 0.496 LLR -0.93 [-2.94, 2.94]
+264/1000 C3352 vs B1304: 0-1 (no_legal_moves, 104 plies)
+265/1000 B1304 vs C3352: 0-1 (no_legal_moves, 66 plies)
+  SPRT pairs 131 score 0.496 LLR -0.95 [-2.94, 2.94]
+266/1000 C3352 vs B1304: 1-0 (no_legal_moves, 55 plies)
+267/1000 B1304 vs C3352: 0-1 (no_legal_moves, 64 plies)
+  SPRT pairs 132 score 0.496 LLR -0.96 [-2.94, 2.94]
+268/1000 C3352 vs B1304: 0-1 (no_legal_moves, 27 plies)
+269/1000 C3352 vs B1304: 1-0 (no_legal_moves, 17 plies)
+270/1000 C3352 vs B1304: 0-1 (no_legal_moves, 43 plies)
+271/1000 B1304 vs C3352: 0-1 (no_legal_moves, 89 plies)
+  SPRT pairs 133 score 0.496 LLR -0.97 [-2.94, 2.94]
+272/1000 B1304 vs C3352: 1-0 (no_legal_moves, 23 plies)
+  SPRT pairs 134 score 0.496 LLR -0.98 [-2.94, 2.94]
+273/1000 B1304 vs C3352: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 135 score 0.496 LLR -0.99 [-2.94, 2.94]
+274/1000 B1304 vs C3352: 0-1 (no_legal_moves, 47 plies)
+  SPRT pairs 136 score 0.496 LLR -1.01 [-2.94, 2.94]
+275/1000 B1304 vs C3352: 1-0 (no_legal_moves, 38 plies)
+  SPRT pairs 137 score 0.493 LLR -1.26 [-2.94, 2.94]
+276/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 138 score 0.491 LLR -1.40 [-2.94, 2.94]
+277/1000 C3352 vs B1304: 1-0 (no_legal_moves, 55 plies)
+278/1000 C3352 vs B1304: 0-1 (no_legal_moves, 40 plies)
+279/1000 C3352 vs B1304: 1-0 (no_legal_moves, 25 plies)
+280/1000 C3352 vs B1304: 0-1 (no_legal_moves, 158 plies)
+281/1000 C3352 vs B1304: 1-0 (no_legal_moves, 91 plies)
+282/1000 B1304 vs C3352: 1-0 (no_legal_moves, 71 plies)
+  SPRT pairs 139 score 0.491 LLR -1.42 [-2.94, 2.94]
+283/1000 C3352 vs B1304: 0-1 (time, 152 plies)
+284/1000 B1304 vs C3352: 0-1 (no_legal_moves, 64 plies)
+  SPRT pairs 140 score 0.491 LLR -1.43 [-2.94, 2.94]
+285/1000 B1304 vs C3352: 1-0 (no_legal_moves, 63 plies)
+  SPRT pairs 141 score 0.491 LLR -1.45 [-2.94, 2.94]
+286/1000 B1304 vs C3352: 1-0 (no_legal_moves, 49 plies)
+  SPRT pairs 142 score 0.491 LLR -1.46 [-2.94, 2.94]
+287/1000 C3352 vs B1304: 1-0 (no_legal_moves, 65 plies)
+288/1000 B1304 vs C3352: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 143 score 0.488 LLR -1.67 [-2.94, 2.94]
+289/1000 C3352 vs B1304: 1/2-1/2 (repetition, 81 plies)
+290/1000 C3352 vs B1304: 1/2-1/2 (repetition, 92 plies)
+291/1000 B1304 vs C3352: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 144 score 0.486 LLR -1.81 [-2.94, 2.94]
+292/1000 C3352 vs B1304: 1-0 (no_legal_moves, 104 plies)
+293/1000 C3352 vs B1304: 1-0 (no_legal_moves, 57 plies)
+294/1000 C3352 vs B1304: 0-1 (no_legal_moves, 43 plies)
+295/1000 B1304 vs C3352: 1-0 (no_legal_moves, 81 plies)
+[11:55:42] Python 3.11.9 on Windows-10-10.0.26300-SP0, 16 logical CPUs
+[11:55:42] ok   numpy
+[11:55:45] ok   torch
+[11:55:46] ok   GPU NVIDIA GeForce RTX 5050 Laptop GPU, 8.0 GB (job 3 trains on it)
+[11:55:46] ok   net E (cellE_v2.bin) matches
+[11:55:46] ok   disk free 84 GB (job 2 needs ~6 GB more: data.bin 11.1 GB + shards ~5.1 GB)
+[11:55:46]      clock jobs: use the number of PHYSICAL performance cores (xmatch allows at most 8 here)
+[11:55:46]      Intel 12th-14th gen / Core Ultra: count only P-cores (e.g. i7-13700H = 6, i9-13900HX = 8)
+[11:55:46] $ C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B research/nnue/xnet.py build --width 128 --out C:\Users\PC\Downloads\XiangqiLab_Elo\engine\native\local\xtree-x128b1.dll
+built C:\Users\PC\Downloads\XiangqiLab_Elo\engine\native\local\xtree-x128b1.dll
+[11:55:46] $ C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B research/nnue/xnet.py verify --width 128 --out C:\Users\PC\Downloads\XiangqiLab_Elo\engine\native\local\xtree-x128b1.dll
+xnet verify width 128: 9168 evaluations equal (push + pop), 40 random games
+[11:55:51] flags=24 depth=7 signature=ae6c70cb72c5a3fe nodes=1897748 seconds=1.97
+[11:55:58] flags=88 depth=7 signature=08aeba7cc4e97101 nodes=4988222 seconds=7.44
+[11:55:58] bench signatures match the reference machine (same search, node for node)
+[11:55:58] setup done -> research/team_jobs/results/setup.json
+[11:55:58] $ C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B research/search/xmatch.py --cand C5400=5400:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --base B1304=1304:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --clock 10 0.1 --pairs 500 --openings ABC --jobs 6 --sprt 0 10 --out runs/sprt-f5400-vs-f1304
+1/1000 C5400 vs B1304: 0-1 (no_legal_moves, 20 plies)
+2/1000 C5400 vs B1304: 1-0 (no_legal_moves, 31 plies)
+3/1000 C5400 vs B1304: 1/2-1/2 (repetition, 49 plies)
+4/1000 C5400 vs B1304: 1-0 (no_legal_moves, 61 plies)
+5/1000 C5400 vs B1304: 1-0 (no_legal_moves, 65 plies)
+6/1000 B1304 vs C5400: 0-1 (no_legal_moves, 26 plies)
+  SPRT pairs 1 score 0.500 LLR +0.00 [-2.94, 2.94]
+7/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+8/1000 B1304 vs C5400: 1-0 (no_legal_moves, 67 plies)
+  SPRT pairs 2 score 0.500 LLR -0.21 [-2.94, 2.94]
+9/1000 B1304 vs C5400: 1-0 (no_legal_moves, 55 plies)
+  SPRT pairs 3 score 0.500 LLR -0.31 [-2.94, 2.94]
+10/1000 B1304 vs C5400: 0-1 (no_legal_moves, 39 plies)
+  SPRT pairs 4 score 0.562 LLR +0.27 [-2.94, 2.94]
+11/1000 C5400 vs B1304: 1-0 (no_legal_moves, 98 plies)
+12/1000 B1304 vs C5400: 0-1 (no_legal_moves, 154 plies)
+  SPRT pairs 5 score 0.600 LLR +0.45 [-2.94, 2.94]
+13/1000 B1304 vs C5400: 1/2-1/2 (repetition, 120 plies)
+  SPRT pairs 6 score 0.625 LLR +0.65 [-2.94, 2.94]
+14/1000 C5400 vs B1304: 1-0 (no_legal_moves, 77 plies)
+15/1000 C5400 vs B1304: 0-1 (no_legal_moves, 55 plies)
+16/1000 C5400 vs B1304: 1/2-1/2 (repetition, 41 plies)
+17/1000 C5400 vs B1304: 1/2-1/2 (repetition, 70 plies)
+18/1000 C5400 vs B1304: 0-1 (no_legal_moves, 71 plies)
+19/1000 B1304 vs C5400: 1-0 (no_legal_moves, 90 plies)
+  SPRT pairs 7 score 0.607 LLR +0.66 [-2.94, 2.94]
+20/1000 B1304 vs C5400: 1/2-1/2 (repetition, 35 plies)
+  SPRT pairs 8 score 0.562 LLR +0.23 [-2.94, 2.94]
+21/1000 C5400 vs B1304: 0-1 (no_legal_moves, 1 plies)
+22/1000 B1304 vs C5400: 0-1 (no_legal_moves, 1 plies)
+  SPRT pairs 9 score 0.556 LLR +0.25 [-2.94, 2.94]
+23/1000 B1304 vs C5400: 1-0 (no_legal_moves, 83 plies)
+  SPRT pairs 10 score 0.550 LLR +0.27 [-2.94, 2.94]
+24/1000 B1304 vs C5400: 1/2-1/2 (repetition, 43 plies)
+  SPRT pairs 11 score 0.545 LLR +0.29 [-2.94, 2.94]
+25/1000 C5400 vs B1304: 1/2-1/2 (repetition, 32 plies)
+26/1000 B1304 vs C5400: 0-1 (no_legal_moves, 90 plies)
+  SPRT pairs 12 score 0.562 LLR +0.43 [-2.94, 2.94]
+27/1000 C5400 vs B1304: 0-1 (no_legal_moves, 53 plies)
+28/1000 C5400 vs B1304: 1/2-1/2 (repetition, 85 plies)
+29/1000 B1304 vs C5400: 0-1 (no_legal_moves, 123 plies)
+  SPRT pairs 13 score 0.558 LLR +0.46 [-2.94, 2.94]
+30/1000 B1304 vs C5400: 1/2-1/2 (repetition, 52 plies)
+  SPRT pairs 14 score 0.554 LLR +0.48 [-2.94, 2.94]
+31/1000 C5400 vs B1304: 1-0 (no_legal_moves, 93 plies)
+32/1000 C5400 vs B1304: 0-1 (no_legal_moves, 26 plies)
+33/1000 B1304 vs C5400: 1-0 (no_legal_moves, 62 plies)
+  SPRT pairs 15 score 0.533 LLR +0.24 [-2.94, 2.94]
+34/1000 B1304 vs C5400: 1/2-1/2 (repetition, 71 plies)
+  SPRT pairs 16 score 0.516 LLR +0.07 [-2.94, 2.94]
+35/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+36/1000 B1304 vs C5400: 0-1 (no_legal_moves, 24 plies)
+  SPRT pairs 17 score 0.515 LLR +0.07 [-2.94, 2.94]
+37/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+38/1000 B1304 vs C5400: 1-0 (no_legal_moves, 61 plies)
+  SPRT pairs 18 score 0.500 LLR -0.07 [-2.94, 2.94]
+39/1000 C5400 vs B1304: 0-1 (no_legal_moves, 64 plies)
+40/1000 B1304 vs C5400: 1-0 (no_legal_moves, 157 plies)
+  SPRT pairs 19 score 0.500 LLR -0.07 [-2.94, 2.94]
+41/1000 C5400 vs B1304: 0-1 (no_legal_moves, 85 plies)
+42/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+43/1000 C5400 vs B1304: 1-0 (no_legal_moves, 21 plies)
+44/1000 B1304 vs C5400: 1/2-1/2 (repetition, 103 plies)
+  SPRT pairs 20 score 0.500 LLR -0.08 [-2.94, 2.94]
+45/1000 C5400 vs B1304: 1-0 (no_legal_moves, 65 plies)
+46/1000 B1304 vs C5400: 1-0 (no_legal_moves, 17 plies)
+  SPRT pairs 21 score 0.500 LLR -0.09 [-2.94, 2.94]
+47/1000 B1304 vs C5400: 0-1 (no_legal_moves, 102 plies)
+  SPRT pairs 22 score 0.500 LLR -0.10 [-2.94, 2.94]
+48/1000 B1304 vs C5400: 1-0 (no_legal_moves, 47 plies)
+  SPRT pairs 23 score 0.489 LLR -0.25 [-2.94, 2.94]
+49/1000 B1304 vs C5400: 1/2-1/2 (repetition, 95 plies)
+  SPRT pairs 24 score 0.479 LLR -0.38 [-2.94, 2.94]
+50/1000 C5400 vs B1304: 0-1 (no_legal_moves, 27 plies)
+51/1000 B1304 vs C5400: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 25 score 0.480 LLR -0.40 [-2.94, 2.94]
+52/1000 C5400 vs B1304: 0-1 (no_legal_moves, 101 plies)
+53/1000 C5400 vs B1304: 0-1 (no_legal_moves, 41 plies)
+54/1000 B1304 vs C5400: 0-1 (no_legal_moves, 31 plies)
+  SPRT pairs 26 score 0.481 LLR -0.42 [-2.94, 2.94]
+55/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+56/1000 B1304 vs C5400: 1-0 (no_legal_moves, 64 plies)
+  SPRT pairs 27 score 0.463 LLR -0.55 [-2.94, 2.94]
+57/1000 C5400 vs B1304: 0-1 (no_legal_moves, 152 plies)
+58/1000 C5400 vs B1304: 1-0 (no_legal_moves, 36 plies)
+59/1000 B1304 vs C5400: 1/2-1/2 (repetition, 80 plies)
+  SPRT pairs 28 score 0.455 LLR -0.66 [-2.94, 2.94]
+60/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+61/1000 B1304 vs C5400: 1-0 (no_legal_moves, 106 plies)
+  SPRT pairs 29 score 0.448 LLR -0.77 [-2.94, 2.94]
+62/1000 B1304 vs C5400: 1-0 (no_legal_moves, 44 plies)
+  SPRT pairs 30 score 0.450 LLR -0.80 [-2.94, 2.94]
+63/1000 B1304 vs C5400: 0-1 (no_legal_moves, 62 plies)
+  SPRT pairs 31 score 0.452 LLR -0.83 [-2.94, 2.94]
+64/1000 C5400 vs B1304: 1-0 (no_legal_moves, 91 plies)
+65/1000 B1304 vs C5400: 1/2-1/2 (repetition, 62 plies)
+  SPRT pairs 32 score 0.453 LLR -0.86 [-2.94, 2.94]
+66/1000 C5400 vs B1304: 0-1 (no_legal_moves, 94 plies)
+67/1000 C5400 vs B1304: 1-0 (no_legal_moves, 34 plies)
+68/1000 B1304 vs C5400: 1/2-1/2 (repetition, 31 plies)
+  SPRT pairs 33 score 0.447 LLR -0.97 [-2.94, 2.94]
+69/1000 C5400 vs B1304: 1-0 (no_legal_moves, 55 plies)
+70/1000 B1304 vs C5400: 1-0 (no_legal_moves, 42 plies)
+  SPRT pairs 34 score 0.449 LLR -1.00 [-2.94, 2.94]
+71/1000 C5400 vs B1304: 1-0 (no_legal_moves, 121 plies)
+72/1000 B1304 vs C5400: 1-0 (no_legal_moves, 97 plies)
+  SPRT pairs 35 score 0.450 LLR -1.03 [-2.94, 2.94]
+73/1000 C5400 vs B1304: 0-1 (no_legal_moves, 62 plies)
+74/1000 B1304 vs C5400: 1-0 (no_legal_moves, 55 plies)
+  SPRT pairs 36 score 0.451 LLR -1.06 [-2.94, 2.94]
+75/1000 C5400 vs B1304: 1-0 (no_legal_moves, 51 plies)
+76/1000 C5400 vs B1304: 1-0 (no_legal_moves, 58 plies)
+77/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+78/1000 B1304 vs C5400: 1-0 (no_legal_moves, 39 plies)
+  SPRT pairs 37 score 0.453 LLR -1.10 [-2.94, 2.94]
+79/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 38 score 0.461 LLR -0.91 [-2.94, 2.94]
+80/1000 B1304 vs C5400: 1/2-1/2 (repetition, 160 plies)
+  SPRT pairs 39 score 0.455 LLR -1.03 [-2.94, 2.94]
+81/1000 B1304 vs C5400: 1-0 (no_legal_moves, 50 plies)
+  SPRT pairs 40 score 0.456 LLR -1.06 [-2.94, 2.94]
+82/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+83/1000 B1304 vs C5400: 1-0 (no_legal_moves, 85 plies)
+  SPRT pairs 41 score 0.451 LLR -1.17 [-2.94, 2.94]
+84/1000 C5400 vs B1304: 1-0 (no_legal_moves, 102 plies)
+85/1000 C5400 vs B1304: 1/2-1/2 (repetition, 122 plies)
+86/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+87/1000 B1304 vs C5400: 1/2-1/2 (repetition, 63 plies)
+  SPRT pairs 42 score 0.452 LLR -1.20 [-2.94, 2.94]
+88/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+89/1000 C5400 vs B1304: 1-0 (no_legal_moves, 98 plies)
+90/1000 B1304 vs C5400: 1/2-1/2 (repetition, 57 plies)
+  SPRT pairs 43 score 0.453 LLR -1.23 [-2.94, 2.94]
+91/1000 B1304 vs C5400: 1/2-1/2 (repetition, 85 plies)
+  SPRT pairs 44 score 0.455 LLR -1.27 [-2.94, 2.94]
+92/1000 B1304 vs C5400: 1-0 (no_legal_moves, 112 plies)
+  SPRT pairs 45 score 0.456 LLR -1.30 [-2.94, 2.94]
+93/1000 C5400 vs B1304: 0-1 (no_legal_moves, 69 plies)
+94/1000 B1304 vs C5400: 1-0 (no_legal_moves, 48 plies)
+  SPRT pairs 46 score 0.457 LLR -1.33 [-2.94, 2.94]
+95/1000 C5400 vs B1304: 0-1 (no_legal_moves, 60 plies)
+96/1000 B1304 vs C5400: 0-1 (no_legal_moves, 121 plies)
+  SPRT pairs 47 score 0.463 LLR -1.13 [-2.94, 2.94]
+97/1000 C5400 vs B1304: 1-0 (no_legal_moves, 15 plies)
+98/1000 B1304 vs C5400: 0-1 (no_legal_moves, 77 plies)
+  SPRT pairs 48 score 0.464 LLR -1.16 [-2.94, 2.94]
+99/1000 C5400 vs B1304: 0-1 (no_legal_moves, 95 plies)
+100/1000 C5400 vs B1304: 1/2-1/2 (repetition, 28 plies)
+101/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+102/1000 B1304 vs C5400: 1-0 (no_legal_moves, 51 plies)
+  SPRT pairs 49 score 0.464 LLR -1.19 [-2.94, 2.94]
+103/1000 B1304 vs C5400: 0-1 (no_legal_moves, 58 plies)
+  SPRT pairs 50 score 0.465 LLR -1.21 [-2.94, 2.94]
+104/1000 B1304 vs C5400: 0-1 (no_legal_moves, 39 plies)
+  SPRT pairs 51 score 0.471 LLR -1.03 [-2.94, 2.94]
+105/1000 C5400 vs B1304: 0-1 (no_legal_moves, 110 plies)
+106/1000 B1304 vs C5400: 0-1 (no_legal_moves, 117 plies)
+  SPRT pairs 52 score 0.471 LLR -1.05 [-2.94, 2.94]
+107/1000 B1304 vs C5400: 0-1 (no_legal_moves, 101 plies)
+  SPRT pairs 53 score 0.476 LLR -0.88 [-2.94, 2.94]
+108/1000 C5400 vs B1304: 1/2-1/2 (repetition, 50 plies)
+109/1000 C5400 vs B1304: 1/2-1/2 (repetition, 104 plies)
+110/1000 C5400 vs B1304: 1-0 (no_legal_moves, 125 plies)
+111/1000 B1304 vs C5400: 1/2-1/2 (repetition, 21 plies)
+  SPRT pairs 54 score 0.477 LLR -0.90 [-2.94, 2.94]
+112/1000 C5400 vs B1304: 0-1 (no_legal_moves, 33 plies)
+113/1000 C5400 vs B1304: 1-0 (no_legal_moves, 84 plies)
+114/1000 B1304 vs C5400: 0-1 (no_legal_moves, 112 plies)
+  SPRT pairs 55 score 0.477 LLR -0.92 [-2.94, 2.94]
+115/1000 B1304 vs C5400: 1/2-1/2 (repetition, 42 plies)
+  SPRT pairs 56 score 0.482 LLR -0.76 [-2.94, 2.94]
+116/1000 B1304 vs C5400: 1/2-1/2 (repetition, 56 plies)
+  SPRT pairs 57 score 0.482 LLR -0.78 [-2.94, 2.94]
+117/1000 C5400 vs B1304: 1-0 (no_legal_moves, 31 plies)
+118/1000 C5400 vs B1304: 0-1 (no_legal_moves, 39 plies)
+119/1000 B1304 vs C5400: 1-0 (no_legal_moves, 37 plies)
+  SPRT pairs 58 score 0.483 LLR -0.80 [-2.94, 2.94]
+120/1000 B1304 vs C5400: 1-0 (no_legal_moves, 64 plies)
+  SPRT pairs 59 score 0.483 LLR -0.82 [-2.94, 2.94]
+121/1000 C5400 vs B1304: 0-1 (no_legal_moves, 52 plies)
+122/1000 B1304 vs C5400: 0-1 (no_legal_moves, 131 plies)
+  SPRT pairs 60 score 0.483 LLR -0.83 [-2.94, 2.94]
+123/1000 C5400 vs B1304: 1-0 (no_legal_moves, 147 plies)
+124/1000 B1304 vs C5400: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 61 score 0.484 LLR -0.85 [-2.94, 2.94]
+125/1000 C5400 vs B1304: 1-0 (no_legal_moves, 39 plies)
+126/1000 B1304 vs C5400: 0-1 (no_legal_moves, 52 plies)
+  SPRT pairs 62 score 0.484 LLR -0.87 [-2.94, 2.94]
+127/1000 C5400 vs B1304: 1-0 (no_legal_moves, 24 plies)
+128/1000 C5400 vs B1304: 1-0 (no_legal_moves, 129 plies)
+129/1000 C5400 vs B1304: 1/2-1/2 (repetition, 121 plies)
+130/1000 B1304 vs C5400: 1/2-1/2 (repetition, 50 plies)
+  SPRT pairs 63 score 0.488 LLR -0.70 [-2.94, 2.94]
+131/1000 B1304 vs C5400: 1-0 (no_legal_moves, 87 plies)
+  SPRT pairs 64 score 0.488 LLR -0.72 [-2.94, 2.94]
+132/1000 C5400 vs B1304: 0-1 (no_legal_moves, 58 plies)
+133/1000 B1304 vs C5400: 1-0 (no_legal_moves, 102 plies)
+  SPRT pairs 65 score 0.488 LLR -0.73 [-2.94, 2.94]
+134/1000 B1304 vs C5400: 1-0 (no_legal_moves, 67 plies)
+  SPRT pairs 66 score 0.489 LLR -0.75 [-2.94, 2.94]
+135/1000 C5400 vs B1304: 1-0 (no_legal_moves, 48 plies)
+136/1000 C5400 vs B1304: 1-0 (no_legal_moves, 101 plies)
+137/1000 B1304 vs C5400: 0-1 (no_legal_moves, 90 plies)
+  SPRT pairs 67 score 0.489 LLR -0.76 [-2.94, 2.94]
+138/1000 B1304 vs C5400: 0-1 (no_legal_moves, 152 plies)
+  SPRT pairs 68 score 0.493 LLR -0.60 [-2.94, 2.94]
+139/1000 C5400 vs B1304: 0-1 (no_legal_moves, 19 plies)
+140/1000 C5400 vs B1304: 0-1 (no_legal_moves, 64 plies)
+141/1000 B1304 vs C5400: 1-0 (no_legal_moves, 62 plies)
+  SPRT pairs 69 score 0.493 LLR -0.61 [-2.94, 2.94]
+142/1000 B1304 vs C5400: 1/2-1/2 (repetition, 39 plies)
+  SPRT pairs 70 score 0.496 LLR -0.45 [-2.94, 2.94]
+143/1000 C5400 vs B1304: 0-1 (no_legal_moves, 111 plies)
+144/1000 C5400 vs B1304: 1/2-1/2 (repetition, 51 plies)
+145/1000 B1304 vs C5400: 0-1 (no_legal_moves, 15 plies)
+  SPRT pairs 71 score 0.496 LLR -0.46 [-2.94, 2.94]
+146/1000 C5400 vs B1304: 0-1 (no_legal_moves, 27 plies)
+147/1000 B1304 vs C5400: 1/2-1/2 (repetition, 28 plies)
+  SPRT pairs 72 score 0.497 LLR -0.47 [-2.94, 2.94]
+148/1000 B1304 vs C5400: 0-1 (no_legal_moves, 15 plies)
+  SPRT pairs 73 score 0.497 LLR -0.48 [-2.94, 2.94]
+149/1000 B1304 vs C5400: 0-1 (no_legal_moves, 68 plies)
+  SPRT pairs 74 score 0.497 LLR -0.49 [-2.94, 2.94]
+150/1000 C5400 vs B1304: 0-1 (no_legal_moves, 43 plies)
+151/1000 B1304 vs C5400: 0-1 (no_legal_moves, 93 plies)
+  SPRT pairs 75 score 0.497 LLR -0.51 [-2.94, 2.94]
+152/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+153/1000 C5400 vs B1304: 0-1 (no_legal_moves, 54 plies)
+154/1000 C5400 vs B1304: 1-0 (no_legal_moves, 20 plies)
+155/1000 B1304 vs C5400: 1/2-1/2 (repetition, 96 plies)
+  SPRT pairs 76 score 0.493 LLR -0.66 [-2.94, 2.94]
+156/1000 C5400 vs B1304: 1-0 (no_legal_moves, 114 plies)
+157/1000 B1304 vs C5400: 0-1 (no_legal_moves, 38 plies)
+  SPRT pairs 77 score 0.494 LLR -0.67 [-2.94, 2.94]
+158/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+159/1000 B1304 vs C5400: 1-0 (no_legal_moves, 32 plies)
+  SPRT pairs 78 score 0.494 LLR -0.68 [-2.94, 2.94]
+160/1000 C5400 vs B1304: 1-0 (no_legal_moves, 38 plies)
+161/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 79 score 0.494 LLR -0.70 [-2.94, 2.94]
+162/1000 B1304 vs C5400: 1/2-1/2 (repetition, 129 plies)
+  SPRT pairs 80 score 0.497 LLR -0.52 [-2.94, 2.94]
+163/1000 B1304 vs C5400: 1-0 (no_legal_moves, 107 plies)
+  SPRT pairs 81 score 0.494 LLR -0.67 [-2.94, 2.94]
+164/1000 B1304 vs C5400: 1-0 (no_legal_moves, 40 plies)
+  SPRT pairs 82 score 0.494 LLR -0.69 [-2.94, 2.94]
+165/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+166/1000 C5400 vs B1304: 1-0 (no_legal_moves, 129 plies)
+167/1000 C5400 vs B1304: 0-1 (no_legal_moves, 66 plies)
+168/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+169/1000 C5400 vs B1304: 1/2-1/2 (repetition, 104 plies)
+170/1000 B1304 vs C5400: 1/2-1/2 (repetition, 91 plies)
+  SPRT pairs 83 score 0.494 LLR -0.70 [-2.94, 2.94]
+171/1000 B1304 vs C5400: 0-1 (no_legal_moves, 28 plies)
+  SPRT pairs 84 score 0.494 LLR -0.71 [-2.94, 2.94]
+172/1000 B1304 vs C5400: 1/2-1/2 (repetition, 108 plies)
+  SPRT pairs 85 score 0.497 LLR -0.54 [-2.94, 2.94]
+173/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+174/1000 C5400 vs B1304: 0-1 (no_legal_moves, 18 plies)
+175/1000 B1304 vs C5400: 0-1 (no_legal_moves, 65 plies)
+  SPRT pairs 86 score 0.500 LLR -0.38 [-2.94, 2.94]
+176/1000 B1304 vs C5400: 1/2-1/2 (repetition, 86 plies)
+  SPRT pairs 87 score 0.500 LLR -0.39 [-2.94, 2.94]
+177/1000 C5400 vs B1304: 0-1 (no_legal_moves, 75 plies)
+178/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+179/1000 B1304 vs C5400: 1/2-1/2 (repetition, 100 plies)
+  SPRT pairs 88 score 0.497 LLR -0.54 [-2.94, 2.94]
+180/1000 C5400 vs B1304: 1/2-1/2 (repetition, 84 plies)
+181/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 89 score 0.497 LLR -0.55 [-2.94, 2.94]
+182/1000 C5400 vs B1304: 0-1 (no_legal_moves, 58 plies)
+183/1000 B1304 vs C5400: 0-1 (no_legal_moves, 65 plies)
+  SPRT pairs 90 score 0.497 LLR -0.56 [-2.94, 2.94]
+184/1000 B1304 vs C5400: 1/2-1/2 (repetition, 39 plies)
+  SPRT pairs 91 score 0.497 LLR -0.57 [-2.94, 2.94]
+185/1000 C5400 vs B1304: 1/2-1/2 (repetition, 66 plies)
+186/1000 B1304 vs C5400: 1/2-1/2 (repetition, 99 plies)
+  SPRT pairs 92 score 0.497 LLR -0.59 [-2.94, 2.94]
+187/1000 B1304 vs C5400: 0-1 (no_legal_moves, 82 plies)
+  SPRT pairs 93 score 0.497 LLR -0.60 [-2.94, 2.94]
+188/1000 C5400 vs B1304: 0-1 (no_legal_moves, 38 plies)
+189/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+190/1000 B1304 vs C5400: 1-0 (no_legal_moves, 49 plies)
+  SPRT pairs 94 score 0.495 LLR -0.75 [-2.94, 2.94]
+191/1000 C5400 vs B1304: 1-0 (no_legal_moves, 116 plies)
+192/1000 B1304 vs C5400: 1/2-1/2 (repetition, 21 plies)
+  SPRT pairs 95 score 0.495 LLR -0.76 [-2.94, 2.94]
+193/1000 C5400 vs B1304: 1/2-1/2 (repetition, 34 plies)
+194/1000 C5400 vs B1304: 0-1 (no_legal_moves, 76 plies)
+195/1000 B1304 vs C5400: 0-1 (no_legal_moves, 44 plies)
+  SPRT pairs 96 score 0.495 LLR -0.77 [-2.94, 2.94]
+196/1000 B1304 vs C5400: 1-0 (no_legal_moves, 64 plies)
+  SPRT pairs 97 score 0.495 LLR -0.79 [-2.94, 2.94]
+197/1000 C5400 vs B1304: 1-0 (no_legal_moves, 85 plies)
+198/1000 C5400 vs B1304: 1/2-1/2 (repetition, 103 plies)
+199/1000 C5400 vs B1304: 0-1 (no_legal_moves, 92 plies)
+200/1000 B1304 vs C5400: 0-1 (no_legal_moves, 147 plies)
+  SPRT pairs 98 score 0.497 LLR -0.62 [-2.94, 2.94]
+201/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 99 score 0.495 LLR -0.77 [-2.94, 2.94]
+202/1000 C5400 vs B1304: 0-1 (no_legal_moves, 86 plies)
+203/1000 B1304 vs C5400: 1/2-1/2 (repetition, 88 plies)
+  SPRT pairs 100 score 0.497 LLR -0.60 [-2.94, 2.94]
+204/1000 C5400 vs B1304: 1-0 (no_legal_moves, 40 plies)
+205/1000 B1304 vs C5400: 1/2-1/2 (repetition, 81 plies)
+  SPRT pairs 101 score 0.498 LLR -0.61 [-2.94, 2.94]
+206/1000 B1304 vs C5400: 0-1 (no_legal_moves, 70 plies)
+  SPRT pairs 102 score 0.498 LLR -0.62 [-2.94, 2.94]
+207/1000 C5400 vs B1304: 1-0 (no_legal_moves, 56 plies)
+208/1000 B1304 vs C5400: 0-1 (no_legal_moves, 74 plies)
+  SPRT pairs 103 score 0.498 LLR -0.64 [-2.94, 2.94]
+209/1000 C5400 vs B1304: 0-1 (no_legal_moves, 100 plies)
+210/1000 B1304 vs C5400: 1-0 (no_legal_moves, 92 plies)
+  SPRT pairs 104 score 0.498 LLR -0.65 [-2.94, 2.94]
+211/1000 B1304 vs C5400: 1-0 (no_legal_moves, 58 plies)
+  SPRT pairs 105 score 0.498 LLR -0.66 [-2.94, 2.94]
+212/1000 C5400 vs B1304: 1/2-1/2 (repetition, 105 plies)
+213/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+214/1000 C5400 vs B1304: 0-1 (no_legal_moves, 86 plies)
+215/1000 C5400 vs B1304: 1-0 (no_legal_moves, 84 plies)
+216/1000 C5400 vs B1304: 0-1 (no_legal_moves, 76 plies)
+217/1000 B1304 vs C5400: 1/2-1/2 (repetition, 129 plies)
+  SPRT pairs 106 score 0.495 LLR -0.81 [-2.94, 2.94]
+218/1000 B1304 vs C5400: 1-0 (no_legal_moves, 82 plies)
+  SPRT pairs 107 score 0.493 LLR -0.96 [-2.94, 2.94]
+219/1000 B1304 vs C5400: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 108 score 0.493 LLR -0.98 [-2.94, 2.94]
+220/1000 B1304 vs C5400: 1-0 (no_legal_moves, 40 plies)
+  SPRT pairs 109 score 0.493 LLR -0.99 [-2.94, 2.94]
+221/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 110 score 0.493 LLR -1.00 [-2.94, 2.94]
+222/1000 C5400 vs B1304: 0-1 (no_legal_moves, 53 plies)
+223/1000 C5400 vs B1304: 0-1 (no_legal_moves, 69 plies)
+224/1000 B1304 vs C5400: 0-1 (no_legal_moves, 76 plies)
+  SPRT pairs 111 score 0.493 LLR -1.02 [-2.94, 2.94]
+225/1000 B1304 vs C5400: 0-1 (no_legal_moves, 19 plies)
+  SPRT pairs 112 score 0.493 LLR -1.03 [-2.94, 2.94]
+226/1000 B1304 vs C5400: 0-1 (no_legal_moves, 31 plies)
+  SPRT pairs 113 score 0.493 LLR -1.04 [-2.94, 2.94]
+227/1000 C5400 vs B1304: 1/2-1/2 (repetition, 107 plies)
+228/1000 C5400 vs B1304: 1-0 (no_legal_moves, 48 plies)
+229/1000 B1304 vs C5400: 0-1 (no_legal_moves, 20 plies)
+  SPRT pairs 114 score 0.496 LLR -0.87 [-2.94, 2.94]
+230/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+231/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+232/1000 C5400 vs B1304: 1/2-1/2 (repetition, 77 plies)
+233/1000 B1304 vs C5400: 1-0 (no_legal_moves, 56 plies)
+  SPRT pairs 115 score 0.496 LLR -0.88 [-2.94, 2.94]
+234/1000 C5400 vs B1304: 1-0 (no_legal_moves, 37 plies)
+235/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+236/1000 B1304 vs C5400: 1/2-1/2 (repetition, 40 plies)
+  SPRT pairs 116 score 0.496 LLR -0.89 [-2.94, 2.94]
+237/1000 B1304 vs C5400: 1-0 (no_legal_moves, 17 plies)
+  SPRT pairs 117 score 0.496 LLR -0.90 [-2.94, 2.94]
+238/1000 B1304 vs C5400: 0-1 (no_legal_moves, 106 plies)
+  SPRT pairs 118 score 0.498 LLR -0.73 [-2.94, 2.94]
+239/1000 C5400 vs B1304: 1-0 (no_legal_moves, 31 plies)
+240/1000 B1304 vs C5400: 1/2-1/2 (repetition, 102 plies)
+  SPRT pairs 119 score 0.498 LLR -0.74 [-2.94, 2.94]
+241/1000 C5400 vs B1304: 1/2-1/2 (repetition, 115 plies)
+242/1000 B1304 vs C5400: 1-0 (no_legal_moves, 89 plies)
+  SPRT pairs 120 score 0.496 LLR -0.90 [-2.94, 2.94]
+243/1000 C5400 vs B1304: 0-1 (no_legal_moves, 48 plies)
+244/1000 B1304 vs C5400: 1-0 (no_legal_moves, 41 plies)
+  SPRT pairs 121 score 0.496 LLR -0.91 [-2.94, 2.94]
+245/1000 C5400 vs B1304: 0-1 (no_legal_moves, 135 plies)
+246/1000 C5400 vs B1304: 0-1 (no_legal_moves, 78 plies)
+247/1000 C5400 vs B1304: 1-0 (no_legal_moves, 45 plies)
+248/1000 B1304 vs C5400: 1/2-1/2 (repetition, 86 plies)
+  SPRT pairs 122 score 0.496 LLR -0.92 [-2.94, 2.94]
+249/1000 B1304 vs C5400: 0-1 (no_legal_moves, 78 plies)
+  SPRT pairs 123 score 0.496 LLR -0.93 [-2.94, 2.94]
+250/1000 B1304 vs C5400: 0-1 (no_legal_moves, 34 plies)
+  SPRT pairs 124 score 0.496 LLR -0.95 [-2.94, 2.94]
+251/1000 C5400 vs B1304: 1-0 (no_legal_moves, 113 plies)
+252/1000 B1304 vs C5400: 1-0 (no_legal_moves, 78 plies)
+  SPRT pairs 125 score 0.492 LLR -1.19 [-2.94, 2.94]
+253/1000 B1304 vs C5400: 1-0 (no_legal_moves, 71 plies)
+  SPRT pairs 126 score 0.492 LLR -1.21 [-2.94, 2.94]
+254/1000 C5400 vs B1304: 1-0 (no_legal_moves, 41 plies)
+255/1000 C5400 vs B1304: 1-0 (no_legal_moves, 94 plies)
+256/1000 C5400 vs B1304: 1/2-1/2 (repetition, 36 plies)
+257/1000 B1304 vs C5400: 1-0 (no_legal_moves, 25 plies)
+  SPRT pairs 127 score 0.492 LLR -1.22 [-2.94, 2.94]
+258/1000 B1304 vs C5400: 1-0 (no_legal_moves, 89 plies)
+  SPRT pairs 128 score 0.492 LLR -1.23 [-2.94, 2.94]
+259/1000 B1304 vs C5400: 1/2-1/2 (repetition, 22 plies)
+  SPRT pairs 129 score 0.492 LLR -1.25 [-2.94, 2.94]
+260/1000 C5400 vs B1304: 0-1 (no_legal_moves, 138 plies)
+261/1000 C5400 vs B1304: 0-1 (no_legal_moves, 88 plies)
+262/1000 B1304 vs C5400: 1-0 (no_legal_moves, 52 plies)
+  SPRT pairs 130 score 0.492 LLR -1.26 [-2.94, 2.94]
+263/1000 C5400 vs B1304: 1/2-1/2 (repetition, 61 plies)
+264/1000 B1304 vs C5400: 0-1 (no_legal_moves, 58 plies)
+  SPRT pairs 131 score 0.492 LLR -1.28 [-2.94, 2.94]
+265/1000 C5400 vs B1304: 1/2-1/2 (repetition, 88 plies)
+266/1000 C5400 vs B1304: 1-0 (no_legal_moves, 101 plies)
+267/1000 B1304 vs C5400: 0-1 (no_legal_moves, 62 plies)
+  SPRT pairs 132 score 0.492 LLR -1.29 [-2.94, 2.94]
+268/1000 C5400 vs B1304: 0-1 (no_legal_moves, 71 plies)
+269/1000 C5400 vs B1304: 1-0 (no_legal_moves, 15 plies)
+270/1000 C5400 vs B1304: 1-0 (no_legal_moves, 60 plies)
+271/1000 B1304 vs C5400: 0-1 (no_legal_moves, 96 plies)
+  SPRT pairs 133 score 0.494 LLR -1.11 [-2.94, 2.94]
+272/1000 B1304 vs C5400: 0-1 (no_legal_moves, 67 plies)
+  SPRT pairs 134 score 0.496 LLR -0.94 [-2.94, 2.94]
+273/1000 B1304 vs C5400: 1-0 (no_legal_moves, 27 plies)
+  SPRT pairs 135 score 0.496 LLR -0.95 [-2.94, 2.94]
+274/1000 B1304 vs C5400: 0-1 (no_legal_moves, 51 plies)
+  SPRT pairs 136 score 0.496 LLR -0.96 [-2.94, 2.94]
+275/1000 B1304 vs C5400: 1-0 (no_legal_moves, 101 plies)
+  SPRT pairs 137 score 0.496 LLR -0.98 [-2.94, 2.94]
+276/1000 C5400 vs B1304: 1-0 (no_legal_moves, 33 plies)
+277/1000 B1304 vs C5400: 1/2-1/2 (repetition, 42 plies)
+  SPRT pairs 138 score 0.498 LLR -0.81 [-2.94, 2.94]
+278/1000 C5400 vs B1304: 0-1 (no_legal_moves, 56 plies)
+279/1000 C5400 vs B1304: 1-0 (no_legal_moves, 25 plies)
+280/1000 C5400 vs B1304: 0-1 (no_legal_moves, 88 plies)
+281/1000 B1304 vs C5400: 1/2-1/2 (repetition, 28 plies)
+  SPRT pairs 139 score 0.500 LLR -0.64 [-2.94, 2.94]
+282/1000 C5400 vs B1304: 1-0 (no_legal_moves, 65 plies)
+283/1000 C5400 vs B1304: 1/2-1/2 (repetition, 136 plies)
+284/1000 B1304 vs C5400: 1-0 (no_legal_moves, 31 plies)
+  SPRT pairs 140 score 0.500 LLR -0.65 [-2.94, 2.94]
+285/1000 B1304 vs C5400: 0-1 (no_legal_moves, 40 plies)
+  SPRT pairs 141 score 0.500 LLR -0.66 [-2.94, 2.94]
+286/1000 C5400 vs B1304: 1/2-1/2 (repetition, 24 plies)
+287/1000 B1304 vs C5400: 1-0 (no_legal_moves, 61 plies)
+  SPRT pairs 142 score 0.500 LLR -0.67 [-2.94, 2.94]
+288/1000 B1304 vs C5400: 0-1 (no_legal_moves, 146 plies)
+  SPRT pairs 143 score 0.500 LLR -0.68 [-2.94, 2.94]
+289/1000 B1304 vs C5400: 1-0 (no_legal_moves, 87 plies)
+  SPRT pairs 144 score 0.498 LLR -0.84 [-2.94, 2.94]
+290/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+291/1000 C5400 vs B1304: 1-0 (no_legal_moves, 103 plies)
+292/1000 C5400 vs B1304: 0-1 (no_legal_moves, 49 plies)
+293/1000 C5400 vs B1304: 0-1 (no_legal_moves, 47 plies)
+294/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 145 score 0.498 LLR -0.85 [-2.94, 2.94]
+295/1000 C5400 vs B1304: 1-0 (no_legal_moves, 79 plies)
+296/1000 B1304 vs C5400: 1-0 (no_legal_moves, 49 plies)
+  SPRT pairs 146 score 0.498 LLR -0.86 [-2.94, 2.94]
+297/1000 B1304 vs C5400: 1/2-1/2 (repetition, 51 plies)
+  SPRT pairs 147 score 0.497 LLR -1.01 [-2.94, 2.94]
+298/1000 B1304 vs C5400: 0-1 (no_legal_moves, 43 plies)
+  SPRT pairs 148 score 0.497 LLR -1.03 [-2.94, 2.94]
+299/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 149 score 0.497 LLR -1.04 [-2.94, 2.94]
+300/1000 B1304 vs C5400: 1-0 (no_legal_moves, 37 plies)
+  SPRT pairs 150 score 0.497 LLR -1.05 [-2.94, 2.94]
+301/1000 C5400 vs B1304: 0-1 (no_legal_moves, 46 plies)
+302/1000 C5400 vs B1304: 1/2-1/2 (repetition, 100 plies)
+303/1000 C5400 vs B1304: 0-1 (no_legal_moves, 108 plies)
+304/1000 C5400 vs B1304: 0-1 (no_legal_moves, 57 plies)
+305/1000 B1304 vs C5400: 0-1 (no_legal_moves, 64 plies)
+  SPRT pairs 151 score 0.497 LLR -1.06 [-2.94, 2.94]
+306/1000 C5400 vs B1304: 1-0 (no_legal_moves, 137 plies)
+307/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+308/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 152 score 0.497 LLR -1.07 [-2.94, 2.94]
+309/1000 C5400 vs B1304: 1-0 (no_legal_moves, 75 plies)
+310/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 153 score 0.495 LLR -1.23 [-2.94, 2.94]
+311/1000 B1304 vs C5400: 0-1 (no_legal_moves, 143 plies)
+  SPRT pairs 154 score 0.495 LLR -1.24 [-2.94, 2.94]
+312/1000 B1304 vs C5400: 1-0 (no_legal_moves, 121 plies)
+  SPRT pairs 155 score 0.495 LLR -1.26 [-2.94, 2.94]
+313/1000 B1304 vs C5400: 1-0 (no_legal_moves, 136 plies)
+  SPRT pairs 156 score 0.494 LLR -1.41 [-2.94, 2.94]
+314/1000 B1304 vs C5400: 1-0 (no_legal_moves, 51 plies)
+  SPRT pairs 157 score 0.494 LLR -1.43 [-2.94, 2.94]
+315/1000 C5400 vs B1304: 1-0 (no_legal_moves, 89 plies)
+316/1000 C5400 vs B1304: 1-0 (no_legal_moves, 41 plies)
+317/1000 C5400 vs B1304: 0-1 (no_legal_moves, 92 plies)
+318/1000 C5400 vs B1304: 0-1 (no_legal_moves, 99 plies)
+319/1000 C5400 vs B1304: 1-0 (no_legal_moves, 70 plies)
+320/1000 B1304 vs C5400: 1-0 (no_legal_moves, 27 plies)
+  SPRT pairs 158 score 0.494 LLR -1.44 [-2.94, 2.94]
+321/1000 B1304 vs C5400: 1-0 (no_legal_moves, 53 plies)
+  SPRT pairs 159 score 0.494 LLR -1.46 [-2.94, 2.94]
+322/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+323/1000 B1304 vs C5400: 1-0 (no_legal_moves, 95 plies)
+  SPRT pairs 160 score 0.491 LLR -1.69 [-2.94, 2.94]
+324/1000 B1304 vs C5400: 0-1 (no_legal_moves, 81 plies)
+  SPRT pairs 161 score 0.491 LLR -1.71 [-2.94, 2.94]
+325/1000 C5400 vs B1304: 1/2-1/2 (repetition, 63 plies)
+326/1000 B1304 vs C5400: 1-0 (no_legal_moves, 118 plies)
+  SPRT pairs 162 score 0.491 LLR -1.72 [-2.94, 2.94]
+327/1000 C5400 vs B1304: 0-1 (no_legal_moves, 30 plies)
+328/1000 C5400 vs B1304: 1-0 (no_legal_moves, 91 plies)
+329/1000 B1304 vs C5400: 1-0 (no_legal_moves, 42 plies)
+  SPRT pairs 163 score 0.489 LLR -1.87 [-2.94, 2.94]
+330/1000 C5400 vs B1304: 0-1 (no_legal_moves, 42 plies)
+331/1000 B1304 vs C5400: 0-1 (no_legal_moves, 46 plies)
+  SPRT pairs 164 score 0.489 LLR -1.88 [-2.94, 2.94]
+332/1000 B1304 vs C5400: 1/2-1/2 (repetition, 63 plies)
+  SPRT pairs 165 score 0.491 LLR -1.71 [-2.94, 2.94]
+333/1000 B1304 vs C5400: 1/2-1/2 (repetition, 67 plies)
+  SPRT pairs 166 score 0.489 LLR -1.85 [-2.94, 2.94]
+334/1000 C5400 vs B1304: 0-1 (no_legal_moves, 130 plies)
+335/1000 C5400 vs B1304: 1-0 (no_legal_moves, 99 plies)
+336/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 167 score 0.490 LLR -1.87 [-2.94, 2.94]
+337/1000 C5400 vs B1304: 1/2-1/2 (repetition, 90 plies)
+338/1000 C5400 vs B1304: 1/2-1/2 (repetition, 34 plies)
+339/1000 C5400 vs B1304: 0-1 (no_legal_moves, 61 plies)
+340/1000 C5400 vs B1304: 1/2-1/2 (repetition, 116 plies)
+341/1000 B1304 vs C5400: 1-0 (no_legal_moves, 83 plies)
+  SPRT pairs 168 score 0.490 LLR -1.88 [-2.94, 2.94]
+342/1000 B1304 vs C5400: 0-1 (no_legal_moves, 156 plies)
+  SPRT pairs 169 score 0.490 LLR -1.90 [-2.94, 2.94]
+343/1000 B1304 vs C5400: 1/2-1/2 (repetition, 75 plies)
+  SPRT pairs 170 score 0.490 LLR -1.92 [-2.94, 2.94]
+344/1000 C5400 vs B1304: 1/2-1/2 (repetition, 63 plies)
+345/1000 B1304 vs C5400: 0-1 (no_legal_moves, 113 plies)
+  SPRT pairs 171 score 0.490 LLR -1.93 [-2.94, 2.94]
+346/1000 B1304 vs C5400: 1-0 (no_legal_moves, 99 plies)
+  SPRT pairs 172 score 0.488 LLR -2.08 [-2.94, 2.94]
+347/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 173 score 0.488 LLR -2.10 [-2.94, 2.94]
+348/1000 C5400 vs B1304: 1/2-1/2 (repetition, 50 plies)
+349/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+350/1000 B1304 vs C5400: 1/2-1/2 (repetition, 66 plies)
+  SPRT pairs 174 score 0.489 LLR -2.11 [-2.94, 2.94]
+351/1000 C5400 vs B1304: 1-0 (no_legal_moves, 73 plies)
+352/1000 C5400 vs B1304: 1/2-1/2 (repetition, 109 plies)
+353/1000 C5400 vs B1304: 1/2-1/2 (repetition, 111 plies)
+354/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 175 score 0.489 LLR -2.13 [-2.94, 2.94]
+355/1000 C5400 vs B1304: 1-0 (no_legal_moves, 71 plies)
+356/1000 B1304 vs C5400: 1-0 (no_legal_moves, 79 plies)
+  SPRT pairs 176 score 0.489 LLR -2.15 [-2.94, 2.94]
+357/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 177 score 0.489 LLR -2.16 [-2.94, 2.94]
+358/1000 B1304 vs C5400: 1-0 (no_legal_moves, 68 plies)
+  SPRT pairs 178 score 0.487 LLR -2.31 [-2.94, 2.94]
+359/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 179 score 0.487 LLR -2.33 [-2.94, 2.94]
+360/1000 B1304 vs C5400: 1-0 (no_legal_moves, 47 plies)
+  SPRT pairs 180 score 0.487 LLR -2.35 [-2.94, 2.94]
+361/1000 C5400 vs B1304: 1/2-1/2 (repetition, 59 plies)
+362/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+363/1000 C5400 vs B1304: 0-1 (no_legal_moves, 27 plies)
+364/1000 C5400 vs B1304: 0-1 (no_legal_moves, 89 plies)
+365/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+366/1000 C5400 vs B1304: 1-0 (no_legal_moves, 87 plies)
+367/1000 B1304 vs C5400: 0-1 (no_legal_moves, 55 plies)
+  SPRT pairs 181 score 0.488 LLR -2.37 [-2.94, 2.94]
+368/1000 B1304 vs C5400: 1-0 (no_legal_moves, 115 plies)
+  SPRT pairs 182 score 0.486 LLR -2.52 [-2.94, 2.94]
+369/1000 B1304 vs C5400: 0-1 (no_legal_moves, 99 plies)
+  SPRT pairs 183 score 0.486 LLR -2.53 [-2.94, 2.94]
+370/1000 B1304 vs C5400: 0-1 (no_legal_moves, 160 plies)
+  SPRT pairs 184 score 0.488 LLR -2.34 [-2.94, 2.94]
+371/1000 B1304 vs C5400: 1-0 (no_legal_moves, 63 plies)
+  SPRT pairs 185 score 0.488 LLR -2.36 [-2.94, 2.94]
+372/1000 B1304 vs C5400: 1/2-1/2 (repetition, 159 plies)
+  SPRT pairs 186 score 0.488 LLR -2.38 [-2.94, 2.94]
+373/1000 C5400 vs B1304: 0-1 (no_legal_moves, 35 plies)
+374/1000 C5400 vs B1304: 1-0 (no_legal_moves, 80 plies)
+375/1000 C5400 vs B1304: 0-1 (no_legal_moves, 51 plies)
+376/1000 C5400 vs B1304: 0-1 (no_legal_moves, 64 plies)
+377/1000 C5400 vs B1304: 1-0 (no_legal_moves, 113 plies)
+378/1000 B1304 vs C5400: 1-0 (no_legal_moves, 44 plies)
+  SPRT pairs 187 score 0.488 LLR -2.40 [-2.94, 2.94]
+379/1000 B1304 vs C5400: 0-1 (no_legal_moves, 79 plies)
+  SPRT pairs 188 score 0.488 LLR -2.41 [-2.94, 2.94]
+380/1000 C5400 vs B1304: 1-0 (no_legal_moves, 125 plies)
+381/1000 B1304 vs C5400: 0-1 (no_legal_moves, 89 plies)
+  SPRT pairs 189 score 0.488 LLR -2.43 [-2.94, 2.94]
+382/1000 B1304 vs C5400: 0-1 (no_legal_moves, 80 plies)
+  SPRT pairs 190 score 0.488 LLR -2.45 [-2.94, 2.94]
+383/1000 B1304 vs C5400: 1/2-1/2 (repetition, 40 plies)
+  SPRT pairs 191 score 0.490 LLR -2.26 [-2.94, 2.94]
+384/1000 C5400 vs B1304: 1-0 (no_legal_moves, 54 plies)
+385/1000 C5400 vs B1304: 1/2-1/2 (repetition, 32 plies)
+386/1000 B1304 vs C5400: 1-0 (no_legal_moves, 113 plies)
+  SPRT pairs 192 score 0.490 LLR -2.28 [-2.94, 2.94]
+387/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+388/1000 C5400 vs B1304: 1-0 (no_legal_moves, 118 plies)
+389/1000 C5400 vs B1304: 1-0 (no_legal_moves, 110 plies)
+390/1000 B1304 vs C5400: 1/2-1/2 (repetition, 79 plies)
+  SPRT pairs 193 score 0.491 LLR -2.09 [-2.94, 2.94]
+391/1000 B1304 vs C5400: 0-1 (no_legal_moves, 40 plies)
+  SPRT pairs 194 score 0.492 LLR -1.91 [-2.94, 2.94]
+392/1000 C5400 vs B1304: 0-1 (no_legal_moves, 21 plies)
+393/1000 B1304 vs C5400: 1/2-1/2 (repetition, 65 plies)
+  SPRT pairs 195 score 0.492 LLR -1.92 [-2.94, 2.94]
+394/1000 B1304 vs C5400: 1/2-1/2 (repetition, 65 plies)
+  SPRT pairs 196 score 0.494 LLR -1.74 [-2.94, 2.94]
+395/1000 C5400 vs B1304: 1-0 (no_legal_moves, 89 plies)
+396/1000 C5400 vs B1304: 0-1 (no_legal_moves, 54 plies)
+397/1000 B1304 vs C5400: 0-1 (no_legal_moves, 21 plies)
+  SPRT pairs 197 score 0.494 LLR -1.76 [-2.94, 2.94]
+398/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 198 score 0.495 LLR -1.58 [-2.94, 2.94]
+399/1000 C5400 vs B1304: 0-1 (no_legal_moves, 65 plies)
+400/1000 B1304 vs C5400: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 199 score 0.495 LLR -1.59 [-2.94, 2.94]
+401/1000 B1304 vs C5400: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 200 score 0.495 LLR -1.61 [-2.94, 2.94]
+402/1000 C5400 vs B1304: 1-0 (no_legal_moves, 88 plies)
+403/1000 C5400 vs B1304: 0-1 (no_legal_moves, 73 plies)
+404/1000 C5400 vs B1304: 1-0 (no_legal_moves, 64 plies)
+405/1000 C5400 vs B1304: 1-0 (no_legal_moves, 54 plies)
+406/1000 C5400 vs B1304: 1/2-1/2 (repetition, 71 plies)
+407/1000 B1304 vs C5400: 0-1 (no_legal_moves, 105 plies)
+  SPRT pairs 201 score 0.495 LLR -1.62 [-2.94, 2.94]
+408/1000 B1304 vs C5400: 0-1 (no_legal_moves, 65 plies)
+  SPRT pairs 202 score 0.495 LLR -1.63 [-2.94, 2.94]
+409/1000 B1304 vs C5400: 1-0 (no_legal_moves, 114 plies)
+  SPRT pairs 203 score 0.495 LLR -1.64 [-2.94, 2.94]
+410/1000 B1304 vs C5400: 1-0 (no_legal_moves, 80 plies)
+  SPRT pairs 204 score 0.495 LLR -1.66 [-2.94, 2.94]
+411/1000 B1304 vs C5400: 1/2-1/2 (repetition, 75 plies)
+  SPRT pairs 205 score 0.496 LLR -1.48 [-2.94, 2.94]
+412/1000 C5400 vs B1304: 0-1 (no_legal_moves, 62 plies)
+413/1000 C5400 vs B1304: 1-0 (no_legal_moves, 73 plies)
+414/1000 B1304 vs C5400: 0-1 (no_legal_moves, 111 plies)
+  SPRT pairs 206 score 0.498 LLR -1.31 [-2.94, 2.94]
+415/1000 C5400 vs B1304: 0-1 (no_legal_moves, 67 plies)
+416/1000 C5400 vs B1304: 0-1 (no_legal_moves, 97 plies)
+417/1000 C5400 vs B1304: 1-0 (no_legal_moves, 94 plies)
+418/1000 B1304 vs C5400: 1-0 (no_legal_moves, 51 plies)
+  SPRT pairs 207 score 0.498 LLR -1.32 [-2.94, 2.94]
+419/1000 B1304 vs C5400: 0-1 (no_legal_moves, 80 plies)
+  SPRT pairs 208 score 0.498 LLR -1.33 [-2.94, 2.94]
+420/1000 B1304 vs C5400: 0-1 (no_legal_moves, 53 plies)
+  SPRT pairs 209 score 0.498 LLR -1.34 [-2.94, 2.94]
+421/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+422/1000 C5400 vs B1304: 1-0 (no_legal_moves, 36 plies)
+423/1000 B1304 vs C5400: 1-0 (no_legal_moves, 56 plies)
+  SPRT pairs 210 score 0.498 LLR -1.35 [-2.94, 2.94]
+424/1000 B1304 vs C5400: 0-1 (no_legal_moves, 103 plies)
+  SPRT pairs 211 score 0.498 LLR -1.36 [-2.94, 2.94]
+425/1000 C5400 vs B1304: 1-0 (no_legal_moves, 64 plies)
+426/1000 C5400 vs B1304: 1-0 (no_legal_moves, 25 plies)
+427/1000 B1304 vs C5400: 1/2-1/2 (repetition, 36 plies)
+  SPRT pairs 212 score 0.498 LLR -1.37 [-2.94, 2.94]
+428/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+429/1000 C5400 vs B1304: 1-0 (no_legal_moves, 38 plies)
+430/1000 B1304 vs C5400: 1-0 (no_legal_moves, 86 plies)
+  SPRT pairs 213 score 0.498 LLR -1.38 [-2.94, 2.94]
+431/1000 B1304 vs C5400: 1-0 (no_legal_moves, 102 plies)
+  SPRT pairs 214 score 0.498 LLR -1.40 [-2.94, 2.94]
+432/1000 B1304 vs C5400: 1-0 (no_legal_moves, 79 plies)
+  SPRT pairs 215 score 0.498 LLR -1.41 [-2.94, 2.94]
+433/1000 B1304 vs C5400: 1-0 (no_legal_moves, 56 plies)
+  SPRT pairs 216 score 0.497 LLR -1.57 [-2.94, 2.94]
+434/1000 C5400 vs B1304: 1/2-1/2 (repetition, 80 plies)
+435/1000 B1304 vs C5400: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 217 score 0.497 LLR -1.58 [-2.94, 2.94]
+436/1000 C5400 vs B1304: 0-1 (no_legal_moves, 67 plies)
+437/1000 C5400 vs B1304: 1-0 (no_legal_moves, 52 plies)
+438/1000 C5400 vs B1304: 1/2-1/2 (repetition, 52 plies)
+439/1000 C5400 vs B1304: 1-0 (no_legal_moves, 136 plies)
+440/1000 C5400 vs B1304: 0-1 (no_legal_moves, 136 plies)
+441/1000 B1304 vs C5400: 0-1 (no_legal_moves, 69 plies)
+  SPRT pairs 218 score 0.497 LLR -1.59 [-2.94, 2.94]
+442/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 219 score 0.497 LLR -1.61 [-2.94, 2.94]
+443/1000 B1304 vs C5400: 1/2-1/2 (repetition, 49 plies)
+  SPRT pairs 220 score 0.498 LLR -1.43 [-2.94, 2.94]
+444/1000 B1304 vs C5400: 1/2-1/2 (repetition, 94 plies)
+  SPRT pairs 221 score 0.498 LLR -1.44 [-2.94, 2.94]
+445/1000 B1304 vs C5400: 1-0 (no_legal_moves, 80 plies)
+  SPRT pairs 222 score 0.498 LLR -1.45 [-2.94, 2.94]
+446/1000 C5400 vs B1304: 0-1 (no_legal_moves, 46 plies)
+447/1000 B1304 vs C5400: 0-1 (no_legal_moves, 118 plies)
+  SPRT pairs 223 score 0.498 LLR -1.46 [-2.94, 2.94]
+448/1000 C5400 vs B1304: 1-0 (no_legal_moves, 103 plies)
+449/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+450/1000 C5400 vs B1304: 1/2-1/2 (repetition, 77 plies)
+451/1000 B1304 vs C5400: 0-1 (no_legal_moves, 62 plies)
+  SPRT pairs 224 score 0.498 LLR -1.47 [-2.94, 2.94]
+452/1000 C5400 vs B1304: 1-0 (no_legal_moves, 75 plies)
+453/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+454/1000 C5400 vs B1304: 0-1 (no_legal_moves, 38 plies)
+455/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 225 score 0.499 LLR -1.29 [-2.94, 2.94]
+456/1000 B1304 vs C5400: 1-0 (no_legal_moves, 141 plies)
+  SPRT pairs 226 score 0.498 LLR -1.46 [-2.94, 2.94]
+457/1000 B1304 vs C5400: 1-0 (no_legal_moves, 152 plies)
+  SPRT pairs 227 score 0.497 LLR -1.62 [-2.94, 2.94]
+458/1000 B1304 vs C5400: 0-1 (no_legal_moves, 32 plies)
+  SPRT pairs 228 score 0.497 LLR -1.63 [-2.94, 2.94]
+459/1000 B1304 vs C5400: 1-0 (no_legal_moves, 95 plies)
+  SPRT pairs 229 score 0.497 LLR -1.64 [-2.94, 2.94]
+460/1000 B1304 vs C5400: 0-1 (no_legal_moves, 83 plies)
+  SPRT pairs 230 score 0.498 LLR -1.46 [-2.94, 2.94]
+461/1000 C5400 vs B1304: 1-0 (no_legal_moves, 30 plies)
+462/1000 C5400 vs B1304: 1-0 (no_legal_moves, 93 plies)
+463/1000 C5400 vs B1304: 0-1 (no_legal_moves, 72 plies)
+464/1000 C5400 vs B1304: 0-1 (no_legal_moves, 44 plies)
+465/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+466/1000 C5400 vs B1304: 1-0 (no_legal_moves, 103 plies)
+467/1000 B1304 vs C5400: 1-0 (no_legal_moves, 70 plies)
+  SPRT pairs 231 score 0.498 LLR -1.47 [-2.94, 2.94]
+468/1000 B1304 vs C5400: 1-0 (no_legal_moves, 95 plies)
+  SPRT pairs 232 score 0.498 LLR -1.49 [-2.94, 2.94]
+469/1000 B1304 vs C5400: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 233 score 0.498 LLR -1.50 [-2.94, 2.94]
+470/1000 B1304 vs C5400: 0-1 (no_legal_moves, 76 plies)
+  SPRT pairs 234 score 0.498 LLR -1.51 [-2.94, 2.94]
+471/1000 C5400 vs B1304: 1/2-1/2 (repetition, 42 plies)
+472/1000 B1304 vs C5400: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 235 score 0.498 LLR -1.52 [-2.94, 2.94]
+473/1000 B1304 vs C5400: 0-1 (no_legal_moves, 99 plies)
+  SPRT pairs 236 score 0.499 LLR -1.34 [-2.94, 2.94]
+474/1000 C5400 vs B1304: 1-0 (no_legal_moves, 25 plies)
+475/1000 C5400 vs B1304: 1-0 (no_legal_moves, 60 plies)
+476/1000 B1304 vs C5400: 1-0 (no_legal_moves, 23 plies)
+  SPRT pairs 237 score 0.499 LLR -1.35 [-2.94, 2.94]
+477/1000 C5400 vs B1304: 1-0 (no_legal_moves, 91 plies)
+478/1000 C5400 vs B1304: 1-0 (no_legal_moves, 48 plies)
+479/1000 B1304 vs C5400: 1/2-1/2 (repetition, 66 plies)
+  SPRT pairs 238 score 0.499 LLR -1.36 [-2.94, 2.94]
+480/1000 C5400 vs B1304: 1/2-1/2 (repetition, 67 plies)
+481/1000 B1304 vs C5400: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 239 score 0.499 LLR -1.37 [-2.94, 2.94]
+482/1000 C5400 vs B1304: 0-1 (no_legal_moves, 50 plies)
+483/1000 B1304 vs C5400: 1-0 (no_legal_moves, 63 plies)
+  SPRT pairs 240 score 0.499 LLR -1.38 [-2.94, 2.94]
+484/1000 B1304 vs C5400: 1-0 (no_legal_moves, 82 plies)
+  SPRT pairs 241 score 0.499 LLR -1.39 [-2.94, 2.94]
+485/1000 B1304 vs C5400: 0-1 (no_legal_moves, 36 plies)
+  SPRT pairs 242 score 0.499 LLR -1.40 [-2.94, 2.94]
+486/1000 B1304 vs C5400: 1/2-1/2 (repetition, 111 plies)
+  SPRT pairs 243 score 0.499 LLR -1.41 [-2.94, 2.94]
+487/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+488/1000 C5400 vs B1304: 0-1 (no_legal_moves, 54 plies)
+489/1000 C5400 vs B1304: 0-1 (no_legal_moves, 103 plies)
+490/1000 B1304 vs C5400: 0-1 (no_legal_moves, 36 plies)
+  SPRT pairs 244 score 0.499 LLR -1.43 [-2.94, 2.94]
+491/1000 C5400 vs B1304: 0-1 (no_legal_moves, 126 plies)
+492/1000 C5400 vs B1304: 1-0 (no_legal_moves, 67 plies)
+493/1000 C5400 vs B1304: 1-0 (no_legal_moves, 94 plies)
+494/1000 B1304 vs C5400: 1-0 (no_legal_moves, 86 plies)
+  SPRT pairs 245 score 0.498 LLR -1.60 [-2.94, 2.94]
+495/1000 C5400 vs B1304: 1-0 (no_legal_moves, 34 plies)
+496/1000 B1304 vs C5400: 1/2-1/2 (repetition, 99 plies)
+  SPRT pairs 246 score 0.497 LLR -1.76 [-2.94, 2.94]
+497/1000 B1304 vs C5400: 1-0 (no_legal_moves, 31 plies)
+  SPRT pairs 247 score 0.497 LLR -1.77 [-2.94, 2.94]
+498/1000 B1304 vs C5400: 1-0 (no_legal_moves, 30 plies)
+  SPRT pairs 248 score 0.497 LLR -1.79 [-2.94, 2.94]
+499/1000 B1304 vs C5400: 0-1 (no_legal_moves, 130 plies)
+  SPRT pairs 249 score 0.497 LLR -1.80 [-2.94, 2.94]
+500/1000 B1304 vs C5400: 1-0 (no_legal_moves, 56 plies)
+  SPRT pairs 250 score 0.497 LLR -1.81 [-2.94, 2.94]
+501/1000 C5400 vs B1304: 0-1 (no_legal_moves, 57 plies)
+502/1000 C5400 vs B1304: 1/2-1/2 (repetition, 64 plies)
+503/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+504/1000 C5400 vs B1304: 1-0 (no_legal_moves, 142 plies)
+505/1000 C5400 vs B1304: 1/2-1/2 (repetition, 75 plies)
+506/1000 B1304 vs C5400: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 251 score 0.497 LLR -1.82 [-2.94, 2.94]
+507/1000 C5400 vs B1304: 0-1 (no_legal_moves, 126 plies)
+508/1000 B1304 vs C5400: 1/2-1/2 (repetition, 104 plies)
+  SPRT pairs 252 score 0.497 LLR -1.84 [-2.94, 2.94]
+509/1000 B1304 vs C5400: 0-1 (no_legal_moves, 66 plies)
+  SPRT pairs 253 score 0.498 LLR -1.65 [-2.94, 2.94]
+510/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 254 score 0.498 LLR -1.66 [-2.94, 2.94]
+511/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 255 score 0.499 LLR -1.47 [-2.94, 2.94]
+512/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+513/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 256 score 0.498 LLR -1.64 [-2.94, 2.94]
+514/1000 C5400 vs B1304: 1-0 (no_legal_moves, 71 plies)
+515/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+516/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+517/1000 C5400 vs B1304: 1-0 (no_legal_moves, 124 plies)
+518/1000 B1304 vs C5400: 1/2-1/2 (repetition, 54 plies)
+  SPRT pairs 257 score 0.498 LLR -1.65 [-2.94, 2.94]
+519/1000 B1304 vs C5400: 1-0 (no_legal_moves, 155 plies)
+  SPRT pairs 258 score 0.497 LLR -1.82 [-2.94, 2.94]
+520/1000 B1304 vs C5400: 1-0 (no_legal_moves, 101 plies)
+  SPRT pairs 259 score 0.497 LLR -1.83 [-2.94, 2.94]
+521/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+522/1000 B1304 vs C5400: 1-0 (no_legal_moves, 143 plies)
+  SPRT pairs 260 score 0.496 LLR -2.00 [-2.94, 2.94]
+523/1000 C5400 vs B1304: 0-1 (no_legal_moves, 60 plies)
+524/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 261 score 0.497 LLR -1.82 [-2.94, 2.94]
+525/1000 C5400 vs B1304: 1-0 (no_legal_moves, 84 plies)
+526/1000 C5400 vs B1304: 1-0 (no_legal_moves, 93 plies)
+527/1000 B1304 vs C5400: 0-1 (no_legal_moves, 50 plies)
+  SPRT pairs 262 score 0.497 LLR -1.83 [-2.94, 2.94]
+528/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 263 score 0.497 LLR -1.84 [-2.94, 2.94]
+529/1000 B1304 vs C5400: 1-0 (no_legal_moves, 66 plies)
+  SPRT pairs 264 score 0.497 LLR -1.85 [-2.94, 2.94]
+530/1000 C5400 vs B1304: 1-0 (no_legal_moves, 66 plies)
+531/1000 C5400 vs B1304: 0-1 (no_legal_moves, 91 plies)
+532/1000 C5400 vs B1304: 0-1 (no_legal_moves, 47 plies)
+533/1000 B1304 vs C5400: 1-0 (no_legal_moves, 133 plies)
+  SPRT pairs 265 score 0.497 LLR -1.86 [-2.94, 2.94]
+534/1000 C5400 vs B1304: 1-0 (no_legal_moves, 48 plies)
+535/1000 B1304 vs C5400: 1-0 (no_legal_moves, 72 plies)
+  SPRT pairs 266 score 0.497 LLR -1.88 [-2.94, 2.94]
+536/1000 B1304 vs C5400: 0-1 (no_legal_moves, 73 plies)
+  SPRT pairs 267 score 0.497 LLR -1.89 [-2.94, 2.94]
+537/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+538/1000 B1304 vs C5400: 1-0 (no_legal_moves, 34 plies)
+  SPRT pairs 268 score 0.497 LLR -1.90 [-2.94, 2.94]
+539/1000 B1304 vs C5400: 0-1 (no_legal_moves, 53 plies)
+  SPRT pairs 269 score 0.497 LLR -1.91 [-2.94, 2.94]
+540/1000 C5400 vs B1304: 0-1 (no_legal_moves, 30 plies)
+541/1000 C5400 vs B1304: 1-0 (no_legal_moves, 67 plies)
+542/1000 C5400 vs B1304: 1-0 (no_legal_moves, 41 plies)
+543/1000 C5400 vs B1304: 0-1 (no_legal_moves, 155 plies)
+544/1000 B1304 vs C5400: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 270 score 0.496 LLR -2.08 [-2.94, 2.94]
+545/1000 B1304 vs C5400: 0-1 (no_legal_moves, 58 plies)
+  SPRT pairs 271 score 0.496 LLR -2.09 [-2.94, 2.94]
+546/1000 B1304 vs C5400: 1-0 (no_legal_moves, 57 plies)
+  SPRT pairs 272 score 0.496 LLR -2.11 [-2.94, 2.94]
+547/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+548/1000 B1304 vs C5400: 1/2-1/2 (repetition, 76 plies)
+  SPRT pairs 273 score 0.497 LLR -1.92 [-2.94, 2.94]
+549/1000 C5400 vs B1304: 0-1 (no_legal_moves, 61 plies)
+550/1000 B1304 vs C5400: 0-1 (no_legal_moves, 97 plies)
+  SPRT pairs 274 score 0.497 LLR -1.93 [-2.94, 2.94]
+551/1000 C5400 vs B1304: 1/2-1/2 (repetition, 85 plies)
+552/1000 C5400 vs B1304: 1-0 (no_legal_moves, 79 plies)
+553/1000 C5400 vs B1304: 1/2-1/2 (repetition, 62 plies)
+554/1000 C5400 vs B1304: 1-0 (no_legal_moves, 71 plies)
+555/1000 B1304 vs C5400: 1-0 (no_legal_moves, 80 plies)
+  SPRT pairs 275 score 0.495 LLR -2.20 [-2.94, 2.94]
+556/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 276 score 0.495 LLR -2.21 [-2.94, 2.94]
+557/1000 B1304 vs C5400: 1-0 (no_legal_moves, 75 plies)
+  SPRT pairs 277 score 0.495 LLR -2.37 [-2.94, 2.94]
+558/1000 B1304 vs C5400: 1-0 (no_legal_moves, 37 plies)
+  SPRT pairs 278 score 0.495 LLR -2.39 [-2.94, 2.94]
+559/1000 C5400 vs B1304: 1-0 (no_legal_moves, 33 plies)
+560/1000 B1304 vs C5400: 1-0 (no_legal_moves, 96 plies)
+  SPRT pairs 279 score 0.494 LLR -2.54 [-2.94, 2.94]
+561/1000 B1304 vs C5400: 0-1 (no_legal_moves, 142 plies)
+  SPRT pairs 280 score 0.496 LLR -2.13 [-2.94, 2.94]
+562/1000 C5400 vs B1304: 0-1 (no_legal_moves, 61 plies)
+563/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+564/1000 B1304 vs C5400: 1-0 (no_legal_moves, 63 plies)
+  SPRT pairs 281 score 0.496 LLR -2.14 [-2.94, 2.94]
+565/1000 C5400 vs B1304: 1-0 (no_legal_moves, 56 plies)
+566/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+567/1000 C5400 vs B1304: 1-0 (no_legal_moves, 149 plies)
+568/1000 C5400 vs B1304: 1/2-1/2 (repetition, 31 plies)
+569/1000 B1304 vs C5400: 0-1 (no_legal_moves, 113 plies)
+  SPRT pairs 282 score 0.496 LLR -2.15 [-2.94, 2.94]
+570/1000 B1304 vs C5400: 1/2-1/2 (repetition, 18 plies)
+  SPRT pairs 283 score 0.496 LLR -2.16 [-2.94, 2.94]
+571/1000 B1304 vs C5400: 1-0 (no_legal_moves, 76 plies)
+  SPRT pairs 284 score 0.496 LLR -2.18 [-2.94, 2.94]
+572/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 285 score 0.496 LLR -2.19 [-2.94, 2.94]
+573/1000 B1304 vs C5400: 0-1 (no_legal_moves, 94 plies)
+  SPRT pairs 286 score 0.497 LLR -2.01 [-2.94, 2.94]
+574/1000 C5400 vs B1304: 1-0 (no_legal_moves, 39 plies)
+575/1000 B1304 vs C5400: 1-0 (no_legal_moves, 151 plies)
+  SPRT pairs 287 score 0.497 LLR -2.03 [-2.94, 2.94]
+576/1000 C5400 vs B1304: 1-0 (no_legal_moves, 93 plies)
+577/1000 C5400 vs B1304: 0-1 (no_legal_moves, 62 plies)
+578/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+579/1000 C5400 vs B1304: 0-1 (no_legal_moves, 97 plies)
+580/1000 B1304 vs C5400: 0-1 (no_legal_moves, 56 plies)
+  SPRT pairs 288 score 0.497 LLR -2.04 [-2.94, 2.94]
+581/1000 B1304 vs C5400: 1-0 (no_legal_moves, 79 plies)
+  SPRT pairs 289 score 0.497 LLR -2.05 [-2.94, 2.94]
+582/1000 B1304 vs C5400: 1-0 (no_legal_moves, 75 plies)
+  SPRT pairs 290 score 0.497 LLR -2.06 [-2.94, 2.94]
+583/1000 C5400 vs B1304: 0-1 (no_legal_moves, 107 plies)
+584/1000 B1304 vs C5400: 1/2-1/2 (repetition, 133 plies)
+  SPRT pairs 291 score 0.497 LLR -2.07 [-2.94, 2.94]
+585/1000 C5400 vs B1304: 1-0 (no_legal_moves, 42 plies)
+586/1000 B1304 vs C5400: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 292 score 0.497 LLR -2.09 [-2.94, 2.94]
+587/1000 C5400 vs B1304: 0-1 (no_legal_moves, 96 plies)
+588/1000 B1304 vs C5400: 0-1 (no_legal_moves, 139 plies)
+  SPRT pairs 293 score 0.497 LLR -2.10 [-2.94, 2.94]
+589/1000 C5400 vs B1304: 1-0 (no_legal_moves, 98 plies)
+590/1000 B1304 vs C5400: 1-0 (no_legal_moves, 52 plies)
+  SPRT pairs 294 score 0.497 LLR -2.11 [-2.94, 2.94]
+591/1000 B1304 vs C5400: 1/2-1/2 (repetition, 29 plies)
+  SPRT pairs 295 score 0.497 LLR -1.93 [-2.94, 2.94]
+592/1000 C5400 vs B1304: 0-1 (no_legal_moves, 105 plies)
+593/1000 C5400 vs B1304: 0-1 (no_legal_moves, 23 plies)
+594/1000 B1304 vs C5400: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 296 score 0.497 LLR -1.94 [-2.94, 2.94]
+595/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+596/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+597/1000 C5400 vs B1304: 0-1 (no_legal_moves, 52 plies)
+598/1000 B1304 vs C5400: 0-1 (no_legal_moves, 41 plies)
+  SPRT pairs 297 score 0.497 LLR -1.95 [-2.94, 2.94]
+599/1000 B1304 vs C5400: 1/2-1/2 (repetition, 63 plies)
+  SPRT pairs 298 score 0.497 LLR -2.12 [-2.94, 2.94]
+600/1000 C5400 vs B1304: 0-1 (no_legal_moves, 55 plies)
+601/1000 B1304 vs C5400: 1-0 (no_legal_moves, 70 plies)
+  SPRT pairs 299 score 0.496 LLR -2.27 [-2.94, 2.94]
+602/1000 B1304 vs C5400: 1-0 (no_legal_moves, 102 plies)
+  SPRT pairs 300 score 0.495 LLR -2.43 [-2.94, 2.94]
+603/1000 B1304 vs C5400: 0-1 (no_legal_moves, 148 plies)
+  SPRT pairs 301 score 0.495 LLR -2.44 [-2.94, 2.94]
+604/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+605/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+606/1000 C5400 vs B1304: 1-0 (no_legal_moves, 44 plies)
+607/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 302 score 0.494 LLR -2.60 [-2.94, 2.94]
+608/1000 C5400 vs B1304: 0-1 (no_legal_moves, 77 plies)
+609/1000 B1304 vs C5400: 1-0 (no_legal_moves, 28 plies)
+  SPRT pairs 303 score 0.494 LLR -2.61 [-2.94, 2.94]
+610/1000 B1304 vs C5400: 1/2-1/2 (repetition, 61 plies)
+  SPRT pairs 304 score 0.494 LLR -2.63 [-2.94, 2.94]
+611/1000 C5400 vs B1304: 0-1 (no_legal_moves, 134 plies)
+612/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 305 score 0.494 LLR -2.64 [-2.94, 2.94]
+613/1000 C5400 vs B1304: 1/2-1/2 (move_limit, 160 plies)
+614/1000 C5400 vs B1304: 1-0 (no_legal_moves, 73 plies)
+615/1000 B1304 vs C5400: 0-1 (no_legal_moves, 151 plies)
+  SPRT pairs 306 score 0.494 LLR -2.65 [-2.94, 2.94]
+616/1000 B1304 vs C5400: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 307 score 0.494 LLR -2.67 [-2.94, 2.94]
+617/1000 C5400 vs B1304: 1/2-1/2 (repetition, 138 plies)
+618/1000 C5400 vs B1304: 1-0 (no_legal_moves, 70 plies)
+619/1000 B1304 vs C5400: 1-0 (no_legal_moves, 67 plies)
+  SPRT pairs 308 score 0.494 LLR -2.68 [-2.94, 2.94]
+620/1000 C5400 vs B1304: 0-1 (no_legal_moves, 48 plies)
+621/1000 B1304 vs C5400: 1-0 (no_legal_moves, 49 plies)
+  SPRT pairs 309 score 0.494 LLR -2.84 [-2.94, 2.94]
+622/1000 B1304 vs C5400: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 310 score 0.494 LLR -2.85 [-2.94, 2.94]
+623/1000 B1304 vs C5400: 1-0 (no_legal_moves, 58 plies)
+  SPRT pairs 311 score 0.494 LLR -2.87 [-2.94, 2.94]
+624/1000 C5400 vs B1304: 0-1 (no_legal_moves, 96 plies)
+625/1000 B1304 vs C5400: 0-1 (no_legal_moves, 70 plies)
+  SPRT pairs 312 score 0.494 LLR -2.88 [-2.94, 2.94]
+626/1000 C5400 vs B1304: 1/2-1/2 (repetition, 71 plies)
+627/1000 C5400 vs B1304: 1/2-1/2 (repetition, 52 plies)
+628/1000 B1304 vs C5400: 0-1 (no_legal_moves, 48 plies)
+  SPRT pairs 313 score 0.494 LLR -2.90 [-2.94, 2.94]
+629/1000 C5400 vs B1304: 1-0 (no_legal_moves, 71 plies)
+630/1000 B1304 vs C5400: 1/2-1/2 (repetition, 34 plies)
+  SPRT pairs 314 score 0.494 LLR -2.91 [-2.94, 2.94]
+631/1000 C5400 vs B1304: 1-0 (no_legal_moves, 42 plies)
+632/1000 C5400 vs B1304: 1-0 (no_legal_moves, 123 plies)
+633/1000 B1304 vs C5400: 1/2-1/2 (repetition, 52 plies)
+  SPRT pairs 315 score 0.494 LLR -2.92 [-2.94, 2.94]
+634/1000 C5400 vs B1304: 1-0 (no_legal_moves, 73 plies)
+635/1000 B1304 vs C5400: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 316 score 0.494 LLR -2.94 [-2.94, 2.94]
+636/1000 C5400 vs B1304: 1-0 (no_legal_moves, 48 plies)
+637/1000 B1304 vs C5400: 1-0 (no_legal_moves, 60 plies)
+  SPRT pairs 317 score 0.494 LLR -2.95 [-2.94, 2.94]
+638/1000 B1304 vs C5400: 1-0 (no_legal_moves, 69 plies)
+  SPRT pairs 318 score 0.494 LLR -2.97 [-2.94, 2.94]
+639/1000 B1304 vs C5400: 1-0 (no_legal_moves, 34 plies)
+  SPRT pairs 319 score 0.494 LLR -2.98 [-2.94, 2.94]
+640/1000 C5400 vs B1304: 1-0 (no_legal_moves, 48 plies)
+641/1000 C5400 vs B1304: 0-1 (no_legal_moves, 88 plies)
+642/1000 B1304 vs C5400: 1/2-1/2 (repetition, 16 plies)
+  SPRT pairs 320 score 0.495 LLR -2.79 [-2.94, 2.94]
+643/1000 B1304 vs C5400: 1-0 (no_legal_moves, 109 plies)
+  SPRT pairs 321 score 0.495 LLR -2.81 [-2.94, 2.94]
+644/1000 B1304 vs C5400: 1/2-1/2 (repetition, 71 plies)
+  SPRT pairs 322 score 0.494 LLR -2.97 [-2.94, 2.94]
+sprt-f5400-vs-f1304 C5400 vs B1304 [clock 10.0+0.1]: 221/194/229 score 0.494 CI [0.478, 0.509] -> not distinguishable from 50% | SPRT: H0 accepted (no gain)
+{
+ "C5400": {
+  "mean_depth": 8.225032034370996,
+  "mean_nodes": 95527.64144116982,
+  "nps": 326691.7503887369
+ },
+ "B1304": {
+  "mean_depth": 8.68201531093261,
+  "mean_nodes": 93690.23581098918,
+  "nps": 323594.4639547796
+ }
+}
+[12:40:53] SPRT flags 5400 vs 1304: 221/194/229 over 322 pairs, -4 Elo [-15, +6], H0 accepted (no gain)
+[12:40:53] DONE. Results: runs/sprt-f5400-vs-f1304/summary.json and research\team_jobs\results\flagtest/f5400-vs-f1304.json

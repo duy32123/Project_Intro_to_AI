@@ -60,6 +60,13 @@ Mục tiêu: bot mạnh hơn E (mạng w32 + search cũ) khi đấu thật ở 1
 | F (đã quyết, 2026-11-28) | Người phụ trách chọn đi thẳng lên train lớn, giao cho bạn thứ hai trong nhóm: `research/team_jobs/run.py big`. 4 mạng (128 b1 λ 0,5; 128 b8 λ 0,5; 128 b8 λ 0,25; 256 b8 λ 0,5), toàn bộ px0, 10 epoch, epoch cuối. Mỗi mạng lọc bằng 30 cặp ván 10+0,1 với E + cờ 24, mạng tốt nhất vào SPRT [0; 10]. Đã chạy khô toàn bộ đường ống (train, kiểm tra bit-exact cả bản 256, lọc, SPRT, chạy tiếp). Rủi ro đã biết: bỏ qua bước D nên nếu thua E sẽ khó biết vì sao; mạng thuần không có N làm residual như E |
 | Cờ 88 | SPRT cờ 88 (24 + không giảm LMR ở nút PV) với cờ 24, mạng E, máy Mac 6 job: 82/68/96, **−20 Elo [−38; −1]**, chấp nhận H0 (LLR vượt −2,94 ở cặp 118; 5 cặp đang đánh dở cộng thêm sau đó). Độ sâu 8,8 so với 10,3: không giảm ở PV làm mất khoảng 1,5 ply. **Giữ cờ 24.** `runs/sprt-E-nopv-vs-nullLMR` (nhánh `ket-qua-team-jobs`) |
 | F | **Đã chạy** (Windows, Intel 20 luồng, GPU NVIDIA, 8 job). Mỗi mạng train 6–9 phút (36–52 s/epoch, dữ liệu nằm trên GPU). Lọc 30 cặp mỗi mạng với E + cờ 24 (bảng ở mục 6). **SPRT `x128b1_l50` với E + cờ 24: 60/28/32, +83 Elo [53; 114], chấp nhận H1 sau 60 cặp.** Độ sâu 9,28 so với 9,29; nps 1,13M so với 1,18M (chậm hơn E khoảng 4%). Mạng: `research/team_jobs/results/big/x128b1_l50.bin` (nhánh `ket-qua-viec3`), đã kiểm tra lại bit-exact trên máy gốc. Từ giờ mốc so sánh là **`x128b1_l50` + cờ 24** |
+| Việc 5 (search) | Máy Windows, 6 job, mạng `x128b1_l50`, mỗi kỹ thuật so với cờ 24, khai cuộc A + B: **quản lý thời gian (cờ 1048) +45 Elo [19; 71], H1**; RFP (280) +16 [1; 30], check extension (152) +5, aspiration (536) +3, cả ba chưa kết luận. `runs/sprt-{tm,rfp,checkext,asp}-vs-f24`, `research/team_jobs/results/search/` |
+| Cờ 1304 | RFP trên nền mốc mới: 1304 (= 1048 + RFP) với 1048, khai cuộc A + B + C (bộ C mới, `research/search/openings_c.py`, tối đa 500 cặp): 136/93/105, **+32 Elo [15; 50], H1** sau 167 cặp; độ sâu 8,23 so với 7,44. `runs/sprt-f1304-vs-f1048` |
+| Biên RFP | Biên giờ chỉnh được lúc chạy (`xmatch` `FLAGS@BIÊN`). So với 120: biên 80 **−21 [−40; −4], H0**; biên 160 **−8 [−21; 5], H0**. **Giữ 120.** `runs/sprt-f1304m{80,160}-vs-f1304` |
+| Check extension nhẹ | Không mở rộng ở chân trời, mỗi đường đi ít hơn độ sâu gốc / 2 lần. Cờ 5400 (= 1304 + 4096, chỉ khi d ≥ 3): **−4 [−15; 6], H0**. Cờ 3352 (= 1304 + 2048, chỉ nút PV): 144/109/144 sau 198 cặp, ±0 Elo, LLR −1,07, **bị ngắt** (máy hết pin), chưa kết luận. Ở khoảng 8 ply, độ sâu mất đi thiệt hơn phần nhìn thêm nước chiếu. **Không dùng** |
+| Việc 4 (DAgger vòng 1) | Bạn thứ hai, máy Windows (1,38M nps, độ sâu khoảng 9,7). 3.000 ván ở 20k nút (1.741 với Fairy 20, bot được 48%; 1.259 tự đấu) → 163k thế Pikafish độ sâu 12 → 125k thế train, chiếm 10% mỗi batch, 4M thế px0, 2 epoch, lr 2e-4. **dg1: 139/113/148, −8 [−22; 6]**, LLR −2,71 (hết 200 khai cuộc); **đối chứng không có thế mới: +1 [−13; 15]**. Mạng có học thế của chính nó (MSE trên thế đó 0,0171 → 0,0159) nhưng không ra Elo. **Giữ `x128b1_l50`.** `research/team_jobs/results/dagger-r1/` |
+
+**Mốc hiện tại (2026-11-30): `x128b1_l50` + cờ 1304** (null + LMR + quản lý thời gian + RFP biên 120).
 
 ## 5. Điều kiện để đi tiếp lên train lớn
 
@@ -91,6 +98,8 @@ Bốn mạng, toàn bộ 32,8M thế px0, 10 epoch, lấy epoch cuối, 1 seed. 
 - Hạn chế: 1 seed mỗi mạng. Máy chạy có 20 luồng (nhiều khả năng 6 P-core + 8 E-core) với 8 job, nên có thể 2 job chạy trên E-core: kết quả nhiễu hơn nhưng không thiên vị bên nào, vì mỗi khai cuộc đánh cả hai màu.
 
 ## 7. Việc tiếp theo (chưa làm, chờ quyết định)
+
+Cập nhật 2026-11-30: mốc là `x128b1_l50` + cờ 1304. Các mục cũ dưới đây vẫn còn; mục 2 nên đấu với cờ 1304 thay cho cờ 24.
 
 1. Xác nhận +83 Elo trên máy khác (ví dụ máy Mac, 6 job).
 2. Đấu `x128b1_l50` + cờ 24 với N (search và đánh giá viết tay) để trả lời câu hỏi của đề tài, rồi cập nhật báo cáo.

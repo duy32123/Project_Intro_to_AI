@@ -78,6 +78,8 @@ bench signatures match the reference machine (same search, node for node)
 setup done -> research/team_jobs/results/setup.json
 ```
 
+Khi `setup` chạy bên trong một việc (`big`, `dagger`, `search`, `flagtest`), `setup.json` được ghi vào thư mục kết quả của việc đó (ví dụ `results/flagtest/setup.json`), nên không ghi đè file chung của máy khác. Engine chỉ được build lại khi mã nguồn đổi; dấu kiểm nằm ở `engine/native/local/*.stamp.json`. Zig build ra file khác nhau mỗi lần, nên nếu build lại thì một SPRT dở dang không chạy tiếp được.
+
 Nếu báo `!! bench ... expected ...` thì **dừng lại, đừng chạy SPRT**. Gửi file `research/team_jobs/logs/setup.log` cho nhóm.
 
 ## 4. Chạy
@@ -148,7 +150,7 @@ Shard nằm ở `research/nnue/data/px0/train_*.pt` và `val_*.pt`. **Đừng x�
 | `Zig not found` | `python -m pip install ziglang==0.13.0` |
 | Build báo lỗi C | Gửi `logs/setup.log`. Không sửa `xtree.c` |
 | `Clock games: at most one job per physical core` | Giảm `--jobs` |
-| `Configuration changed. Choose a fresh --out.` | Code hoặc file build đã đổi giữa hai lần chạy SPRT (ví dụ chạy `setup` lại sau `git pull`). Báo nhóm; đừng xóa ván cũ |
+| `Configuration changed. Choose a fresh --out.` | Code hoặc file build đã đổi giữa hai lần chạy SPRT (ví dụ sau `git pull` có thay đổi trong `engine/native/`). Báo nhóm; đừng xóa ván cũ |
 | Tải bị ngắt hoặc dừng ở `attempt N` | Chạy lại `download`; nó tải tiếp từ chỗ dở |
 | `data.bin has ... bytes, expected 11115786240` | File chưa tải xong: chạy lại `download` |
 | `shards already in ...` | Đã chuyển đổi một lần rồi. Muốn làm lại từ đầu: `run.py convert --force` |

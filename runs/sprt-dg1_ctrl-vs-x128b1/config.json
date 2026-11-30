@@ -1,0 +1,47 @@
+{
+  "baseline": {
+    "X128": {
+      "flags": 24,
+      "student": "C:\\Users\\LOQ\\Project_Intro_to_AI\\research\\team_jobs\\results\\big\\x128b1_l50.bin",
+      "student_sha256": "3685a1619b4cb5ecc4be90085a4d19748a71b31e99f4fbab6f23bdf42b914f1b"
+    }
+  },
+  "binary": "4e75eaa059e7d333065c479d22d74d4b0d6b8338c00a1ae38ab478586d0ca6dd",
+  "binary_path": "C:\\Users\\LOQ\\Project_Intro_to_AI\\engine\\native\\local\\xtree-x128b1.dll",
+  "candidate": {
+    "dg1_ctrl": {
+      "flags": 24,
+      "student": "C:\\Users\\LOQ\\Project_Intro_to_AI\\research\\team_jobs\\results\\dagger-r1\\dg1_ctrl.bin",
+      "student_sha256": "f4b2417e2c5ea372aec55e6a55c81b7d84abb40269482baf2148b5666f3349fd"
+    }
+  },
+  "jobs": 6,
+  "limit": 160,
+  "mode": "clock 10.0+0.1",
+  "openings": "AB",
+  "openings_sha256": [
+    "2f39fa512de60efde20a168a71ea183e830162d5c7ab3c21e6c7e41578ec0e92",
+    "ad5bedd2f06b77933bbf692895df37530c3614803e8ff99e2fd55e5c5c05b71a"
+  ],
+  "pairs": 200,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "seed": 3160,
+  "sources": {
+    "engine/board.py": "264277fb7e27f8ed3cabcd6631ec9f8696966346a0b2abfeab5f06ee6f22ac71",
+    "engine/ladder_match.py": "8de53cecc6b812c7919703cfa9cdd054dcc8326ad88b4e28436a3f5fba71fd02",
+    "engine/ladder_uci.py": "304ea1e7f3e133cb7dcdd83066057bcc6758bc8e04cf336904be33b4cccd4a9c",
+    "engine/native/xtree.c": "6203249e904ca54c031d990af1a27d11cf8c6f25007dc7cdef558dec851839e7",
+    "research/search/xmatch.py": "52d0db103f22c2f1f4e6fb0fa0b834672ddd80bd9d937b020b863e3d045e88ce",
+    "research/search/xtree.py": "2dafa0003dad8cdb14a779210853f6eef28bf8bc9d24effffbe34e945438464d",
+    "research/search/xuci.py": "c572eeaa2f0b8e737469d0ca2f7269119048033afb3dc6c0ff07803d2dadff93"
+  },
+  "sprt": {
+    "alpha": 0.05,
+    "beta": 0.05,
+    "elo": [
+      0.0,
+      10.0
+    ],
+    "min_pairs": 10
+  }
+}
