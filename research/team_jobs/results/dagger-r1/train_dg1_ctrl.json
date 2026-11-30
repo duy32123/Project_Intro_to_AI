@@ -1,0 +1,70 @@
+{
+ "config": {
+  "name": "dg1_ctrl",
+  "source": "px0",
+  "px0": "C:\\Users\\LOQ\\Project_Intro_to_AI\\research\\nnue\\data\\px0",
+  "positions": 4000000,
+  "lam": 0.5,
+  "width": 128,
+  "buckets": 1,
+  "epochs": 2,
+  "batch": 16384,
+  "lr": 0.0002,
+  "power": 2.5,
+  "init_blob": "C:\\Users\\LOQ\\Project_Intro_to_AI\\research\\team_jobs\\results\\big\\x128b1_l50.bin",
+  "extra": null,
+  "extra_frac": 0.1,
+  "extra_lam": 0.0,
+  "pct_start": 0.05,
+  "store": null,
+  "seed": 3160,
+  "verify_dll": "C:\\Users\\LOQ\\Project_Intro_to_AI\\engine\\native\\local\\xtree-x128b1.dll"
+ },
+ "train_positions": 4000000,
+ "final": {
+  "epoch": 2,
+  "train_loss": 0.01277618565273285,
+  "px0_val_mse_q": 0.015715301036834717,
+  "px0_val_mse_result": 0.05934533849358559,
+  "ours_val_mse": 0.018420211970806122,
+  "static_regret": 95.86353302001953,
+  "static_top1": 0.33647058823529413,
+  "parents": 425,
+  "seconds": 4.9
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.012916399485886097,
+   "px0_val_mse_q": 0.015728827565908432,
+   "px0_val_mse_result": 0.05940607562661171,
+   "ours_val_mse": 0.01837167888879776,
+   "static_regret": 98.13646697998047,
+   "static_top1": 0.33647058823529413,
+   "parents": 425,
+   "seconds": 5.1
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.01277618565273285,
+   "px0_val_mse_q": 0.015715301036834717,
+   "px0_val_mse_result": 0.05934533849358559,
+   "ours_val_mse": 0.018420211970806122,
+   "static_regret": 95.86353302001953,
+   "static_top1": 0.33647058823529413,
+   "parents": 425,
+   "seconds": 4.9
+  }
+ ],
+ "quantisation": {
+  "positions": 2000,
+  "mean_abs_cp": 9.386561491340398,
+  "max_abs_cp": 43.77044677734375,
+  "eval_abs_p99_cp": 2472.4199999999996,
+  "eval_abs_max_cp": 5175.0
+ },
+ "blob": "research\\nnue\\runs\\dg1_ctrl\\net.bin",
+ "blob_bytes": 323340,
+ "seconds": 14,
+ "native_checks": 9168
+}

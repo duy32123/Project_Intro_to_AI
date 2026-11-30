@@ -1,0 +1,1404 @@
+
+=== 2026-11-30 00:32:58 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/nnue/dagger.py all --dir C:\Users\LOQ\Project_Intro_to_AI\research\nnue\data\dagger\r1 --blob C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x128b1_l50.bin --games 3000 --nodes 20000 --depth 12
+  played 50 new games, 11s
+  played 100 new games, 23s
+  played 150 new games, 34s
+  played 200 new games, 45s
+  played 250 new games, 55s
+  played 300 new games, 67s
+  played 350 new games, 78s
+  played 400 new games, 91s
+  played 450 new games, 103s
+  played 500 new games, 114s
+  played 550 new games, 129s
+  played 600 new games, 143s
+  played 650 new games, 154s
+  played 700 new games, 166s
+  played 750 new games, 177s
+  played 800 new games, 188s
+  played 850 new games, 199s
+  played 900 new games, 211s
+  played 950 new games, 223s
+  played 1000 new games, 235s
+  played 1050 new games, 246s
+  played 1100 new games, 261s
+  played 1150 new games, 272s
+  played 1200 new games, 285s
+  played 1250 new games, 295s
+  played 1300 new games, 307s
+  played 1350 new games, 318s
+  played 1400 new games, 332s
+  played 1450 new games, 344s
+  played 1500 new games, 356s
+  played 1550 new games, 369s
+  played 1600 new games, 379s
+  played 1650 new games, 390s
+  played 1700 new games, 401s
+  played 1750 new games, 413s
+  played 1800 new games, 425s
+  played 1850 new games, 438s
+  played 1900 new games, 448s
+  played 1950 new games, 460s
+  played 2000 new games, 472s
+  played 2050 new games, 483s
+  played 2100 new games, 494s
+  played 2150 new games, 506s
+  played 2200 new games, 518s
+  played 2250 new games, 530s
+  played 2300 new games, 541s
+  played 2350 new games, 551s
+  played 2400 new games, 563s
+  played 2450 new games, 574s
+  played 2500 new games, 586s
+  played 2550 new games, 596s
+  played 2600 new games, 609s
+  played 2650 new games, 620s
+  played 2700 new games, 632s
+  played 2750 new games, 643s
+  played 2800 new games, 655s
+  played 2850 new games, 666s
+  played 2900 new games, 678s
+  played 2950 new games, 690s
+  played 3000 new games, 702s
+play {"games": 3000, "vs_fairy20": 1741, "score_vs_fairy20": 0.4804709936817921, "selfplay": 1259, "mean_plies": 71.69233333333334, "nodes": 20000}
+label: 163557 positions, 0 already labelled, 163557 to go, depth 12, 18 workers
+Traceback (most recent call last):
+  File "C:\Users\LOQ\Project_Intro_to_AI\research\nnue\dagger.py", line 192, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\LOQ\Project_Intro_to_AI\research\nnue\dagger.py", line 184, in main
+    if a.stage in ('label', 'all'): info['positions'] = label(a.dir, a.depth, a.workers)
+                                                        ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LOQ\Project_Intro_to_AI\research\nnue\dagger.py", line 144, in label
+    with ThreadPoolExecutor(workers) as pool: list(pool.map(one, todo))
+                                              ~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 625, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 318, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 453, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 402, in __get_result
+    raise self._exception
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\LOQ\Project_Intro_to_AI\research\nnue\dagger.py", line 135, in one
+    if not hasattr(local, 'e'): local.e = Pikafish(); engines.append(local.e)
+                                          ~~~~~~~~^^
+  File "C:\Users\LOQ\Project_Intro_to_AI\research\nnue\dagger.py", line 99, in __init__
+    self.p = subprocess.Popen([str(PIKAFISH)], cwd=PIKAFISH.parent, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              stderr=subprocess.STDOUT, text=True, bufsize=1)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1039, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1554, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+=== 2026-11-30 00:52:09 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/nnue/dagger.py all --dir C:\Users\LOQ\Project_Intro_to_AI\research\nnue\data\dagger\r1 --blob C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x128b1_l50.bin --games 3000 --nodes 20000 --depth 12
+play {"games": 3000, "vs_fairy20": 1741, "score_vs_fairy20": 0.4804709936817921, "selfplay": 1259, "mean_plies": 71.69233333333334, "nodes": 20000}
+label: 163557 positions, 0 already labelled, 163557 to go, depth 12, 18 workers
+  labelled 5000/163557, 19s
+  labelled 10000/163557, 36s
+  labelled 15000/163557, 54s
+  labelled 20000/163557, 71s
+  labelled 25000/163557, 89s
+  labelled 30000/163557, 109s
+  labelled 35000/163557, 127s
+  labelled 40000/163557, 144s
+  labelled 45000/163557, 163s
+  labelled 50000/163557, 181s
+  labelled 55000/163557, 198s
+  labelled 60000/163557, 216s
+  labelled 65000/163557, 233s
+  labelled 70000/163557, 251s
+  labelled 75000/163557, 268s
+  labelled 80000/163557, 286s
+  labelled 85000/163557, 304s
+  labelled 90000/163557, 322s
+  labelled 95000/163557, 339s
+  labelled 100000/163557, 357s
+  labelled 105000/163557, 375s
+  labelled 110000/163557, 393s
+  labelled 115000/163557, 411s
+  labelled 120000/163557, 429s
+  labelled 125000/163557, 447s
+  labelled 130000/163557, 464s
+  labelled 135000/163557, 482s
+  labelled 140000/163557, 499s
+  labelled 145000/163557, 517s
+  labelled 150000/163557, 535s
+  labelled 155000/163557, 552s
+  labelled 160000/163557, 570s
+build {"labelled": 163557, "dropped_capture_best": 25844, "train": 125035, "val": 12678, "q_mean": 0.5078040228735954, "q_decisive_share": 0.8272643659775263}
+
+=== 2026-11-30 01:02:20 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/nnue/train_px0.py --name dg1 --source px0 --px0 C:\Users\LOQ\Project_Intro_to_AI\research\nnue\data\px0 --init-blob C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x128b1_l50.bin --width 128 --buckets 1 --lam 0.5 --lr 0.0002 --positions 4000000 --epochs 2 --verify-dll C:\Users\LOQ\Project_Intro_to_AI\engine\native\local\xtree-x128b1.dll --extra C:\Users\LOQ\Project_Intro_to_AI\research\nnue\data\dagger\r1\extra --extra-frac 0.1
+extra: 125035 train positions from C:\Users\LOQ\Project_Intro_to_AI\research\nnue\data\dagger\r1\extra, 1638 per batch of 16384
+init from C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x128b1_l50.bin
+{"epoch": 0, "px0_val_mse_q": 0.015587939880788326, "extra_val_mse_q": 0.017110712826251984, "extra_val_mse_result": 0.05128216743469238}
+dg1: px0 4000000 positions, width 128, buckets 1, lam 0.5, compute cuda, data in cuda
+{"epoch": 1, "train_loss": 0.01297218811946828, "px0_val_mse_q": 0.015751751139760017, "px0_val_mse_result": 0.05937802791595459, "ours_val_mse": 0.019822243601083755, "static_regret": 94.34117889404297, "static_top1": 0.3458823529411765, "parents": 425, "extra_val_mse_q": 0.016108829528093338, "extra_val_mse_result": 0.051846615970134735, "seconds": 5.8}
+{"epoch": 2, "train_loss": 0.012783320199246518, "px0_val_mse_q": 0.0157329048961401, "px0_val_mse_result": 0.05931505188345909, "ours_val_mse": 0.020047156140208244, "static_regret": 95.08470916748047, "static_top1": 0.3458823529411765, "parents": 425, "extra_val_mse_q": 0.015901468694210052, "extra_val_mse_result": 0.051911164075136185, "seconds": 5.5}
+quantisation {"positions": 2000, "mean_abs_cp": 10.42276458570361, "max_abs_cp": 53.7786865234375, "eval_abs_p99_cp": 2496.8899999999994, "eval_abs_max_cp": 5296.0}
+xnet verify width 128: 9168 evaluations equal (push + pop), 40 random games
+DONE dg1 {"epoch": 2, "train_loss": 0.012783320199246518, "px0_val_mse_q": 0.0157329048961401, "px0_val_mse_result": 0.05931505188345909, "ours_val_mse": 0.020047156140208244, "static_regret": 95.08470916748047, "static_top1": 0.3458823529411765, "parents": 425, "extra_val_mse_q": 0.015901468694210052, "extra_val_mse_result": 0.051911164075136185, "seconds": 5.5}
+
+=== 2026-11-30 01:02:38 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/nnue/train_px0.py --name dg1_ctrl --source px0 --px0 C:\Users\LOQ\Project_Intro_to_AI\research\nnue\data\px0 --init-blob C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x128b1_l50.bin --width 128 --buckets 1 --lam 0.5 --lr 0.0002 --positions 4000000 --epochs 2 --verify-dll C:\Users\LOQ\Project_Intro_to_AI\engine\native\local\xtree-x128b1.dll
+init from C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x128b1_l50.bin
+{"epoch": 0, "px0_val_mse_q": 0.015587939880788326}
+dg1_ctrl: px0 4000000 positions, width 128, buckets 1, lam 0.5, compute cuda, data in cuda
+{"epoch": 1, "train_loss": 0.012916399485886097, "px0_val_mse_q": 0.015728827565908432, "px0_val_mse_result": 0.05940607562661171, "ours_val_mse": 0.01837167888879776, "static_regret": 98.13646697998047, "static_top1": 0.33647058823529413, "parents": 425, "seconds": 5.1}
+{"epoch": 2, "train_loss": 0.01277618565273285, "px0_val_mse_q": 0.015715301036834717, "px0_val_mse_result": 0.05934533849358559, "ours_val_mse": 0.018420211970806122, "static_regret": 95.86353302001953, "static_top1": 0.33647058823529413, "parents": 425, "seconds": 4.9}
+quantisation {"positions": 2000, "mean_abs_cp": 9.386561491340398, "max_abs_cp": 43.77044677734375, "eval_abs_p99_cp": 2472.4199999999996, "eval_abs_max_cp": 5175.0}
+xnet verify width 128: 9168 evaluations equal (push + pop), 40 random games
+DONE dg1_ctrl {"epoch": 2, "train_loss": 0.01277618565273285, "px0_val_mse_q": 0.015715301036834717, "px0_val_mse_result": 0.05934533849358559, "ours_val_mse": 0.018420211970806122, "static_regret": 95.86353302001953, "static_top1": 0.33647058823529413, "parents": 425, "seconds": 4.9}
+
+=== 2026-11-30 01:02:54 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/search/xmatch.py --cand dg1=24:C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\dagger-r1\dg1.bin --base X128=24:C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x128b1_l50.bin --clock 10 0.1 --openings AB --jobs 6 --sprt 0 10 --out runs/sprt-dg1-vs-x128b1
+1/400 dg1 vs X128: 1-0 (no_legal_moves, 61 plies)
+2/400 dg1 vs X128: 1/2-1/2 (repetition, 59 plies)
+3/400 dg1 vs X128: 1-0 (no_legal_moves, 65 plies)
+4/400 dg1 vs X128: 1/2-1/2 (repetition, 144 plies)
+5/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+6/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+7/400 X128 vs dg1: 1-0 (no_legal_moves, 83 plies)
+  SPRT pairs 1 score 0.500 LLR +0.00 [-2.94, 2.94]
+8/400 X128 vs dg1: 1-0 (no_legal_moves, 95 plies)
+  SPRT pairs 2 score 0.500 LLR -0.21 [-2.94, 2.94]
+9/400 X128 vs dg1: 1-0 (no_legal_moves, 131 plies)
+  SPRT pairs 3 score 0.417 LLR -0.28 [-2.94, 2.94]
+10/400 dg1 vs X128: 1/2-1/2 (repetition, 18 plies)
+11/400 dg1 vs X128: 1-0 (no_legal_moves, 38 plies)
+12/400 X128 vs dg1: 1/2-1/2 (repetition, 18 plies)
+  SPRT pairs 4 score 0.438 LLR -0.34 [-2.94, 2.94]
+13/400 dg1 vs X128: 1/2-1/2 (repetition, 38 plies)
+14/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 5 score 0.450 LLR -0.41 [-2.94, 2.94]
+15/400 X128 vs dg1: 0-1 (no_legal_moves, 150 plies)
+  SPRT pairs 6 score 0.500 LLR -0.03 [-2.94, 2.94]
+16/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 7 score 0.500 LLR -0.04 [-2.94, 2.94]
+17/400 X128 vs dg1: 1/2-1/2 (repetition, 16 plies)
+  SPRT pairs 8 score 0.500 LLR -0.05 [-2.94, 2.94]
+18/400 X128 vs dg1: 1-0 (no_legal_moves, 42 plies)
+  SPRT pairs 9 score 0.500 LLR -0.07 [-2.94, 2.94]
+19/400 dg1 vs X128: 1-0 (no_legal_moves, 23 plies)
+20/400 X128 vs dg1: 1-0 (no_legal_moves, 17 plies)
+  SPRT pairs 10 score 0.500 LLR -0.08 [-2.94, 2.94]
+21/400 dg1 vs X128: 1/2-1/2 (repetition, 48 plies)
+22/400 dg1 vs X128: 1/2-1/2 (repetition, 44 plies)
+23/400 dg1 vs X128: 0-1 (no_legal_moves, 59 plies)
+24/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+25/400 X128 vs dg1: 1/2-1/2 (repetition, 51 plies)
+  SPRT pairs 11 score 0.500 LLR -0.10 [-2.94, 2.94]
+26/400 dg1 vs X128: 1/2-1/2 (repetition, 138 plies)
+27/400 dg1 vs X128: 1/2-1/2 (repetition, 104 plies)
+28/400 X128 vs dg1: 1/2-1/2 (repetition, 44 plies)
+  SPRT pairs 12 score 0.500 LLR -0.12 [-2.94, 2.94]
+29/400 X128 vs dg1: 0-1 (no_legal_moves, 59 plies)
+  SPRT pairs 13 score 0.500 LLR -0.14 [-2.94, 2.94]
+30/400 X128 vs dg1: 0-1 (no_legal_moves, 127 plies)
+  SPRT pairs 14 score 0.518 LLR +0.16 [-2.94, 2.94]
+31/400 dg1 vs X128: 1-0 (no_legal_moves, 29 plies)
+32/400 dg1 vs X128: 0-1 (no_legal_moves, 72 plies)
+33/400 X128 vs dg1: 1-0 (no_legal_moves, 83 plies)
+  SPRT pairs 15 score 0.500 LLR -0.09 [-2.94, 2.94]
+34/400 dg1 vs X128: 1/2-1/2 (repetition, 45 plies)
+35/400 X128 vs dg1: 1-0 (no_legal_moves, 69 plies)
+  SPRT pairs 16 score 0.484 LLR -0.27 [-2.94, 2.94]
+36/400 dg1 vs X128: 1-0 (no_legal_moves, 67 plies)
+37/400 X128 vs dg1: 1-0 (no_legal_moves, 41 plies)
+  SPRT pairs 17 score 0.485 LLR -0.29 [-2.94, 2.94]
+38/400 X128 vs dg1: 0-1 (no_legal_moves, 70 plies)
+  SPRT pairs 18 score 0.486 LLR -0.32 [-2.94, 2.94]
+39/400 X128 vs dg1: 0-1 (no_legal_moves, 56 plies)
+  SPRT pairs 19 score 0.500 LLR -0.10 [-2.94, 2.94]
+40/400 dg1 vs X128: 1/2-1/2 (repetition, 49 plies)
+41/400 dg1 vs X128: 1-0 (no_legal_moves, 82 plies)
+42/400 dg1 vs X128: 0-1 (no_legal_moves, 27 plies)
+43/400 X128 vs dg1: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 20 score 0.500 LLR -0.11 [-2.94, 2.94]
+44/400 X128 vs dg1: 1-0 (no_legal_moves, 36 plies)
+  SPRT pairs 21 score 0.500 LLR -0.12 [-2.94, 2.94]
+45/400 X128 vs dg1: 0-1 (no_legal_moves, 39 plies)
+  SPRT pairs 22 score 0.500 LLR -0.13 [-2.94, 2.94]
+46/400 dg1 vs X128: 0-1 (no_legal_moves, 86 plies)
+47/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+48/400 dg1 vs X128: 0-1 (no_legal_moves, 25 plies)
+49/400 X128 vs dg1: 0-1 (no_legal_moves, 126 plies)
+  SPRT pairs 23 score 0.511 LLR +0.06 [-2.94, 2.94]
+50/400 dg1 vs X128: 0-1 (no_legal_moves, 99 plies)
+51/400 X128 vs dg1: 0-1 (no_legal_moves, 37 plies)
+  SPRT pairs 24 score 0.510 LLR +0.06 [-2.94, 2.94]
+52/400 X128 vs dg1: 0-1 (no_legal_moves, 64 plies)
+  SPRT pairs 25 score 0.510 LLR +0.06 [-2.94, 2.94]
+53/400 X128 vs dg1: 1/2-1/2 (repetition, 55 plies)
+  SPRT pairs 26 score 0.510 LLR +0.05 [-2.94, 2.94]
+54/400 dg1 vs X128: 0-1 (no_legal_moves, 100 plies)
+55/400 dg1 vs X128: 1/2-1/2 (repetition, 52 plies)
+56/400 X128 vs dg1: 0-1 (no_legal_moves, 39 plies)
+  SPRT pairs 27 score 0.509 LLR +0.05 [-2.94, 2.94]
+57/400 dg1 vs X128: 1-0 (no_legal_moves, 94 plies)
+58/400 dg1 vs X128: 1-0 (no_legal_moves, 128 plies)
+59/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+60/400 X128 vs dg1: 1-0 (no_legal_moves, 102 plies)
+  SPRT pairs 28 score 0.500 LLR -0.16 [-2.94, 2.94]
+61/400 dg1 vs X128: 0-1 (no_legal_moves, 93 plies)
+62/400 X128 vs dg1: 1-0 (no_legal_moves, 137 plies)
+  SPRT pairs 29 score 0.483 LLR -0.40 [-2.94, 2.94]
+63/400 X128 vs dg1: 1-0 (no_legal_moves, 82 plies)
+  SPRT pairs 30 score 0.483 LLR -0.42 [-2.94, 2.94]
+64/400 dg1 vs X128: 0-1 (no_legal_moves, 51 plies)
+65/400 X128 vs dg1: 1-0 (no_legal_moves, 82 plies)
+  SPRT pairs 31 score 0.484 LLR -0.43 [-2.94, 2.94]
+66/400 dg1 vs X128: 0-1 (no_legal_moves, 96 plies)
+67/400 X128 vs dg1: 0-1 (no_legal_moves, 137 plies)
+  SPRT pairs 32 score 0.484 LLR -0.45 [-2.94, 2.94]
+68/400 X128 vs dg1: 1-0 (no_legal_moves, 152 plies)
+  SPRT pairs 33 score 0.477 LLR -0.59 [-2.94, 2.94]
+69/400 dg1 vs X128: 0-1 (no_legal_moves, 46 plies)
+70/400 dg1 vs X128: 0-1 (no_legal_moves, 51 plies)
+71/400 X128 vs dg1: 0-1 (no_legal_moves, 57 plies)
+  SPRT pairs 34 score 0.478 LLR -0.61 [-2.94, 2.94]
+72/400 X128 vs dg1: 1/2-1/2 (repetition, 37 plies)
+  SPRT pairs 35 score 0.471 LLR -0.74 [-2.94, 2.94]
+73/400 X128 vs dg1: 0-1 (no_legal_moves, 36 plies)
+  SPRT pairs 36 score 0.472 LLR -0.77 [-2.94, 2.94]
+74/400 dg1 vs X128: 1-0 (no_legal_moves, 28 plies)
+75/400 dg1 vs X128: 1-0 (no_legal_moves, 122 plies)
+76/400 X128 vs dg1: 0-1 (no_legal_moves, 77 plies)
+  SPRT pairs 37 score 0.473 LLR -0.79 [-2.94, 2.94]
+77/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+78/400 X128 vs dg1: 1/2-1/2 (repetition, 59 plies)
+  SPRT pairs 38 score 0.480 LLR -0.61 [-2.94, 2.94]
+79/400 dg1 vs X128: 0-1 (no_legal_moves, 92 plies)
+80/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+81/400 X128 vs dg1: 1/2-1/2 (repetition, 41 plies)
+  SPRT pairs 39 score 0.481 LLR -0.63 [-2.94, 2.94]
+82/400 dg1 vs X128: 0-1 (no_legal_moves, 70 plies)
+83/400 X128 vs dg1: 0-1 (no_legal_moves, 95 plies)
+  SPRT pairs 40 score 0.494 LLR -0.26 [-2.94, 2.94]
+84/400 dg1 vs X128: 1-0 (no_legal_moves, 47 plies)
+85/400 X128 vs dg1: 0-1 (no_legal_moves, 68 plies)
+  SPRT pairs 41 score 0.494 LLR -0.27 [-2.94, 2.94]
+86/400 X128 vs dg1: 1-0 (no_legal_moves, 86 plies)
+  SPRT pairs 42 score 0.488 LLR -0.39 [-2.94, 2.94]
+87/400 dg1 vs X128: 1/2-1/2 (repetition, 79 plies)
+88/400 X128 vs dg1: 1-0 (no_legal_moves, 61 plies)
+  SPRT pairs 43 score 0.488 LLR -0.40 [-2.94, 2.94]
+89/400 dg1 vs X128: 0-1 (no_legal_moves, 23 plies)
+90/400 dg1 vs X128: 1/2-1/2 (repetition, 67 plies)
+91/400 X128 vs dg1: 0-1 (no_legal_moves, 19 plies)
+  SPRT pairs 44 score 0.489 LLR -0.42 [-2.94, 2.94]
+92/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 45 score 0.483 LLR -0.53 [-2.94, 2.94]
+93/400 dg1 vs X128: 0-1 (no_legal_moves, 98 plies)
+94/400 dg1 vs X128: 1-0 (no_legal_moves, 33 plies)
+95/400 X128 vs dg1: 1-0 (no_legal_moves, 49 plies)
+  SPRT pairs 46 score 0.484 LLR -0.55 [-2.94, 2.94]
+96/400 X128 vs dg1: 1/2-1/2 (repetition, 154 plies)
+  SPRT pairs 47 score 0.484 LLR -0.57 [-2.94, 2.94]
+97/400 X128 vs dg1: 1/2-1/2 (repetition, 147 plies)
+  SPRT pairs 48 score 0.484 LLR -0.58 [-2.94, 2.94]
+98/400 dg1 vs X128: 1/2-1/2 (repetition, 76 plies)
+99/400 X128 vs dg1: 0-1 (no_legal_moves, 86 plies)
+  SPRT pairs 49 score 0.485 LLR -0.60 [-2.94, 2.94]
+100/400 dg1 vs X128: 1-0 (no_legal_moves, 145 plies)
+101/400 dg1 vs X128: 1-0 (no_legal_moves, 31 plies)
+102/400 dg1 vs X128: 1/2-1/2 (repetition, 18 plies)
+103/400 X128 vs dg1: 1/2-1/2 (repetition, 18 plies)
+  SPRT pairs 50 score 0.485 LLR -0.61 [-2.94, 2.94]
+104/400 X128 vs dg1: 1-0 (no_legal_moves, 35 plies)
+  SPRT pairs 51 score 0.485 LLR -0.63 [-2.94, 2.94]
+105/400 X128 vs dg1: 1-0 (no_legal_moves, 65 plies)
+  SPRT pairs 52 score 0.481 LLR -0.76 [-2.94, 2.94]
+106/400 dg1 vs X128: 1/2-1/2 (repetition, 104 plies)
+107/400 dg1 vs X128: 0-1 (no_legal_moves, 103 plies)
+108/400 dg1 vs X128: 1-0 (no_legal_moves, 36 plies)
+109/400 X128 vs dg1: 1-0 (no_legal_moves, 119 plies)
+  SPRT pairs 53 score 0.481 LLR -0.78 [-2.94, 2.94]
+110/400 dg1 vs X128: 1-0 (no_legal_moves, 48 plies)
+111/400 dg1 vs X128: 1-0 (no_legal_moves, 72 plies)
+112/400 X128 vs dg1: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 54 score 0.481 LLR -0.80 [-2.94, 2.94]
+113/400 X128 vs dg1: 1-0 (no_legal_moves, 30 plies)
+  SPRT pairs 55 score 0.482 LLR -0.81 [-2.94, 2.94]
+114/400 dg1 vs X128: 1/2-1/2 (repetition, 66 plies)
+115/400 X128 vs dg1: 1/2-1/2 (repetition, 127 plies)
+  SPRT pairs 56 score 0.482 LLR -0.83 [-2.94, 2.94]
+116/400 X128 vs dg1: 1-0 (no_legal_moves, 90 plies)
+  SPRT pairs 57 score 0.482 LLR -0.85 [-2.94, 2.94]
+117/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 58 score 0.478 LLR -0.99 [-2.94, 2.94]
+118/400 X128 vs dg1: 1/2-1/2 (repetition, 31 plies)
+  SPRT pairs 59 score 0.479 LLR -1.01 [-2.94, 2.94]
+119/400 dg1 vs X128: 1-0 (no_legal_moves, 36 plies)
+120/400 dg1 vs X128: 1-0 (no_legal_moves, 61 plies)
+121/400 dg1 vs X128: 1-0 (no_legal_moves, 114 plies)
+122/400 dg1 vs X128: 1/2-1/2 (repetition, 61 plies)
+123/400 X128 vs dg1: 1-0 (no_legal_moves, 40 plies)
+  SPRT pairs 60 score 0.479 LLR -1.03 [-2.94, 2.94]
+124/400 dg1 vs X128: 1-0 (no_legal_moves, 77 plies)
+125/400 X128 vs dg1: 1-0 (no_legal_moves, 51 plies)
+  SPRT pairs 61 score 0.480 LLR -1.05 [-2.94, 2.94]
+126/400 dg1 vs X128: 1-0 (no_legal_moves, 81 plies)
+127/400 dg1 vs X128: 1-0 (no_legal_moves, 51 plies)
+128/400 X128 vs dg1: 1-0 (no_legal_moves, 57 plies)
+  SPRT pairs 62 score 0.480 LLR -1.07 [-2.94, 2.94]
+129/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 63 score 0.484 LLR -0.89 [-2.94, 2.94]
+130/400 X128 vs dg1: 0-1 (no_legal_moves, 142 plies)
+  SPRT pairs 64 score 0.488 LLR -0.72 [-2.94, 2.94]
+131/400 dg1 vs X128: 0-1 (no_legal_moves, 92 plies)
+132/400 X128 vs dg1: 1-0 (no_legal_moves, 43 plies)
+  SPRT pairs 65 score 0.488 LLR -0.73 [-2.94, 2.94]
+133/400 X128 vs dg1: 1-0 (no_legal_moves, 143 plies)
+  SPRT pairs 66 score 0.489 LLR -0.75 [-2.94, 2.94]
+134/400 dg1 vs X128: 0-1 (no_legal_moves, 48 plies)
+135/400 dg1 vs X128: 0-1 (no_legal_moves, 25 plies)
+136/400 X128 vs dg1: 0-1 (no_legal_moves, 19 plies)
+  SPRT pairs 67 score 0.489 LLR -0.76 [-2.94, 2.94]
+137/400 dg1 vs X128: 0-1 (no_legal_moves, 160 plies)
+138/400 dg1 vs X128: 1/2-1/2 (repetition, 116 plies)
+139/400 X128 vs dg1: 0-1 (no_legal_moves, 130 plies)
+  SPRT pairs 68 score 0.489 LLR -0.78 [-2.94, 2.94]
+140/400 X128 vs dg1: 1/2-1/2 (repetition, 84 plies)
+  SPRT pairs 69 score 0.486 LLR -0.92 [-2.94, 2.94]
+141/400 dg1 vs X128: 1-0 (no_legal_moves, 102 plies)
+142/400 dg1 vs X128: 1-0 (no_legal_moves, 64 plies)
+143/400 dg1 vs X128: 0-1 (no_legal_moves, 43 plies)
+144/400 X128 vs dg1: 1-0 (no_legal_moves, 70 plies)
+  SPRT pairs 70 score 0.482 LLR -1.06 [-2.94, 2.94]
+145/400 X128 vs dg1: 0-1 (no_legal_moves, 102 plies)
+  SPRT pairs 71 score 0.482 LLR -1.08 [-2.94, 2.94]
+146/400 dg1 vs X128: 1-0 (no_legal_moves, 81 plies)
+147/400 X128 vs dg1: 0-1 (no_legal_moves, 51 plies)
+  SPRT pairs 72 score 0.483 LLR -1.10 [-2.94, 2.94]
+148/400 dg1 vs X128: 1-0 (no_legal_moves, 47 plies)
+149/400 X128 vs dg1: 1-0 (no_legal_moves, 98 plies)
+  SPRT pairs 73 score 0.483 LLR -1.12 [-2.94, 2.94]
+150/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 74 score 0.486 LLR -0.94 [-2.94, 2.94]
+151/400 dg1 vs X128: 1-0 (no_legal_moves, 29 plies)
+152/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+153/400 dg1 vs X128: 1-0 (no_legal_moves, 43 plies)
+154/400 X128 vs dg1: 1-0 (no_legal_moves, 71 plies)
+  SPRT pairs 75 score 0.487 LLR -0.96 [-2.94, 2.94]
+155/400 X128 vs dg1: 1-0 (no_legal_moves, 115 plies)
+  SPRT pairs 76 score 0.487 LLR -0.97 [-2.94, 2.94]
+156/400 X128 vs dg1: 1-0 (no_legal_moves, 37 plies)
+  SPRT pairs 77 score 0.487 LLR -0.99 [-2.94, 2.94]
+157/400 dg1 vs X128: 0-1 (no_legal_moves, 98 plies)
+158/400 X128 vs dg1: 1-0 (no_legal_moves, 35 plies)
+  SPRT pairs 78 score 0.487 LLR -1.01 [-2.94, 2.94]
+159/400 dg1 vs X128: 0-1 (no_legal_moves, 74 plies)
+160/400 X128 vs dg1: 0-1 (no_legal_moves, 46 plies)
+  SPRT pairs 79 score 0.487 LLR -1.03 [-2.94, 2.94]
+161/400 dg1 vs X128: 0-1 (no_legal_moves, 27 plies)
+162/400 dg1 vs X128: 1-0 (no_legal_moves, 83 plies)
+163/400 X128 vs dg1: 1-0 (no_legal_moves, 126 plies)
+  SPRT pairs 80 score 0.484 LLR -1.17 [-2.94, 2.94]
+164/400 dg1 vs X128: 0-1 (no_legal_moves, 112 plies)
+165/400 X128 vs dg1: 0-1 (no_legal_moves, 31 plies)
+  SPRT pairs 81 score 0.485 LLR -1.19 [-2.94, 2.94]
+166/400 X128 vs dg1: 0-1 (no_legal_moves, 56 plies)
+  SPRT pairs 82 score 0.485 LLR -1.21 [-2.94, 2.94]
+167/400 dg1 vs X128: 1-0 (no_legal_moves, 57 plies)
+168/400 dg1 vs X128: 1-0 (no_legal_moves, 131 plies)
+169/400 dg1 vs X128: 1-0 (no_legal_moves, 88 plies)
+170/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 83 score 0.488 LLR -1.02 [-2.94, 2.94]
+171/400 X128 vs dg1: 1-0 (no_legal_moves, 155 plies)
+  SPRT pairs 84 score 0.482 LLR -1.21 [-2.94, 2.94]
+172/400 X128 vs dg1: 1/2-1/2 (repetition, 54 plies)
+  SPRT pairs 85 score 0.485 LLR -1.05 [-2.94, 2.94]
+173/400 dg1 vs X128: 0-1 (no_legal_moves, 28 plies)
+174/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+175/400 X128 vs dg1: 1-0 (no_legal_moves, 93 plies)
+  SPRT pairs 86 score 0.485 LLR -1.07 [-2.94, 2.94]
+176/400 X128 vs dg1: 1-0 (no_legal_moves, 80 plies)
+  SPRT pairs 87 score 0.486 LLR -1.08 [-2.94, 2.94]
+177/400 X128 vs dg1: 0-1 (no_legal_moves, 34 plies)
+  SPRT pairs 88 score 0.486 LLR -1.10 [-2.94, 2.94]
+178/400 dg1 vs X128: 0-1 (no_legal_moves, 126 plies)
+179/400 X128 vs dg1: 1/2-1/2 (repetition, 51 plies)
+  SPRT pairs 89 score 0.486 LLR -1.12 [-2.94, 2.94]
+180/400 dg1 vs X128: 0-1 (no_legal_moves, 112 plies)
+181/400 dg1 vs X128: 1-0 (no_legal_moves, 52 plies)
+182/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+183/400 X128 vs dg1: 1-0 (no_legal_moves, 40 plies)
+  SPRT pairs 90 score 0.486 LLR -1.13 [-2.94, 2.94]
+184/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+185/400 X128 vs dg1: 0-1 (no_legal_moves, 100 plies)
+  SPRT pairs 91 score 0.486 LLR -1.15 [-2.94, 2.94]
+186/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 92 score 0.484 LLR -1.29 [-2.94, 2.94]
+187/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+188/400 X128 vs dg1: 1/2-1/2 (repetition, 34 plies)
+  SPRT pairs 93 score 0.484 LLR -1.30 [-2.94, 2.94]
+189/400 dg1 vs X128: 1-0 (no_legal_moves, 61 plies)
+190/400 dg1 vs X128: 1-0 (no_legal_moves, 34 plies)
+191/400 dg1 vs X128: 0-1 (no_legal_moves, 64 plies)
+192/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 94 score 0.484 LLR -1.32 [-2.94, 2.94]
+193/400 X128 vs dg1: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 95 score 0.484 LLR -1.34 [-2.94, 2.94]
+194/400 X128 vs dg1: 1-0 (no_legal_moves, 73 plies)
+  SPRT pairs 96 score 0.484 LLR -1.36 [-2.94, 2.94]
+195/400 X128 vs dg1: 0-1 (no_legal_moves, 44 plies)
+  SPRT pairs 97 score 0.485 LLR -1.38 [-2.94, 2.94]
+196/400 dg1 vs X128: 0-1 (no_legal_moves, 11 plies)
+197/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 98 score 0.485 LLR -1.40 [-2.94, 2.94]
+198/400 X128 vs dg1: 0-1 (no_legal_moves, 11 plies)
+  SPRT pairs 99 score 0.485 LLR -1.41 [-2.94, 2.94]
+199/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+200/400 dg1 vs X128: 1-0 (no_legal_moves, 32 plies)
+201/400 dg1 vs X128: 0-1 (no_legal_moves, 62 plies)
+202/400 X128 vs dg1: 1-0 (no_legal_moves, 30 plies)
+  SPRT pairs 100 score 0.485 LLR -1.43 [-2.94, 2.94]
+203/400 dg1 vs X128: 1/2-1/2 (repetition, 55 plies)
+204/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+205/400 dg1 vs X128: 0-1 (no_legal_moves, 66 plies)
+206/400 dg1 vs X128: 0-1 (no_legal_moves, 45 plies)
+207/400 X128 vs dg1: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 101 score 0.488 LLR -1.25 [-2.94, 2.94]
+208/400 X128 vs dg1: 0-1 (no_legal_moves, 84 plies)
+  SPRT pairs 102 score 0.488 LLR -1.27 [-2.94, 2.94]
+209/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 103 score 0.488 LLR -1.28 [-2.94, 2.94]
+210/400 X128 vs dg1: 0-1 (no_legal_moves, 50 plies)
+  SPRT pairs 104 score 0.488 LLR -1.30 [-2.94, 2.94]
+211/400 X128 vs dg1: 0-1 (no_legal_moves, 21 plies)
+  SPRT pairs 105 score 0.488 LLR -1.32 [-2.94, 2.94]
+212/400 X128 vs dg1: 0-1 (no_legal_moves, 122 plies)
+  SPRT pairs 106 score 0.491 LLR -1.14 [-2.94, 2.94]
+213/400 dg1 vs X128: 1-0 (no_legal_moves, 29 plies)
+214/400 dg1 vs X128: 0-1 (no_legal_moves, 45 plies)
+215/400 dg1 vs X128: 1/2-1/2 (repetition, 59 plies)
+216/400 X128 vs dg1: 0-1 (no_legal_moves, 15 plies)
+  SPRT pairs 107 score 0.491 LLR -1.15 [-2.94, 2.94]
+217/400 dg1 vs X128: 1/2-1/2 (repetition, 92 plies)
+218/400 dg1 vs X128: 0-1 (no_legal_moves, 46 plies)
+219/400 dg1 vs X128: 0-1 (no_legal_moves, 126 plies)
+220/400 X128 vs dg1: 1-0 (no_legal_moves, 49 plies)
+  SPRT pairs 108 score 0.491 LLR -1.17 [-2.94, 2.94]
+221/400 X128 vs dg1: 1/2-1/2 (repetition, 37 plies)
+  SPRT pairs 109 score 0.491 LLR -1.18 [-2.94, 2.94]
+222/400 dg1 vs X128: 0-1 (no_legal_moves, 28 plies)
+223/400 X128 vs dg1: 0-1 (no_legal_moves, 48 plies)
+  SPRT pairs 110 score 0.491 LLR -1.20 [-2.94, 2.94]
+224/400 X128 vs dg1: 0-1 (no_legal_moves, 78 plies)
+  SPRT pairs 111 score 0.493 LLR -1.02 [-2.94, 2.94]
+225/400 dg1 vs X128: 0-1 (no_legal_moves, 109 plies)
+226/400 X128 vs dg1: 0-1 (no_legal_moves, 36 plies)
+  SPRT pairs 112 score 0.493 LLR -1.03 [-2.94, 2.94]
+227/400 dg1 vs X128: 1-0 (no_legal_moves, 47 plies)
+228/400 X128 vs dg1: 0-1 (no_legal_moves, 144 plies)
+  SPRT pairs 113 score 0.493 LLR -1.04 [-2.94, 2.94]
+229/400 dg1 vs X128: 0-1 (no_legal_moves, 110 plies)
+230/400 dg1 vs X128: 0-1 (no_legal_moves, 66 plies)
+231/400 dg1 vs X128: 1-0 (no_legal_moves, 27 plies)
+232/400 X128 vs dg1: 0-1 (no_legal_moves, 51 plies)
+  SPRT pairs 114 score 0.493 LLR -1.06 [-2.94, 2.94]
+233/400 dg1 vs X128: 1-0 (no_legal_moves, 34 plies)
+234/400 X128 vs dg1: 1-0 (no_legal_moves, 49 plies)
+  SPRT pairs 115 score 0.493 LLR -1.07 [-2.94, 2.94]
+235/400 X128 vs dg1: 0-1 (no_legal_moves, 70 plies)
+  SPRT pairs 116 score 0.494 LLR -1.09 [-2.94, 2.94]
+236/400 X128 vs dg1: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 117 score 0.494 LLR -1.10 [-2.94, 2.94]
+237/400 X128 vs dg1: 1-0 (no_legal_moves, 67 plies)
+  SPRT pairs 118 score 0.494 LLR -1.12 [-2.94, 2.94]
+238/400 X128 vs dg1: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 119 score 0.494 LLR -1.13 [-2.94, 2.94]
+239/400 dg1 vs X128: 1-0 (no_legal_moves, 137 plies)
+240/400 dg1 vs X128: 1-0 (no_legal_moves, 39 plies)
+241/400 dg1 vs X128: 1-0 (no_legal_moves, 38 plies)
+242/400 dg1 vs X128: 0-1 (no_legal_moves, 36 plies)
+243/400 dg1 vs X128: 1-0 (no_legal_moves, 130 plies)
+244/400 dg1 vs X128: 1/2-1/2 (repetition, 113 plies)
+245/400 X128 vs dg1: 1-0 (no_legal_moves, 61 plies)
+  SPRT pairs 120 score 0.494 LLR -1.14 [-2.94, 2.94]
+246/400 X128 vs dg1: 1-0 (no_legal_moves, 52 plies)
+  SPRT pairs 121 score 0.494 LLR -1.16 [-2.94, 2.94]
+247/400 X128 vs dg1: 1/2-1/2 (repetition, 39 plies)
+  SPRT pairs 122 score 0.492 LLR -1.32 [-2.94, 2.94]
+248/400 X128 vs dg1: 1-0 (no_legal_moves, 107 plies)
+  SPRT pairs 123 score 0.492 LLR -1.34 [-2.94, 2.94]
+249/400 X128 vs dg1: 1-0 (no_legal_moves, 44 plies)
+  SPRT pairs 124 score 0.490 LLR -1.50 [-2.94, 2.94]
+250/400 X128 vs dg1: 1-0 (no_legal_moves, 150 plies)
+  SPRT pairs 125 score 0.490 LLR -1.52 [-2.94, 2.94]
+251/400 dg1 vs X128: 0-1 (no_legal_moves, 63 plies)
+252/400 dg1 vs X128: 1-0 (no_legal_moves, 76 plies)
+253/400 dg1 vs X128: 1/2-1/2 (repetition, 75 plies)
+254/400 dg1 vs X128: 1/2-1/2 (repetition, 52 plies)
+255/400 dg1 vs X128: 0-1 (no_legal_moves, 37 plies)
+256/400 X128 vs dg1: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 126 score 0.490 LLR -1.53 [-2.94, 2.94]
+257/400 dg1 vs X128: 1-0 (no_legal_moves, 136 plies)
+258/400 X128 vs dg1: 1/2-1/2 (repetition, 30 plies)
+  SPRT pairs 127 score 0.490 LLR -1.55 [-2.94, 2.94]
+259/400 X128 vs dg1: 0-1 (no_legal_moves, 65 plies)
+  SPRT pairs 128 score 0.490 LLR -1.57 [-2.94, 2.94]
+260/400 X128 vs dg1: 1-0 (no_legal_moves, 74 plies)
+  SPRT pairs 129 score 0.488 LLR -1.73 [-2.94, 2.94]
+261/400 X128 vs dg1: 0-1 (no_legal_moves, 63 plies)
+  SPRT pairs 130 score 0.488 LLR -1.75 [-2.94, 2.94]
+262/400 dg1 vs X128: 1-0 (no_legal_moves, 34 plies)
+263/400 dg1 vs X128: 1-0 (no_legal_moves, 43 plies)
+264/400 dg1 vs X128: 1/2-1/2 (repetition, 75 plies)
+265/400 X128 vs dg1: 1-0 (no_legal_moves, 94 plies)
+  SPRT pairs 131 score 0.489 LLR -1.77 [-2.94, 2.94]
+266/400 dg1 vs X128: 1-0 (no_legal_moves, 96 plies)
+267/400 dg1 vs X128: 1/2-1/2 (repetition, 39 plies)
+268/400 X128 vs dg1: 1-0 (no_legal_moves, 27 plies)
+  SPRT pairs 132 score 0.489 LLR -1.78 [-2.94, 2.94]
+269/400 X128 vs dg1: 1-0 (no_legal_moves, 44 plies)
+  SPRT pairs 133 score 0.489 LLR -1.80 [-2.94, 2.94]
+270/400 dg1 vs X128: 0-1 (no_legal_moves, 33 plies)
+271/400 dg1 vs X128: 1/2-1/2 (repetition, 72 plies)
+272/400 X128 vs dg1: 1/2-1/2 (repetition, 94 plies)
+  SPRT pairs 134 score 0.489 LLR -1.82 [-2.94, 2.94]
+273/400 X128 vs dg1: 1/2-1/2 (repetition, 72 plies)
+  SPRT pairs 135 score 0.489 LLR -1.84 [-2.94, 2.94]
+274/400 X128 vs dg1: 1/2-1/2 (repetition, 111 plies)
+  SPRT pairs 136 score 0.491 LLR -1.63 [-2.94, 2.94]
+275/400 dg1 vs X128: 1-0 (no_legal_moves, 122 plies)
+276/400 X128 vs dg1: 1/2-1/2 (repetition, 50 plies)
+  SPRT pairs 137 score 0.489 LLR -1.79 [-2.94, 2.94]
+277/400 dg1 vs X128: 1-0 (no_legal_moves, 23 plies)
+278/400 dg1 vs X128: 0-1 (no_legal_moves, 56 plies)
+279/400 X128 vs dg1: 1/2-1/2 (repetition, 101 plies)
+  SPRT pairs 138 score 0.489 LLR -1.81 [-2.94, 2.94]
+280/400 dg1 vs X128: 1/2-1/2 (repetition, 111 plies)
+281/400 X128 vs dg1: 1-0 (no_legal_moves, 37 plies)
+  SPRT pairs 139 score 0.489 LLR -1.83 [-2.94, 2.94]
+282/400 X128 vs dg1: 1-0 (no_legal_moves, 64 plies)
+  SPRT pairs 140 score 0.489 LLR -1.85 [-2.94, 2.94]
+283/400 dg1 vs X128: 1-0 (no_legal_moves, 80 plies)
+284/400 X128 vs dg1: 1/2-1/2 (repetition, 18 plies)
+  SPRT pairs 141 score 0.489 LLR -1.87 [-2.94, 2.94]
+285/400 X128 vs dg1: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 142 score 0.489 LLR -1.88 [-2.94, 2.94]
+286/400 dg1 vs X128: 1/2-1/2 (repetition, 53 plies)
+287/400 dg1 vs X128: 0-1 (no_legal_moves, 17 plies)
+288/400 dg1 vs X128: 1-0 (no_legal_moves, 40 plies)
+289/400 X128 vs dg1: 0-1 (no_legal_moves, 23 plies)
+  SPRT pairs 143 score 0.490 LLR -1.90 [-2.94, 2.94]
+290/400 dg1 vs X128: 1/2-1/2 (repetition, 99 plies)
+291/400 dg1 vs X128: 0-1 (no_legal_moves, 65 plies)
+292/400 X128 vs dg1: 1-0 (no_legal_moves, 86 plies)
+  SPRT pairs 144 score 0.490 LLR -1.92 [-2.94, 2.94]
+293/400 X128 vs dg1: 1-0 (no_legal_moves, 58 plies)
+  SPRT pairs 145 score 0.490 LLR -1.94 [-2.94, 2.94]
+294/400 X128 vs dg1: 0-1 (no_legal_moves, 33 plies)
+  SPRT pairs 146 score 0.490 LLR -1.96 [-2.94, 2.94]
+295/400 dg1 vs X128: 0-1 (no_legal_moves, 45 plies)
+296/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 147 score 0.490 LLR -1.98 [-2.94, 2.94]
+297/400 X128 vs dg1: 0-1 (no_legal_moves, 23 plies)
+  SPRT pairs 148 score 0.490 LLR -2.00 [-2.94, 2.94]
+298/400 X128 vs dg1: 1/2-1/2 (repetition, 112 plies)
+  SPRT pairs 149 score 0.490 LLR -2.02 [-2.94, 2.94]
+299/400 dg1 vs X128: 1-0 (no_legal_moves, 92 plies)
+300/400 dg1 vs X128: 1-0 (no_legal_moves, 61 plies)
+301/400 dg1 vs X128: 1-0 (no_legal_moves, 87 plies)
+302/400 X128 vs dg1: 1-0 (no_legal_moves, 40 plies)
+  SPRT pairs 150 score 0.490 LLR -2.04 [-2.94, 2.94]
+303/400 dg1 vs X128: 1-0 (no_legal_moves, 90 plies)
+304/400 X128 vs dg1: 1/2-1/2 (repetition, 43 plies)
+  SPRT pairs 151 score 0.492 LLR -1.81 [-2.94, 2.94]
+305/400 dg1 vs X128: 1/2-1/2 (repetition, 111 plies)
+306/400 dg1 vs X128: 0-1 (no_legal_moves, 85 plies)
+307/400 X128 vs dg1: 1/2-1/2 (repetition, 106 plies)
+  SPRT pairs 152 score 0.493 LLR -1.60 [-2.94, 2.94]
+308/400 dg1 vs X128: 0-1 (no_legal_moves, 19 plies)
+309/400 X128 vs dg1: 1/2-1/2 (repetition, 46 plies)
+  SPRT pairs 153 score 0.492 LLR -1.77 [-2.94, 2.94]
+310/400 dg1 vs X128: 1/2-1/2 (repetition, 101 plies)
+311/400 dg1 vs X128: 1/2-1/2 (repetition, 77 plies)
+312/400 X128 vs dg1: 1-0 (no_legal_moves, 102 plies)
+  SPRT pairs 154 score 0.492 LLR -1.78 [-2.94, 2.94]
+313/400 dg1 vs X128: 0-1 (no_legal_moves, 36 plies)
+314/400 X128 vs dg1: 0-1 (no_legal_moves, 140 plies)
+  SPRT pairs 155 score 0.494 LLR -1.58 [-2.94, 2.94]
+315/400 X128 vs dg1: 1/2-1/2 (repetition, 34 plies)
+  SPRT pairs 156 score 0.494 LLR -1.59 [-2.94, 2.94]
+316/400 X128 vs dg1: 1/2-1/2 (repetition, 75 plies)
+  SPRT pairs 157 score 0.492 LLR -1.76 [-2.94, 2.94]
+317/400 X128 vs dg1: 1-0 (no_legal_moves, 95 plies)
+  SPRT pairs 158 score 0.491 LLR -1.93 [-2.94, 2.94]
+318/400 dg1 vs X128: 0-1 (no_legal_moves, 101 plies)
+319/400 dg1 vs X128: 0-1 (no_legal_moves, 57 plies)
+320/400 X128 vs dg1: 0-1 (no_legal_moves, 70 plies)
+  SPRT pairs 159 score 0.491 LLR -1.94 [-2.94, 2.94]
+321/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+322/400 X128 vs dg1: 0-1 (no_legal_moves, 43 plies)
+  SPRT pairs 160 score 0.491 LLR -1.96 [-2.94, 2.94]
+323/400 dg1 vs X128: 1-0 (no_legal_moves, 44 plies)
+324/400 X128 vs dg1: 1/2-1/2 (repetition, 87 plies)
+  SPRT pairs 161 score 0.489 LLR -2.13 [-2.94, 2.94]
+325/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+326/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+327/400 X128 vs dg1: 0-1 (no_legal_moves, 52 plies)
+  SPRT pairs 162 score 0.491 LLR -1.92 [-2.94, 2.94]
+328/400 X128 vs dg1: 1-0 (no_legal_moves, 44 plies)
+  SPRT pairs 163 score 0.491 LLR -1.94 [-2.94, 2.94]
+329/400 dg1 vs X128: 1/2-1/2 (repetition, 47 plies)
+330/400 dg1 vs X128: 0-1 (no_legal_moves, 21 plies)
+331/400 X128 vs dg1: 1-0 (no_legal_moves, 40 plies)
+  SPRT pairs 164 score 0.489 LLR -2.10 [-2.94, 2.94]
+332/400 X128 vs dg1: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 165 score 0.488 LLR -2.26 [-2.94, 2.94]
+333/400 X128 vs dg1: 0-1 (no_legal_moves, 25 plies)
+  SPRT pairs 166 score 0.488 LLR -2.28 [-2.94, 2.94]
+334/400 dg1 vs X128: 0-1 (no_legal_moves, 58 plies)
+335/400 dg1 vs X128: 1-0 (no_legal_moves, 109 plies)
+336/400 X128 vs dg1: 0-1 (no_legal_moves, 111 plies)
+  SPRT pairs 167 score 0.490 LLR -2.07 [-2.94, 2.94]
+337/400 dg1 vs X128: 1-0 (no_legal_moves, 36 plies)
+338/400 X128 vs dg1: 0-1 (no_legal_moves, 40 plies)
+  SPRT pairs 168 score 0.490 LLR -2.09 [-2.94, 2.94]
+339/400 X128 vs dg1: 1-0 (no_legal_moves, 57 plies)
+  SPRT pairs 169 score 0.490 LLR -2.11 [-2.94, 2.94]
+340/400 dg1 vs X128: 0-1 (no_legal_moves, 59 plies)
+341/400 dg1 vs X128: 1-0 (no_legal_moves, 71 plies)
+342/400 dg1 vs X128: 0-1 (no_legal_moves, 89 plies)
+343/400 X128 vs dg1: 1-0 (no_legal_moves, 42 plies)
+  SPRT pairs 170 score 0.490 LLR -2.13 [-2.94, 2.94]
+344/400 dg1 vs X128: 0-1 (no_legal_moves, 44 plies)
+345/400 X128 vs dg1: 0-1 (no_legal_moves, 31 plies)
+  SPRT pairs 171 score 0.490 LLR -2.14 [-2.94, 2.94]
+346/400 X128 vs dg1: 0-1 (no_legal_moves, 43 plies)
+  SPRT pairs 172 score 0.490 LLR -2.16 [-2.94, 2.94]
+347/400 dg1 vs X128: 0-1 (no_legal_moves, 78 plies)
+348/400 dg1 vs X128: 0-1 (no_legal_moves, 58 plies)
+349/400 X128 vs dg1: 1-0 (no_legal_moves, 91 plies)
+  SPRT pairs 173 score 0.490 LLR -2.18 [-2.94, 2.94]
+350/400 X128 vs dg1: 0-1 (no_legal_moves, 48 plies)
+  SPRT pairs 174 score 0.490 LLR -2.20 [-2.94, 2.94]
+351/400 dg1 vs X128: 1-0 (no_legal_moves, 34 plies)
+352/400 dg1 vs X128: 1-0 (no_legal_moves, 59 plies)
+353/400 X128 vs dg1: 0-1 (no_legal_moves, 44 plies)
+  SPRT pairs 175 score 0.490 LLR -2.22 [-2.94, 2.94]
+354/400 X128 vs dg1: 1-0 (no_legal_moves, 48 plies)
+  SPRT pairs 176 score 0.490 LLR -2.23 [-2.94, 2.94]
+355/400 X128 vs dg1: 0-1 (no_legal_moves, 80 plies)
+  SPRT pairs 177 score 0.490 LLR -2.25 [-2.94, 2.94]
+356/400 dg1 vs X128: 1/2-1/2 (repetition, 80 plies)
+357/400 dg1 vs X128: 0-1 (no_legal_moves, 95 plies)
+358/400 dg1 vs X128: 1-0 (no_legal_moves, 53 plies)
+359/400 X128 vs dg1: 1-0 (no_legal_moves, 137 plies)
+  SPRT pairs 178 score 0.490 LLR -2.27 [-2.94, 2.94]
+360/400 dg1 vs X128: 0-1 (no_legal_moves, 78 plies)
+361/400 dg1 vs X128: 0-1 (no_legal_moves, 101 plies)
+362/400 X128 vs dg1: 1/2-1/2 (repetition, 70 plies)
+  SPRT pairs 179 score 0.490 LLR -2.29 [-2.94, 2.94]
+363/400 X128 vs dg1: 1/2-1/2 (repetition, 70 plies)
+  SPRT pairs 180 score 0.489 LLR -2.45 [-2.94, 2.94]
+364/400 X128 vs dg1: 1-0 (no_legal_moves, 55 plies)
+  SPRT pairs 181 score 0.489 LLR -2.47 [-2.94, 2.94]
+365/400 dg1 vs X128: 1/2-1/2 (repetition, 55 plies)
+366/400 dg1 vs X128: 1-0 (no_legal_moves, 41 plies)
+367/400 X128 vs dg1: 0-1 (no_legal_moves, 47 plies)
+  SPRT pairs 182 score 0.489 LLR -2.49 [-2.94, 2.94]
+368/400 dg1 vs X128: 1/2-1/2 (repetition, 50 plies)
+369/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 183 score 0.488 LLR -2.66 [-2.94, 2.94]
+370/400 dg1 vs X128: 1-0 (no_legal_moves, 50 plies)
+371/400 X128 vs dg1: 1-0 (no_legal_moves, 57 plies)
+  SPRT pairs 184 score 0.488 LLR -2.68 [-2.94, 2.94]
+372/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+373/400 X128 vs dg1: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 185 score 0.488 LLR -2.70 [-2.94, 2.94]
+374/400 dg1 vs X128: 1-0 (no_legal_moves, 40 plies)
+375/400 X128 vs dg1: 1/2-1/2 (repetition, 124 plies)
+  SPRT pairs 186 score 0.488 LLR -2.72 [-2.94, 2.94]
+376/400 X128 vs dg1: 1/2-1/2 (repetition, 31 plies)
+  SPRT pairs 187 score 0.488 LLR -2.74 [-2.94, 2.94]
+377/400 X128 vs dg1: 1-0 (no_legal_moves, 62 plies)
+  SPRT pairs 188 score 0.488 LLR -2.76 [-2.94, 2.94]
+378/400 dg1 vs X128: 0-1 (no_legal_moves, 23 plies)
+379/400 dg1 vs X128: 0-1 (no_legal_moves, 96 plies)
+380/400 dg1 vs X128: 1/2-1/2 (repetition, 51 plies)
+381/400 X128 vs dg1: 0-1 (no_legal_moves, 39 plies)
+  SPRT pairs 189 score 0.488 LLR -2.78 [-2.94, 2.94]
+382/400 dg1 vs X128: 1/2-1/2 (repetition, 56 plies)
+383/400 X128 vs dg1: 1/2-1/2 (repetition, 79 plies)
+  SPRT pairs 190 score 0.489 LLR -2.55 [-2.94, 2.94]
+384/400 dg1 vs X128: 0-1 (no_legal_moves, 14 plies)
+385/400 dg1 vs X128: 1-0 (no_legal_moves, 111 plies)
+386/400 X128 vs dg1: 0-1 (no_legal_moves, 98 plies)
+  SPRT pairs 191 score 0.490 LLR -2.57 [-2.94, 2.94]
+387/400 X128 vs dg1: 0-1 (no_legal_moves, 30 plies)
+  SPRT pairs 192 score 0.490 LLR -2.59 [-2.94, 2.94]
+388/400 X128 vs dg1: 1-0 (no_legal_moves, 53 plies)
+  SPRT pairs 193 score 0.488 LLR -2.76 [-2.94, 2.94]
+389/400 dg1 vs X128: 0-1 (no_legal_moves, 37 plies)
+390/400 X128 vs dg1: 0-1 (no_legal_moves, 115 plies)
+  SPRT pairs 194 score 0.490 LLR -2.54 [-2.94, 2.94]
+391/400 dg1 vs X128: 1/2-1/2 (repetition, 45 plies)
+392/400 dg1 vs X128: 1/2-1/2 (move_limit, 160 plies)
+393/400 X128 vs dg1: 0-1 (no_legal_moves, 31 plies)
+  SPRT pairs 195 score 0.490 LLR -2.56 [-2.94, 2.94]
+394/400 dg1 vs X128: 0-1 (no_legal_moves, 68 plies)
+395/400 X128 vs dg1: 1-0 (no_legal_moves, 131 plies)
+  SPRT pairs 196 score 0.490 LLR -2.58 [-2.94, 2.94]
+396/400 X128 vs dg1: 0-1 (no_legal_moves, 30 plies)
+  SPRT pairs 197 score 0.490 LLR -2.60 [-2.94, 2.94]
+397/400 dg1 vs X128: 1/2-1/2 (repetition, 83 plies)
+398/400 X128 vs dg1: 1-0 (no_legal_moves, 106 plies)
+  SPRT pairs 198 score 0.489 LLR -2.76 [-2.94, 2.94]
+399/400 X128 vs dg1: 1-0 (no_legal_moves, 109 plies)
+  SPRT pairs 199 score 0.487 LLR -2.93 [-2.94, 2.94]
+400/400 X128 vs dg1: 0-1 (no_legal_moves, 84 plies)
+  SPRT pairs 200 score 0.489 LLR -2.71 [-2.94, 2.94]
+sprt-dg1-vs-x128b1 dg1 vs X128 [clock 10.0+0.1]: 139/113/148 score 0.489 CI [0.469, 0.509] -> not distinguishable from 50% | SPRT: inconclusive (openings exhausted)
+{
+ "dg1": {
+  "mean_depth": 9.646144570241844,
+  "mean_nodes": 390741.3680578817,
+  "nps": 1388757.7344132548
+ },
+ "X128": {
+  "mean_depth": 9.629093831625477,
+  "mean_nodes": 388663.88748241914,
+  "nps": 1381093.3137652487
+ }
+}
+
+=== 2026-11-30 01:27:11 C:\Users\LOQ\Project_Intro_to_AI\.venv\Scripts\python.exe -B research/search/xmatch.py --cand dg1_ctrl=24:C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\dagger-r1\dg1_ctrl.bin --base X128=24:C:\Users\LOQ\Project_Intro_to_AI\research\team_jobs\results\big\x128b1_l50.bin --clock 10 0.1 --openings AB --jobs 6 --sprt 0 10 --out runs/sprt-dg1_ctrl-vs-x128b1
+1/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 62 plies)
+2/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 69 plies)
+3/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 72 plies)
+4/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 136 plies)
+5/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+6/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+7/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 88 plies)
+  SPRT pairs 1 score 0.750 LLR +0.00 [-2.94, 2.94]
+8/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 35 plies)
+  SPRT pairs 2 score 0.500 LLR -0.00 [-2.94, 2.94]
+9/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 88 plies)
+  SPRT pairs 3 score 0.583 LLR +0.06 [-2.94, 2.94]
+10/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 18 plies)
+11/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 28 plies)
+12/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 4 score 0.562 LLR +0.07 [-2.94, 2.94]
+13/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 84 plies)
+  SPRT pairs 5 score 0.550 LLR +0.09 [-2.94, 2.94]
+14/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 34 plies)
+15/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 129 plies)
+  SPRT pairs 6 score 0.542 LLR +0.10 [-2.94, 2.94]
+16/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 21 plies)
+17/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 21 plies)
+  SPRT pairs 7 score 0.536 LLR +0.11 [-2.94, 2.94]
+18/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 60 plies)
+  SPRT pairs 8 score 0.531 LLR +0.12 [-2.94, 2.94]
+19/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 38 plies)
+  SPRT pairs 9 score 0.528 LLR +0.13 [-2.94, 2.94]
+20/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 79 plies)
+  SPRT pairs 10 score 0.500 LLR -0.04 [-2.94, 2.94]
+21/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 85 plies)
+22/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 51 plies)
+23/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+24/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 85 plies)
+25/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 103 plies)
+26/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 127 plies)
+27/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 11 score 0.523 LLR +0.09 [-2.94, 2.94]
+28/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 12 score 0.521 LLR +0.09 [-2.94, 2.94]
+29/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 67 plies)
+  SPRT pairs 13 score 0.519 LLR +0.10 [-2.94, 2.94]
+30/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 103 plies)
+  SPRT pairs 14 score 0.500 LLR -0.05 [-2.94, 2.94]
+31/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 15 score 0.483 LLR -0.18 [-2.94, 2.94]
+32/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 107 plies)
+  SPRT pairs 16 score 0.484 LLR -0.19 [-2.94, 2.94]
+33/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 74 plies)
+34/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 49 plies)
+35/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 66 plies)
+36/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 50 plies)
+37/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 55 plies)
+38/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 80 plies)
+39/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 33 plies)
+  SPRT pairs 17 score 0.485 LLR -0.21 [-2.94, 2.94]
+40/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 41 plies)
+  SPRT pairs 18 score 0.500 LLR -0.07 [-2.94, 2.94]
+41/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 76 plies)
+  SPRT pairs 19 score 0.500 LLR -0.07 [-2.94, 2.94]
+42/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 58 plies)
+  SPRT pairs 20 score 0.500 LLR -0.08 [-2.94, 2.94]
+43/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 49 plies)
+  SPRT pairs 21 score 0.500 LLR -0.09 [-2.94, 2.94]
+44/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 21 plies)
+45/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 22 score 0.500 LLR -0.10 [-2.94, 2.94]
+46/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 25 plies)
+  SPRT pairs 23 score 0.500 LLR -0.11 [-2.94, 2.94]
+47/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 98 plies)
+48/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 90 plies)
+49/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 102 plies)
+50/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 27 plies)
+  SPRT pairs 24 score 0.510 LLR +0.05 [-2.94, 2.94]
+51/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 72 plies)
+52/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+53/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 34 plies)
+  SPRT pairs 25 score 0.510 LLR +0.05 [-2.94, 2.94]
+54/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 56 plies)
+  SPRT pairs 26 score 0.510 LLR +0.04 [-2.94, 2.94]
+55/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 118 plies)
+56/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 104 plies)
+  SPRT pairs 27 score 0.509 LLR +0.04 [-2.94, 2.94]
+57/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 97 plies)
+  SPRT pairs 28 score 0.518 LLR +0.20 [-2.94, 2.94]
+58/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 74 plies)
+59/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+60/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 80 plies)
+61/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 78 plies)
+  SPRT pairs 29 score 0.517 LLR +0.20 [-2.94, 2.94]
+62/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 58 plies)
+63/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 74 plies)
+64/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 86 plies)
+  SPRT pairs 30 score 0.517 LLR +0.20 [-2.94, 2.94]
+65/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 78 plies)
+  SPRT pairs 31 score 0.516 LLR +0.20 [-2.94, 2.94]
+66/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 75 plies)
+67/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 143 plies)
+  SPRT pairs 32 score 0.523 LLR +0.36 [-2.94, 2.94]
+68/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 38 plies)
+69/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 81 plies)
+  SPRT pairs 33 score 0.530 LLR +0.50 [-2.94, 2.94]
+70/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 104 plies)
+  SPRT pairs 34 score 0.529 LLR +0.51 [-2.94, 2.94]
+71/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 53 plies)
+  SPRT pairs 35 score 0.529 LLR +0.52 [-2.94, 2.94]
+72/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 71 plies)
+73/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 24 plies)
+  SPRT pairs 36 score 0.528 LLR +0.53 [-2.94, 2.94]
+74/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 39 plies)
+75/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 47 plies)
+  SPRT pairs 37 score 0.534 LLR +0.68 [-2.94, 2.94]
+76/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 129 plies)
+77/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 52 plies)
+78/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 70 plies)
+79/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 156 plies)
+80/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 81 plies)
+  SPRT pairs 38 score 0.533 LLR +0.69 [-2.94, 2.94]
+81/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 72 plies)
+  SPRT pairs 39 score 0.532 LLR +0.70 [-2.94, 2.94]
+82/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 72 plies)
+83/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 103 plies)
+  SPRT pairs 40 score 0.531 LLR +0.72 [-2.94, 2.94]
+84/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 74 plies)
+  SPRT pairs 41 score 0.530 LLR +0.73 [-2.94, 2.94]
+85/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 17 plies)
+  SPRT pairs 42 score 0.530 LLR +0.74 [-2.94, 2.94]
+86/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 65 plies)
+87/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 39 plies)
+88/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 43 score 0.529 LLR +0.75 [-2.94, 2.94]
+89/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 23 plies)
+  SPRT pairs 44 score 0.528 LLR +0.76 [-2.94, 2.94]
+90/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 101 plies)
+91/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 45 plies)
+  SPRT pairs 45 score 0.528 LLR +0.77 [-2.94, 2.94]
+92/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 151 plies)
+93/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 41 plies)
+94/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+95/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 31 plies)
+  SPRT pairs 46 score 0.527 LLR +0.78 [-2.94, 2.94]
+96/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 53 plies)
+  SPRT pairs 47 score 0.527 LLR +0.79 [-2.94, 2.94]
+97/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 67 plies)
+98/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 75 plies)
+99/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 116 plies)
+  SPRT pairs 48 score 0.531 LLR +0.96 [-2.94, 2.94]
+100/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 41 plies)
+101/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 110 plies)
+  SPRT pairs 49 score 0.536 LLR +1.13 [-2.94, 2.94]
+102/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 44 plies)
+  SPRT pairs 50 score 0.540 LLR +1.28 [-2.94, 2.94]
+103/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 85 plies)
+  SPRT pairs 51 score 0.539 LLR +1.30 [-2.94, 2.94]
+104/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 33 plies)
+105/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 61 plies)
+  SPRT pairs 52 score 0.538 LLR +1.32 [-2.94, 2.94]
+106/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+107/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 42 plies)
+108/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 32 plies)
+  SPRT pairs 53 score 0.533 LLR +1.04 [-2.94, 2.94]
+109/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+110/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 113 plies)
+111/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 34 plies)
+112/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 18 plies)
+  SPRT pairs 54 score 0.532 LLR +1.05 [-2.94, 2.94]
+113/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 69 plies)
+  SPRT pairs 55 score 0.536 LLR +1.21 [-2.94, 2.94]
+114/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 35 plies)
+115/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 52 plies)
+  SPRT pairs 56 score 0.536 LLR +1.22 [-2.94, 2.94]
+116/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 60 plies)
+  SPRT pairs 57 score 0.531 LLR +0.97 [-2.94, 2.94]
+117/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 79 plies)
+  SPRT pairs 58 score 0.534 LLR +1.12 [-2.94, 2.94]
+118/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 59 plies)
+119/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 38 plies)
+120/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 67 plies)
+  SPRT pairs 59 score 0.534 LLR +1.13 [-2.94, 2.94]
+121/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 46 plies)
+122/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 61 plies)
+123/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+124/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 38 plies)
+  SPRT pairs 60 score 0.533 LLR +1.14 [-2.94, 2.94]
+125/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 56 plies)
+  SPRT pairs 61 score 0.537 LLR +1.29 [-2.94, 2.94]
+126/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 27 plies)
+127/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 55 plies)
+  SPRT pairs 62 score 0.536 LLR +1.31 [-2.94, 2.94]
+128/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 96 plies)
+  SPRT pairs 63 score 0.536 LLR +1.32 [-2.94, 2.94]
+129/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 130 plies)
+  SPRT pairs 64 score 0.539 LLR +1.47 [-2.94, 2.94]
+130/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+131/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 85 plies)
+  SPRT pairs 65 score 0.538 LLR +1.49 [-2.94, 2.94]
+132/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+133/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 73 plies)
+134/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 134 plies)
+135/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 29 plies)
+136/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 81 plies)
+  SPRT pairs 66 score 0.534 LLR +1.24 [-2.94, 2.94]
+137/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 19 plies)
+  SPRT pairs 67 score 0.534 LLR +1.25 [-2.94, 2.94]
+138/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 141 plies)
+139/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 87 plies)
+  SPRT pairs 68 score 0.533 LLR +1.26 [-2.94, 2.94]
+140/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 76 plies)
+141/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 69 score 0.533 LLR +1.28 [-2.94, 2.94]
+142/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 88 plies)
+143/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 70 score 0.529 LLR +1.04 [-2.94, 2.94]
+144/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 47 plies)
+145/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 71 score 0.532 LLR +1.19 [-2.94, 2.94]
+146/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 43 plies)
+  SPRT pairs 72 score 0.538 LLR +1.35 [-2.94, 2.94]
+147/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 92 plies)
+  SPRT pairs 73 score 0.538 LLR +1.37 [-2.94, 2.94]
+148/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 113 plies)
+149/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 69 plies)
+  SPRT pairs 74 score 0.537 LLR +1.38 [-2.94, 2.94]
+150/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 41 plies)
+151/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 145 plies)
+152/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 72 plies)
+153/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 45 plies)
+  SPRT pairs 75 score 0.537 LLR +1.39 [-2.94, 2.94]
+154/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 43 plies)
+155/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+156/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 79 plies)
+  SPRT pairs 76 score 0.536 LLR +1.41 [-2.94, 2.94]
+157/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 77 score 0.536 LLR +1.42 [-2.94, 2.94]
+158/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 52 plies)
+159/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 85 plies)
+  SPRT pairs 78 score 0.535 LLR +1.43 [-2.94, 2.94]
+160/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 53 plies)
+  SPRT pairs 79 score 0.535 LLR +1.44 [-2.94, 2.94]
+161/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 71 plies)
+  SPRT pairs 80 score 0.534 LLR +1.46 [-2.94, 2.94]
+162/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 42 plies)
+  SPRT pairs 81 score 0.534 LLR +1.47 [-2.94, 2.94]
+163/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 47 plies)
+164/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 57 plies)
+165/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 39 plies)
+166/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 33 plies)
+  SPRT pairs 82 score 0.534 LLR +1.48 [-2.94, 2.94]
+167/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+168/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 105 plies)
+169/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 57 plies)
+170/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 85 plies)
+  SPRT pairs 83 score 0.533 LLR +1.49 [-2.94, 2.94]
+171/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 84 score 0.536 LLR +1.64 [-2.94, 2.94]
+172/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 75 plies)
+173/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 82 plies)
+  SPRT pairs 85 score 0.532 LLR +1.41 [-2.94, 2.94]
+174/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 130 plies)
+  SPRT pairs 86 score 0.535 LLR +1.55 [-2.94, 2.94]
+175/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 46 plies)
+176/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 87 score 0.537 LLR +1.69 [-2.94, 2.94]
+177/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 88 plies)
+178/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 38 plies)
+  SPRT pairs 88 score 0.537 LLR +1.71 [-2.94, 2.94]
+179/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 120 plies)
+  SPRT pairs 89 score 0.539 LLR +1.84 [-2.94, 2.94]
+180/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 44 plies)
+181/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 118 plies)
+182/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 28 plies)
+183/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+184/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 40 plies)
+  SPRT pairs 90 score 0.539 LLR +1.86 [-2.94, 2.94]
+185/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 74 plies)
+  SPRT pairs 91 score 0.538 LLR +1.87 [-2.94, 2.94]
+186/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 46 plies)
+  SPRT pairs 92 score 0.538 LLR +1.89 [-2.94, 2.94]
+187/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 76 plies)
+  SPRT pairs 93 score 0.538 LLR +1.90 [-2.94, 2.94]
+188/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 127 plies)
+189/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 40 plies)
+190/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 89 plies)
+191/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 42 plies)
+192/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 94 score 0.537 LLR +1.91 [-2.94, 2.94]
+193/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 58 plies)
+194/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 56 plies)
+  SPRT pairs 95 score 0.537 LLR +1.93 [-2.94, 2.94]
+195/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 79 plies)
+  SPRT pairs 96 score 0.536 LLR +1.94 [-2.94, 2.94]
+196/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 11 plies)
+197/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 40 plies)
+  SPRT pairs 97 score 0.536 LLR +1.96 [-2.94, 2.94]
+198/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 11 plies)
+  SPRT pairs 98 score 0.536 LLR +1.97 [-2.94, 2.94]
+199/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 99 score 0.535 LLR +1.98 [-2.94, 2.94]
+200/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 36 plies)
+  SPRT pairs 100 score 0.535 LLR +2.00 [-2.94, 2.94]
+201/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 16 plies)
+202/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 56 plies)
+203/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 44 plies)
+204/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 17 plies)
+205/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 101 score 0.535 LLR +2.01 [-2.94, 2.94]
+206/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 63 plies)
+207/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 49 plies)
+  SPRT pairs 102 score 0.534 LLR +2.02 [-2.94, 2.94]
+208/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 68 plies)
+  SPRT pairs 103 score 0.532 LLR +1.78 [-2.94, 2.94]
+209/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 82 plies)
+  SPRT pairs 104 score 0.531 LLR +1.79 [-2.94, 2.94]
+210/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 36 plies)
+  SPRT pairs 105 score 0.533 LLR +1.94 [-2.94, 2.94]
+211/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+212/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 85 plies)
+213/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 36 plies)
+  SPRT pairs 106 score 0.533 LLR +1.96 [-2.94, 2.94]
+214/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 91 plies)
+215/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 63 plies)
+216/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+217/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+218/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 61 plies)
+  SPRT pairs 107 score 0.533 LLR +1.97 [-2.94, 2.94]
+219/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 119 plies)
+  SPRT pairs 108 score 0.532 LLR +1.98 [-2.94, 2.94]
+220/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 94 plies)
+221/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 71 plies)
+  SPRT pairs 109 score 0.532 LLR +1.99 [-2.94, 2.94]
+222/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 40 plies)
+223/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 44 plies)
+  SPRT pairs 110 score 0.532 LLR +2.00 [-2.94, 2.94]
+224/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 82 plies)
+225/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 111 score 0.532 LLR +2.02 [-2.94, 2.94]
+226/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 112 score 0.531 LLR +2.03 [-2.94, 2.94]
+227/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+228/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 91 plies)
+  SPRT pairs 113 score 0.533 LLR +2.18 [-2.94, 2.94]
+229/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 50 plies)
+230/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 101 plies)
+231/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 43 plies)
+232/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 60 plies)
+  SPRT pairs 114 score 0.533 LLR +2.20 [-2.94, 2.94]
+233/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 22 plies)
+  SPRT pairs 115 score 0.535 LLR +2.35 [-2.94, 2.94]
+234/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 36 plies)
+  SPRT pairs 116 score 0.534 LLR +2.36 [-2.94, 2.94]
+235/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 54 plies)
+236/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 54 plies)
+  SPRT pairs 117 score 0.536 LLR +2.51 [-2.94, 2.94]
+237/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 118 score 0.536 LLR +2.53 [-2.94, 2.94]
+238/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 95 plies)
+239/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 45 plies)
+240/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 98 plies)
+241/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 58 plies)
+  SPRT pairs 119 score 0.536 LLR +2.54 [-2.94, 2.94]
+242/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 52 plies)
+243/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 56 plies)
+244/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 59 plies)
+  SPRT pairs 120 score 0.535 LLR +2.56 [-2.94, 2.94]
+245/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 40 plies)
+246/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 60 plies)
+  SPRT pairs 121 score 0.535 LLR +2.57 [-2.94, 2.94]
+247/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 83 plies)
+  SPRT pairs 122 score 0.535 LLR +2.59 [-2.94, 2.94]
+248/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 66 plies)
+  SPRT pairs 123 score 0.535 LLR +2.60 [-2.94, 2.94]
+249/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 103 plies)
+  SPRT pairs 124 score 0.532 LLR +2.34 [-2.94, 2.94]
+250/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 49 plies)
+  SPRT pairs 125 score 0.530 LLR +2.09 [-2.94, 2.94]
+251/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 48 plies)
+252/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 44 plies)
+253/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 70 plies)
+254/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 39 plies)
+255/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 47 plies)
+256/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 36 plies)
+  SPRT pairs 126 score 0.530 LLR +2.10 [-2.94, 2.94]
+257/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 61 plies)
+  SPRT pairs 127 score 0.531 LLR +2.26 [-2.94, 2.94]
+258/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 119 plies)
+259/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 80 plies)
+  SPRT pairs 128 score 0.529 LLR +2.02 [-2.94, 2.94]
+260/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 37 plies)
+  SPRT pairs 129 score 0.529 LLR +2.03 [-2.94, 2.94]
+261/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 44 plies)
+  SPRT pairs 130 score 0.527 LLR +1.81 [-2.94, 2.94]
+262/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 42 plies)
+263/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 31 plies)
+264/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 67 plies)
+265/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 127 plies)
+266/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 23 plies)
+  SPRT pairs 131 score 0.527 LLR +1.81 [-2.94, 2.94]
+267/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 130 plies)
+  SPRT pairs 132 score 0.525 LLR +1.60 [-2.94, 2.94]
+268/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 38 plies)
+  SPRT pairs 133 score 0.524 LLR +1.61 [-2.94, 2.94]
+269/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 114 plies)
+270/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 34 plies)
+271/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 51 plies)
+  SPRT pairs 134 score 0.522 LLR +1.40 [-2.94, 2.94]
+272/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 37 plies)
+273/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 129 plies)
+  SPRT pairs 135 score 0.522 LLR +1.40 [-2.94, 2.94]
+274/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 21 plies)
+275/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 85 plies)
+276/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 42 plies)
+  SPRT pairs 136 score 0.520 LLR +1.20 [-2.94, 2.94]
+277/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 53 plies)
+  SPRT pairs 137 score 0.520 LLR +1.21 [-2.94, 2.94]
+278/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 18 plies)
+  SPRT pairs 138 score 0.520 LLR +1.21 [-2.94, 2.94]
+279/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 32 plies)
+280/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 111 plies)
+  SPRT pairs 139 score 0.518 LLR +1.02 [-2.94, 2.94]
+281/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 31 plies)
+282/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 25 plies)
+  SPRT pairs 140 score 0.518 LLR +1.02 [-2.94, 2.94]
+283/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 58 plies)
+  SPRT pairs 141 score 0.518 LLR +1.02 [-2.94, 2.94]
+284/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 118 plies)
+  SPRT pairs 142 score 0.516 LLR +0.83 [-2.94, 2.94]
+285/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 82 plies)
+286/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 30 plies)
+287/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+288/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 31 plies)
+289/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+290/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 62 plies)
+291/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 29 plies)
+  SPRT pairs 143 score 0.516 LLR +0.83 [-2.94, 2.94]
+292/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 62 plies)
+  SPRT pairs 144 score 0.516 LLR +0.83 [-2.94, 2.94]
+293/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 101 plies)
+  SPRT pairs 145 score 0.512 LLR +0.45 [-2.94, 2.94]
+294/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 31 plies)
+295/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 35 plies)
+296/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 146 score 0.512 LLR +0.45 [-2.94, 2.94]
+297/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 147 score 0.512 LLR +0.44 [-2.94, 2.94]
+298/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 41 plies)
+  SPRT pairs 148 score 0.512 LLR +0.44 [-2.94, 2.94]
+299/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 149 score 0.512 LLR +0.44 [-2.94, 2.94]
+300/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 79 plies)
+301/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 82 plies)
+  SPRT pairs 150 score 0.510 LLR +0.27 [-2.94, 2.94]
+302/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 42 plies)
+303/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 97 plies)
+304/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 132 plies)
+305/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+306/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 125 plies)
+  SPRT pairs 151 score 0.510 LLR +0.27 [-2.94, 2.94]
+307/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 43 plies)
+  SPRT pairs 152 score 0.510 LLR +0.26 [-2.94, 2.94]
+308/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 19 plies)
+309/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 58 plies)
+  SPRT pairs 153 score 0.510 LLR +0.26 [-2.94, 2.94]
+310/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+311/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 50 plies)
+312/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 126 plies)
+  SPRT pairs 154 score 0.510 LLR +0.26 [-2.94, 2.94]
+313/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 110 plies)
+  SPRT pairs 155 score 0.511 LLR +0.41 [-2.94, 2.94]
+314/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 23 plies)
+315/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 48 plies)
+  SPRT pairs 156 score 0.511 LLR +0.41 [-2.94, 2.94]
+316/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 82 plies)
+  SPRT pairs 157 score 0.513 LLR +0.57 [-2.94, 2.94]
+317/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 104 plies)
+318/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 158 score 0.511 LLR +0.39 [-2.94, 2.94]
+319/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 84 plies)
+320/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 104 plies)
+  SPRT pairs 159 score 0.509 LLR +0.23 [-2.94, 2.94]
+321/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 105 plies)
+322/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 75 plies)
+323/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 43 plies)
+  SPRT pairs 160 score 0.508 LLR +0.06 [-2.94, 2.94]
+324/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 30 plies)
+325/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 45 plies)
+  SPRT pairs 161 score 0.508 LLR +0.06 [-2.94, 2.94]
+326/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 162 score 0.506 LLR -0.10 [-2.94, 2.94]
+327/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+328/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 39 plies)
+329/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 64 plies)
+  SPRT pairs 163 score 0.506 LLR -0.11 [-2.94, 2.94]
+330/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 33 plies)
+331/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 34 plies)
+  SPRT pairs 164 score 0.505 LLR -0.27 [-2.94, 2.94]
+332/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 121 plies)
+  SPRT pairs 165 score 0.505 LLR -0.27 [-2.94, 2.94]
+333/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 19 plies)
+  SPRT pairs 166 score 0.505 LLR -0.28 [-2.94, 2.94]
+334/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 167 score 0.503 LLR -0.44 [-2.94, 2.94]
+335/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 73 plies)
+336/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 35 plies)
+337/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 62 plies)
+338/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 51 plies)
+339/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 63 plies)
+  SPRT pairs 168 score 0.503 LLR -0.44 [-2.94, 2.94]
+340/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 73 plies)
+341/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 99 plies)
+342/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 34 plies)
+  SPRT pairs 169 score 0.501 LLR -0.60 [-2.94, 2.94]
+343/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 59 plies)
+  SPRT pairs 170 score 0.501 LLR -0.60 [-2.94, 2.94]
+344/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 106 plies)
+  SPRT pairs 171 score 0.501 LLR -0.61 [-2.94, 2.94]
+345/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 58 plies)
+346/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 57 plies)
+  SPRT pairs 172 score 0.501 LLR -0.62 [-2.94, 2.94]
+347/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 67 plies)
+  SPRT pairs 173 score 0.501 LLR -0.63 [-2.94, 2.94]
+348/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 58 plies)
+349/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 26 plies)
+  SPRT pairs 174 score 0.501 LLR -0.64 [-2.94, 2.94]
+350/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 124 plies)
+351/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 56 plies)
+352/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 63 plies)
+353/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 42 plies)
+  SPRT pairs 175 score 0.501 LLR -0.65 [-2.94, 2.94]
+354/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 46 plies)
+  SPRT pairs 176 score 0.501 LLR -0.65 [-2.94, 2.94]
+355/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 41 plies)
+356/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+357/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 94 plies)
+  SPRT pairs 177 score 0.501 LLR -0.66 [-2.94, 2.94]
+358/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+359/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 85 plies)
+  SPRT pairs 178 score 0.501 LLR -0.67 [-2.94, 2.94]
+360/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 55 plies)
+361/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 41 plies)
+  SPRT pairs 179 score 0.501 LLR -0.68 [-2.94, 2.94]
+362/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 37 plies)
+  SPRT pairs 180 score 0.501 LLR -0.69 [-2.94, 2.94]
+363/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 50 plies)
+364/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 181 score 0.501 LLR -0.70 [-2.94, 2.94]
+365/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 89 plies)
+  SPRT pairs 182 score 0.501 LLR -0.70 [-2.94, 2.94]
+366/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 93 plies)
+367/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+368/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 89 plies)
+  SPRT pairs 183 score 0.500 LLR -0.87 [-2.94, 2.94]
+369/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 142 plies)
+370/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 68 plies)
+371/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 83 plies)
+  SPRT pairs 184 score 0.500 LLR -0.88 [-2.94, 2.94]
+372/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 100 plies)
+  SPRT pairs 185 score 0.500 LLR -0.89 [-2.94, 2.94]
+373/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+374/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 74 plies)
+  SPRT pairs 186 score 0.500 LLR -0.90 [-2.94, 2.94]
+375/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 48 plies)
+  SPRT pairs 187 score 0.500 LLR -0.90 [-2.94, 2.94]
+376/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 128 plies)
+377/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 47 plies)
+378/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 137 plies)
+379/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 56 plies)
+  SPRT pairs 188 score 0.500 LLR -0.91 [-2.94, 2.94]
+380/400 dg1_ctrl vs X128: 1/2-1/2 (repetition, 60 plies)
+381/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 37 plies)
+  SPRT pairs 189 score 0.500 LLR -0.92 [-2.94, 2.94]
+382/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 190 score 0.500 LLR -0.93 [-2.94, 2.94]
+383/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+384/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 43 plies)
+  SPRT pairs 191 score 0.500 LLR -0.94 [-2.94, 2.94]
+385/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 24 plies)
+386/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 63 plies)
+  SPRT pairs 192 score 0.501 LLR -0.77 [-2.94, 2.94]
+387/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 30 plies)
+  SPRT pairs 193 score 0.501 LLR -0.78 [-2.94, 2.94]
+388/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 37 plies)
+389/400 dg1_ctrl vs X128: 1-0 (no_legal_moves, 139 plies)
+390/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+391/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 33 plies)
+  SPRT pairs 194 score 0.501 LLR -0.79 [-2.94, 2.94]
+392/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 195 score 0.501 LLR -0.80 [-2.94, 2.94]
+393/400 dg1_ctrl vs X128: 0-1 (no_legal_moves, 74 plies)
+394/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+395/400 X128 vs dg1_ctrl: 1-0 (no_legal_moves, 97 plies)
+  SPRT pairs 196 score 0.501 LLR -0.81 [-2.94, 2.94]
+396/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 197 score 0.501 LLR -0.81 [-2.94, 2.94]
+397/400 X128 vs dg1_ctrl: 0-1 (no_legal_moves, 66 plies)
+  SPRT pairs 198 score 0.501 LLR -0.82 [-2.94, 2.94]
+398/400 dg1_ctrl vs X128: 1/2-1/2 (move_limit, 160 plies)
+399/400 X128 vs dg1_ctrl: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 199 score 0.501 LLR -0.83 [-2.94, 2.94]
+400/400 X128 vs dg1_ctrl: 1/2-1/2 (repetition, 103 plies)
+  SPRT pairs 200 score 0.501 LLR -0.84 [-2.94, 2.94]
+sprt-dg1_ctrl-vs-x128b1 dg1_ctrl vs X128 [clock 10.0+0.1]: 133/135/132 score 0.501 CI [0.481, 0.521] -> not distinguishable from 50% | SPRT: inconclusive (openings exhausted)
+{
+ "dg1_ctrl": {
+  "mean_depth": 9.720671106557377,
+  "mean_nodes": 391033.7001152664,
+  "nps": 1411406.371096071
+ },
+ "X128": {
+  "mean_depth": 9.717267430693386,
+  "mean_nodes": 392029.76406940265,
+  "nps": 1413575.238043842
+ }
+}

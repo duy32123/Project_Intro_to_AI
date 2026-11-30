@@ -21,6 +21,8 @@
 2026-11-29 23:57:10 sprt-asp-vs-f24 asp vs F24 [clock 10.0+0.1]: 146/112/142 score 0.505 CI [0.484, 0.526] -> not distinguishable from 50% | SPRT: inconclusive (openings exhausted)
 2026-11-30 00:06:33 sprt-tm-vs-f24 tm vs F24 [clock 10.0+0.1]: 62/43/43 score 0.564 CI [0.527, 0.601] -> candidate better | SPRT: H1 accepted (candidate gains)
 2026-11-30 00:56:20 sprt-f1304-vs-f1048 C1304 vs B1048 [clock 10.0+0.1]: 136/93/105 score 0.546 CI [0.521, 0.572] -> candidate better | SPRT: H1 accepted (candidate gains)
+2026-11-30 01:27:11 sprt-dg1-vs-x128b1 dg1 vs X128 [clock 10.0+0.1]: 139/113/148 score 0.489 CI [0.469, 0.509] -> not distinguishable from 50% | SPRT: inconclusive (openings exhausted)
+2026-11-30 01:52:21 sprt-dg1_ctrl-vs-x128b1 dg1_ctrl vs X128 [clock 10.0+0.1]: 133/135/132 score 0.501 CI [0.481, 0.521] -> not distinguishable from 50% | SPRT: inconclusive (openings exhausted)
 2026-11-30 10:00:22 sprt-f1304m80-vs-f1304 C1304m80 vs B1304 [clock 10.0+0.1]: 83/80/99 score 0.469 CI [0.443, 0.494] -> candidate worse | SPRT: H0 accepted (no gain)
 2026-11-30 10:32:50 sprt-f1304m160-vs-f1304 C1304m160 vs B1304 [clock 10.0+0.1]: 157/153/168 score 0.488 CI [0.470, 0.507] -> not distinguishable from 50% | SPRT: H0 accepted (no gain)
 2026-11-30 12:40:53 sprt-f5400-vs-f1304 C5400 vs B1304 [clock 10.0+0.1]: 221/194/229 score 0.494 CI [0.478, 0.509] -> not distinguishable from 50% | SPRT: H0 accepted (no gain)
