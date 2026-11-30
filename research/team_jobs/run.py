@@ -89,7 +89,7 @@ def check(args=None):
     return ok
 
 
-BUILD_INPUTS = ('engine/native/xtree.c', 'engine/native/movegen.c', 'engine/native/eval32.h', 'engine/native/xnet.h',
+BUILD_INPUTS = ('engine/native/xtree.c', 'engine/native/movegen.c', 'engine/native/xmovegen.h', 'engine/native/eval32.h', 'engine/native/xnet.h',
                 'research/nnue/xnet.py')
 
 

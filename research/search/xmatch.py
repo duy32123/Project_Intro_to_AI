@@ -136,9 +136,13 @@ def main():
     p.add_argument('--sprt', type=float, nargs=2, metavar=('ELO0', 'ELO1')); p.add_argument('--alpha', type=float, default=.05)
     p.add_argument('--beta', type=float, default=.05); p.add_argument('--min-pairs', type=int, default=10)
     p.add_argument('--jobs', type=int, default=8); p.add_argument('--limit', type=int, default=160)
+    p.add_argument('--cand-dll'); p.add_argument('--base-dll')
     p.add_argument('--out', type=Path, required=True); p.add_argument('--seed', type=int, default=3160)
     a = p.parse_args()
     (cn, ccmd, cinfo), (bn, bcmd, binfo) = side(a.cand), side(a.base)
+    for dll, (cmd, _), info in ((a.cand_dll, ccmd, cinfo), (a.base_dll, bcmd, binfo)):
+        if dll:   # one side on its own engine build (e.g. old vs new move generator, same search node for node)
+            path = Path(dll).resolve(strict=True); cmd += ['--dll', str(path)]; info.update(dll=str(path), dll_sha256=digest(path))
     if cn == bn: p.error('Names must differ')
     cores = (os.cpu_count() or 2) // 2   # physical cores on SMT machines; on hybrid CPUs use only the performance cores
     if a.clock and a.jobs > cores: p.error(f'Clock games: at most one job per physical core ({cores} here)')

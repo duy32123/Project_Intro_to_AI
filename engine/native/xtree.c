@@ -35,6 +35,10 @@
        already searches every evasion), only while the path holds fewer than root_depth / CHECKEXT_LITE_DIV
        extensions, and only in a PV node (beta - alpha > 1, flag 2048) or with d >= 3 (flag 4096); with both flags
        either condition suffices.
+     XF_LMP (8192) = late move pruning: non-PV node, ply > 0, not in check, d <= PRUNE_DEPTH: a quiet move (no capture,
+       not a killer, not giving check) at list index >= 3 + d*d is skipped. The first move is always searched.
+     XF_FUT (16384) = futility pruning: same nodes, alpha not a mate score, static eval + FUT_BASE + FUT_PER_DEPTH * d
+       <= alpha: every quiet move after the first is skipped (same quiet definition).
      XF_TM (1024) = time management helper: the cancel callback may return 2 ("soft limit passed"), which never aborts
        a running iteration but stops the next one from starting. Return value 1 still aborts at once. The limits
        themselves are set by the caller (research/search/xuci.py).
@@ -44,6 +48,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include "movegen.c"
+#include "xmovegen.h"
 #include "eval32.h"
 #include "xnet.h"
 
@@ -65,6 +70,17 @@
 #define XF_TM 1024
 #define XF_CHECKEXT_PV 2048
 #define XF_CHECKEXT_DEEP 4096
+#define XF_LMP 8192
+#define XF_FUT 16384
+#ifndef PRUNE_DEPTH
+#define PRUNE_DEPTH 3
+#endif
+#ifndef FUT_BASE
+#define FUT_BASE 100
+#endif
+#ifndef FUT_PER_DEPTH
+#define FUT_PER_DEPTH 100
+#endif
 #ifndef RFP_DEPTH
 #define RFP_DEPTH 6
 #endif
@@ -251,20 +267,27 @@ static int static_eval(const Tree *t){
     if(t->evaluator==2)red+=eval32_residual(t->acc,t->network);
     return t->side*red;
 }
+static int gives_check(Tree *t,int m){   /* would move m attack the opponent's king? (board only, restored) */
+    int s=m/90,to=m%90;Piece p=t->b[s],q=t->b[to];
+    t->b[s]=0;t->b[to]=p;
+    int c=attacked(t->b,t->kings[t->side<0],t->side,1);
+    t->b[s]=p;t->b[to]=q;
+    return c;
+}
 static int quiet_search(Tree *t,int alpha,int beta,int ply,int left){
     if(stopped(t)||draw(t,ply))return 0;
     Frame *f=t->stack+ply;
-    int n=legal(t->b,t->side,t->kings[t->side>0],0,f->moves);
-    if(!n)return -MATE_SCORE+ply;
+    int king=t->kings[t->side>0],incheck=attacked(t->b,king,-t->side,1);
+    if(!xlegal(t->b,t->side,king,1,0,incheck,f->moves))return -MATE_SCORE+ply;   /* any legal move at all? */
     int stand=static_eval(t);
     if(!left)return stand;
-    if(!attacked(t->b,t->kings[t->side>0],-t->side,1)){
+    int n;
+    if(!incheck){
         if(stand>=beta)return stand;
         if(stand>alpha)alpha=stand;
-        int k=0;
-        for(int i=0;i<n;i++)if(t->b[f->moves[i]%90])f->moves[k++]=f->moves[i];
-        n=k;
+        n=xlegal(t->b,t->side,king,0,1,0,f->moves);   /* captures only: same order as filtering the full list */
     }
+    else n=xlegal(t->b,t->side,king,0,0,1,f->moves);
     order(t,f,n,ply,-1,0);
     for(int i=0;i<n;i++){
         int m=f->moves[i];Undo u;push(t,m,&u);
@@ -294,7 +317,7 @@ static int search(Tree *t,int d,int alpha,int beta,int ply){
     }
     if(!d){
         if(t->play)return quiet_search(t,alpha,beta,ply,3);
-        return legal(t->b,t->side,t->kings[t->side>0],1,f->moves)?static_eval(t):-MATE_SCORE+ply;
+        return xlegal(t->b,t->side,t->kings[t->side>0],1,0,checked,f->moves)?static_eval(t):-MATE_SCORE+ply;
     }
     int orig=alpha,hashmove=-1;
     Entry *entry=t->tt+(t->key&(TT_SIZE-1));
@@ -307,9 +330,10 @@ static int search(Tree *t,int d,int alpha,int beta,int ply){
             if(entry->flag==1 || (entry->flag==2 && s>=beta) || (entry->flag==3 && s<=alpha))return s;
         }
     }
-    int n=legal(t->b,t->side,t->kings[t->side>0],0,f->moves);
+    if(checked<0)checked=attacked(t->b,t->kings[t->side>0],-t->side,1);
+    int n=xlegal(t->b,t->side,t->kings[t->side>0],0,0,checked,f->moves);
     if(!n)return -MATE_SCORE+ply;
-    int incheck=checked>=0 ? checked : (t->flags&(XF_NULL|XF_LMR|XF_LMR_SOFT|XF_RFP)) ? attacked(t->b,t->kings[t->side>0],-t->side,1) : 0;
+    int incheck=checked;   /* only read by flag-gated code (RFP, null move, LMR) */
     if((t->flags&XF_RFP) && ply && beta-alpha==1 && d<=RFP_DEPTH && !incheck && beta<MATE_BOUND && beta>-MATE_BOUND){
         int ev=static_eval(t);
         if(ev-rfp_margin*d>=beta)return ev;
@@ -326,10 +350,15 @@ static int search(Tree *t,int d,int alpha,int beta,int ply){
     }
     int pending=t->table && d>=2;
     order(t,f,n,ply,hashmove,pending);
+    int prunable=(t->flags&(XF_LMP|XF_FUT)) && ply && beta-alpha==1 && !incheck && d<=PRUNE_DEPTH;
+    int lmp=prunable && (t->flags&XF_LMP);
+    int fut=prunable && (t->flags&XF_FUT) && alpha<MATE_BOUND && alpha>-MATE_BOUND && static_eval(t)+FUT_BASE+FUT_PER_DEPTH*d<=alpha;
     int best=-INF,choice=f->moves[0];
     for(int i=0;i<n;i++){
         if(pending && f->priority[i]==0){order_remaining(t,f,i,n);pending=0;}
-        int m=f->moves[i];Undo u;push(t,m,&u);
+        int m=f->moves[i];
+        if(i && (fut || (lmp && i>=3+d*d)) && !t->b[m%90] && m!=t->killer[ply][0] && m!=t->killer[ply][1] && !gives_check(t,m))continue;
+        Undo u;push(t,m,&u);
         int val;
         if(!i)val=-search(t,d-1,-beta,-alpha,ply+1);
         else{
@@ -394,7 +423,7 @@ EXPORT int xsearch(const Piece *board,int side,int redking,int blackking,int sco
     if(flags&(XF_LMR|XF_LMR_SOFT))lmr_init();
     t->cancel=cancel;t->table=table;t->play=play;t->with_bounds=bounds;t->max_nodes=max_nodes;t->flags=flags;
     out[0]=-1;out[1]=0;out[2]=0;
-    if(!draw(t,0) && legal(t->b,side,t->kings[side>0],1,t->stack[0].moves))out[0]=t->stack[0].moves[0];
+    if(!draw(t,0) && xlegal(t->b,side,t->kings[side>0],1,0,-1,t->stack[0].moves))out[0]=t->stack[0].moves[0];
     for(int d=1;d<=depth && out[0]>=0;d++){
         if((flags&XF_TM) && d>1 && t->cancel()==2)break;   /* soft limit: do not start another iteration */
         t->root_pick=-1;t->root_depth=d;

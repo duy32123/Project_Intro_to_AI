@@ -1,0 +1,29 @@
+{
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "logical_cpus": 16,
+  "python": "3.11.9",
+  "binary": "engine\\native\\local\\xtree-x128b1.dll",
+  "binary_sha256": "d2b24aba5ee0e983361da0b8738518e511c944a021d1709c71ad7431b5187221",
+  "bench": {
+    "24": {
+      "flags": "24",
+      "depth": "7",
+      "signature": "ae6c70cb72c5a3fe",
+      "nodes": "1897748",
+      "seconds": "0.89"
+    },
+    "88": {
+      "flags": "88",
+      "depth": "7",
+      "signature": "08aeba7cc4e97101",
+      "nodes": "4988222",
+      "seconds": "2.33"
+    }
+  },
+  "bench_nps": {
+    "24": 2132301,
+    "88": 2140868
+  },
+  "finished": "2026-11-30 19:49:29"
+}

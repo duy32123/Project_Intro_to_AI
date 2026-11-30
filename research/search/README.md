@@ -17,6 +17,8 @@
 | `tm` | 1024 | Quản lý thời gian: giới hạn mềm 0,7 × ngân sách, cứng 2,5 × (≤ 40% đồng hồ còn lại); xử lý trong `xuci.py` |
 | `checkext_pv` | 2048 | Check extension nhẹ, chỉ ở nút PV. Không mở rộng ở chân trời (d = 0); mỗi đường đi ít hơn độ sâu gốc / 2 lần. Bị bỏ qua khi bật 128 |
 | `checkext_deep` | 4096 | Như 2048 nhưng ở mọi nút có d ≥ 3 (bật cả hai thì một trong hai điều kiện là đủ) |
+| `lmp` | 8192 | Late move pruning: nút không phải PV, không bị chiếu, d ≤ 3: bỏ nước yên tĩnh thứ i ≥ 3 + d² (trừ killer và nước chiếu) |
+| `futility` | 16384 | Futility pruning: cùng điều kiện, nếu điểm tĩnh + 100 + 100·d ≤ alpha thì bỏ mọi nước yên tĩnh trừ nước đầu, killer và nước chiếu |
 
 ## Kết quả
 
@@ -48,10 +50,43 @@
 | 1304 biên 160 với biên 120 | 157/153/168 | −8 [−21; 5] | H0 | 8,50 / 8,67 |
 | 5400 (= 1304 + 4096) với 1304 | 221/194/229 | −4 [−15; 6] | H0 | 8,23 / 8,68 |
 | 3352 (= 1304 + 2048) với 1304 | 144/109/144 (198 cặp) | ±0 | bị ngắt, LLR −1,07 | |
+| 9496 (= 1304 + LMP) với 1304, bộ sinh nước nhanh | 351/297/320 | **+11** [3; 20] | H1 (484 cặp) | 11,06 / 10,39 |
+| 17688 (= 1304 + futility) với 1304, bộ sinh nước nhanh | 232/197/211 | **+11** [2; 21] | H1 (320 cặp) | 9,91 / 9,73 |
 
 Ở độ sâu cố định 8, so với 1304: check extension cũ (1432) tăng 45% số nút, 3352 tăng 16%, 5400 tăng 20%. Ngay cả khi chỉ cho mở rộng 1 lần trên mỗi đường đi, số nút vẫn tăng khoảng 40%: cái tốn là mở rộng gần lá, không phải chuỗi chiếu dài.
 
 Search tốt nhất: **cờ 1304 (null + LMR + quản lý thời gian + RFP biên 120)**. Cờ 0 vẫn khớp N; cờ 24, 88, 1304, 1432 khớp từng nút với các bản build trước. Chữ ký bench khớp từng nút trên Windows x64 và macOS ARM.
+
+## Bộ sinh nước nhanh (`engine/native/xmovegen.h`)
+
+`xtree.c` giờ dùng `xlegal()` thay cho `legal()` của `movegen.c` (`movegen.c` và các DLL demo không đổi). `xlegal()` trả **đúng các nước đó, đúng thứ tự đó**, nên mọi search giữ nguyên từng nút. Nó nhanh hơn nhờ hai chỗ:
+
+1. **Bỏ bước kiểm tra chiếu khi chắc chắn không cần.** Khi bên đi không bị chiếu, nước của một quân không phải tướng chỉ làm lộ tướng nếu: rời một ô trên hàng/cột của tướng (xe, ngòi pháo, lộ mặt tướng), đứng vào một ô trên hàng/cột đó (thành ngòi pháo), hoặc rời một ô chéo cạnh tướng (chân mã, mắt tượng). Các nước khác hợp lệ mà không cần kiểm tra.
+2. **Quiescence chỉ sinh nước ăn quân.** Trước đó nó sinh toàn bộ nước hợp lệ rồi mới lọc. Giờ nó chỉ dò "còn nước hợp lệ nào không" (dừng ở nước đầu tiên), và ở lá (`left = 0`) thì không sinh gì thêm.
+
+Kiểm tra:
+- So trực tiếp với `legal()` trên 3,8 triệu thế từ 20.000 ván ngẫu nhiên (97 nghìn thế đang bị chiếu, 134 triệu nước): không lệch nước nào, kể cả danh sách chỉ có nước ăn quân.
+- Chữ ký khớp: cờ 0 khớp `tree.dll` (`bench.py verify`); cờ 24 và 88 khớp máy gốc; cờ 24, 1304, 1432 cùng số nút ở độ sâu 8.
+
+Tốc độ (12 thế, độ sâu 8, mạng `x128b1_l50`, 1 luồng): cờ 1304 từ **1,09M lên 2,31M nút/giây (×2,1)**; cờ 24 từ 1,20M lên 2,34M. Bench setup với mạng E: cờ 24 từ khoảng 2,2 s còn 0,61 s, cờ 88 từ khoảng 7,5 s còn 1,25 s.
+
+**Đấu thật** (`runs/sprt-fastgen-vs-oldgen-f1304`; cùng cờ 1304, cùng mạng; bên cũ dùng DLL build trước khi đổi, qua `xmatch.py --base-dll`; 10+0,1, 6 job, khai cuộc A + B + C): 78/50/50, **+55 Elo [31; 82]**, chấp nhận H1 sau 89 cặp. Không ván nào hết giờ. Độ sâu trung bình 11,2 so với 10,2 ply; 1,96M so với 0,88M nút/giây.
+
+## Hình học cờ tướng đo trên ván thật (`geometry_dump.py`, `geometry_stats.c`)
+
+527.753 thế từ 6.662 ván SPRT (mọi `runs/sprt-*`), mỗi thế kèm nước đã đi:
+
+| Đại lượng | Giá trị |
+|---|---|
+| Nước ứng viên (giả hợp lệ) mỗi thế | 30,1; 11,7% bất hợp lệ |
+| Ứng viên vẫn cần kiểm tra chiếu với `xlegal()` | **51,4%** (bộ sinh cũ: 100%) |
+| Thế bên đi đang bị chiếu | 10,3% |
+| Nước hợp lệ có chiếu | 3,6% (0,95 nước mỗi thế) |
+| Nước **đã đi** có chiếu | **11,3%** (gấp 3,2 lần tỷ lệ trong các nước hợp lệ) |
+
+Dòng 2 là lý do bộ sinh nước nhanh bỏ được gần nửa số lần gọi `attacked()`: tướng bị giam trong cung và không có quân đi chéo xa, nên chỉ các nước chạm hàng/cột của tướng hoặc ô chéo cạnh tướng mới có thể làm lộ tướng. Dòng cuối là lý do LMP và futility không bao giờ bỏ nước chiếu: nước chiếu hiếm trong danh sách nhưng được đi thường gấp ba lần.
+
+Chạy lại: `python -B research/search/geometry_dump.py`, rồi `tools/zig-0.13/ziglang/zig.exe cc -O2 -target x86_64-windows-gnu -DXMOVEGEN_STATS -I engine/native research/search/geometry_stats.c -o research/search/build/geometry_stats.exe` và chạy file exe.
 
 ## Script
 
