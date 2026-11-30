@@ -9,6 +9,10 @@ Bot mạnh nhất hiện tại là mạng `x128b1_l50` + search cờ 24 (null mo
 | `asp` | 24 + 512 = 536 | Aspiration: từ độ sâu 4, search gốc với cửa sổ ±40 quanh điểm lần trước, trượt thì nới dần |
 | `tm` | 24 + 1.024 = 1.048 | Quản lý thời gian: không bắt đầu lần lặp mới sau 0,7 × ngân sách; lần lặp đang chạy được kéo tới 2,5 × ngân sách (tối đa 40% thời gian còn lại) |
 
+## Kết quả (đã chạy, 2026-11-30)
+
+Máy Windows, 6 job. Chỉ `tm` đạt H1 (**+45 Elo**), nên không chạy SPRT tổ hợp. Các bước tiếp theo nâng mốc lên **cờ 1304** (`tm` + `rfp`, +32 Elo so với 1048). Biên RFP 80 và 160 đều kém 120. Hai kiểu check extension nhẹ (cờ 2048, 4096) không có lợi. Bảng đầy đủ ở `research/search/README.md`.
+
 ## Lệnh
 
 Như việc 3: thư mục gốc repo, `.venv` đã kích hoạt, `git pull` để có code mới nhất.
