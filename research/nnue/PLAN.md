@@ -66,7 +66,9 @@ Mục tiêu: bot mạnh hơn E (mạng w32 + search cũ) khi đấu thật ở 1
 | Check extension nhẹ | Không mở rộng ở chân trời, mỗi đường đi ít hơn độ sâu gốc / 2 lần. Cờ 5400 (= 1304 + 4096, chỉ khi d ≥ 3): **−4 [−15; 6], H0**. Cờ 3352 (= 1304 + 2048, chỉ nút PV): 144/109/144 sau 198 cặp, ±0 Elo, LLR −1,07, **bị ngắt** (máy hết pin), chưa kết luận. Ở khoảng 8 ply, độ sâu mất đi thiệt hơn phần nhìn thêm nước chiếu. **Không dùng** |
 | Việc 4 (DAgger vòng 1) | Bạn thứ hai, máy Windows (1,38M nps, độ sâu khoảng 9,7). 3.000 ván ở 20k nút (1.741 với Fairy 20, bot được 48%; 1.259 tự đấu) → 163k thế Pikafish độ sâu 12 → 125k thế train, chiếm 10% mỗi batch, 4M thế px0, 2 epoch, lr 2e-4. **dg1: 139/113/148, −8 [−22; 6]**, LLR −2,71 (hết 200 khai cuộc); **đối chứng không có thế mới: +1 [−13; 15]**. Mạng có học thế của chính nó (MSE trên thế đó 0,0171 → 0,0159) nhưng không ra Elo. **Giữ `x128b1_l50`.** `research/team_jobs/results/dagger-r1/` |
 
-**Mốc hiện tại (2026-11-30): `x128b1_l50` + cờ 1304** (null + LMR + quản lý thời gian + RFP biên 120).
+| Bộ sinh nước nhanh | `engine/native/xmovegen.h`: cùng nước, cùng thứ tự (search khớp từng nút), nhanh ×2,1. Cờ 1304 bản nhanh với bản cũ: 78/50/50, **+55 Elo [31; 82], H1** sau 89 cặp; độ sâu 11,2 so với 10,2. `runs/sprt-fastgen-vs-oldgen-f1304` |
+
+**Mốc hiện tại (2026-11-30): `x128b1_l50` + cờ 1304** (null + LMR + quản lý thời gian + RFP biên 120), **với bộ sinh nước nhanh**.
 
 ## 5. Điều kiện để đi tiếp lên train lớn
 

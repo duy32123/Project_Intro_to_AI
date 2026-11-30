@@ -3,9 +3,11 @@ python research/search/xuci.py --flags 0                      # N search, handwr
 python research/search/xuci.py --flags 0 --student BLOB       # same search, eval32 student (XQLAB032) or XNET NNUE
 """
 import argparse
+import os
 import sys
 import threading
 from pathlib import Path
+if '--dll' in sys.argv: os.environ['XTREE_DLL'] = sys.argv[sys.argv.index('--dll') + 1]   # before xtree picks its DLL
 from xtree import XSearch, Keep, FLAGS, set_rfp_margin
 from board import Board, START, uci
 from ladder_uci import convert, budget
@@ -13,6 +15,7 @@ from ladder_uci import convert, budget
 
 def main():
     p = argparse.ArgumentParser(); p.add_argument('--flags', type=int, default=0); p.add_argument('--student', type=Path)
+    p.add_argument('--dll', help='xtree DLL for this player (default: XTREE_DLL or the standard build)')
     p.add_argument('--rfp-margin', type=int, help='XF_RFP margin per depth (default 120, compiled in xtree.c)')
     a = p.parse_args()
     if a.rfp_margin is not None: set_rfp_margin(a.rfp_margin)

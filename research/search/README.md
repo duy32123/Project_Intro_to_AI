@@ -53,6 +53,21 @@
 
 Search tốt nhất: **cờ 1304 (null + LMR + quản lý thời gian + RFP biên 120)**. Cờ 0 vẫn khớp N; cờ 24, 88, 1304, 1432 khớp từng nút với các bản build trước. Chữ ký bench khớp từng nút trên Windows x64 và macOS ARM.
 
+## Bộ sinh nước nhanh (`engine/native/xmovegen.h`)
+
+`xtree.c` giờ dùng `xlegal()` thay cho `legal()` của `movegen.c` (`movegen.c` và các DLL demo không đổi). `xlegal()` trả **đúng các nước đó, đúng thứ tự đó**, nên mọi search giữ nguyên từng nút. Nó nhanh hơn nhờ hai chỗ:
+
+1. **Bỏ bước kiểm tra chiếu khi chắc chắn không cần.** Khi bên đi không bị chiếu, nước của một quân không phải tướng chỉ làm lộ tướng nếu: rời một ô trên hàng/cột của tướng (xe, ngòi pháo, lộ mặt tướng), đứng vào một ô trên hàng/cột đó (thành ngòi pháo), hoặc rời một ô chéo cạnh tướng (chân mã, mắt tượng). Các nước khác hợp lệ mà không cần kiểm tra.
+2. **Quiescence chỉ sinh nước ăn quân.** Trước đó nó sinh toàn bộ nước hợp lệ rồi mới lọc. Giờ nó chỉ dò "còn nước hợp lệ nào không" (dừng ở nước đầu tiên), và ở lá (`left = 0`) thì không sinh gì thêm.
+
+Kiểm tra:
+- So trực tiếp với `legal()` trên 3,8 triệu thế từ 20.000 ván ngẫu nhiên (97 nghìn thế đang bị chiếu, 134 triệu nước): không lệch nước nào, kể cả danh sách chỉ có nước ăn quân.
+- Chữ ký khớp: cờ 0 khớp `tree.dll` (`bench.py verify`); cờ 24 và 88 khớp máy gốc; cờ 24, 1304, 1432 cùng số nút ở độ sâu 8.
+
+Tốc độ (12 thế, độ sâu 8, mạng `x128b1_l50`, 1 luồng): cờ 1304 từ **1,09M lên 2,31M nút/giây (×2,1)**; cờ 24 từ 1,20M lên 2,34M. Bench setup với mạng E: cờ 24 từ khoảng 2,2 s còn 0,61 s, cờ 88 từ khoảng 7,5 s còn 1,25 s.
+
+**Đấu thật** (`runs/sprt-fastgen-vs-oldgen-f1304`; cùng cờ 1304, cùng mạng; bên cũ dùng DLL build trước khi đổi, qua `xmatch.py --base-dll`; 10+0,1, 6 job, khai cuộc A + B + C): 78/50/50, **+55 Elo [31; 82]**, chấp nhận H1 sau 89 cặp. Không ván nào hết giờ. Độ sâu trung bình 11,2 so với 10,2 ply; 1,96M so với 0,88M nút/giây.
+
 ## Script
 
 | Lệnh | Việc |
