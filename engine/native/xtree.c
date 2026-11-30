@@ -39,6 +39,9 @@
        not a killer, not giving check) at list index >= 3 + d*d is skipped. The first move is always searched.
      XF_FUT (16384) = futility pruning: same nodes, alpha not a mate score, static eval + FUT_BASE + FUT_PER_DEPTH * d
        <= alpha: every quiet move after the first is skipped (same quiet definition).
+     XF_QSEE (32768) = quiescence (not in check) skips captures whose static exchange evaluation is negative. see() plays
+       the exchange on the target square, each side recapturing with its cheapest attacker; the board is updated after
+       every capture, so cannon screens, horse legs and elephant eyes that open or close are handled. Pins are ignored.
      XF_TM (1024) = time management helper: the cancel callback may return 2 ("soft limit passed"), which never aborts
        a running iteration but stops the next one from starting. Return value 1 still aborts at once. The limits
        themselves are set by the caller (research/search/xuci.py).
@@ -72,6 +75,7 @@
 #define XF_CHECKEXT_DEEP 4096
 #define XF_LMP 8192
 #define XF_FUT 16384
+#define XF_QSEE 32768
 #ifndef PRUNE_DEPTH
 #define PRUNE_DEPTH 3
 #endif
@@ -140,6 +144,59 @@ typedef struct {
     int start,score;
 } Undo;
 static const int piecevalue[8]={0,100,405,205,910,440,205,10000};
+
+/* Cheapest piece of side `by` attacking square t (-1 if none); same geometry as attacked() in movegen.c. */
+static int least_attacker(const Piece *b,int t,int by){
+    int x=t%9,y=t/9,u;
+    if((u=sq(x,y+by))>=0 && b[u]==by*P) return u;
+    if(crossed(y,by)){
+        if((u=sq(x-1,y))>=0 && b[u]==by*P) return u;
+        if((u=sq(x+1,y))>=0 && b[u]==by*P) return u;
+    }
+    for(int a=-1;a<=1;a+=2) for(int d=-1;d<=1;d+=2){
+        if(palace(x,y,by) && (u=sq(x+a,y+d))>=0 && b[u]==by*A) return u;
+        if(!crossed(y,by) && (u=sq(x+2*a,y+2*d))>=0 && b[u]==by*B && !b[sq(x+a,y+d)]) return u;
+    }
+    for(int j=0;j<8;j++){
+        int sx=x-hx[j],sy=y-hy[j];
+        if((u=sq(sx,sy))>=0 && b[u]==by*N && !b[sq(sx+hx[j]/2,sy+hy[j]/2)]) return u;
+    }
+    int rook=-1,cannon=-1,king=-1;
+    for(int i=0;i<4;i++){
+        int screen=0;
+        for(int k=1;;k++){
+            int v=sq(x+k*dx[i],y+k*dy[i]);
+            if(v<0) break;
+            if(!b[v]) continue;
+            if(!screen){
+                if(b[v]==by*R) rook=v;
+                else if(b[v]==by*K && k==1 && palace(x,y,by)) king=v;
+                screen=1;
+            }else{
+                if(b[v]==by*C) cannon=v;
+                break;
+            }
+        }
+    }
+    return cannon>=0?cannon:rook>=0?rook:king;
+}
+
+/* Static exchange evaluation of capture m for the side to move (material, centipawns). */
+static int see(const Piece *board,int m){
+    Piece b[90];memcpy(b,board,sizeof b);
+    int s=m/90,to=m%90,gain[40],d=0,by=b[s]>0?-1:1;
+    gain[0]=piecevalue[absval(b[to])];
+    b[to]=b[s];b[s]=0;
+    while(d<39){
+        int u=least_attacker(b,to,by);
+        if(u<0) break;
+        d++;gain[d]=piecevalue[absval(b[to])]-gain[d-1];
+        if((-gain[d-1]>gain[d]?-gain[d-1]:gain[d])<0) break;   /* neither side can gain by continuing */
+        b[to]=b[u];b[u]=0;by=-by;
+    }
+    for(;d>0;d--) gain[d-1]=-(-gain[d-1]>gain[d]?-gain[d-1]:gain[d]);   /* each side may stop instead of recapturing */
+    return gain[0];
+}
 static uint64_t mix(uint64_t x){
     x^=x>>30; x*=UINT64_C(0xbf58476d1ce4e5b9);
     x^=x>>27; x*=UINT64_C(0x94d049bb133111eb); return x^(x>>31);
@@ -290,7 +347,9 @@ static int quiet_search(Tree *t,int alpha,int beta,int ply,int left){
     else n=xlegal(t->b,t->side,king,0,0,1,f->moves);
     order(t,f,n,ply,-1,0);
     for(int i=0;i<n;i++){
-        int m=f->moves[i];Undo u;push(t,m,&u);
+        int m=f->moves[i];
+        if(!incheck && (t->flags&XF_QSEE) && see(t->b,m)<0) continue;
+        Undo u;push(t,m,&u);
         int val=-quiet_search(t,-beta,-alpha,ply+1,left-1);
         pop(t,m,&u);
         if(t->aborted)return 0;

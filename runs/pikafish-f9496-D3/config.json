@@ -1,0 +1,39 @@
+{
+  "baseline": {
+    "P3": {
+      "engine": "Pikafish 2026-09-06",
+      "limit": "depth 3",
+      "sha256": "0d57d64c212e78f96cba9e5e4f140d8872f8faa42ea631a27ab6c5db08509da3"
+    }
+  },
+  "binary": "d2b24aba5ee0e983361da0b8738518e511c944a021d1709c71ad7431b5187221",
+  "binary_path": "engine/native/local/xtree-x128b1.dll",
+  "candidate": {
+    "X9496": {
+      "flags": 9496,
+      "student": "C:\\Users\\PC\\Downloads\\XiangqiLab_Elo\\research\\team_jobs\\results\\big\\x128b1_l50.bin",
+      "student_sha256": "3685a1619b4cb5ecc4be90085a4d19748a71b31e99f4fbab6f23bdf42b914f1b"
+    }
+  },
+  "jobs": 6,
+  "limit": 160,
+  "mode": "clock 10.0+0.1",
+  "openings": "AB",
+  "openings_sha256": [
+    "2f39fa512de60efde20a168a71ea183e830162d5c7ab3c21e6c7e41578ec0e92",
+    "ad5bedd2f06b77933bbf692895df37530c3614803e8ff99e2fd55e5c5c05b71a"
+  ],
+  "pairs": 20,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "seed": 3160,
+  "sources": {
+    "engine/board.py": "ac4036a4409f8d3e47ea7c8d89088e91b145deeefac486652153049be65758fe",
+    "engine/ladder_match.py": "8de53cecc6b812c7919703cfa9cdd054dcc8326ad88b4e28436a3f5fba71fd02",
+    "engine/ladder_uci.py": "304ea1e7f3e133cb7dcdd83066057bcc6758bc8e04cf336904be33b4cccd4a9c",
+    "engine/native/xtree.c": "b739e78a058cf34f0838508fab6c1e9865149b56f6c88de89b4f07f984cdd735",
+    "research/search/xmatch.py": "1b9b4df628204dc6fa1d5c3651eb7daa01f76082970e96d97590e375a23b9ce5",
+    "research/search/xtree.py": "36eb35940218112eeaf50acb28cb0602246f8f0364c4d6f5c95101e3ee310e20",
+    "research/search/xuci.py": "d4072b4bcba5445760a2699b628d93b20ba937d20c533da8f7dfbc16e36b0886"
+  },
+  "sprt": null
+}

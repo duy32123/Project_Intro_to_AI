@@ -1,0 +1,550 @@
+[23:07:26] Python 3.11.9 on Windows-10-10.0.26300-SP0, 16 logical CPUs
+[23:07:26] ok   numpy
+[23:07:30] ok   torch
+[23:07:31] ok   GPU NVIDIA GeForce RTX 5050 Laptop GPU, 8.0 GB (job 3 trains on it)
+[23:07:31] ok   net E (cellE_v2.bin) matches
+[23:07:31] ok   disk free 83 GB (job 2 needs ~6 GB more: data.bin 11.1 GB + shards ~5.1 GB)
+[23:07:31]      clock jobs: use the number of PHYSICAL performance cores (xmatch allows at most 8 here)
+[23:07:31]      Intel 12th-14th gen / Core Ultra: count only P-cores (e.g. i7-13700H = 6, i9-13900HX = 8)
+[23:07:31] engine\native\local\xtree-x128b1.dll is up to date (same sources): not rebuilt
+[23:07:31] $ C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B research/nnue/xnet.py verify --width 128 --out C:\Users\PC\Downloads\XiangqiLab_Elo\engine\native\local\xtree-x128b1.dll
+xnet verify width 128: 9168 evaluations equal (push + pop), 40 random games
+[23:07:34] flags=24 depth=7 signature=ae6c70cb72c5a3fe nodes=1897748 seconds=0.98
+[23:07:36] flags=88 depth=7 signature=08aeba7cc4e97101 nodes=4988222 seconds=2.14
+[23:07:36] bench signatures match the reference machine (same search, node for node)
+[23:07:36] setup done -> research\team_jobs\results\flagtest\setup.json
+[23:07:36] $ C:\Users\PC\AppData\Local\Programs\Python\Python311\python.exe -B research/search/xmatch.py --cand C42264=42264:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --base B9496=9496:C:\Users\PC\Downloads\XiangqiLab_Elo\research\team_jobs\results\big\x128b1_l50.bin --clock 10 0.1 --pairs 500 --openings ABC --jobs 6 --sprt 0 10 --out runs/sprt-f42264-vs-f9496
+1/1000 C42264 vs B9496: 0-1 (no_legal_moves, 14 plies)
+2/1000 B9496 vs C42264: 0-1 (no_legal_moves, 16 plies)
+  SPRT pairs 1 score 0.500 LLR +0.00 [-2.94, 2.94]
+3/1000 C42264 vs B9496: 1-0 (no_legal_moves, 37 plies)
+4/1000 C42264 vs B9496: 1/2-1/2 (repetition, 41 plies)
+5/1000 C42264 vs B9496: 0-1 (no_legal_moves, 82 plies)
+6/1000 C42264 vs B9496: 1-0 (no_legal_moves, 93 plies)
+7/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+8/1000 C42264 vs B9496: 1-0 (no_legal_moves, 54 plies)
+9/1000 B9496 vs C42264: 0-1 (no_legal_moves, 69 plies)
+  SPRT pairs 2 score 0.625 LLR +0.22 [-2.94, 2.94]
+10/1000 B9496 vs C42264: 1-0 (no_legal_moves, 95 plies)
+  SPRT pairs 3 score 0.583 LLR +0.24 [-2.94, 2.94]
+11/1000 B9496 vs C42264: 1-0 (no_legal_moves, 63 plies)
+  SPRT pairs 4 score 0.562 LLR +0.27 [-2.94, 2.94]
+12/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 5 score 0.500 LLR -0.02 [-2.94, 2.94]
+13/1000 C42264 vs B9496: 1-0 (no_legal_moves, 63 plies)
+14/1000 B9496 vs C42264: 1-0 (no_legal_moves, 98 plies)
+  SPRT pairs 6 score 0.500 LLR -0.03 [-2.94, 2.94]
+15/1000 C42264 vs B9496: 1/2-1/2 (repetition, 74 plies)
+16/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 7 score 0.500 LLR -0.04 [-2.94, 2.94]
+17/1000 C42264 vs B9496: 1/2-1/2 (repetition, 79 plies)
+18/1000 C42264 vs B9496: 0-1 (no_legal_moves, 53 plies)
+19/1000 C42264 vs B9496: 0-1 (no_legal_moves, 92 plies)
+20/1000 B9496 vs C42264: 1-0 (no_legal_moves, 91 plies)
+  SPRT pairs 8 score 0.500 LLR -0.05 [-2.94, 2.94]
+21/1000 C42264 vs B9496: 0-1 (no_legal_moves, 1 plies)
+22/1000 B9496 vs C42264: 0-1 (no_legal_moves, 1 plies)
+  SPRT pairs 9 score 0.500 LLR -0.07 [-2.94, 2.94]
+23/1000 C42264 vs B9496: 1-0 (no_legal_moves, 77 plies)
+24/1000 B9496 vs C42264: 1/2-1/2 (repetition, 117 plies)
+  SPRT pairs 10 score 0.500 LLR -0.08 [-2.94, 2.94]
+25/1000 B9496 vs C42264: 0-1 (no_legal_moves, 71 plies)
+  SPRT pairs 11 score 0.500 LLR -0.10 [-2.94, 2.94]
+26/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 12 score 0.500 LLR -0.12 [-2.94, 2.94]
+27/1000 C42264 vs B9496: 1-0 (no_legal_moves, 70 plies)
+28/1000 B9496 vs C42264: 0-1 (no_legal_moves, 92 plies)
+  SPRT pairs 13 score 0.500 LLR -0.14 [-2.94, 2.94]
+29/1000 B9496 vs C42264: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 14 score 0.500 LLR -0.16 [-2.94, 2.94]
+30/1000 C42264 vs B9496: 1/2-1/2 (repetition, 71 plies)
+31/1000 C42264 vs B9496: 1/2-1/2 (repetition, 58 plies)
+32/1000 C42264 vs B9496: 0-1 (no_legal_moves, 42 plies)
+33/1000 C42264 vs B9496: 1-0 (no_legal_moves, 89 plies)
+34/1000 B9496 vs C42264: 1/2-1/2 (repetition, 32 plies)
+  SPRT pairs 15 score 0.500 LLR -0.19 [-2.94, 2.94]
+35/1000 B9496 vs C42264: 1-0 (no_legal_moves, 88 plies)
+  SPRT pairs 16 score 0.500 LLR -0.21 [-2.94, 2.94]
+36/1000 B9496 vs C42264: 1-0 (no_legal_moves, 41 plies)
+  SPRT pairs 17 score 0.485 LLR -0.50 [-2.94, 2.94]
+37/1000 B9496 vs C42264: 0-1 (no_legal_moves, 24 plies)
+  SPRT pairs 18 score 0.486 LLR -0.53 [-2.94, 2.94]
+38/1000 C42264 vs B9496: 1-0 (no_legal_moves, 144 plies)
+39/1000 B9496 vs C42264: 1-0 (no_legal_moves, 57 plies)
+  SPRT pairs 19 score 0.487 LLR -0.57 [-2.94, 2.94]
+40/1000 C42264 vs B9496: 0-1 (no_legal_moves, 40 plies)
+41/1000 C42264 vs B9496: 1/2-1/2 (repetition, 100 plies)
+42/1000 C42264 vs B9496: 1-0 (no_legal_moves, 93 plies)
+43/1000 C42264 vs B9496: 0-1 (no_legal_moves, 109 plies)
+44/1000 C42264 vs B9496: 1-0 (no_legal_moves, 45 plies)
+45/1000 B9496 vs C42264: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 20 score 0.487 LLR -0.61 [-2.94, 2.94]
+46/1000 B9496 vs C42264: 1-0 (no_legal_moves, 124 plies)
+  SPRT pairs 21 score 0.488 LLR -0.66 [-2.94, 2.94]
+47/1000 B9496 vs C42264: 1-0 (no_legal_moves, 63 plies)
+  SPRT pairs 22 score 0.477 LLR -0.87 [-2.94, 2.94]
+48/1000 B9496 vs C42264: 1-0 (no_legal_moves, 21 plies)
+  SPRT pairs 23 score 0.478 LLR -0.92 [-2.94, 2.94]
+49/1000 C42264 vs B9496: 0-1 (no_legal_moves, 31 plies)
+50/1000 B9496 vs C42264: 1-0 (no_legal_moves, 75 plies)
+  SPRT pairs 24 score 0.479 LLR -0.97 [-2.94, 2.94]
+51/1000 C42264 vs B9496: 0-1 (no_legal_moves, 49 plies)
+52/1000 C42264 vs B9496: 0-1 (no_legal_moves, 107 plies)
+53/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 25 score 0.470 LLR -1.15 [-2.94, 2.94]
+54/1000 B9496 vs C42264: 1/2-1/2 (repetition, 40 plies)
+  SPRT pairs 26 score 0.462 LLR -1.32 [-2.94, 2.94]
+55/1000 B9496 vs C42264: 0-1 (no_legal_moves, 25 plies)
+  SPRT pairs 27 score 0.463 LLR -1.37 [-2.94, 2.94]
+56/1000 C42264 vs B9496: 0-1 (no_legal_moves, 117 plies)
+57/1000 C42264 vs B9496: 0-1 (no_legal_moves, 112 plies)
+58/1000 C42264 vs B9496: 1-0 (no_legal_moves, 44 plies)
+59/1000 B9496 vs C42264: 0-1 (no_legal_moves, 75 plies)
+  SPRT pairs 28 score 0.464 LLR -1.43 [-2.94, 2.94]
+60/1000 B9496 vs C42264: 0-1 (no_legal_moves, 55 plies)
+  SPRT pairs 29 score 0.466 LLR -1.48 [-2.94, 2.94]
+61/1000 C42264 vs B9496: 1-0 (no_legal_moves, 107 plies)
+62/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+63/1000 B9496 vs C42264: 1-0 (no_legal_moves, 42 plies)
+  SPRT pairs 30 score 0.467 LLR -1.54 [-2.94, 2.94]
+64/1000 B9496 vs C42264: 1/2-1/2 (repetition, 93 plies)
+  SPRT pairs 31 score 0.460 LLR -1.70 [-2.94, 2.94]
+65/1000 C42264 vs B9496: 0-1 (no_legal_moves, 94 plies)
+66/1000 B9496 vs C42264: 1-0 (no_legal_moves, 85 plies)
+  SPRT pairs 32 score 0.461 LLR -1.75 [-2.94, 2.94]
+67/1000 C42264 vs B9496: 1-0 (no_legal_moves, 37 plies)
+68/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+69/1000 C42264 vs B9496: 1-0 (no_legal_moves, 105 plies)
+70/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 33 score 0.462 LLR -1.81 [-2.94, 2.94]
+71/1000 B9496 vs C42264: 0-1 (no_legal_moves, 76 plies)
+  SPRT pairs 34 score 0.463 LLR -1.87 [-2.94, 2.94]
+72/1000 B9496 vs C42264: 1-0 (no_legal_moves, 35 plies)
+  SPRT pairs 35 score 0.464 LLR -1.92 [-2.94, 2.94]
+73/1000 B9496 vs C42264: 1-0 (no_legal_moves, 40 plies)
+  SPRT pairs 36 score 0.458 LLR -2.08 [-2.94, 2.94]
+74/1000 C42264 vs B9496: 1-0 (no_legal_moves, 75 plies)
+75/1000 C42264 vs B9496: 1-0 (no_legal_moves, 51 plies)
+76/1000 C42264 vs B9496: 1-0 (no_legal_moves, 47 plies)
+77/1000 B9496 vs C42264: 1-0 (no_legal_moves, 87 plies)
+  SPRT pairs 37 score 0.459 LLR -2.14 [-2.94, 2.94]
+78/1000 C42264 vs B9496: 1-0 (no_legal_moves, 48 plies)
+79/1000 C42264 vs B9496: 1-0 (no_legal_moves, 46 plies)
+80/1000 B9496 vs C42264: 1-0 (no_legal_moves, 39 plies)
+  SPRT pairs 38 score 0.461 LLR -2.20 [-2.94, 2.94]
+81/1000 B9496 vs C42264: 1/2-1/2 (repetition, 146 plies)
+  SPRT pairs 39 score 0.468 LLR -1.64 [-2.94, 2.94]
+82/1000 C42264 vs B9496: 1-0 (no_legal_moves, 104 plies)
+83/1000 B9496 vs C42264: 1-0 (no_legal_moves, 109 plies)
+  SPRT pairs 40 score 0.469 LLR -1.69 [-2.94, 2.94]
+84/1000 B9496 vs C42264: 1/2-1/2 (repetition, 62 plies)
+  SPRT pairs 41 score 0.476 LLR -1.27 [-2.94, 2.94]
+85/1000 B9496 vs C42264: 1-0 (no_legal_moves, 120 plies)
+  SPRT pairs 42 score 0.476 LLR -1.31 [-2.94, 2.94]
+86/1000 C42264 vs B9496: 1/2-1/2 (repetition, 71 plies)
+87/1000 C42264 vs B9496: 0-1 (no_legal_moves, 63 plies)
+88/1000 B9496 vs C42264: 1/2-1/2 (repetition, 60 plies)
+  SPRT pairs 43 score 0.483 LLR -0.97 [-2.94, 2.94]
+89/1000 C42264 vs B9496: 1-0 (no_legal_moves, 62 plies)
+90/1000 C42264 vs B9496: 1-0 (no_legal_moves, 102 plies)
+91/1000 C42264 vs B9496: 0-1 (no_legal_moves, 65 plies)
+92/1000 B9496 vs C42264: 1-0 (no_legal_moves, 54 plies)
+  SPRT pairs 44 score 0.477 LLR -1.15 [-2.94, 2.94]
+93/1000 C42264 vs B9496: 0-1 (no_legal_moves, 28 plies)
+94/1000 B9496 vs C42264: 1-0 (no_legal_moves, 58 plies)
+  SPRT pairs 45 score 0.478 LLR -1.18 [-2.94, 2.94]
+95/1000 B9496 vs C42264: 0-1 (no_legal_moves, 75 plies)
+  SPRT pairs 46 score 0.478 LLR -1.21 [-2.94, 2.94]
+96/1000 B9496 vs C42264: 0-1 (no_legal_moves, 34 plies)
+  SPRT pairs 47 score 0.479 LLR -1.24 [-2.94, 2.94]
+97/1000 B9496 vs C42264: 0-1 (no_legal_moves, 63 plies)
+  SPRT pairs 48 score 0.479 LLR -1.27 [-2.94, 2.94]
+98/1000 C42264 vs B9496: 0-1 (no_legal_moves, 103 plies)
+99/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 49 score 0.485 LLR -0.97 [-2.94, 2.94]
+100/1000 C42264 vs B9496: 1-0 (no_legal_moves, 41 plies)
+101/1000 C42264 vs B9496: 0-1 (no_legal_moves, 61 plies)
+102/1000 B9496 vs C42264: 1/2-1/2 (repetition, 31 plies)
+  SPRT pairs 50 score 0.480 LLR -1.14 [-2.94, 2.94]
+103/1000 C42264 vs B9496: 1/2-1/2 (repetition, 77 plies)
+104/1000 C42264 vs B9496: 1-0 (no_legal_moves, 67 plies)
+105/1000 B9496 vs C42264: 1-0 (no_legal_moves, 33 plies)
+  SPRT pairs 51 score 0.480 LLR -1.17 [-2.94, 2.94]
+106/1000 B9496 vs C42264: 1/2-1/2 (repetition, 103 plies)
+  SPRT pairs 52 score 0.476 LLR -1.34 [-2.94, 2.94]
+107/1000 B9496 vs C42264: 1-0 (no_legal_moves, 49 plies)
+  SPRT pairs 53 score 0.476 LLR -1.37 [-2.94, 2.94]
+108/1000 B9496 vs C42264: 1-0 (no_legal_moves, 50 plies)
+  SPRT pairs 54 score 0.472 LLR -1.53 [-2.94, 2.94]
+109/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+110/1000 C42264 vs B9496: 1-0 (no_legal_moves, 111 plies)
+111/1000 C42264 vs B9496: 1/2-1/2 (repetition, 94 plies)
+112/1000 C42264 vs B9496: 1-0 (no_legal_moves, 31 plies)
+113/1000 C42264 vs B9496: 0-1 (no_legal_moves, 57 plies)
+114/1000 C42264 vs B9496: 1-0 (no_legal_moves, 86 plies)
+115/1000 B9496 vs C42264: 1-0 (no_legal_moves, 23 plies)
+  SPRT pairs 55 score 0.473 LLR -1.56 [-2.94, 2.94]
+116/1000 B9496 vs C42264: 1/2-1/2 (repetition, 54 plies)
+  SPRT pairs 56 score 0.473 LLR -1.60 [-2.94, 2.94]
+117/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 57 score 0.474 LLR -1.63 [-2.94, 2.94]
+118/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 58 score 0.478 LLR -1.34 [-2.94, 2.94]
+119/1000 B9496 vs C42264: 0-1 (no_legal_moves, 67 plies)
+  SPRT pairs 59 score 0.479 LLR -1.37 [-2.94, 2.94]
+120/1000 B9496 vs C42264: 1-0 (no_legal_moves, 68 plies)
+  SPRT pairs 60 score 0.479 LLR -1.40 [-2.94, 2.94]
+121/1000 C42264 vs B9496: 1-0 (no_legal_moves, 109 plies)
+122/1000 C42264 vs B9496: 0-1 (no_legal_moves, 52 plies)
+123/1000 C42264 vs B9496: 0-1 (no_legal_moves, 51 plies)
+124/1000 C42264 vs B9496: 1-0 (no_legal_moves, 57 plies)
+125/1000 B9496 vs C42264: 0-1 (no_legal_moves, 30 plies)
+  SPRT pairs 61 score 0.480 LLR -1.43 [-2.94, 2.94]
+126/1000 C42264 vs B9496: 1-0 (no_legal_moves, 103 plies)
+127/1000 B9496 vs C42264: 0-1 (no_legal_moves, 35 plies)
+  SPRT pairs 62 score 0.480 LLR -1.46 [-2.94, 2.94]
+128/1000 C42264 vs B9496: 0-1 (no_legal_moves, 136 plies)
+129/1000 B9496 vs C42264: 1-0 (no_legal_moves, 81 plies)
+  SPRT pairs 63 score 0.480 LLR -1.49 [-2.94, 2.94]
+130/1000 B9496 vs C42264: 1-0 (no_legal_moves, 99 plies)
+  SPRT pairs 64 score 0.480 LLR -1.52 [-2.94, 2.94]
+131/1000 C42264 vs B9496: 1-0 (no_legal_moves, 76 plies)
+132/1000 B9496 vs C42264: 1/2-1/2 (repetition, 86 plies)
+  SPRT pairs 65 score 0.485 LLR -1.24 [-2.94, 2.94]
+133/1000 C42264 vs B9496: 0-1 (no_legal_moves, 78 plies)
+134/1000 C42264 vs B9496: 1/2-1/2 (repetition, 63 plies)
+135/1000 B9496 vs C42264: 1/2-1/2 (repetition, 71 plies)
+  SPRT pairs 66 score 0.481 LLR -1.41 [-2.94, 2.94]
+136/1000 C42264 vs B9496: 1-0 (no_legal_moves, 48 plies)
+137/1000 B9496 vs C42264: 1-0 (no_legal_moves, 56 plies)
+  SPRT pairs 67 score 0.481 LLR -1.43 [-2.94, 2.94]
+138/1000 C42264 vs B9496: 0-1 (no_legal_moves, 59 plies)
+139/1000 B9496 vs C42264: 0-1 (no_legal_moves, 76 plies)
+  SPRT pairs 68 score 0.482 LLR -1.46 [-2.94, 2.94]
+140/1000 B9496 vs C42264: 1/2-1/2 (repetition, 83 plies)
+  SPRT pairs 69 score 0.482 LLR -1.49 [-2.94, 2.94]
+141/1000 C42264 vs B9496: 0-1 (no_legal_moves, 96 plies)
+142/1000 B9496 vs C42264: 1-0 (no_legal_moves, 64 plies)
+  SPRT pairs 70 score 0.482 LLR -1.52 [-2.94, 2.94]
+143/1000 C42264 vs B9496: 0-1 (no_legal_moves, 21 plies)
+144/1000 C42264 vs B9496: 0-1 (no_legal_moves, 23 plies)
+145/1000 B9496 vs C42264: 0-1 (no_legal_moves, 41 plies)
+  SPRT pairs 71 score 0.482 LLR -1.54 [-2.94, 2.94]
+146/1000 B9496 vs C42264: 0-1 (no_legal_moves, 23 plies)
+  SPRT pairs 72 score 0.483 LLR -1.57 [-2.94, 2.94]
+147/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+148/1000 B9496 vs C42264: 0-1 (no_legal_moves, 31 plies)
+  SPRT pairs 73 score 0.483 LLR -1.60 [-2.94, 2.94]
+149/1000 C42264 vs B9496: 1/2-1/2 (repetition, 82 plies)
+150/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 74 score 0.480 LLR -1.77 [-2.94, 2.94]
+151/1000 C42264 vs B9496: 0-1 (no_legal_moves, 60 plies)
+152/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+153/1000 B9496 vs C42264: 1/2-1/2 (repetition, 81 plies)
+  SPRT pairs 75 score 0.480 LLR -1.80 [-2.94, 2.94]
+154/1000 B9496 vs C42264: 1-0 (no_legal_moves, 60 plies)
+  SPRT pairs 76 score 0.477 LLR -1.97 [-2.94, 2.94]
+155/1000 B9496 vs C42264: 0-1 (no_legal_moves, 38 plies)
+  SPRT pairs 77 score 0.477 LLR -2.01 [-2.94, 2.94]
+156/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+157/1000 C42264 vs B9496: 1-0 (no_legal_moves, 60 plies)
+158/1000 B9496 vs C42264: 1-0 (no_legal_moves, 106 plies)
+  SPRT pairs 78 score 0.474 LLR -2.17 [-2.94, 2.94]
+159/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+160/1000 C42264 vs B9496: 1-0 (no_legal_moves, 38 plies)
+161/1000 B9496 vs C42264: 1-0 (no_legal_moves, 36 plies)
+  SPRT pairs 79 score 0.475 LLR -2.20 [-2.94, 2.94]
+162/1000 B9496 vs C42264: 0-1 (no_legal_moves, 85 plies)
+  SPRT pairs 80 score 0.478 LLR -1.91 [-2.94, 2.94]
+163/1000 B9496 vs C42264: 1-0 (no_legal_moves, 30 plies)
+  SPRT pairs 81 score 0.478 LLR -1.94 [-2.94, 2.94]
+164/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+165/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 82 score 0.479 LLR -1.97 [-2.94, 2.94]
+166/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+167/1000 C42264 vs B9496: 1-0 (no_legal_moves, 115 plies)
+168/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+169/1000 B9496 vs C42264: 1/2-1/2 (repetition, 120 plies)
+  SPRT pairs 83 score 0.479 LLR -2.00 [-2.94, 2.94]
+170/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+171/1000 C42264 vs B9496: 1-0 (no_legal_moves, 113 plies)
+172/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 84 score 0.479 LLR -2.03 [-2.94, 2.94]
+173/1000 B9496 vs C42264: 0-1 (no_legal_moves, 87 plies)
+  SPRT pairs 85 score 0.482 LLR -1.75 [-2.94, 2.94]
+174/1000 B9496 vs C42264: 0-1 (time, 128 plies)
+  SPRT pairs 86 score 0.488 LLR -1.15 [-2.94, 2.94]
+175/1000 C42264 vs B9496: 0-1 (time, 100 plies)
+176/1000 B9496 vs C42264: 1-0 (time, 84 plies)
+  SPRT pairs 87 score 0.486 LLR -1.31 [-2.94, 2.94]
+177/1000 B9496 vs C42264: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 88 score 0.486 LLR -1.33 [-2.94, 2.94]
+178/1000 C42264 vs B9496: 0-1 (no_legal_moves, 55 plies)
+179/1000 C42264 vs B9496: 1/2-1/2 (repetition, 54 plies)
+180/1000 C42264 vs B9496: 1/2-1/2 (repetition, 28 plies)
+181/1000 C42264 vs B9496: 0-1 (no_legal_moves, 62 plies)
+182/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+183/1000 B9496 vs C42264: 0-1 (no_legal_moves, 53 plies)
+  SPRT pairs 89 score 0.486 LLR -1.35 [-2.94, 2.94]
+184/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 90 score 0.483 LLR -1.50 [-2.94, 2.94]
+185/1000 B9496 vs C42264: 0-1 (no_legal_moves, 36 plies)
+  SPRT pairs 91 score 0.484 LLR -1.52 [-2.94, 2.94]
+186/1000 B9496 vs C42264: 1/2-1/2 (repetition, 104 plies)
+  SPRT pairs 92 score 0.484 LLR -1.55 [-2.94, 2.94]
+187/1000 B9496 vs C42264: 1-0 (no_legal_moves, 107 plies)
+  SPRT pairs 93 score 0.481 LLR -1.70 [-2.94, 2.94]
+188/1000 C42264 vs B9496: 1-0 (no_legal_moves, 33 plies)
+189/1000 B9496 vs C42264: 1/2-1/2 (repetition, 113 plies)
+  SPRT pairs 94 score 0.481 LLR -1.72 [-2.94, 2.94]
+190/1000 C42264 vs B9496: 0-1 (no_legal_moves, 38 plies)
+191/1000 B9496 vs C42264: 0-1 (no_legal_moves, 28 plies)
+  SPRT pairs 95 score 0.482 LLR -1.75 [-2.94, 2.94]
+192/1000 C42264 vs B9496: 1-0 (no_legal_moves, 144 plies)
+193/1000 C42264 vs B9496: 0-1 (no_legal_moves, 88 plies)
+194/1000 B9496 vs C42264: 1/2-1/2 (repetition, 99 plies)
+  SPRT pairs 96 score 0.484 LLR -1.53 [-2.94, 2.94]
+195/1000 C42264 vs B9496: 1-0 (no_legal_moves, 73 plies)
+196/1000 C42264 vs B9496: 0-1 (no_legal_moves, 121 plies)
+197/1000 C42264 vs B9496: 1/2-1/2 (repetition, 108 plies)
+198/1000 B9496 vs C42264: 0-1 (no_legal_moves, 126 plies)
+  SPRT pairs 97 score 0.485 LLR -1.55 [-2.94, 2.94]
+199/1000 C42264 vs B9496: 0-1 (no_legal_moves, 86 plies)
+200/1000 B9496 vs C42264: 1-0 (no_legal_moves, 81 plies)
+  SPRT pairs 98 score 0.485 LLR -1.57 [-2.94, 2.94]
+201/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 99 score 0.487 LLR -1.37 [-2.94, 2.94]
+202/1000 B9496 vs C42264: 0-1 (no_legal_moves, 115 plies)
+  SPRT pairs 100 score 0.487 LLR -1.38 [-2.94, 2.94]
+203/1000 B9496 vs C42264: 1/2-1/2 (repetition, 64 plies)
+  SPRT pairs 101 score 0.488 LLR -1.40 [-2.94, 2.94]
+204/1000 C42264 vs B9496: 0-1 (no_legal_moves, 40 plies)
+205/1000 B9496 vs C42264: 0-1 (no_legal_moves, 66 plies)
+  SPRT pairs 102 score 0.488 LLR -1.42 [-2.94, 2.94]
+206/1000 C42264 vs B9496: 1-0 (no_legal_moves, 52 plies)
+207/1000 C42264 vs B9496: 1-0 (no_legal_moves, 112 plies)
+208/1000 B9496 vs C42264: 0-1 (no_legal_moves, 30 plies)
+  SPRT pairs 103 score 0.488 LLR -1.44 [-2.94, 2.94]
+209/1000 C42264 vs B9496: 1-0 (no_legal_moves, 80 plies)
+210/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+211/1000 B9496 vs C42264: 1-0 (no_legal_moves, 64 plies)
+  SPRT pairs 104 score 0.488 LLR -1.46 [-2.94, 2.94]
+212/1000 C42264 vs B9496: 0-1 (no_legal_moves, 52 plies)
+213/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+214/1000 B9496 vs C42264: 1-0 (no_legal_moves, 118 plies)
+  SPRT pairs 105 score 0.488 LLR -1.48 [-2.94, 2.94]
+215/1000 C42264 vs B9496: 1-0 (no_legal_moves, 50 plies)
+216/1000 B9496 vs C42264: 0-1 (no_legal_moves, 32 plies)
+  SPRT pairs 106 score 0.488 LLR -1.50 [-2.94, 2.94]
+217/1000 B9496 vs C42264: 1/2-1/2 (repetition, 123 plies)
+  SPRT pairs 107 score 0.488 LLR -1.52 [-2.94, 2.94]
+218/1000 B9496 vs C42264: 1-0 (no_legal_moves, 142 plies)
+  SPRT pairs 108 score 0.488 LLR -1.54 [-2.94, 2.94]
+219/1000 C42264 vs B9496: 0-1 (no_legal_moves, 13 plies)
+220/1000 B9496 vs C42264: 0-1 (no_legal_moves, 86 plies)
+  SPRT pairs 109 score 0.491 LLR -1.32 [-2.94, 2.94]
+221/1000 C42264 vs B9496: 0-1 (no_legal_moves, 76 plies)
+222/1000 B9496 vs C42264: 1-0 (no_legal_moves, 52 plies)
+  SPRT pairs 110 score 0.491 LLR -1.34 [-2.94, 2.94]
+223/1000 C42264 vs B9496: 0-1 (no_legal_moves, 71 plies)
+224/1000 B9496 vs C42264: 0-1 (no_legal_moves, 25 plies)
+  SPRT pairs 111 score 0.491 LLR -1.36 [-2.94, 2.94]
+225/1000 C42264 vs B9496: 1/2-1/2 (repetition, 60 plies)
+226/1000 B9496 vs C42264: 0-1 (no_legal_moves, 54 plies)
+  SPRT pairs 112 score 0.491 LLR -1.38 [-2.94, 2.94]
+227/1000 C42264 vs B9496: 0-1 (no_legal_moves, 104 plies)
+228/1000 B9496 vs C42264: 0-1 (no_legal_moves, 63 plies)
+  SPRT pairs 113 score 0.491 LLR -1.39 [-2.94, 2.94]
+229/1000 C42264 vs B9496: 1/2-1/2 (repetition, 114 plies)
+230/1000 C42264 vs B9496: 1-0 (no_legal_moves, 68 plies)
+231/1000 C42264 vs B9496: 0-1 (no_legal_moves, 48 plies)
+232/1000 B9496 vs C42264: 1/2-1/2 (repetition, 147 plies)
+  SPRT pairs 114 score 0.491 LLR -1.41 [-2.94, 2.94]
+233/1000 B9496 vs C42264: 1-0 (no_legal_moves, 35 plies)
+  SPRT pairs 115 score 0.489 LLR -1.58 [-2.94, 2.94]
+234/1000 B9496 vs C42264: 0-1 (no_legal_moves, 84 plies)
+  SPRT pairs 116 score 0.489 LLR -1.60 [-2.94, 2.94]
+235/1000 C42264 vs B9496: 1-0 (no_legal_moves, 73 plies)
+236/1000 C42264 vs B9496: 1-0 (no_legal_moves, 21 plies)
+237/1000 B9496 vs C42264: 1-0 (no_legal_moves, 70 plies)
+  SPRT pairs 117 score 0.489 LLR -1.62 [-2.94, 2.94]
+238/1000 B9496 vs C42264: 1-0 (no_legal_moves, 17 plies)
+  SPRT pairs 118 score 0.489 LLR -1.64 [-2.94, 2.94]
+239/1000 C42264 vs B9496: 1-0 (no_legal_moves, 43 plies)
+240/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 119 score 0.487 LLR -1.81 [-2.94, 2.94]
+241/1000 B9496 vs C42264: 1-0 (no_legal_moves, 89 plies)
+  SPRT pairs 120 score 0.487 LLR -1.83 [-2.94, 2.94]
+242/1000 C42264 vs B9496: 1/2-1/2 (repetition, 129 plies)
+243/1000 C42264 vs B9496: 0-1 (no_legal_moves, 42 plies)
+244/1000 C42264 vs B9496: 1-0 (no_legal_moves, 72 plies)
+245/1000 B9496 vs C42264: 1-0 (no_legal_moves, 31 plies)
+  SPRT pairs 121 score 0.488 LLR -1.85 [-2.94, 2.94]
+246/1000 C42264 vs B9496: 0-1 (no_legal_moves, 72 plies)
+247/1000 B9496 vs C42264: 0-1 (no_legal_moves, 48 plies)
+  SPRT pairs 122 score 0.488 LLR -1.87 [-2.94, 2.94]
+248/1000 B9496 vs C42264: 1-0 (no_legal_moves, 58 plies)
+  SPRT pairs 123 score 0.488 LLR -1.89 [-2.94, 2.94]
+249/1000 C42264 vs B9496: 1-0 (no_legal_moves, 81 plies)
+250/1000 C42264 vs B9496: 1-0 (no_legal_moves, 71 plies)
+251/1000 B9496 vs C42264: 0-1 (no_legal_moves, 120 plies)
+  SPRT pairs 124 score 0.490 LLR -1.66 [-2.94, 2.94]
+252/1000 C42264 vs B9496: 1-0 (no_legal_moves, 27 plies)
+253/1000 B9496 vs C42264: 0-1 (no_legal_moves, 56 plies)
+  SPRT pairs 125 score 0.490 LLR -1.68 [-2.94, 2.94]
+254/1000 B9496 vs C42264: 1-0 (no_legal_moves, 21 plies)
+  SPRT pairs 126 score 0.490 LLR -1.70 [-2.94, 2.94]
+255/1000 C42264 vs B9496: 1/2-1/2 (repetition, 16 plies)
+256/1000 B9496 vs C42264: 1-0 (no_legal_moves, 105 plies)
+  SPRT pairs 127 score 0.490 LLR -1.72 [-2.94, 2.94]
+257/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+258/1000 B9496 vs C42264: 1-0 (no_legal_moves, 117 plies)
+  SPRT pairs 128 score 0.490 LLR -1.74 [-2.94, 2.94]
+259/1000 C42264 vs B9496: 0-1 (no_legal_moves, 38 plies)
+260/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+261/1000 B9496 vs C42264: 1-0 (no_legal_moves, 59 plies)
+  SPRT pairs 129 score 0.488 LLR -1.91 [-2.94, 2.94]
+262/1000 C42264 vs B9496: 0-1 (no_legal_moves, 91 plies)
+263/1000 B9496 vs C42264: 0-1 (no_legal_moves, 32 plies)
+  SPRT pairs 130 score 0.488 LLR -1.93 [-2.94, 2.94]
+264/1000 C42264 vs B9496: 0-1 (no_legal_moves, 76 plies)
+265/1000 B9496 vs C42264: 1/2-1/2 (repetition, 109 plies)
+  SPRT pairs 131 score 0.489 LLR -1.95 [-2.94, 2.94]
+266/1000 C42264 vs B9496: 1-0 (no_legal_moves, 49 plies)
+267/1000 B9496 vs C42264: 0-1 (no_legal_moves, 84 plies)
+  SPRT pairs 132 score 0.491 LLR -1.72 [-2.94, 2.94]
+268/1000 C42264 vs B9496: 0-1 (no_legal_moves, 51 plies)
+269/1000 C42264 vs B9496: 1-0 (no_legal_moves, 23 plies)
+270/1000 B9496 vs C42264: 0-1 (no_legal_moves, 99 plies)
+  SPRT pairs 133 score 0.491 LLR -1.74 [-2.94, 2.94]
+271/1000 B9496 vs C42264: 0-1 (no_legal_moves, 78 plies)
+  SPRT pairs 134 score 0.491 LLR -1.76 [-2.94, 2.94]
+272/1000 C42264 vs B9496: 1/2-1/2 (repetition, 81 plies)
+273/1000 B9496 vs C42264: 1-0 (no_legal_moves, 87 plies)
+  SPRT pairs 135 score 0.491 LLR -1.78 [-2.94, 2.94]
+274/1000 B9496 vs C42264: 1-0 (no_legal_moves, 41 plies)
+  SPRT pairs 136 score 0.491 LLR -1.80 [-2.94, 2.94]
+275/1000 B9496 vs C42264: 0-1 (no_legal_moves, 75 plies)
+  SPRT pairs 137 score 0.491 LLR -1.82 [-2.94, 2.94]
+276/1000 C42264 vs B9496: 1-0 (no_legal_moves, 87 plies)
+277/1000 C42264 vs B9496: 0-1 (no_legal_moves, 56 plies)
+278/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+279/1000 B9496 vs C42264: 1/2-1/2 (repetition, 152 plies)
+  SPRT pairs 138 score 0.491 LLR -1.84 [-2.94, 2.94]
+280/1000 C42264 vs B9496: 1-0 (no_legal_moves, 61 plies)
+281/1000 B9496 vs C42264: 1-0 (no_legal_moves, 47 plies)
+  SPRT pairs 139 score 0.491 LLR -1.85 [-2.94, 2.94]
+282/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+283/1000 B9496 vs C42264: 0-1 (no_legal_moves, 76 plies)
+  SPRT pairs 140 score 0.491 LLR -1.87 [-2.94, 2.94]
+284/1000 C42264 vs B9496: 1-0 (no_legal_moves, 49 plies)
+285/1000 B9496 vs C42264: 1/2-1/2 (repetition, 74 plies)
+  SPRT pairs 141 score 0.491 LLR -1.89 [-2.94, 2.94]
+286/1000 B9496 vs C42264: 1-0 (no_legal_moves, 77 plies)
+  SPRT pairs 142 score 0.491 LLR -1.91 [-2.94, 2.94]
+287/1000 B9496 vs C42264: 1-0 (no_legal_moves, 25 plies)
+  SPRT pairs 143 score 0.491 LLR -1.93 [-2.94, 2.94]
+288/1000 C42264 vs B9496: 1-0 (no_legal_moves, 57 plies)
+289/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+290/1000 C42264 vs B9496: 1-0 (no_legal_moves, 29 plies)
+291/1000 B9496 vs C42264: 1-0 (no_legal_moves, 133 plies)
+  SPRT pairs 144 score 0.490 LLR -2.11 [-2.94, 2.94]
+292/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+293/1000 B9496 vs C42264: 1-0 (no_legal_moves, 53 plies)
+  SPRT pairs 145 score 0.490 LLR -2.14 [-2.94, 2.94]
+294/1000 C42264 vs B9496: 1/2-1/2 (repetition, 121 plies)
+295/1000 C42264 vs B9496: 0-1 (no_legal_moves, 35 plies)
+296/1000 B9496 vs C42264: 1-0 (no_legal_moves, 71 plies)
+  SPRT pairs 146 score 0.490 LLR -2.16 [-2.94, 2.94]
+297/1000 B9496 vs C42264: 1/2-1/2 (repetition, 25 plies)
+  SPRT pairs 147 score 0.490 LLR -2.18 [-2.94, 2.94]
+298/1000 B9496 vs C42264: 0-1 (no_legal_moves, 82 plies)
+  SPRT pairs 148 score 0.492 LLR -1.93 [-2.94, 2.94]
+299/1000 C42264 vs B9496: 0-1 (no_legal_moves, 46 plies)
+300/1000 B9496 vs C42264: 0-1 (no_legal_moves, 33 plies)
+  SPRT pairs 149 score 0.492 LLR -1.95 [-2.94, 2.94]
+301/1000 B9496 vs C42264: 0-1 (no_legal_moves, 115 plies)
+  SPRT pairs 150 score 0.493 LLR -1.71 [-2.94, 2.94]
+302/1000 C42264 vs B9496: 1-0 (no_legal_moves, 50 plies)
+303/1000 C42264 vs B9496: 0-1 (no_legal_moves, 78 plies)
+304/1000 B9496 vs C42264: 1/2-1/2 (repetition, 67 plies)
+  SPRT pairs 151 score 0.492 LLR -1.90 [-2.94, 2.94]
+305/1000 C42264 vs B9496: 1-0 (no_legal_moves, 67 plies)
+306/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+307/1000 B9496 vs C42264: 1/2-1/2 (repetition, 47 plies)
+  SPRT pairs 152 score 0.493 LLR -1.67 [-2.94, 2.94]
+308/1000 C42264 vs B9496: 0-1 (no_legal_moves, 105 plies)
+309/1000 B9496 vs C42264: 1/2-1/2 (repetition, 86 plies)
+  SPRT pairs 153 score 0.492 LLR -1.85 [-2.94, 2.94]
+310/1000 C42264 vs B9496: 1-0 (no_legal_moves, 91 plies)
+311/1000 C42264 vs B9496: 1-0 (no_legal_moves, 55 plies)
+312/1000 B9496 vs C42264: 1-0 (no_legal_moves, 133 plies)
+  SPRT pairs 154 score 0.492 LLR -1.86 [-2.94, 2.94]
+313/1000 C42264 vs B9496: 0-1 (no_legal_moves, 40 plies)
+314/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 155 score 0.492 LLR -1.88 [-2.94, 2.94]
+315/1000 B9496 vs C42264: 1-0 (no_legal_moves, 43 plies)
+  SPRT pairs 156 score 0.492 LLR -1.90 [-2.94, 2.94]
+316/1000 B9496 vs C42264: 0-1 (no_legal_moves, 145 plies)
+  SPRT pairs 157 score 0.492 LLR -1.92 [-2.94, 2.94]
+317/1000 B9496 vs C42264: 1-0 (no_legal_moves, 107 plies)
+  SPRT pairs 158 score 0.492 LLR -1.94 [-2.94, 2.94]
+318/1000 C42264 vs B9496: 0-1 (no_legal_moves, 55 plies)
+319/1000 C42264 vs B9496: 1-0 (no_legal_moves, 39 plies)
+320/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 159 score 0.491 LLR -2.11 [-2.94, 2.94]
+321/1000 C42264 vs B9496: 1/2-1/2 (repetition, 102 plies)
+322/1000 B9496 vs C42264: 1-0 (no_legal_moves, 39 plies)
+  SPRT pairs 160 score 0.491 LLR -2.13 [-2.94, 2.94]
+323/1000 B9496 vs C42264: 0-1 (no_legal_moves, 59 plies)
+  SPRT pairs 161 score 0.491 LLR -2.15 [-2.94, 2.94]
+324/1000 C42264 vs B9496: 1/2-1/2 (repetition, 153 plies)
+325/1000 C42264 vs B9496: 1/2-1/2 (repetition, 138 plies)
+326/1000 C42264 vs B9496: 1/2-1/2 (repetition, 34 plies)
+327/1000 C42264 vs B9496: 1/2-1/2 (repetition, 67 plies)
+328/1000 C42264 vs B9496: 0-1 (no_legal_moves, 52 plies)
+329/1000 B9496 vs C42264: 1-0 (no_legal_moves, 86 plies)
+  SPRT pairs 162 score 0.489 LLR -2.33 [-2.94, 2.94]
+330/1000 B9496 vs C42264: 1-0 (no_legal_moves, 29 plies)
+  SPRT pairs 163 score 0.488 LLR -2.50 [-2.94, 2.94]
+331/1000 B9496 vs C42264: 1-0 (no_legal_moves, 84 plies)
+  SPRT pairs 164 score 0.486 LLR -2.67 [-2.94, 2.94]
+332/1000 B9496 vs C42264: 1-0 (no_legal_moves, 79 plies)
+  SPRT pairs 165 score 0.485 LLR -2.84 [-2.94, 2.94]
+333/1000 B9496 vs C42264: 0-1 (no_legal_moves, 64 plies)
+  SPRT pairs 166 score 0.485 LLR -2.86 [-2.94, 2.94]
+334/1000 C42264 vs B9496: 0-1 (no_legal_moves, 76 plies)
+335/1000 C42264 vs B9496: 1/2-1/2 (repetition, 109 plies)
+336/1000 B9496 vs C42264: 1/2-1/2 (repetition, 123 plies)
+  SPRT pairs 167 score 0.485 LLR -2.88 [-2.94, 2.94]
+337/1000 C42264 vs B9496: 1-0 (no_legal_moves, 107 plies)
+338/1000 C42264 vs B9496: 1/2-1/2 (move_limit, 160 plies)
+339/1000 C42264 vs B9496: 0-1 (no_legal_moves, 109 plies)
+340/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 168 score 0.484 LLR -3.04 [-2.94, 2.94]
+341/1000 C42264 vs B9496: 0-1 (no_legal_moves, 121 plies)
+342/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 169 score 0.484 LLR -3.07 [-2.94, 2.94]
+343/1000 B9496 vs C42264: 1/2-1/2 (repetition, 80 plies)
+  SPRT pairs 170 score 0.485 LLR -2.83 [-2.94, 2.94]
+344/1000 B9496 vs C42264: 1/2-1/2 (repetition, 82 plies)
+  SPRT pairs 171 score 0.485 LLR -2.86 [-2.94, 2.94]
+345/1000 B9496 vs C42264: 1/2-1/2 (move_limit, 160 plies)
+  SPRT pairs 172 score 0.484 LLR -3.02 [-2.94, 2.94]
+346/1000 B9496 vs C42264: 0-1 (no_legal_moves, 93 plies)
+  SPRT pairs 173 score 0.484 LLR -3.04 [-2.94, 2.94]
+sprt-f42264-vs-f9496 C42264 vs B9496 [clock 10.0+0.1]: 118/99/129 score 0.484 CI [0.464, 0.504] -> not distinguishable from 50% | SPRT: H0 accepted (no gain)
+{
+ "C42264": {
+  "mean_depth": 10.65795470730665,
+  "mean_nodes": 136974.37316621564,
+  "nps": 469473.7819459213
+ },
+ "B9496": {
+  "mean_depth": 10.476122695893531,
+  "mean_nodes": 144668.84698597965,
+  "nps": 497356.5781118918
+ }
+}
+[23:31:32] SPRT flags 42264 vs 9496: 118/99/129 over 173 pairs, -11 Elo [-25, +3], H0 accepted (no gain)
+[23:31:32] DONE. Results: runs/sprt-f42264-vs-f9496/summary.json and research\team_jobs\results\flagtest/f42264-vs-f9496.json

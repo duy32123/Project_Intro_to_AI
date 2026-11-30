@@ -1,0 +1,53 @@
+1/40 X9496 vs P7: 1-0 (no_legal_moves, 21 plies)
+2/40 X9496 vs P7: 1-0 (no_legal_moves, 35 plies)
+3/40 X9496 vs P7: 1/2-1/2 (repetition, 49 plies)
+4/40 X9496 vs P7: 1-0 (no_legal_moves, 58 plies)
+5/40 X9496 vs P7: 1/2-1/2 (repetition, 60 plies)
+6/40 X9496 vs P7: 1/2-1/2 (repetition, 126 plies)
+7/40 P7 vs X9496: 1-0 (no_legal_moves, 43 plies)
+8/40 P7 vs X9496: 1/2-1/2 (repetition, 28 plies)
+9/40 P7 vs X9496: 1/2-1/2 (repetition, 88 plies)
+10/40 X9496 vs P7: 1-0 (no_legal_moves, 19 plies)
+11/40 P7 vs X9496: 0-1 (no_legal_moves, 85 plies)
+12/40 X9496 vs P7: 1-0 (no_legal_moves, 39 plies)
+13/40 P7 vs X9496: 1-0 (no_legal_moves, 125 plies)
+14/40 P7 vs X9496: 0-1 (no_legal_moves, 49 plies)
+15/40 X9496 vs P7: 1-0 (no_legal_moves, 33 plies)
+16/40 X9496 vs P7: 0-1 (no_legal_moves, 27 plies)
+17/40 P7 vs X9496: 1-0 (no_legal_moves, 61 plies)
+18/40 X9496 vs P7: 1-0 (no_legal_moves, 76 plies)
+19/40 P7 vs X9496: 0-1 (no_legal_moves, 31 plies)
+20/40 P7 vs X9496: 1-0 (no_legal_moves, 103 plies)
+21/40 P7 vs X9496: 1-0 (no_legal_moves, 117 plies)
+22/40 X9496 vs P7: 1-0 (no_legal_moves, 47 plies)
+23/40 X9496 vs P7: 0-1 (no_legal_moves, 156 plies)
+24/40 X9496 vs P7: 1-0 (no_legal_moves, 28 plies)
+25/40 X9496 vs P7: 1/2-1/2 (repetition, 52 plies)
+26/40 X9496 vs P7: 0-1 (no_legal_moves, 66 plies)
+27/40 P7 vs X9496: 0-1 (no_legal_moves, 62 plies)
+28/40 P7 vs X9496: 1-0 (no_legal_moves, 30 plies)
+29/40 P7 vs X9496: 1/2-1/2 (move_limit, 160 plies)
+30/40 P7 vs X9496: 1-0 (no_legal_moves, 101 plies)
+31/40 P7 vs X9496: 0-1 (no_legal_moves, 40 plies)
+32/40 P7 vs X9496: 1/2-1/2 (move_limit, 160 plies)
+33/40 X9496 vs P7: 1/2-1/2 (repetition, 64 plies)
+34/40 X9496 vs P7: 0-1 (no_legal_moves, 69 plies)
+35/40 X9496 vs P7: 1/2-1/2 (repetition, 49 plies)
+36/40 X9496 vs P7: 1/2-1/2 (repetition, 74 plies)
+37/40 P7 vs X9496: 0-1 (no_legal_moves, 39 plies)
+38/40 P7 vs X9496: 0-1 (no_legal_moves, 43 plies)
+39/40 P7 vs X9496: 1/2-1/2 (repetition, 31 plies)
+40/40 P7 vs X9496: 1/2-1/2 (repetition, 127 plies)
+pikafish-f9496-D7 X9496 vs P7 [clock 10.0+0.1]: 16/13/11 score 0.562 CI [0.500, 0.625] -> not distinguishable from 50%
+{
+ "X9496": {
+  "mean_depth": 11.68287210172027,
+  "mean_nodes": 283952.4629768138,
+  "nps": 914308.7026385948
+ },
+ "P7": {
+  "mean_depth": 7.0,
+  "mean_nodes": 1213.8148425787106,
+  "nps": 419525.40743353765
+ }
+}

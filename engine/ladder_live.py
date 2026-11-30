@@ -9,12 +9,15 @@ from teacher import ROOT, ENGINE
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument('--bot',choices=['B','E','N','N-scale','N+32','NE','NL','NLE','F','FE','FT','FTE','C1L','C2L','C1LE','C2LE','C1LF','C2LF','C1LFE','C2LFE'],default='E')
+    p.add_argument('--bot',choices=['X','B','E','N','N-scale','N+32','NE','NL','NLE','F','FE','FT','FTE','C1L','C2L','C1LE','C2LE','C1LF','C2LF','C1LFE','C2LFE'],default='E')
     p.add_argument('--student',type=Path,default=ROOT/'research/eval32/selected/student32.bin')
     p.add_argument('--fairy');p.add_argument('--skill',type=int,default=-5,choices=range(-20,21),metavar='-20..20')
     p.add_argument('--weights',type=Path,default=ROOT/'runs/main')
     p.add_argument('--ms',type=int,default=500);p.add_argument('--port',type=int,default=8766)
     p.add_argument('--fen',default=START)
+    p.add_argument('--xflags',type=int,default=9496,help='--bot X: xtree flags (9496 = null+LMR+TM+RFP+LMP, the strongest)')
+    p.add_argument('--xnet',type=Path,default=ROOT/'research/team_jobs/results/big/x128b1_l50.bin',help='--bot X: XNET net')
+    p.add_argument('--xdll',type=Path,default=ROOT/'engine/native/local/xtree-x128b1.dll',help='--bot X: xtree DLL (run.py setup)')
     p.add_argument('--open',action='store_true',help='Open the local board in a browser')
     a=p.parse_args()
     if a.ms<10: p.error('movetime must be >=10 ms')
@@ -27,11 +30,14 @@ def main():
     if 'F' in a.bot: cmd.append('--fast')
     if 'T' in a.bot: cmd.append('--tt')
     if 'L' in a.bot: cmd.append('--lazy')
+    if a.bot=='X':   # strongest bot: XNET x128b1_l50 + xtree search (research/search/xuci.py)
+        cmd=[sys.executable,'-B',str(ROOT/'research/search/xuci.py'),'--flags',str(a.xflags),'--student',str(a.xnet.resolve())]
+        if a.xdll.exists(): cmd+=['--dll',str(a.xdll.resolve())]
     lab=Engine(cmd);fairy=None
     board=Board(a.fen);history=[];mode='watch'
     def reset(next_mode):
         nonlocal board,history,mode
-        if next_mode not in ('watch','play'): raise ValueError('Unknown mode')
+        if next_mode not in ('watch','play','playb'): raise ValueError('Unknown mode')
         mode=next_mode;board=Board(a.fen);history=[]
         for e in (lab,fairy):
             if e: e.send('ucinewgame');e.ready()
@@ -48,8 +54,9 @@ def main():
         st=state()
         if action=='state' or st['end']: return st
         if req['ply']!=len(history): raise ValueError('Lượt đã thay đổi; tải lại bàn.')
-        if action=='human' and mode=='play' and board.side==1: move=req['move']
-        elif action=='step' and (mode=='watch' or board.side==-1):
+        human=-1 if mode=='playb' else 1   # play: human Red; playb: human Black (the bot moves first)
+        if action=='human' and mode!='watch' and board.side==human: move=req['move']
+        elif action=='step' and (mode=='watch' or board.side==-human):
             if mode=='watch' and board.side==-1:
                 if not fairy: fairy=Engine([str(fairy_binary(a.fairy))],a.skill)
                 e=fairy
