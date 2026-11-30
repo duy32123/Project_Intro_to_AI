@@ -8,6 +8,7 @@
     python -B research/team_jobs/run.py big --jobs N          # job 3 (second teammate): px0 -> 4 nets -> screen -> SPRT
     python -B research/team_jobs/run.py dagger --jobs N       # job 4: play + Pikafish labels -> fine-tune -> SPRT vs best net
     python -B research/team_jobs/run.py search --jobs N       # job 5: SPRT check extension, RFP, aspiration, time management
+    python -B research/team_jobs/run.py flagtest --jobs N     # job 6: one SPRT between two flag sets (default RFP on 1048); --cand-margin M tunes RFP
 Every step can be re-run: the SPRT continues from saved games, the download from the partial file.
 Results to send back go to research/team_jobs/results/ and runs/sprt-E-nopv-vs-nullLMR/ (both small, for git).
 """
@@ -88,16 +89,36 @@ def check(args=None):
     return ok
 
 
-def setup(args=None):
+BUILD_INPUTS = ('engine/native/xtree.c', 'engine/native/movegen.c', 'engine/native/eval32.h', 'engine/native/xnet.h',
+                'research/nnue/xnet.py')
+
+
+def build_local(log):
+    """Build LOCAL unless it already exists from the same sources. Zig output is not byte-reproducible, so a needless
+    rebuild changes the DLL hash and an interrupted SPRT (xmatch config check) could no longer continue."""
+    stamp = LOCAL.parent / (LOCAL.name + '.stamp.json')
+    want = dict(sources={s: sha256(ROOT / s) for s in BUILD_INPUTS}, platform=platform.platform(), machine=platform.machine())
+    if LOCAL.exists() and stamp.exists():
+        have = json.loads(stamp.read_text())
+        if {k: have.get(k) for k in want} == want and have.get('binary_sha256') == sha256(LOCAL):
+            say(f'{LOCAL.relative_to(ROOT)} is up to date (same sources): not rebuilt'); return
+    run([PY, '-B', 'research/nnue/xnet.py', 'build', '--width', '128', '--out', LOCAL], log)
+    stamp.write_text(json.dumps(dict(want, binary_sha256=sha256(LOCAL)), indent=2))
+
+
+def setup(args=None, dest=None, log='setup.log'):
+    """dest: folder for this machine's setup.json (default results/). Job stages pass their own results folder so the
+    shared results/setup.json from another teammate is never overwritten."""
+    dest = Path(dest) if dest else RESULTS
     if not check(): sys.exit('fix the items marked !! first')
     sys.path.insert(0, str(ROOT / 'research/nnue'))
     import xnet
     try: z = xnet.zig()
     except SystemExit: z = None
     if not z or not Path(z).exists():
-        run([PY, '-m', 'pip', 'install', 'ziglang==0.13.0', '--target', str(ROOT / 'tools/zig-0.13')], 'setup.log')
-    run([PY, '-B', 'research/nnue/xnet.py', 'build', '--width', '128', '--out', LOCAL], 'setup.log')
-    run([PY, '-B', 'research/nnue/xnet.py', 'verify', '--width', '128', '--out', LOCAL], 'setup.log')
+        run([PY, '-m', 'pip', 'install', 'ziglang==0.13.0', '--target', str(ROOT / 'tools/zig-0.13')], log)
+    build_local(log)
+    run([PY, '-B', 'research/nnue/xnet.py', 'verify', '--width', '128', '--out', LOCAL], log)
     env = dict(os.environ, XTREE_DLL=str(LOCAL)); got = {}
     for flags in (24, 88):
         out = subprocess.run([PY, '-B', 'research/search/bench.py', 'run', '--flags', str(flags), '--depth', '7', '--student', str(NET_E)],
@@ -108,13 +129,13 @@ def setup(args=None):
             sys.exit(f'!! bench flags={flags}: signature {f["signature"]} nodes {f["nodes"]}, expected {want["signature"]} '
                      f'{want["nodes"]}. The build searches differently from the reference machine; do not run the SPRT, report this.')
     say('bench signatures match the reference machine (same search, node for node)')
-    RESULTS.mkdir(exist_ok=True)
-    (RESULTS / 'setup.json').write_text(json.dumps(dict(
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / 'setup.json').write_text(json.dumps(dict(
         platform=platform.platform(), processor=platform.processor(), logical_cpus=os.cpu_count(), python=platform.python_version(),
         binary=str(LOCAL.relative_to(ROOT)), binary_sha256=sha256(LOCAL), bench=got,
         bench_nps={k: round(REFERENCE['bench'][k]['nodes'] / float(v['seconds'])) for k, v in got.items()},
         finished=time.strftime('%Y-%m-%d %H:%M:%S')), indent=2))
-    say('setup done -> research/team_jobs/results/setup.json')
+    say(f'setup done -> {os.path.relpath(dest / "setup.json", ROOT)}')
 
 
 def sprt(args):
@@ -179,7 +200,7 @@ def big(args):
     dry = args.dry_run is not None   # pipeline test: given shard dir, 50k positions, 1 epoch, 1-2 pairs at 2000 nodes
     px0 = Path(args.dry_run).resolve() if dry else PX0; tag = 'dry-' if dry else ''; big_dir = RESULTS / ('big-dry' if dry else 'big')
     limit = (['--nodes', '2000'] if dry else ['--clock', '10', '0.1'])
-    if not dry: setup()
+    if not dry: setup(dest=big_dir, log='big.log')
     if not sorted(px0.glob('train_*.pt')):
         download(); convert(args)
     big_dir.mkdir(parents=True, exist_ok=True); summary = dict(candidates={}, epochs=EPOCHS, screen_pairs=SCREEN_PAIRS, dry_run=dry)
@@ -235,7 +256,7 @@ def dagger(args):
     px0 = Path(args.dry_run).resolve() if dry else PX0; tag = 'dry-' if dry else ''; rnd = args.round
     work = ROOT / 'research/nnue/data/dagger' / f'{tag}r{rnd}'; res_dir = RESULTS / f'{tag}dagger-r{rnd}'
     res_dir.mkdir(parents=True, exist_ok=True)
-    if not dry: setup()
+    if not dry: setup(dest=res_dir, log='dagger.log')
     dll = dll_for(128, 1)
     if not dll.exists(): run([PY, '-B', 'research/nnue/xnet.py', 'build', '--width', '128', '--out', dll], 'dagger.log')
     env = dict(os.environ, XTREE_DLL=str(dll))
@@ -277,7 +298,7 @@ SEARCH_CANDIDATES = [('checkext', 128), ('rfp', 256), ('asp', 512), ('tm', 1024)
 def search_pkg(args):
     dry = args.dry_run; tag = 'dry-' if dry else ''; res_dir = RESULTS / f'{tag}search'; res_dir.mkdir(parents=True, exist_ok=True)
     if not BASE_NET.exists(): sys.exit(f'{BASE_NET.relative_to(ROOT)} missing: git pull')
-    if not dry: setup()
+    if not dry: setup(dest=res_dir, log='search.log')
     dll = dll_for(128, 1)
     if dry and not dll.exists(): run([PY, '-B', 'research/nnue/xnet.py', 'build', '--width', '128', '--out', dll], 'search.log')
     env = dict(os.environ, XTREE_DLL=str(dll))
@@ -307,6 +328,29 @@ def search_pkg(args):
     say(f'JOB 5 DONE. Results: {res_dir.relative_to(ROOT)}/summary.json and runs/{tag}sprt-*-vs-f24/')
 
 
+# ---------------------------------------------------------------- one SPRT between two flag sets (same best net)
+# Default use (job 6): RFP on top of the new baseline, flags 1304 (= 1048 + 256) vs 1048 (null + LMR + time management),
+# openings A + B + C (up to 500 pairs = 1000 games) so a gain of ~10-15 Elo can still reach a verdict.
+def flagtest(args):
+    dry = args.dry_run; tag = 'dry-' if dry else ''; res_dir = RESULTS / f'{tag}flagtest'; res_dir.mkdir(parents=True, exist_ok=True)
+    if not BASE_NET.exists(): sys.exit(f'{BASE_NET.relative_to(ROOT)} missing: git pull')
+    if not dry: setup(dest=res_dir, log='flagtest.log')
+    dll = dll_for(128, 1)
+    if not dll.exists(): run([PY, '-B', 'research/nnue/xnet.py', 'build', '--width', '128', '--out', dll], 'flagtest.log')
+    env = dict(os.environ, XTREE_DLL=str(dll))
+    cm = f'@{args.cand_margin}' if args.cand_margin is not None else ''; bm = f'@{args.base_margin}' if args.base_margin is not None else ''
+    label = lambda f, m: f'f{f}' + (f'm{m[1:]}' if m else '')
+    name = args.name or f'{label(args.cand, cm)}-vs-{label(args.base, bm)}'; out = f'runs/{tag}sprt-{name}'
+    limit = ['--nodes', '3000', '--pairs', '2', '--min-pairs', '1'] if dry else ['--clock', '10', '0.1', '--pairs', str(args.pairs)]
+    run([PY, '-B', 'research/search/xmatch.py', '--cand', f'C{label(args.cand, cm)[1:]}={args.cand}{cm}:{BASE_NET}',
+         '--base', f'B{label(args.base, bm)[1:]}={args.base}{bm}:{BASE_NET}',
+         *limit, '--openings', args.openings, '--jobs', str(args.jobs), '--sprt', '0', '10', '--out', out], f'{tag}flagtest.log', env)
+    sm = json.loads((ROOT / out / 'summary.json').read_text()); shutil.copy(ROOT / out / 'summary.json', res_dir / f'{name}.json')
+    say(f"SPRT flags {args.cand}{cm} vs {args.base}{bm}: {sm['W']}/{sm['D']}/{sm['L']} over {sm['pairs']} pairs, {elo(sm['delta_elo'])} Elo "
+        f"[{', '.join(map(elo, sm['delta_elo_bootstrap_95']))}], {sm['sprt']['verdict']}")
+    say(f'DONE. Results: {out}/summary.json and {res_dir.relative_to(ROOT)}/{name}.json')
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest='stage', required=True)
@@ -315,6 +359,13 @@ def main():
     c = sub.add_parser('convert'); c.add_argument('--workers', type=int); c.add_argument('--force', action='store_true')
     a = sub.add_parser('all'); a.add_argument('--jobs', type=int, required=True); a.add_argument('--workers', type=int)
     a.add_argument('--sequential', action='store_true', help='download only after the SPRT')
+    t = sub.add_parser('flagtest'); t.add_argument('--jobs', type=int, required=True)
+    t.add_argument('--cand', type=int, default=1304, help='candidate flags (default 1304 = 24 + RFP 256 + TM 1024)')
+    t.add_argument('--base', type=int, default=1048, help='baseline flags (default 1048 = 24 + TM 1024)')
+    t.add_argument('--cand-margin', type=int, help='candidate RFP margin per depth (default 120 compiled in)')
+    t.add_argument('--base-margin', type=int, help='baseline RFP margin per depth (default 120 compiled in)')
+    t.add_argument('--name', help='output name (default f<cand>[m<margin>]-vs-f<base>[m<margin>])'); t.add_argument('--openings', default='ABC', choices=['AB', 'ABC'])
+    t.add_argument('--pairs', type=int, default=500); t.add_argument('--dry-run', action='store_true')
     q = sub.add_parser('search'); q.add_argument('--jobs', type=int, required=True)
     q.add_argument('--only', help='comma list of candidates to test (checkext,rfp,asp,tm); default all')
     q.add_argument('--no-combo', action='store_true', help='skip the combined SPRT'); q.add_argument('--dry-run', action='store_true')
@@ -330,7 +381,7 @@ def main():
     b.add_argument('--allow-cpu', action='store_true', help='train on the CPU when no CUDA GPU is visible (many hours)')
     args = p.parse_args()
     {'check': lambda a: check() or sys.exit(1), 'setup': setup, 'sprt': sprt, 'download': download, 'convert': convert,
-     'all': all_jobs, 'big': big, 'dagger': dagger, 'search': search_pkg}[args.stage](args)
+     'all': all_jobs, 'big': big, 'dagger': dagger, 'search': search_pkg, 'flagtest': flagtest}[args.stage](args)
 
 
 if __name__ == '__main__':

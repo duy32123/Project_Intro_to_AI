@@ -110,7 +110,7 @@ def summarize(out, cand, base):
 
 
 def side(spec):
-    """NAME=FLAGS[:BLOB] (xuci) or NAME=fairy:SKILL (Fairy-Stockfish 14 largeboard, 1 thread, 16 MB hash, classical eval).
+    """NAME=FLAGS[@RFP_MARGIN][:BLOB] (xuci) or NAME=fairy:SKILL (Fairy-Stockfish 14 largeboard, 1 thread, 16 MB hash, classical eval).
     Returns name, (command, skill or None), info."""
     name, rest = spec.split('=', 1)
     if rest.startswith('fairy:'):
@@ -118,9 +118,10 @@ def side(spec):
         skill = int(rest.split(':', 1)[1]); assert -20 <= skill <= 20, skill
         exe = fairy_binary(None)
         return name, ([str(exe)], skill), dict(engine='Fairy-Stockfish 14 largeboard', skill=skill, sha256=digest(exe))
-    flags, _, blob = rest.partition(':')
+    flags, _, blob = rest.partition(':'); flags, _, margin = flags.partition('@')
     cmd = [sys.executable, '-B', str(HERE / 'xuci.py'), '--flags', str(int(flags))]
     info = dict(flags=int(flags))
+    if margin: cmd += ['--rfp-margin', str(int(margin))]; info.update(rfp_margin=int(margin))
     if blob:
         path = Path(blob).resolve(strict=True); cmd += ['--student', str(path)]; info.update(student=str(path), student_sha256=digest(path))
     return name, (cmd, None), info
@@ -131,7 +132,7 @@ def main():
     p.add_argument('--cand', required=True); p.add_argument('--base', required=True)
     g = p.add_mutually_exclusive_group(required=True)
     g.add_argument('--nodes', type=int); g.add_argument('--depth', type=int); g.add_argument('--clock', type=float, nargs=2)
-    p.add_argument('--openings', choices=['A', 'B', 'AB'], required=True); p.add_argument('--pairs', type=int, default=200)
+    p.add_argument('--openings', choices=['A', 'B', 'AB', 'C', 'ABC'], required=True); p.add_argument('--pairs', type=int, default=200)
     p.add_argument('--sprt', type=float, nargs=2, metavar=('ELO0', 'ELO1')); p.add_argument('--alpha', type=float, default=.05)
     p.add_argument('--beta', type=float, default=.05); p.add_argument('--min-pairs', type=int, default=10)
     p.add_argument('--jobs', type=int, default=8); p.add_argument('--limit', type=int, default=160)
@@ -141,7 +142,7 @@ def main():
     if cn == bn: p.error('Names must differ')
     cores = (os.cpu_count() or 2) // 2   # physical cores on SMT machines; on hybrid CPUs use only the performance cores
     if a.clock and a.jobs > cores: p.error(f'Clock games: at most one job per physical core ({cores} here)')
-    sets = ['A', 'B'] if a.openings == 'AB' else [a.openings]
+    sets = list(a.openings)   # 'AB' -> A then B; 'ABC' -> A, B, C (research/search/openings_c.py)
     manifests = [OPENINGS / f'openings_{x}.json' for x in sets]
     openings = [r['fen'] for m in manifests for r in json.loads(m.read_text())['openings']][:a.pairs]
     manifest = manifests[0]

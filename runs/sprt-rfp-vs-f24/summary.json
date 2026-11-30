@@ -1,0 +1,45 @@
+{
+  "candidate": "rfp",
+  "baseline": "F24",
+  "pairs": 200,
+  "W": 149,
+  "D": 120,
+  "L": 131,
+  "score": 0.5225,
+  "score_bootstrap_95": [
+    0.50125,
+    0.54375
+  ],
+  "delta_elo": 15.64516754533055,
+  "delta_elo_bootstrap_95": [
+    0.8685907733736115,
+    30.478556999265034
+  ],
+  "verdict": "candidate better",
+  "search": {
+    "rfp": {
+      "mean_depth": 8.596277542082934,
+      "mean_nodes": 94467.86423977009,
+      "nps": 329215.42877800437
+    },
+    "F24": {
+      "mean_depth": 7.753268980625728,
+      "mean_nodes": 96834.97733963169,
+      "nps": 336646.17033885274
+    }
+  },
+  "bootstrap": "50000 resamples of whole two-colour opening pairs, seed 3160",
+  "sprt": {
+    "elo0": 0.0,
+    "elo1": 10.0,
+    "alpha": 0.05,
+    "beta": 0.05,
+    "pairs": 200,
+    "llr": 1.947199642966906,
+    "bounds": [
+      -2.9444389791664403,
+      2.9444389791664403
+    ],
+    "verdict": "inconclusive (openings exhausted)"
+  }
+}
