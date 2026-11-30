@@ -52,10 +52,11 @@
 | 3352 (= 1304 + 2048) với 1304 | 144/109/144 (198 cặp) | ±0 | bị ngắt, LLR −1,07 | |
 | 9496 (= 1304 + LMP) với 1304, bộ sinh nước nhanh | 351/297/320 | **+11** [3; 20] | H1 (484 cặp) | 11,06 / 10,39 |
 | 17688 (= 1304 + futility) với 1304, bộ sinh nước nhanh | 232/197/211 | **+11** [2; 21] | H1 (320 cặp) | 9,91 / 9,73 |
+| 25880 (= LMP + futility) với 9496 | 346/311/343 | +1 [−8; 9] | không kết luận (hết 500 cặp), LLR −2,09 | 10,98 / 10,92 |
 
 Ở độ sâu cố định 8, so với 1304: check extension cũ (1432) tăng 45% số nút, 3352 tăng 16%, 5400 tăng 20%. Ngay cả khi chỉ cho mở rộng 1 lần trên mỗi đường đi, số nút vẫn tăng khoảng 40%: cái tốn là mở rộng gần lá, không phải chuỗi chiếu dài.
 
-Search tốt nhất: **cờ 1304 (null + LMR + quản lý thời gian + RFP biên 120)**. Cờ 0 vẫn khớp N; cờ 24, 88, 1304, 1432 khớp từng nút với các bản build trước. Chữ ký bench khớp từng nút trên Windows x64 và macOS ARM.
+Search tốt nhất: **cờ 9496 (null + LMR + quản lý thời gian + RFP biên 120 + LMP)**. Futility một mình cũng +11, nhưng thêm vào LMP thì không cộng thêm (+1): hai cách cắt cùng bỏ những nước yên tĩnh cuối danh sách ở nút gần lá. Cờ 0 vẫn khớp N; cờ 24, 88, 1304, 1432 khớp từng nút với các bản build trước. Chữ ký bench khớp từng nút trên Windows x64 và macOS ARM.
 
 ## Bộ sinh nước nhanh (`engine/native/xmovegen.h`)
 
