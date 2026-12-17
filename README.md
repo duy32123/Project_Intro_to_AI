@@ -38,11 +38,56 @@ Mỗi dòng đo trên một máy khác nhau, nên không cộng thẳng các con
 
 ## Chơi thử
 
-Windows x64, Python 3.10+: nhấp đúp **`CHOI_NGAY.bat`**. Script tự cài NumPy nếu thiếu và mở http://127.0.0.1:8766. Trên Linux x64:
+### Mở giao diện
 
-    pip install -r requirements.txt
-    python engine/ladder_live.py --bot N --skill 5 --open
-    python engine/ladder_live.py --bot N+32 --student research/distill/results/selected/cellE_v2.bin   # bot E
+**Windows x64, Python 3.10+:** nhấp đúp [CHOI_NGAY.bat](CHOI_NGAY.bat). Script tự chuẩn bị NumPy nếu thiếu và mở bàn cờ tại **http://127.0.0.1:8766**. Giữ cửa sổ terminal mở trong lúc chơi; nhấn `Ctrl+C` trong terminal để dừng.
+
+Hoặc mở terminal tại **thư mục gốc repo** và chạy (Windows/Linux x64):
+
+```sh
+python -m pip install -r requirements.txt
+python -X utf8 engine/ladder_live.py --bot N --skill 5 --open
+```
+
+Nếu trình duyệt không tự mở, truy cập địa chỉ trên. Sau khi cập nhật UI, dừng và chạy lại chương trình, rồi nhấn **Ctrl+F5** trên trình duyệt. Không mở trực tiếp `engine/ladder_board.html`: bàn cờ cần server Python để xử lý nước đi.
+
+Giao diện dùng bàn gỗ, quân đỏ/đen, chữ Hán và dấu sông/cung tướng. Font quân cờ được đóng gói trong `engine/assets/`, không cần tải font từ Internet; bố cục tự điều chỉnh trên màn hình nhỏ.
+
+### Chơi với bot
+
+1. Trong **Chế độ chơi**, chọn **Tôi cầm quân Đỏ** hoặc **Tôi cầm quân Đen**, rồi bấm **Ván mới**.
+2. Đỏ đi trước. Nếu cầm Đen, bàn cờ tự xoay để quân Đen ở phía bạn và bot đi nước đầu.
+3. Bấm một quân của bạn để chọn; các chấm xanh là vị trí có thể đi. Bấm một vị trí được đánh dấu để đi hoặc ăn quân. Bot tự trả lời sau nước của bạn.
+4. Bấm lại quân đang chọn hoặc nhấn `Esc` để bỏ chọn. Có thể dùng phím mũi tên để di chuyển tiêu điểm trên bàn, `Enter` hoặc phím cách để chọn quân/vị trí.
+5. Khung xanh đánh dấu nước vừa đi. Cột **Nước đã đi** lưu lịch sử; **Ván mới** bắt đầu lại ván với chế độ đang chọn.
+
+Muốn xem hai bot đấu nhau, chọn **Xem bot thi đấu** → **Ván mới**, rồi bấm **Đi một nước** hoặc **Tự động**. Bấm **Tạm dừng** để ngừng tự động sau nước đang tính.
+
+### Luật đi quân cơ bản
+
+Hai bên luân phiên đi một nước, quân đặt trên giao điểm. Mục tiêu là chiếu bí tướng đối phương; không được đi nước khiến tướng mình bị chiếu hoặc hai tướng nhìn thẳng nhau trên cùng cột không có quân chắn.
+
+| Quân | Cách đi |
+|---|---|
+| Tướng `帥` / `將` | Một bước ngang hoặc dọc, trong cung 3×3 |
+| Sĩ `仕` / `士` | Một bước chéo, trong cung |
+| Tượng `相` / `象` | Hai bước chéo, không qua sông; bị chặn nếu có quân ở điểm giữa |
+| Mã `馬` | Một bước thẳng rồi một bước chéo ra ngoài; bị chặn nếu có quân ở chân mã |
+| Xe `車` | Ngang hoặc dọc, bao nhiêu bước cũng được nếu không có quân chắn |
+| Pháo `炮` | Đi như Xe khi không ăn; khi ăn phải nhảy qua đúng một quân làm ngòi |
+| Tốt `兵` / `卒` | Tiến một bước; qua sông được đi ngang một bước, không được lùi |
+
+Không còn nước hợp lệ thì thua, kể cả khi không bị chiếu. Bản demo xử lý hòa khi lặp thế hoặc đạt giới hạn lượt; chưa phân xử đầy đủ trường chiếu/trường tróc.
+
+### Chọn bot và tốc độ
+
+Lệnh mặc định dùng bot **N**, thời gian suy nghĩ **500 ms/nước**. Để chơi với bot E của báo cáo:
+
+```sh
+python -X utf8 engine/ladder_live.py --bot N+32 --student research/distill/results/selected/cellE_v2.bin --open
+```
+
+Thêm `--ms 1000` để bot nghĩ một giây mỗi nước, hoặc `--port 8767` nếu cổng mặc định đang được dùng. `--skill 5` là mức của Fairy trong chế độ **Xem bot thi đấu**, không đổi sức mạnh XiangqiLab khi bạn chơi với bot.
 
 Lần đầu đấu Fairy-Stockfish, chương trình tải bản 14 từ GitHub Releases và kiểm tra SHA-256. Hướng dẫn chạy giải Elo, danh sách các bản bot và cách build native: [engine/README.md](engine/README.md).
 

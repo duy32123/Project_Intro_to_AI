@@ -6,11 +6,15 @@ Thư mục này chứa toàn bộ phần bot: luật chơi, tìm kiếm, hàm đ
 
 Trên Windows x64 có Python 3.10+, nhấp đúp `CHOI_NGAY.bat` ở thư mục gốc. Trên Linux x64 hoặc máy đã có NumPy:
 
-    python engine/ladder_live.py --bot N --skill 5 --open
+    python -X utf8 engine/ladder_live.py --bot N --skill 5 --open
 
-Mở http://127.0.0.1:8766. Chọn **Tự động** để xem bot đấu Fairy-Stockfish, hoặc **Người chơi gặp XiangqiLab → Ván mới** để cầm Đỏ. Bàn live dùng 500 ms mỗi nước (`--ms`). Muốn chơi với bot mạnh nhất hiện tại (E = N + mạng w32 học từ 1M thế):
+Mở http://127.0.0.1:8766 và giữ terminal đang chạy. Chọn **Xem bot thi đấu → Ván mới**, rồi **Đi một nước** hoặc **Tự động** để xem XiangqiLab đấu Fairy-Stockfish. Muốn tự chơi, chọn **Tôi cầm quân Đỏ** hoặc **Tôi cầm quân Đen** rồi **Ván mới**; bấm quân và vị trí được đánh dấu để đi. Cầm Đen thì bàn tự xoay và bot đi trước. Bàn live dùng 500 ms mỗi nước (`--ms`). Hướng dẫn đầy đủ và luật cơ bản: [README gốc](../README.md#chơi-thử).
 
-    python engine/ladder_live.py --bot N+32 --student research/distill/results/selected/cellE_v2.bin
+UI có nền gỗ, quân đỏ/đen và font chữ Hán đi kèm trong `assets/`; font hoạt động offline. Sau khi cập nhật UI, chạy lại server và nhấn **Ctrl+F5** để nạp bản mới.
+
+Muốn chơi với bot E của báo cáo (N + mạng w32 học từ 1M thế):
+
+    python -X utf8 engine/ladder_live.py --bot N+32 --student research/distill/results/selected/cellE_v2.bin --open
 
 Lần đầu gặp Fairy cần mạng để tải từ GitHub Releases và kiểm tra SHA-256. Cũng có thể trỏ tới bản đã tải bằng `--fairy PATH`. Windows x64 và Linux x64 có sẵn thư viện native. Trên nền tảng khác, build lại từ `native/*.c` (xem dưới), hoặc dùng `--bot B` để chạy Python thuần.
 

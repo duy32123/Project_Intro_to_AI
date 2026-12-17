@@ -74,6 +74,8 @@ def main():
             self.send_response(code);self.send_header('Content-Type',kind);self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
         def do_GET(self):
             if self.path=='/': self.write(200,(ENGINE/'ladder_board.html').read_bytes(),'text/html; charset=utf-8')
+            elif self.path=='/assets/xiangqi-pieces.woff':
+                self.write(200,(ENGINE/'assets/xiangqi-pieces.woff').read_bytes(),'font/woff')
             else: self.send_error(404)
         def do_POST(self):
             if self.path!='/api': return self.send_error(404)

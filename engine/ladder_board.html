@@ -1,33 +1,240 @@
-<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>XiangqiLab · Đấu trực tiếp</title>
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f2ed">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23315c49'/%3E%3Cpath d='M9 9h14v14H9zM16 9v14M9 16h14' fill='none' stroke='%23f3ecd5' stroke-width='1.4'/%3E%3C/svg%3E">
+<title>XiangqiLab · Bàn cờ trực tiếp</title>
 <style>
-*{box-sizing:border-box}body{font:17px system-ui,sans-serif;color:#193a34;background:#faf7ed;max-width:1030px;margin:30px auto;padding:16px}h1{font:38px Georgia;margin:.3em 0 .6em}main{display:grid;grid-template-columns:minmax(300px,490px) 1fr;gap:30px}.board{border:3px solid #684e32;display:grid;grid-template-columns:repeat(9,1fr);background:#f0cf98}.sq{border:1px solid #986e45;background:transparent;padding:2px;aspect-ratio:1;cursor:pointer;display:grid;place-items:center}.sq:nth-child(n+37):nth-child(-n+45){border-bottom:5px solid #649b9c}.man{border:2px solid currentColor;border-radius:50%;width:92%;height:92%;display:grid;place-items:center;background:#ffedbf;font:bold clamp(19px,3vw,32px) serif;color:#182c29}.red{color:#a02b24}.last{background:#dfb477}.selected{background:#d6a74c}.target{box-shadow:inset 0 0 0 4px #518c74}button,select{font:inherit;padding:8px;margin-bottom:6px}button.sq{margin:0}#status{font-weight:bold}#moves{font:14px monospace;line-height:1.6;overflow-wrap:anywhere}aside{min-width:0}button{cursor:pointer}@media(max-width:700px){main{grid-template-columns:1fr}body{margin:0}}
-</style><h1>Cờ tướng · Đấu trực tiếp</h1><main><div class="board" id="board"></div><aside><p id="players"></p><p id="status" aria-live="polite"></p>
-<button id="advance">Đi một lượt</button> <button id="auto">Tự động</button><hr>
-<select id="mode"><option value="watch">XiangqiLab gặp Fairy</option><option value="play">Người chơi (Đỏ) gặp XiangqiLab</option><option value="playb">Người chơi (Đen) gặp XiangqiLab</option></select> <button id="new">Ván mới</button>
-<p id="moves"></p><p id="err"></p></aside></main>
+@font-face{font-family:"Xiangqi Pieces";src:url("/assets/xiangqi-pieces.woff") format("woff");font-style:normal;font-weight:400;font-display:block}
+:root{color-scheme:light;--ink:#283b34;--muted:#737a72;--green:#315c49;--line:#dedfd5;--red:#b42d28}
+*{box-sizing:border-box}body{margin:0;background:#f3f2ed;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}button,select{font:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent}button:disabled{cursor:default;opacity:.45}button:focus-visible,select:focus-visible{outline:3px solid #55927a;outline-offset:4px}
+.icon{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.site-header{max-width:1160px;margin:auto;padding:23px 32px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:41px;height:41px;display:grid;place-items:center;border:1px solid #a8b29f;border-radius:50%;background:#e9ece1;color:#345943;font:29px/1 "Xiangqi Pieces",serif}.brand-name{font-size:21px;font-weight:650;letter-spacing:-.7px}.brand-name em{font-style:normal;color:#91a17f}.header-note{color:var(--muted);font-size:14px;display:flex;align-items:center;gap:8px}
+.app{max-width:1160px;margin:auto;padding:29px 32px 20px}.page-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:24px}h1{font-size:clamp(26px,3vw,34px);line-height:1.25;font-weight:650;letter-spacing:-1.1px;margin:0 0 6px}.subtitle{color:var(--muted);margin:0;font-size:15px}.live-label{color:#587060;font-size:13px;white-space:nowrap;margin-bottom:4px;display:flex;align-items:center;gap:7px}.live-dot{width:6px;height:6px;background:#648567;border-radius:50%}
+main{display:grid;grid-template-columns:minmax(0,660px) minmax(290px,1fr);gap:32px;align-items:start}.play-area{min-width:0}.player{display:flex;align-items:center;gap:11px;min-height:55px}.player.top{padding:0 4px 12px}.player.bottom{padding:15px 4px 0}.player-avatar{width:37px;height:37px;border:1px solid #bec5b5;background:#e6e9e0;color:#334238;border-radius:50%;display:grid;place-items:center;flex-shrink:0}.player-avatar.red-side{color:#af382f;border-color:#d5bdb0;background:#f3e7dc}.player-name{font-size:15px;font-weight:650;line-height:1.35}.player-side{font-size:13px;color:var(--muted)}.turn-tag{margin-left:auto;padding:4px 10px;color:#48614c;background:#e4e9dc;border-radius:6px;font-size:12px;visibility:hidden}.player.active .turn-tag{visibility:visible}
+.board-frame{padding:10px;border-radius:10px;background:linear-gradient(135deg,#876a43,#5f482d 38%,#8b6f49 82%,#a08760);box-shadow:0 13px 28px -16px #44301b80,0 2px 3px #42301d33,inset 0 1px 0 #d3bd91}
+.board{position:relative;width:100%;aspect-ratio:9/10;isolation:isolate;border-radius:3px;overflow:hidden;background-color:#d9bd91;background-image:repeating-linear-gradient(1deg,#73532c00 0px,#73532c0e 2px,#f8e3bc26 3px,#73532c00 5px,#f5dfb61c 9px,#7b562810 12px,#73532c00 16px),linear-gradient(100deg,#f1dcba66,#c6a57522 36%,#f8dfb53b 74%,#c5a37320);box-shadow:inset 0 0 28px #6944171c}
+.board-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.board-grid{stroke:#443d29;stroke-width:1.8;fill:none}.river-label{font:53px "Xiangqi Pieces",serif;fill:#69614b;letter-spacing:13px;text-anchor:middle;paint-order:stroke;stroke:#e8d3ad;stroke-width:1.8px}.intersections{position:absolute;inset:0;display:grid;grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(10,1fr)}
+.sq{position:relative;border:0;padding:0;margin:0;background:none;min-width:0;min-height:0;display:grid;place-items:center;outline-offset:-4px}.sq:focus-visible{outline-offset:-5px;border-radius:6px;z-index:4}.man{display:grid;place-items:center;position:relative;width:91%;aspect-ratio:1;border-radius:50%;border:1px solid #7b753e;color:#fffae6;background:linear-gradient(145deg,#e0d19b,#a9a36c 45%,#7e8546 80%,#c1b785);box-shadow:0 2px 1px #463f2380,0 3px 4px #402e2340,inset 0 1px 1px #fff5c0;user-select:none;transition:transform .16s,box-shadow .16s}.man::before{content:"";position:absolute;inset:7%;border-radius:inherit;background:radial-gradient(circle at 36% 26%,#33362d 0,#101811 55%,#080e09 100%);box-shadow:inset 0 1px 2px #050b05,0 0 0 1px #777944}.man.red::before{background:radial-gradient(circle at 35% 25%,#ec3924 0,#c51f16 55%,#a21713 100%);box-shadow:inset 0 1px 2px #9e2818,0 0 0 1px #9d8b49}.glyph{position:relative;z-index:1;font-family:"Xiangqi Pieces","KaiTi","STKaiti",serif;font-weight:400;font-size:clamp(23px,4.8vw,48px);line-height:1;text-shadow:0 1px 1px #0005;transform:translateY(-1%)}
+.sq.selectable:hover .man{transform:translateY(-2px);box-shadow:0 4px 6px #463f2370,inset 0 1px 1px #fff5c0}.sq.last::before{content:"";position:absolute;inset:12%;border:2px solid #456e5299;border-radius:5px;background:#527c4817}.sq.selected .man{transform:translateY(-3px);box-shadow:0 0 0 3px #f8f2d4,0 0 0 6px #3b7156,0 5px 8px #28281566}.sq.target::after{content:"";width:18%;aspect-ratio:1;border-radius:50%;background:#35664dde;box-shadow:0 0 0 4px #e6e7b957;position:absolute;z-index:2;pointer-events:none}.sq.target.occupied::after{width:94%;background:transparent;box-shadow:none;border:3px solid #3b7156}
+.board-caption{display:flex;justify-content:center;gap:17px;color:#818578;font-size:12px;padding-top:15px}.board-caption span{display:flex;align-items:center;gap:6px}.legend-dot{width:6px;height:6px;border-radius:50%;background:#4c7658}.legend-square{width:9px;height:9px;border:1px solid #4c7658;border-radius:2px}
+aside{margin-top:55px;min-width:0}.control-panel{border:1px solid var(--line);border-radius:14px;background:#fdfdf9;box-shadow:0 3px 14px #233d2b03;overflow:hidden}.panel-section{padding:23px}.panel-section+.panel-section{border-top:1px solid #e8e8df}.section-label{margin:0 0 15px;color:#858b80;font-size:12px;letter-spacing:1.5px;font-weight:650;text-transform:uppercase}.status-line{display:flex;align-items:center;gap:10px}#turn-color{width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px #b42d2810;flex-shrink:0}#turn-color.black-turn{background:#263b2c;box-shadow:0 0 0 4px #263b2c10}#status{margin:0;font-size:21px;line-height:1.4;font-weight:600;letter-spacing:-.5px}#hint{margin:11px 0 0;font-size:14px;color:var(--muted);min-height:44px}
+.field-label{display:block;margin-bottom:9px;font-size:14px;font-weight:550}.select-wrap{position:relative}.select-wrap .icon{position:absolute;right:13px;top:14px;pointer-events:none;width:16px;height:16px;color:#7b8376}select{appearance:none;-webkit-appearance:none;display:block;width:100%;padding:11px 35px 11px 13px;border:1px solid #d8dcd0;border-radius:7px;color:#3e4b3e;background:#fff;font-size:14px;cursor:pointer}.btn{min-height:43px;display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:10px 13px;border:1px solid #d7ddd0;border-radius:7px;color:#42513f;background:#fdfdf9;font-size:14px;font-weight:550;transition:background .15s,border-color .15s}.btn:hover:enabled{background:#ecf0e6;border-color:#b6c3ad}.btn.primary{margin-top:12px;width:100%;background:var(--green);border-color:var(--green);color:#fff}.btn.primary:hover:enabled{background:#264d3c;border-color:#264d3c}.watch-controls{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:9px}.watch-controls[hidden]{display:none}
+.moves-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.moves-heading h2{margin:0;font-size:15px;font-weight:600}#move-count{font-size:12px;color:#7e8479;background:#f0f2ea;border-radius:5px;padding:3px 8px}.move-columns,.move-row{display:grid;grid-template-columns:37px 1fr 1fr;gap:6px}.move-columns{font-size:14px;color:#7d8479;padding:0 6px 9px;border-bottom:1px solid #e8e8df}#moves{max-height:212px;min-height:125px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#c7cfc0 transparent}.move-row{padding:9px 6px;font-size:14px;font-variant-numeric:tabular-nums;border-bottom:1px solid #f0f0e9}.move-row:nth-child(even){background:#f7f8f1}.move-number{color:#969b90}.move-notation{font-family:ui-monospace,"Cascadia Code",Consolas,monospace;color:#42543f;white-space:nowrap}.move-notation.latest{font-weight:650;color:#ac3028}.empty-moves{text-align:center;padding:27px 5px 15px;color:#91968a;font-size:13px}.empty-moves .icon{display:block;margin:0 auto 9px;width:25px;height:25px;color:#a9b39e}.empty-moves p{margin:0}.empty-moves small{font-size:12px}.game-meta{display:flex;align-items:center;justify-content:space-between;margin:16px 3px 0;font-size:12px;color:#858c7e}#err{color:#b1352c;font-size:14px;line-height:1.5;margin:12px 0 0}#err:empty{display:none}.footer{padding:25px 0 2px;margin-top:15px;text-align:center;color:#93998b;font-size:12px;letter-spacing:.2px}
+@media(min-width:1160px){.glyph{font-size:48px}}@media(max-width:900px){main{gap:22px;grid-template-columns:minmax(0,1fr) 280px}.app,.site-header{padding-left:23px;padding-right:23px}.panel-section{padding:18px}.glyph{font-size:clamp(22px,4.6vw,39px)}}
+@media(max-width:740px){.site-header{padding:16px 20px}.header-note{font-size:12px}.app{padding:22px 16px 16px}.page-heading{margin-bottom:19px}.subtitle{font-size:13px}.live-label{display:none}main{grid-template-columns:minmax(0,1fr);gap:24px}.play-area{max-width:600px;width:100%;margin:auto}aside{margin-top:0}.glyph{font-size:clamp(22px,7.7vw,46px)}.board-frame{padding:7px;border-radius:8px}.control-panel{display:grid;grid-template-columns:1fr 1fr}.panel-section:first-child{grid-column:1/-1;padding:18px}.panel-section{padding:18px}.panel-section:last-child{border-left:1px solid #e8e8df}#hint{min-height:0;margin-top:7px}#moves{max-height:150px;min-height:111px}.watch-controls{grid-template-columns:1fr}.footer{margin-top:0}}
+@media(max-width:440px){.control-panel{display:block}.panel-section:last-child{border-left:none}.watch-controls{grid-template-columns:1fr 1fr}.brand-name{font-size:19px}.header-note .icon{display:none}.board-caption{font-size:11px;gap:13px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">將</span><span class="brand-name">XiangqiLab<em>.</em></span></div>
+  <span class="header-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg> Không gian cờ tướng</span>
+</header>
+<div class="app">
+  <div class="page-heading">
+    <div><h1>Bàn cờ trực tiếp</h1><p class="subtitle">Một bàn cờ quen thuộc. Một đối thủ luôn sẵn sàng.</p></div>
+    <span class="live-label"><span class="live-dot"></span> Chơi ngay trên máy bạn</span>
+  </div>
+  <main>
+    <section class="play-area" aria-label="Bàn cờ tướng">
+      <div class="player top" id="top-player">
+        <span class="player-avatar" id="top-avatar"></span>
+        <div><div class="player-name" id="top-name">Đối thủ</div><div class="player-side" id="top-side">Quân Đen</div></div><span class="turn-tag">Đang đi</span>
+      </div>
+      <div class="board-frame">
+        <div class="board" id="board" aria-label="Bàn cờ: 9 cột, 10 hàng">
+          <svg class="board-art" viewBox="0 0 900 1000" aria-hidden="true">
+            <defs><filter id="wood-grain"><feTurbulence type="fractalNoise" baseFrequency=".014 .46" numOctaves="3" seed="16" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs>
+            <rect width="900" height="1000" filter="url(#wood-grain)" opacity=".14" style="mix-blend-mode:multiply"/>
+            <g class="board-grid">
+              <rect x="43" y="43" width="814" height="914" stroke-width="2.5"/><rect x="50" y="50" width="800" height="900" stroke-width="2.6"/>
+              <path d="M50 150H850M50 250H850M50 350H850M50 450H850M50 550H850M50 650H850M50 750H850M50 850H850"/>
+              <path d="M150 50V450M250 50V450M350 50V450M450 50V450M550 50V450M650 50V450M750 50V450M150 550V950M250 550V950M350 550V950M450 550V950M550 550V950M650 550V950M750 550V950"/>
+              <path d="M350 50L550 250M550 50L350 250M350 750L550 950M550 750L350 950" stroke-width="1.5"/><g id="position-marks" stroke-width="1.5"></g>
+            </g>
+            <text class="river-label" x="275" y="519">楚河</text><text class="river-label" x="642" y="519">漢界</text>
+          </svg>
+          <div class="intersections" id="intersections" role="group" aria-label="Các vị trí trên bàn cờ"></div>
+        </div>
+      </div>
+      <div class="player bottom" id="bottom-player">
+        <span class="player-avatar red-side" id="bottom-avatar"></span>
+        <div><div class="player-name" id="bottom-name">XiangqiLab</div><div class="player-side" id="bottom-side">Quân Đỏ</div></div><span class="turn-tag">Đang đi</span>
+      </div>
+      <div class="board-caption"><span><i class="legend-dot"></i> Vị trí có thể đi</span><span><i class="legend-square"></i> Nước đi vừa rồi</span></div>
+    </section>
+    <aside aria-label="Điều khiển ván cờ">
+      <div class="control-panel">
+        <section class="panel-section">
+          <p class="section-label">Ván đấu</p>
+          <div class="status-line"><span id="turn-color" aria-hidden="true"></span><p id="status" role="status" aria-live="polite">Đang tải bàn cờ…</p></div>
+          <p id="hint">Kết nối với XiangqiLab trên máy bạn.</p>
+        </section>
+        <section class="panel-section">
+          <label class="field-label" for="mode">Chế độ chơi</label>
+          <div class="select-wrap"><select id="mode"><option value="watch">Xem bot thi đấu</option><option value="play">Tôi cầm quân Đỏ</option><option value="playb">Tôi cầm quân Đen</option></select><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></div>
+          <button class="btn primary" id="new" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 5v5h5"/></svg> Ván mới</button>
+          <div class="watch-controls" id="watch-controls">
+            <button class="btn" id="advance" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 9 7-9 7z"/></svg> Đi một nước</button>
+            <button class="btn" id="auto" aria-pressed="false" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path id="auto-icon" d="m8 5 9 7-9 7z"/></svg><span id="auto-text">Tự động</span></button>
+          </div>
+        </section>
+        <section class="panel-section">
+          <div class="moves-heading"><h2>Nước đã đi</h2><span id="move-count">0 nước</span></div>
+          <div class="move-columns" aria-hidden="true"><span>Lượt</span><span>Đỏ</span><span>Đen</span></div>
+          <div id="moves" role="log" aria-label="Lịch sử nước đi" aria-live="off"></div>
+        </section>
+      </div>
+      <div class="game-meta"><span id="engine-label">XiangqiLab</span><span id="move-time"></span></div><p id="err" role="alert"></p>
+    </aside>
+  </main>
+  <footer class="footer">XiangqiLab · Cờ tướng, từ những nước đi đầu tiên.</footer>
+</div>
 <script>
-const $=id=>document.getElementById(id),red=' 兵傌相俥炮仕帥',black=' 卒馬象車砲士將';
-let state,sel='',busy=false,timer=null;
-const loc=s=>String.fromCharCode(97+s%9)+(9-Math.floor(s/9));
-function pause(){clearInterval(timer);timer=null;$('auto').textContent='Tự động'}
-const human=()=>state.mode==='playb'?-1:1,playing=()=>state.mode!=='watch';
-function draw(){
- const b=$('board');b.replaceChildren();const order=state.cells.map((p,i)=>i);if(state.mode==='playb')order.reverse();   // human Black: Black at the bottom
- order.forEach(i=>{const p=state.cells[i];const s=loc(i),sq=document.createElement('button');sq.title=s;sq.className='sq';sq.setAttribute('aria-label',s);
- if(state.history.at(-1)?.includes(s))sq.classList.add('last');
- if(sel===s)sq.classList.add('selected');if(sel&&state.legal.includes(sel+s))sq.classList.add('target');
- if(p){const man=document.createElement('span');man.className='man'+(p>0?' red':'');man.textContent=(p>0?red:black)[Math.abs(p)];sq.append(man)}
- sq.onclick=async()=>{if(busy||!playing()||state.side!==human()||state.end)return;if(sel&&state.legal.includes(sel+s)){await call('human',{move:sel+s});if(!state.end&&state.side===-human())await call('step')}else{sel=state.legal.some(m=>m.startsWith(s))?s:'';draw()}};b.append(sq)});
- $('players').textContent=state.mode==='watch'?'Đỏ · XiangqiLab '+state.bot+'   /   Đen · Fairy Skill '+state.skill:state.mode==='play'?'Đỏ · Người chơi   /   Đen · XiangqiLab '+state.bot:'Đỏ · XiangqiLab '+state.bot+'   /   Đen · Người chơi';
- $('status').textContent=state.end||('Đến lượt '+(state.side===1?'Đỏ':'Đen')+' · '+state.history.length+' lượt đã đi');
- $('advance').disabled=!!state.end||(playing()&&state.side===human());
- $('auto').disabled=!!state.end||playing();$('moves').textContent=state.history.join('  ');
- if(state.end)pause();
+'use strict';
+const $ = id => document.getElementById(id);
+const PIECES = {red: ['', '兵', '馬', '相', '車', '炮', '仕', '帥'], black: ['', '卒', '馬', '象', '車', '炮', '士', '將']};
+const NAMES = ['', 'Tốt', 'Mã', 'Tượng', 'Xe', 'Pháo', 'Sĩ', 'Tướng'];
+const ROBOT = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg>';
+const PERSON = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.3"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg>';
+let state, sel = '', busy = false, timer = null, focusedSquare = '', previousMode = '', renderedHistory = '';
+const loc = i => String.fromCharCode(97 + i % 9) + (9 - Math.floor(i / 9));
+const human = () => state?.mode === 'playb' ? -1 : 1;
+const playing = () => state && state.mode !== 'watch';
+const canMove = () => playing() && state.side === human() && !state.end && !busy;
+
+// Traditional cannon and soldier placement marks around intersections.
+const marks = [];
+for (const y of [250, 750]) for (const x of [150, 750]) marks.push([x, y]);
+for (const y of [350, 650]) for (const x of [50, 250, 450, 650, 850]) marks.push([x, y]);
+for (const [x, y] of marks) {
+  const path = document.createElementNS('http://www.w3.org/2000/svg', 'path'); let d = '';
+  for (const dx of [-1, 1]) for (const dy of [-1, 1]) {
+    if ((x === 50 && dx === -1) || (x === 850 && dx === 1)) continue;
+    d += `M${x + dx * 19} ${y + dy * 7}H${x + dx * 7}V${y + dy * 19}`;
+  }
+  path.setAttribute('d', d); $('position-marks').append(path);
 }
-async function call(action,extra={}){if(busy)return;busy=true;$('err').textContent='';try{
- const r=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,ply:state?.history.length||0,...extra})});
- const j=await r.json();if(!r.ok)throw Error(j.error);state=j;sel='';draw();
- }catch(e){pause();$('err').textContent=e.message}finally{busy=false}}
-$('advance').onclick=()=>call('step');$('auto').onclick=()=>{if(timer){pause();return}timer=setInterval(()=>call('step'),350);$('auto').textContent='Tạm dừng'};
-$('new').onclick=async()=>{pause();await call('reset',{mode:$('mode').value});if(state.mode==='playb')await call('step')};call('state');
-</script></html>
+
+function pause() {
+  clearInterval(timer); timer = null; $('auto-text').textContent = 'Tự động';
+  $('auto-icon').setAttribute('d', 'm8 5 9 7-9 7z'); $('auto').setAttribute('aria-pressed', 'false');
+}
+function updateControls() {
+  const ended = !state || !!state.end;
+  $('new').disabled = !state || busy; $('mode').disabled = busy;
+  $('advance').disabled = ended || busy || playing();
+  $('auto').disabled = ended || playing() || (busy && !timer);
+  $('watch-controls').hidden = !!playing(); $('board').setAttribute('aria-busy', String(busy));
+}
+function updateStatus() {
+  if (!state) return;
+  $('status').textContent = state.end || (busy ? (playing() ? 'Bot đang suy nghĩ…' : 'Đang đi một nước…') : `Đến lượt ${state.side === 1 ? 'Đỏ' : 'Đen'}`);
+  $('turn-color').classList.toggle('black-turn', state.side === -1);
+  $('hint').textContent = state.end ? 'Ván đấu đã kết thúc. Bắt đầu một ván mới nhé.' : busy ? 'Đợi một chút, nước đi đang được tính.' : playing() ? (state.side === human() ? (sel ? 'Chọn một vị trí được đánh dấu để đi.' : 'Chọn quân của bạn, rồi chọn vị trí muốn đi.') : 'XiangqiLab đang chuẩn bị nước đi.') : 'Đi từng nước, hoặc bật Tự động để theo dõi ván đấu.';
+}
+function drawPlayers() {
+  const blackHuman = state.mode === 'playb', redHuman = state.mode === 'play', bot = 'XiangqiLab ' + state.bot;
+  const redName = redHuman ? 'Bạn' : bot, blackName = blackHuman ? 'Bạn' : playing() ? bot : 'Fairy · Skill ' + state.skill;
+  for (const [position, side] of [['top', blackHuman ? 1 : -1], ['bottom', blackHuman ? -1 : 1]]) {
+    const isHuman = side === 1 ? redHuman : blackHuman;
+    $(position + '-name').textContent = side === 1 ? redName : blackName;
+    $(position + '-side').textContent = 'Quân ' + (side === 1 ? 'Đỏ' : 'Đen');
+    $(position + '-avatar').innerHTML = isHuman ? PERSON : ROBOT;
+    $(position + '-avatar').classList.toggle('red-side', side === 1);
+    $(position + '-player').classList.toggle('active', state.side === side && !state.end);
+  }
+  $('engine-label').textContent = bot;
+  $('move-time').textContent = state.ms ? (state.ms / 1000).toLocaleString('vi-VN') + ' giây / nước' : '';
+}
+function drawMoves() {
+  const key = state.history.join(' ');
+  if (key === renderedHistory && $('moves').childElementCount) return;
+  renderedHistory = key; const moves = $('moves'); moves.replaceChildren();
+  $('move-count').textContent = state.history.length + ' nước';
+  if (!state.history.length) {
+    const empty = document.createElement('div'); empty.className = 'empty-moves';
+    empty.innerHTML = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM9 8h6M9 12h6M9 16h3"/></svg><p>Bàn cờ đã sẵn sàng</p><small>Nước đi sẽ xuất hiện tại đây.</small>';
+    moves.append(empty); return;
+  }
+  for (let i = 0; i < state.history.length; i += 2) {
+    const row = document.createElement('div'); row.className = 'move-row';
+    const number = document.createElement('span'); number.className = 'move-number'; number.textContent = i / 2 + 1; row.append(number);
+    for (let j = i; j < i + 2; j++) {
+      const entry = document.createElement('span'); entry.className = 'move-notation' + (j === state.history.length - 1 ? ' latest' : '');
+      const move = state.history[j]; entry.textContent = move ? move.slice(0, 2) + '–' + move.slice(2) : '·'; row.append(entry);
+    }
+    moves.append(row);
+  }
+  moves.scrollTop = moves.scrollHeight;
+}
+function draw() {
+  const grid = $('intersections'), restoreFocus = grid.contains(document.activeElement); grid.replaceChildren();
+  const order = Array.from({length: 90}, (_, i) => i); if (state.mode === 'playb') order.reverse();
+  const last = state.history.at(-1) || '', legalStarts = new Set(state.legal.map(move => move.slice(0, 2)));
+  if (!focusedSquare) focusedSquare = loc(order[81]);
+  order.forEach((i, visualIndex) => {
+    const p = state.cells[i], s = loc(i), sq = document.createElement('button');
+    sq.type = 'button'; sq.className = 'sq'; sq.dataset.square = s; sq.dataset.visual = visualIndex; sq.tabIndex = s === focusedSquare ? 0 : -1;
+    sq.title = s; sq.setAttribute('aria-label', (p ? NAMES[Math.abs(p)] + ' ' + (p > 0 ? 'Đỏ' : 'Đen') : 'Ô trống') + ', ' + s); sq.setAttribute('aria-pressed', String(sel === s));
+    if (s === last.slice(0, 2) || s === last.slice(2, 4)) sq.classList.add('last');
+    if (sel === s) sq.classList.add('selected');
+    if (sel && state.legal.includes(sel + s)) sq.classList.add('target');
+    if (canMove() && legalStarts.has(s)) sq.classList.add('selectable');
+    if (p) {
+      sq.classList.add('occupied');
+      const man = document.createElement('span'); man.className = 'man' + (p > 0 ? ' red' : ''); man.setAttribute('aria-hidden', 'true');
+      const glyph = document.createElement('span'); glyph.className = 'glyph'; glyph.textContent = (p > 0 ? PIECES.red : PIECES.black)[Math.abs(p)]; man.append(glyph); sq.append(man);
+    }
+    sq.addEventListener('focus', () => { focusedSquare = s; for (const square of grid.children) square.tabIndex = square === sq ? 0 : -1; });
+    sq.addEventListener('click', () => selectSquare(s)); grid.append(sq);
+  });
+  if (restoreFocus) grid.querySelector(`[data-square="${focusedSquare}"]`)?.focus({preventScroll: true});
+  if (previousMode !== state.mode) { $('mode').value = state.mode; previousMode = state.mode; }
+  drawPlayers(); drawMoves(); updateControls(); updateStatus(); if (state.end) pause();
+}
+async function selectSquare(s) {
+  if (!canMove()) return;
+  if (sel && state.legal.includes(sel + s)) {
+    const ok = await call('human', {move: sel + s});
+    if (ok && !state.end && state.side === -human()) await call('step');
+  } else { sel = sel === s ? '' : state.legal.some(move => move.startsWith(s)) ? s : ''; draw(); }
+}
+$('intersections').addEventListener('keydown', event => {
+  if (event.key === 'Escape') { sel = ''; draw(); return; }
+  const sq = event.target.closest('.sq'); if (!sq) return;
+  const i = Number(sq.dataset.visual), row = Math.floor(i / 9), col = i % 9; let next;
+  if (event.key === 'ArrowLeft' && col > 0) next = i - 1;
+  if (event.key === 'ArrowRight' && col < 8) next = i + 1;
+  if (event.key === 'ArrowUp' && row > 0) next = i - 9;
+  if (event.key === 'ArrowDown' && row < 9) next = i + 9;
+  if (event.key.startsWith('Arrow')) { event.preventDefault(); if (next !== undefined) $('intersections').children[next].focus(); }
+});
+async function call(action, extra = {}) {
+  if (busy) return false;
+  busy = true; $('err').textContent = ''; updateControls(); updateStatus(); let ok = false;
+  try {
+    const response = await fetch('/api', {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,ply:state?.history.length || 0,...extra})});
+    const result = await response.json(); if (!response.ok) throw Error(result.error || 'Không thể thực hiện nước đi.');
+    state = result; sel = ''; ok = true;
+  } catch (error) {
+    pause(); $('err').textContent = 'Không thể cập nhật bàn cờ: ' + error.message;
+    if (!state) { $('status').textContent = 'Chưa kết nối được'; $('hint').textContent = 'Kiểm tra cửa sổ chạy XiangqiLab rồi tải lại trang.'; }
+  } finally { busy = false; if (state) draw(); else updateControls(); }
+  return ok;
+}
+$('advance').addEventListener('click', () => call('step'));
+$('auto').addEventListener('click', () => {
+  if (timer) { pause(); return; }
+  if (!state || state.end || playing() || busy) return;
+  timer = setInterval(() => call('step'), 350);
+  $('auto-text').textContent = 'Tạm dừng'; $('auto-icon').setAttribute('d', 'M9 5v14M15 5v14'); $('auto').setAttribute('aria-pressed', 'true'); call('step');
+});
+$('new').addEventListener('click', async () => { pause(); const ok = await call('reset', {mode:$('mode').value}); if (ok && state.mode === 'playb' && !state.end) await call('step'); });
+call('state');
+</script>
+</body>
+</html>
